@@ -200,8 +200,6 @@ python Scripts/V/bench_report.py
 
 The Megascans live in `/Game/Fab/Megascans` and are excluded from Git (`/Content/Fab/` added to `.gitignore`), like the other vendor folders. If they go missing, `Scripts/V/restore_scans.py` imports them again from Fab and `s0_restore_paths.py` puts them back at the paths the level uses.
 
-## Waiting for approval
+## Decision
 
-- The production level is unchanged. Moving the slice changes into `L_DetectiveOffice` needs your approval of the results.
-- The art-direction choice for the desk: the scan or the approved cabriole desk.
-- Any purchase from the priority-1 list.
+Approved as a technical experiment, not for integration into the production map. `L_DeskStudy` and all experimental results are kept. `L_DetectiveOffice` stays unchanged and keeps the original Phase IV desk, chair, curtains and cushions. Nothing from the priority-1 list was bought.

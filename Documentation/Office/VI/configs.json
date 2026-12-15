@@ -1,0 +1,480 @@
+{
+ "shots": {
+  "Wide": {
+   "loc": [
+    -262,
+    140,
+    152
+   ],
+   "target": [
+    150,
+    -90,
+    95
+   ],
+   "focal": 18,
+   "fstop": 5.6,
+   "focus": 365
+  },
+  "Desk": {
+   "loc": [
+    -120,
+    -200,
+    150
+   ],
+   "target": [
+    170,
+    -30,
+    75
+   ],
+   "focal": 32,
+   "fstop": 4.0,
+   "focus": 227
+  },
+  "Window": {
+   "loc": [
+    245,
+    10,
+    150
+   ],
+   "target": [
+    -40,
+    -250,
+    118
+   ],
+   "focal": 24,
+   "fstop": 4.0,
+   "focus": 385
+  }
+ },
+ "shutter": 48,
+ "configs": {
+  "A": {
+   "name": "Rainy afternoon",
+   "time": "Thursday 9 November 1905, 15:10, heavy overcast, steady rain",
+   "ev100": 2.1,
+   "wb": 4700,
+   "tint": 0,
+   "sky": {
+    "k": 7000,
+    "horizon": 110,
+    "zenith_ratio": 2.6,
+    "curve": 0.5
+   },
+   "fog": {
+    "density": 0.25,
+    "falloff": 0.12,
+    "start": 600,
+    "inscatter_ratio": 0.7,
+    "vol_extinction": 0.05,
+    "vol_distance": 650
+   },
+   "rain": "full",
+   "street_lamps": 0,
+   "practicals": {
+    "desk": 0,
+    "pendant": 0,
+    "sconce": 0,
+    "fire": "full"
+   },
+   "grade": {
+    "sat": 0.78,
+    "sat_shadows": 0.85,
+    "contrast": 1.0,
+    "toe": 0.45,
+    "bloom": 0.06,
+    "vignette": 0.25,
+    "grain": 0.12,
+    "le_high": 0.5,
+    "le_shadow": 0.7,
+    "offset": [
+     0.0015,
+     0.0015,
+     0.0015
+    ]
+   },
+   "shot_ev": {
+    "Desk": -1.0,
+    "Window": -0.6
+   },
+   "nd": 0.9
+  },
+  "B": {
+   "name": "Blue hour",
+   "time": "Thursday 9 November 1905, 16:40, rain easing, sun 6° below the horizon",
+   "ev100": 0.6,
+   "wb": 4100,
+   "tint": 0,
+   "sky": {
+    "k": 8000,
+    "horizon": 1.8,
+    "zenith_ratio": 1.6,
+    "curve": 0.6
+   },
+   "fog": {
+    "density": 0.4,
+    "falloff": 0.12,
+    "start": 600,
+    "inscatter_ratio": 0.8,
+    "vol_extinction": 0.07,
+    "vol_distance": 650
+   },
+   "rain": "glass",
+   "street_lamps": 60,
+   "practicals": {
+    "desk": 16,
+    "pendant": 0,
+    "sconce": 20,
+    "fire": "full"
+   },
+   "grade": {
+    "sat": 0.9,
+    "sat_shadows": 0.9,
+    "contrast": 1.02,
+    "toe": 0.45,
+    "bloom": 0.1,
+    "vignette": 0.32,
+    "grain": 0.12,
+    "le_high": 0.75,
+    "le_shadow": 0.7,
+    "offset": [
+     0.0015,
+     0.0015,
+     0.0015
+    ]
+   },
+   "shot_ev": {
+    "Window": -0.3
+   },
+   "nd": 0
+  },
+  "C": {
+   "name": "Deep night",
+   "time": "Friday 10 November 1905, 01:20, rain on the glass, the street gas lamps lit",
+   "ev100": 0.6,
+   "wb": 3600,
+   "tint": 0,
+   "sky": {
+    "k": 4500,
+    "horizon": 0.05,
+    "zenith_ratio": 0.7,
+    "curve": 0.6
+   },
+   "fog": {
+    "density": 0.4,
+    "falloff": 0.12,
+    "start": 600,
+    "inscatter_ratio": 0.5,
+    "vol_extinction": 0.08,
+    "vol_distance": 650
+   },
+   "rain": "glass",
+   "street_lamps": 60,
+   "practicals": {
+    "desk": 16,
+    "pendant": 0,
+    "sconce": 0,
+    "fire": "full"
+   },
+   "grade": {
+    "sat": 0.88,
+    "sat_shadows": 0.85,
+    "contrast": 1.08,
+    "toe": 0.45,
+    "bloom": 0.1,
+    "vignette": 0.42,
+    "grain": 0.14,
+    "le_high": 0.75,
+    "le_shadow": 0.76,
+    "offset": [
+     0.0015,
+     0.0015,
+     0.0015
+    ]
+   },
+   "shot_ev": {
+    "Window": -0.4
+   },
+   "nd": 0
+  },
+  "D": {
+   "name": "Foggy morning",
+   "time": "Saturday 11 November 1905, 08:50, dense London fog, no rain",
+   "ev100": 2.6,
+   "wb": 6200,
+   "tint": 0,
+   "sky": {
+    "k": 6200,
+    "horizon": 200,
+    "zenith_ratio": 1.4,
+    "curve": 0.5
+   },
+   "fog": {
+    "density": 2.4,
+    "falloff": 0.04,
+    "start": 600,
+    "inscatter_ratio": 0.6,
+    "vol_extinction": 0.05,
+    "vol_distance": 650
+   },
+   "rain": "none",
+   "street_lamps": 0,
+   "practicals": {
+    "desk": 0,
+    "pendant": 0,
+    "sconce": 0,
+    "fire": "embers"
+   },
+   "grade": {
+    "sat": 0.65,
+    "sat_shadows": 0.8,
+    "contrast": 0.92,
+    "toe": 0.5,
+    "bloom": 0.06,
+    "vignette": 0.22,
+    "grain": 0.12,
+    "le_high": 0.5,
+    "le_shadow": 0.95
+   },
+   "shot_ev": {
+    "Desk": -1.2
+   },
+   "nd": 1.5
+  },
+  "B1": {
+   "base": "B",
+   "name": "B1 · Natural cinematic realism",
+   "time": "Thursday 9 November 1905, 16:40, rain easing",
+   "sky": {
+    "k": 7500,
+    "desat": 0.4,
+    "horizon": 1.8
+   },
+   "wb": 4300,
+   "practicals": {
+    "desk": 11,
+    "sconce": 14
+   },
+   "desk_lamp": {
+    "radius": 6
+   },
+   "sconce_lamp": {
+    "radius": 6
+   },
+   "fire_light": {
+    "flame": {
+     "cd": 4.5,
+     "k": 2100,
+     "radius": 22,
+     "vol": 0.6
+    },
+    "embers": {
+     "cd": 4.5,
+     "k": 1900,
+     "radius": 18,
+     "vol": 0.3
+    }
+   },
+   "practical_vol": 0.6,
+   "fog": {
+    "vol_extinction": 0.14
+   },
+   "unlit_globes": {
+    "vectors": {
+     "03.Color Secondary (alpha channel)": [
+      0.55,
+      0.53,
+      0.5
+     ]
+    },
+    "scalars": {
+     "09.RoughnessWhite": 0.38,
+     "13.RoughnessWhite": 0.38
+    }
+   },
+   "grade": {
+    "sat": 0.85,
+    "sat_shadows": 0.85,
+    "sat_highlights": 0.85,
+    "contrast": 1.0,
+    "toe": 0.45,
+    "shoulder": 0.3,
+    "le_high": 0.6,
+    "le_shadow": 0.72,
+    "bloom": 0.06,
+    "vignette": 0.3,
+    "grain": 0.1,
+    "offset": [
+     0.0015,
+     0.0015,
+     0.0015
+    ]
+   }
+  },
+  "B2": {
+   "base": "B",
+   "name": "B2 · Melancholic Edwardian",
+   "time": "Thursday 9 November 1905, 16:55, the last of the light",
+   "ev100": 0.4,
+   "sky": {
+    "k": 7000,
+    "desat": 0.6,
+    "horizon": 1.2
+   },
+   "wb": 4100,
+   "practicals": {
+    "desk": 9,
+    "sconce": 10
+   },
+   "desk_lamp": {
+    "radius": 8
+   },
+   "sconce_lamp": {
+    "radius": 8
+   },
+   "fire_light": {
+    "flame": {
+     "cd": 5,
+     "k": 2050,
+     "radius": 26,
+     "vol": 0.6
+    },
+    "embers": {
+     "cd": 4.5,
+     "k": 1900,
+     "radius": 20,
+     "vol": 0.3
+    }
+   },
+   "practical_vol": 0.6,
+   "fog": {
+    "vol_extinction": 0.18
+   },
+   "unlit_globes": {
+    "vectors": {
+     "03.Color Secondary (alpha channel)": [
+      0.55,
+      0.53,
+      0.5
+     ]
+    },
+    "scalars": {
+     "09.RoughnessWhite": 0.38,
+     "13.RoughnessWhite": 0.38
+    }
+   },
+   "grade": {
+    "sat": 0.78,
+    "sat_shadows": 0.8,
+    "sat_highlights": 0.8,
+    "contrast": 0.94,
+    "toe": 0.5,
+    "shoulder": 0.36,
+    "le_high": 0.6,
+    "le_shadow": 0.7,
+    "bloom": 0.08,
+    "vignette": 0.34,
+    "grain": 0.16,
+    "offset": [
+     0.004,
+     0.0038,
+     0.0035
+    ]
+   }
+  },
+  "B3": {
+   "base": "B",
+   "name": "B3 · Subtle psychological horror",
+   "time": "Thursday 9 November 1905, 17:05, the fire left to die, the wall bracket unlit",
+   "ev100": 0.1,
+   "sky": {
+    "k": 8000,
+    "desat": 0.5,
+    "horizon": 1.0
+   },
+   "wb": 4600,
+   "practicals": {
+    "desk": 9,
+    "sconce": 0,
+    "fire": "embers"
+   },
+   "desk_lamp": {
+    "radius": 5
+   },
+   "fire_light": {
+    "flame": {
+     "cd": 0,
+     "k": 1950,
+     "radius": 20
+    },
+    "embers": {
+     "cd": 4,
+     "k": 1800,
+     "radius": 18,
+     "vol": 0.3
+    }
+   },
+   "practical_vol": 0.8,
+   "fog": {
+    "vol_extinction": 0.2
+   },
+   "unlit_globes": {
+    "vectors": {
+     "03.Color Secondary (alpha channel)": [
+      0.55,
+      0.53,
+      0.5
+     ]
+    },
+    "scalars": {
+     "09.RoughnessWhite": 0.38,
+     "13.RoughnessWhite": 0.38
+    }
+   },
+   "grade": {
+    "sat": 0.75,
+    "sat_shadows": 0.7,
+    "sat_highlights": 0.82,
+    "contrast": 1.06,
+    "toe": 0.48,
+    "shoulder": 0.3,
+    "le_high": 0.6,
+    "le_shadow": 0.8,
+    "bloom": 0.06,
+    "vignette": 0.42,
+    "grain": 0.14,
+    "offset": [
+     0.001,
+     0.001,
+     0.001
+    ]
+   }
+  }
+ },
+ "fixed": {
+  "removed": [
+   "MS_Bounce",
+   "MS_ClubBounce",
+   "MS_Portrait",
+   "MS_Dusk",
+   "EXT_Fill"
+  ],
+  "desk": {
+   "k": 2400,
+   "radius": 2.0
+  },
+  "pendant": {
+   "k": 2500
+  },
+  "sconce": {
+   "k": 2350
+  },
+  "street": {
+   "k": 2900,
+   "z": 38
+  },
+  "hidden": [
+   "EXT_Cube backdrop with M_Pearl (emissive sky card)"
+  ],
+  "shade_shadow": true
+ }
+}
