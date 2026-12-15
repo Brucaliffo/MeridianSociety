@@ -70,6 +70,21 @@ private:
     void LogFrame(float DeltaTime);
     void FinishTour();
 
+    // Inspection shots (-MeridianShots=<file>): environment QA from the real player camera. Each line of the file is
+    // "name x y yaw pitch [turn_deg_per_s walk_x walk_y]": the character is placed on the floor at (x, y), looks along
+    // yaw/pitch, and after a settle time (Lumen and TSR history) a screenshot is written to Saved/Shots/<tag>/name.png.
+    // With turn or walk set the capture is taken while the camera is still turning or the character still walking.
+    struct FInspectShot { FString Name; FVector2D Pos; float Yaw = 0, Pitch = 0, Turn = 0; FVector2D Walk = FVector2D::ZeroVector; };
+    void StartShots(const FString& File);
+    void TickShots(float DeltaTime);
+    TArray<FInspectShot> Shots;
+    TArray<FString> ShotLog;
+    int32 ShotIndex = -1;
+    float ShotClock = 0.f;
+    float ShotSettle = 2.5f;
+    int32 ShotPhase = 0;
+    FString ShotDir;
+
     UPROPERTY() TObjectPtr<UInputMappingContext> Context;
     UPROPERTY() TObjectPtr<UInputAction> MoveAction;
     UPROPERTY() TObjectPtr<UInputAction> LookAction;

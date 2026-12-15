@@ -1,0 +1,11961 @@
+[
+ {
+  "name": "StaticMeshActor_10",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 2,
+  "lo": [
+   -2753.0,
+   -2072.0,
+   -412.0
+  ],
+  "hi": [
+   -2131.0,
+   -1626.0,
+   513.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1000",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 23,
+  "lo": [
+   995.0,
+   -1635.0,
+   -106.0
+  ],
+  "hi": [
+   1621.0,
+   -1607.0,
+   -94.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_101",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   -2572.0,
+   -1600.5,
+   -353.0
+  ],
+  "hi": [
+   -2568.0,
+   -1593.5,
+   -151.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1011",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 3,
+  "lo": [
+   1037.5,
+   -1630.5,
+   -363.0
+  ],
+  "hi": [
+   1198.5,
+   -1587.5,
+   -351.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1012",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 7,
+  "lo": [
+   1040.5,
+   -1627.0,
+   -149.0
+  ],
+  "hi": [
+   1195.5,
+   -1599.0,
+   -134.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1014",
+  "label": "EXT_Mesh_Window_Frame_01",
+  "mesh": "Mesh_Window_Frame_01",
+  "rays": 2,
+  "lo": [
+   1235.5,
+   -1624.5,
+   -353.0
+  ],
+  "hi": [
+   1380.5,
+   -1599.5,
+   -149.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1016",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   1306.0,
+   -1600.5,
+   -353.0
+  ],
+  "hi": [
+   1310.0,
+   -1593.5,
+   -151.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1023",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   1227.5,
+   -1630.5,
+   -363.0
+  ],
+  "hi": [
+   1388.5,
+   -1587.5,
+   -351.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1024",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 7,
+  "lo": [
+   1230.5,
+   -1627.0,
+   -149.0
+  ],
+  "hi": [
+   1385.5,
+   -1599.0,
+   -134.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1036",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 6,
+  "lo": [
+   1420.5,
+   -1627.0,
+   -149.0
+  ],
+  "hi": [
+   1575.5,
+   -1599.0,
+   -134.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1037",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 400,
+  "lo": [
+   1622.0,
+   -1916.0,
+   -412.0
+  ],
+  "hi": [
+   2244.0,
+   -1470.0,
+   499.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1038",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 46,
+  "lo": [
+   1617.0,
+   -1916.0,
+   499.0
+  ],
+  "hi": [
+   2249.0,
+   -1436.0,
+   525.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1039",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 72,
+  "lo": [
+   1647.0,
+   -1915.0,
+   524.0
+  ],
+  "hi": [
+   2219.0,
+   -1489.0,
+   626.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1040",
+  "label": "EXT_Mesh_Roof_01",
+  "mesh": "Mesh_Roof_01",
+  "rays": 2,
+  "lo": [
+   1646.5,
+   -1885.5,
+   618.0
+  ],
+  "hi": [
+   2219.5,
+   -1464.5,
+   659.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1041",
+  "label": "EXT_Mesh_Chimney_01",
+  "mesh": "Mesh_Chimney_01",
+  "rays": 24,
+  "lo": [
+   1629.4,
+   -1679.0,
+   545.0
+  ],
+  "hi": [
+   1732.6,
+   -1593.0,
+   691.7
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1042",
+  "label": "EXT_Mesh_Chimney_Cup",
+  "mesh": "Mesh_Chimney_Cup",
+  "rays": 5,
+  "lo": [
+   1644.1,
+   -1676.2,
+   685.0
+  ],
+  "hi": [
+   1717.9,
+   -1595.8,
+   723.5
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1043",
+  "label": "EXT_Cylinder",
+  "mesh": "Cylinder",
+  "rays": 5,
+  "lo": [
+   1648.5,
+   -1646.5,
+   711.0
+  ],
+  "hi": [
+   1669.5,
+   -1625.5,
+   767.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1044",
+  "label": "EXT_Cylinder",
+  "mesh": "Cylinder",
+  "rays": 4,
+  "lo": [
+   1683.5,
+   -1646.5,
+   711.0
+  ],
+  "hi": [
+   1704.5,
+   -1625.5,
+   767.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1045",
+  "label": "EXT_Mesh_Chimney_01",
+  "mesh": "Mesh_Chimney_01",
+  "rays": 3,
+  "lo": [
+   2133.4,
+   -1679.0,
+   545.0
+  ],
+  "hi": [
+   2236.6,
+   -1593.0,
+   691.7
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1046",
+  "label": "EXT_Mesh_Chimney_Cup",
+  "mesh": "Mesh_Chimney_Cup",
+  "rays": 2,
+  "lo": [
+   2148.1,
+   -1676.2,
+   685.0
+  ],
+  "hi": [
+   2221.9,
+   -1595.8,
+   723.5
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1047",
+  "label": "EXT_Cylinder",
+  "mesh": "Cylinder",
+  "rays": 3,
+  "lo": [
+   2152.5,
+   -1646.5,
+   711.0
+  ],
+  "hi": [
+   2173.5,
+   -1625.5,
+   767.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1048",
+  "label": "EXT_Cylinder",
+  "mesh": "Cylinder",
+  "rays": 1,
+  "lo": [
+   2187.5,
+   -1646.5,
+   711.0
+  ],
+  "hi": [
+   2208.5,
+   -1625.5,
+   767.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1050",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 15,
+  "lo": [
+   1671.0,
+   -1475.0,
+   224.0
+  ],
+  "hi": [
+   1815.0,
+   -1461.0,
+   438.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1051",
+  "label": "EXT_Mesh_Window_Frame_01",
+  "mesh": "Mesh_Window_Frame_01",
+  "rays": 14,
+  "lo": [
+   1670.5,
+   -1468.5,
+   229.0
+  ],
+  "hi": [
+   1815.5,
+   -1443.5,
+   433.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1052",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 5,
+  "lo": [
+   1679.0,
+   -1444.5,
+   229.0
+  ],
+  "hi": [
+   1683.0,
+   -1437.5,
+   431.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1053",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 9,
+  "lo": [
+   1741.0,
+   -1444.5,
+   229.0
+  ],
+  "hi": [
+   1745.0,
+   -1437.5,
+   431.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1054",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 10,
+  "lo": [
+   1803.0,
+   -1444.5,
+   229.0
+  ],
+  "hi": [
+   1807.0,
+   -1437.5,
+   431.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1056",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   1678.0,
+   -1444.5,
+   280.0
+  ],
+  "hi": [
+   1808.0,
+   -1437.5,
+   285.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1057",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 3,
+  "lo": [
+   1678.0,
+   -1444.5,
+   330.0
+  ],
+  "hi": [
+   1808.0,
+   -1437.5,
+   339.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1058",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 4,
+  "lo": [
+   1678.0,
+   -1444.5,
+   380.0
+  ],
+  "hi": [
+   1808.0,
+   -1437.5,
+   385.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1060",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 10,
+  "lo": [
+   1662.5,
+   -1474.5,
+   219.0
+  ],
+  "hi": [
+   1823.5,
+   -1431.5,
+   231.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1062",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 13,
+  "lo": [
+   1861.0,
+   -1475.0,
+   224.0
+  ],
+  "hi": [
+   2005.0,
+   -1461.0,
+   438.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1063",
+  "label": "EXT_Mesh_Window_Frame_01",
+  "mesh": "Mesh_Window_Frame_01",
+  "rays": 8,
+  "lo": [
+   1860.5,
+   -1468.5,
+   229.0
+  ],
+  "hi": [
+   2005.5,
+   -1443.5,
+   433.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1064",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 6,
+  "lo": [
+   1869.0,
+   -1444.5,
+   229.0
+  ],
+  "hi": [
+   1873.0,
+   -1437.5,
+   431.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1065",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   1931.0,
+   -1444.5,
+   229.0
+  ],
+  "hi": [
+   1935.0,
+   -1437.5,
+   431.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1066",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 5,
+  "lo": [
+   1993.0,
+   -1444.5,
+   229.0
+  ],
+  "hi": [
+   1997.0,
+   -1437.5,
+   431.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1068",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   1868.0,
+   -1444.5,
+   280.0
+  ],
+  "hi": [
+   1998.0,
+   -1437.5,
+   285.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_107",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   -2712.5,
+   -1630.5,
+   -363.0
+  ],
+  "hi": [
+   -2551.5,
+   -1587.5,
+   -351.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1070",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 4,
+  "lo": [
+   1868.0,
+   -1444.5,
+   380.0
+  ],
+  "hi": [
+   1998.0,
+   -1437.5,
+   385.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1072",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 10,
+  "lo": [
+   1852.5,
+   -1474.5,
+   219.0
+  ],
+  "hi": [
+   2013.5,
+   -1431.5,
+   231.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1074",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 10,
+  "lo": [
+   2051.0,
+   -1475.0,
+   224.0
+  ],
+  "hi": [
+   2195.0,
+   -1461.0,
+   438.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1075",
+  "label": "EXT_Mesh_Window_Frame_01",
+  "mesh": "Mesh_Window_Frame_01",
+  "rays": 3,
+  "lo": [
+   2050.5,
+   -1468.5,
+   229.0
+  ],
+  "hi": [
+   2195.5,
+   -1443.5,
+   433.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1076",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 6,
+  "lo": [
+   2059.0,
+   -1444.5,
+   229.0
+  ],
+  "hi": [
+   2063.0,
+   -1437.5,
+   431.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1077",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 3,
+  "lo": [
+   2121.0,
+   -1444.5,
+   229.0
+  ],
+  "hi": [
+   2125.0,
+   -1437.5,
+   431.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_108",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   -2709.5,
+   -1627.0,
+   -149.0
+  ],
+  "hi": [
+   -2554.5,
+   -1599.0,
+   -134.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1084",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 8,
+  "lo": [
+   2042.5,
+   -1474.5,
+   219.0
+  ],
+  "hi": [
+   2203.5,
+   -1431.5,
+   231.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1087",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 19,
+  "lo": [
+   1671.0,
+   -1475.0,
+   -65.0
+  ],
+  "hi": [
+   1815.0,
+   -1461.0,
+   149.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1088",
+  "label": "EXT_Mesh_Window_Frame_01",
+  "mesh": "Mesh_Window_Frame_01",
+  "rays": 14,
+  "lo": [
+   1670.5,
+   -1468.5,
+   -60.0
+  ],
+  "hi": [
+   1815.5,
+   -1443.5,
+   144.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1089",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 6,
+  "lo": [
+   1679.0,
+   -1444.5,
+   -60.0
+  ],
+  "hi": [
+   1683.0,
+   -1437.5,
+   142.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1090",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 11,
+  "lo": [
+   1741.0,
+   -1444.5,
+   -60.0
+  ],
+  "hi": [
+   1745.0,
+   -1437.5,
+   142.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1091",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 14,
+  "lo": [
+   1803.0,
+   -1444.5,
+   -60.0
+  ],
+  "hi": [
+   1807.0,
+   -1437.5,
+   142.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1094",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 5,
+  "lo": [
+   1678.0,
+   -1444.5,
+   41.0
+  ],
+  "hi": [
+   1808.0,
+   -1437.5,
+   50.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1097",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 6,
+  "lo": [
+   1662.5,
+   -1474.5,
+   -70.0
+  ],
+  "hi": [
+   1823.5,
+   -1431.5,
+   -58.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1099",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 16,
+  "lo": [
+   1861.0,
+   -1475.0,
+   -65.0
+  ],
+  "hi": [
+   2005.0,
+   -1461.0,
+   149.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1100",
+  "label": "EXT_Mesh_Window_Frame_01",
+  "mesh": "Mesh_Window_Frame_01",
+  "rays": 11,
+  "lo": [
+   1860.5,
+   -1468.5,
+   -60.0
+  ],
+  "hi": [
+   2005.5,
+   -1443.5,
+   144.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1101",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 9,
+  "lo": [
+   1869.0,
+   -1444.5,
+   -60.0
+  ],
+  "hi": [
+   1873.0,
+   -1437.5,
+   142.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1102",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 2,
+  "lo": [
+   1931.0,
+   -1444.5,
+   -60.0
+  ],
+  "hi": [
+   1935.0,
+   -1437.5,
+   142.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1103",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 6,
+  "lo": [
+   1993.0,
+   -1444.5,
+   -60.0
+  ],
+  "hi": [
+   1997.0,
+   -1437.5,
+   142.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1106",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 3,
+  "lo": [
+   1868.0,
+   -1444.5,
+   41.0
+  ],
+  "hi": [
+   1998.0,
+   -1437.5,
+   50.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1109",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 6,
+  "lo": [
+   1852.5,
+   -1474.5,
+   -70.0
+  ],
+  "hi": [
+   2013.5,
+   -1431.5,
+   -58.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1111",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 10,
+  "lo": [
+   2051.0,
+   -1475.0,
+   -65.0
+  ],
+  "hi": [
+   2195.0,
+   -1461.0,
+   149.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1112",
+  "label": "EXT_Mesh_Window_Frame_01",
+  "mesh": "Mesh_Window_Frame_01",
+  "rays": 5,
+  "lo": [
+   2050.5,
+   -1468.5,
+   -60.0
+  ],
+  "hi": [
+   2195.5,
+   -1443.5,
+   144.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1113",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 8,
+  "lo": [
+   2059.0,
+   -1444.5,
+   -60.0
+  ],
+  "hi": [
+   2063.0,
+   -1437.5,
+   142.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1114",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 4,
+  "lo": [
+   2121.0,
+   -1444.5,
+   -60.0
+  ],
+  "hi": [
+   2125.0,
+   -1437.5,
+   142.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1121",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 5,
+  "lo": [
+   2042.5,
+   -1474.5,
+   -70.0
+  ],
+  "hi": [
+   2203.5,
+   -1431.5,
+   -58.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1123",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 23,
+  "lo": [
+   1620.0,
+   -1479.0,
+   -120.0
+  ],
+  "hi": [
+   2246.0,
+   -1451.0,
+   -108.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1124",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 3,
+  "lo": [
+   1671.0,
+   -1475.0,
+   -372.0
+  ],
+  "hi": [
+   1815.0,
+   -1461.0,
+   -158.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1127",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 2,
+  "lo": [
+   1741.0,
+   -1444.5,
+   -367.0
+  ],
+  "hi": [
+   1745.0,
+   -1437.5,
+   -165.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1128",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 2,
+  "lo": [
+   1803.0,
+   -1444.5,
+   -367.0
+  ],
+  "hi": [
+   1807.0,
+   -1437.5,
+   -165.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1131",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 2,
+  "lo": [
+   1678.0,
+   -1444.5,
+   -266.0
+  ],
+  "hi": [
+   1808.0,
+   -1437.5,
+   -257.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1136",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 6,
+  "lo": [
+   1861.0,
+   -1475.0,
+   -372.0
+  ],
+  "hi": [
+   2005.0,
+   -1461.0,
+   -158.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1138",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   1869.0,
+   -1444.5,
+   -367.0
+  ],
+  "hi": [
+   1873.0,
+   -1437.5,
+   -165.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1148",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 4,
+  "lo": [
+   2051.0,
+   -1475.0,
+   -372.0
+  ],
+  "hi": [
+   2195.0,
+   -1461.0,
+   -158.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1150",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   2059.0,
+   -1444.5,
+   -367.0
+  ],
+  "hi": [
+   2063.0,
+   -1437.5,
+   -165.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1155",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   2058.0,
+   -1444.5,
+   -266.0
+  ],
+  "hi": [
+   2188.0,
+   -1437.5,
+   -257.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1160",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 17,
+  "lo": [
+   2247.0,
+   -1994.0,
+   -412.0
+  ],
+  "hi": [
+   2869.0,
+   -1548.0,
+   537.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1161",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 7,
+  "lo": [
+   2242.0,
+   -1994.0,
+   537.0
+  ],
+  "hi": [
+   2874.0,
+   -1514.0,
+   563.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1162",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 8,
+  "lo": [
+   2272.0,
+   -1993.0,
+   562.0
+  ],
+  "hi": [
+   2844.0,
+   -1567.0,
+   664.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1166",
+  "label": "EXT_Cylinder",
+  "mesh": "Cylinder",
+  "rays": 1,
+  "lo": [
+   2273.5,
+   -1724.5,
+   749.0
+  ],
+  "hi": [
+   2294.5,
+   -1703.5,
+   805.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1167",
+  "label": "EXT_Cylinder",
+  "mesh": "Cylinder",
+  "rays": 1,
+  "lo": [
+   2308.5,
+   -1724.5,
+   749.0
+  ],
+  "hi": [
+   2329.5,
+   -1703.5,
+   805.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1169",
+  "label": "EXT_Mesh_Chimney_Cup",
+  "mesh": "Mesh_Chimney_Cup",
+  "rays": 1,
+  "lo": [
+   2773.1,
+   -1754.2,
+   723.0
+  ],
+  "hi": [
+   2846.9,
+   -1673.8,
+   761.5
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1170",
+  "label": "EXT_Cylinder",
+  "mesh": "Cylinder",
+  "rays": 2,
+  "lo": [
+   2777.5,
+   -1724.5,
+   749.0
+  ],
+  "hi": [
+   2798.5,
+   -1703.5,
+   805.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1171",
+  "label": "EXT_Cylinder",
+  "mesh": "Cylinder",
+  "rays": 1,
+  "lo": [
+   2812.5,
+   -1724.5,
+   749.0
+  ],
+  "hi": [
+   2833.5,
+   -1703.5,
+   805.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1172",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 2,
+  "lo": [
+   2245.0,
+   -1557.0,
+   514.0
+  ],
+  "hi": [
+   2871.0,
+   -1529.0,
+   526.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1173",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   2296.0,
+   -1553.0,
+   262.0
+  ],
+  "hi": [
+   2440.0,
+   -1539.0,
+   476.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1174",
+  "label": "EXT_Mesh_Window_Frame_01",
+  "mesh": "Mesh_Window_Frame_01",
+  "rays": 2,
+  "lo": [
+   2295.5,
+   -1546.5,
+   267.0
+  ],
+  "hi": [
+   2440.5,
+   -1521.5,
+   471.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1177",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 2,
+  "lo": [
+   2428.0,
+   -1522.5,
+   267.0
+  ],
+  "hi": [
+   2432.0,
+   -1515.5,
+   469.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1179",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   2303.0,
+   -1522.5,
+   318.0
+  ],
+  "hi": [
+   2433.0,
+   -1515.5,
+   323.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1181",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   2303.0,
+   -1522.5,
+   418.0
+  ],
+  "hi": [
+   2433.0,
+   -1515.5,
+   423.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1182",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 2,
+  "lo": [
+   2303.0,
+   -1522.5,
+   468.0
+  ],
+  "hi": [
+   2433.0,
+   -1515.5,
+   473.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1185",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 5,
+  "lo": [
+   2486.0,
+   -1553.0,
+   262.0
+  ],
+  "hi": [
+   2630.0,
+   -1539.0,
+   476.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1186",
+  "label": "EXT_Mesh_Window_Frame_01",
+  "mesh": "Mesh_Window_Frame_01",
+  "rays": 4,
+  "lo": [
+   2485.5,
+   -1546.5,
+   267.0
+  ],
+  "hi": [
+   2630.5,
+   -1521.5,
+   471.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1188",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 3,
+  "lo": [
+   2556.0,
+   -1522.5,
+   267.0
+  ],
+  "hi": [
+   2560.0,
+   -1515.5,
+   469.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_119",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   -2522.5,
+   -1630.5,
+   -363.0
+  ],
+  "hi": [
+   -2361.5,
+   -1587.5,
+   -351.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1194",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 3,
+  "lo": [
+   2493.0,
+   -1522.5,
+   468.0
+  ],
+  "hi": [
+   2623.0,
+   -1515.5,
+   473.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1196",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 2,
+  "lo": [
+   2480.5,
+   -1549.0,
+   471.0
+  ],
+  "hi": [
+   2635.5,
+   -1521.0,
+   486.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1197",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   2676.0,
+   -1553.0,
+   262.0
+  ],
+  "hi": [
+   2820.0,
+   -1539.0,
+   476.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1198",
+  "label": "EXT_Mesh_Window_Frame_01",
+  "mesh": "Mesh_Window_Frame_01",
+  "rays": 2,
+  "lo": [
+   2675.5,
+   -1546.5,
+   267.0
+  ],
+  "hi": [
+   2820.5,
+   -1521.5,
+   471.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1199",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   2684.0,
+   -1522.5,
+   267.0
+  ],
+  "hi": [
+   2688.0,
+   -1515.5,
+   469.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_12",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   -2728.0,
+   -2071.0,
+   538.0
+  ],
+  "hi": [
+   -2156.0,
+   -1645.0,
+   640.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_120",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 3,
+  "lo": [
+   -2519.5,
+   -1627.0,
+   -149.0
+  ],
+  "hi": [
+   -2364.5,
+   -1599.0,
+   -134.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1200",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   2746.0,
+   -1522.5,
+   267.0
+  ],
+  "hi": [
+   2750.0,
+   -1515.5,
+   469.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1201",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   2808.0,
+   -1522.5,
+   267.0
+  ],
+  "hi": [
+   2812.0,
+   -1515.5,
+   469.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1206",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 5,
+  "lo": [
+   2683.0,
+   -1522.5,
+   468.0
+  ],
+  "hi": [
+   2813.0,
+   -1515.5,
+   473.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1209",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 8,
+  "lo": [
+   2245.0,
+   -1557.0,
+   225.0
+  ],
+  "hi": [
+   2871.0,
+   -1529.0,
+   237.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1210",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 2,
+  "lo": [
+   2296.0,
+   -1553.0,
+   -27.0
+  ],
+  "hi": [
+   2440.0,
+   -1539.0,
+   187.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1211",
+  "label": "EXT_Mesh_Window_Frame_01",
+  "mesh": "Mesh_Window_Frame_01",
+  "rays": 3,
+  "lo": [
+   2295.5,
+   -1546.5,
+   -22.0
+  ],
+  "hi": [
+   2440.5,
+   -1521.5,
+   182.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1214",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 3,
+  "lo": [
+   2428.0,
+   -1522.5,
+   -22.0
+  ],
+  "hi": [
+   2432.0,
+   -1515.5,
+   180.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1222",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 6,
+  "lo": [
+   2486.0,
+   -1553.0,
+   -27.0
+  ],
+  "hi": [
+   2630.0,
+   -1539.0,
+   187.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1223",
+  "label": "EXT_Mesh_Window_Frame_01",
+  "mesh": "Mesh_Window_Frame_01",
+  "rays": 5,
+  "lo": [
+   2485.5,
+   -1546.5,
+   -22.0
+  ],
+  "hi": [
+   2630.5,
+   -1521.5,
+   182.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1225",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 4,
+  "lo": [
+   2556.0,
+   -1522.5,
+   -22.0
+  ],
+  "hi": [
+   2560.0,
+   -1515.5,
+   180.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1234",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   2676.0,
+   -1553.0,
+   -27.0
+  ],
+  "hi": [
+   2820.0,
+   -1539.0,
+   187.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1235",
+  "label": "EXT_Mesh_Window_Frame_01",
+  "mesh": "Mesh_Window_Frame_01",
+  "rays": 4,
+  "lo": [
+   2675.5,
+   -1546.5,
+   -22.0
+  ],
+  "hi": [
+   2820.5,
+   -1521.5,
+   182.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1236",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 2,
+  "lo": [
+   2684.0,
+   -1522.5,
+   -22.0
+  ],
+  "hi": [
+   2688.0,
+   -1515.5,
+   180.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1237",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   2746.0,
+   -1522.5,
+   -22.0
+  ],
+  "hi": [
+   2750.0,
+   -1515.5,
+   180.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1238",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   2808.0,
+   -1522.5,
+   -22.0
+  ],
+  "hi": [
+   2812.0,
+   -1515.5,
+   180.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1246",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 2,
+  "lo": [
+   2245.0,
+   -1557.0,
+   -82.0
+  ],
+  "hi": [
+   2871.0,
+   -1529.0,
+   -70.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1248",
+  "label": "EXT_Mesh_Window_Frame_01",
+  "mesh": "Mesh_Window_Frame_01",
+  "rays": 2,
+  "lo": [
+   2295.5,
+   -1546.5,
+   -329.0
+  ],
+  "hi": [
+   2440.5,
+   -1521.5,
+   -125.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1251",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   2428.0,
+   -1522.5,
+   -329.0
+  ],
+  "hi": [
+   2432.0,
+   -1515.5,
+   -127.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1252",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   2303.0,
+   -1522.5,
+   -329.0
+  ],
+  "hi": [
+   2433.0,
+   -1515.5,
+   -324.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1256",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   2303.0,
+   -1522.5,
+   -128.0
+  ],
+  "hi": [
+   2433.0,
+   -1515.5,
+   -123.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1259",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 2,
+  "lo": [
+   2486.0,
+   -1553.0,
+   -334.0
+  ],
+  "hi": [
+   2630.0,
+   -1539.0,
+   -120.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1260",
+  "label": "EXT_Mesh_Window_Frame_01",
+  "mesh": "Mesh_Window_Frame_01",
+  "rays": 3,
+  "lo": [
+   2485.5,
+   -1546.5,
+   -329.0
+  ],
+  "hi": [
+   2630.5,
+   -1521.5,
+   -125.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1264",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   2493.0,
+   -1522.5,
+   -329.0
+  ],
+  "hi": [
+   2623.0,
+   -1515.5,
+   -324.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1268",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 3,
+  "lo": [
+   2493.0,
+   -1522.5,
+   -128.0
+  ],
+  "hi": [
+   2623.0,
+   -1515.5,
+   -123.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1269",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   2477.5,
+   -1552.5,
+   -339.0
+  ],
+  "hi": [
+   2638.5,
+   -1509.5,
+   -327.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1272",
+  "label": "EXT_Mesh_Window_Frame_01",
+  "mesh": "Mesh_Window_Frame_01",
+  "rays": 1,
+  "lo": [
+   2675.5,
+   -1546.5,
+   -329.0
+  ],
+  "hi": [
+   2820.5,
+   -1521.5,
+   -125.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1274",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   2746.0,
+   -1522.5,
+   -329.0
+  ],
+  "hi": [
+   2750.0,
+   -1515.5,
+   -127.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1275",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   2808.0,
+   -1522.5,
+   -329.0
+  ],
+  "hi": [
+   2812.0,
+   -1515.5,
+   -127.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1276",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   2683.0,
+   -1522.5,
+   -329.0
+  ],
+  "hi": [
+   2813.0,
+   -1515.5,
+   -324.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1280",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 5,
+  "lo": [
+   2683.0,
+   -1522.5,
+   -128.0
+  ],
+  "hi": [
+   2813.0,
+   -1515.5,
+   -123.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1283",
+  "label": "EXT_Mesh_Street_light_01",
+  "mesh": "Mesh_Street_light_01",
+  "rays": 4,
+  "lo": [
+   -1053.9,
+   -670.6,
+   -397.0
+  ],
+  "hi": [
+   -984.1,
+   -601.4,
+   60.5
+  ],
+  "flags": [
+   "touches nothing"
+  ]
+ },
+ {
+  "name": "StaticMeshActor_1284",
+  "label": "EXT_Mesh_Street_light_01",
+  "mesh": "Mesh_Street_light_01",
+  "rays": 6,
+  "lo": [
+   -223.9,
+   -670.6,
+   -397.0
+  ],
+  "hi": [
+   -154.1,
+   -601.4,
+   60.5
+  ],
+  "flags": [
+   "touches nothing"
+  ]
+ },
+ {
+  "name": "StaticMeshActor_1285",
+  "label": "EXT_Mesh_Street_light_01",
+  "mesh": "Mesh_Street_light_01",
+  "rays": 7,
+  "lo": [
+   421.1,
+   -670.6,
+   -397.0
+  ],
+  "hi": [
+   490.9,
+   -601.4,
+   60.5
+  ],
+  "flags": [
+   "touches nothing"
+  ]
+ },
+ {
+  "name": "StaticMeshActor_1286",
+  "label": "EXT_Mesh_Street_light_01",
+  "mesh": "Mesh_Street_light_01",
+  "rays": 2,
+  "lo": [
+   1076.1,
+   -670.6,
+   -397.0
+  ],
+  "hi": [
+   1145.9,
+   -601.4,
+   60.5
+  ],
+  "flags": [
+   "touches nothing"
+  ]
+ },
+ {
+  "name": "StaticMeshActor_131",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   -2332.5,
+   -1630.5,
+   -363.0
+  ],
+  "hi": [
+   -2171.5,
+   -1587.5,
+   -351.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_133",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 47,
+  "lo": [
+   -2128.0,
+   -1916.0,
+   -412.0
+  ],
+  "hi": [
+   -1506.0,
+   -1470.0,
+   537.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1336",
+  "label": "EXT_Downpipe",
+  "mesh": "Cylinder",
+  "rays": 1,
+  "lo": [
+   -858.0,
+   -1607.0,
+   -370.0
+  ],
+  "hi": [
+   -844.0,
+   -1593.0,
+   -233.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1337",
+  "label": "EXT_Downpipe",
+  "mesh": "Cylinder",
+  "rays": 3,
+  "lo": [
+   -858.0,
+   -1607.0,
+   -234.0
+  ],
+  "hi": [
+   -844.0,
+   -1593.0,
+   -97.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1338",
+  "label": "EXT_Downpipe",
+  "mesh": "Cylinder",
+  "rays": 3,
+  "lo": [
+   -858.0,
+   -1607.0,
+   -98.0
+  ],
+  "hi": [
+   -844.0,
+   -1593.0,
+   39.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1339",
+  "label": "EXT_Downpipe",
+  "mesh": "Cylinder",
+  "rays": 10,
+  "lo": [
+   -858.0,
+   -1607.0,
+   38.0
+  ],
+  "hi": [
+   -844.0,
+   -1593.0,
+   175.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_134",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   -2133.0,
+   -1916.0,
+   537.0
+  ],
+  "hi": [
+   -1501.0,
+   -1436.0,
+   563.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1340",
+  "label": "EXT_Downpipe",
+  "mesh": "Cylinder",
+  "rays": 10,
+  "lo": [
+   -858.0,
+   -1607.0,
+   174.0
+  ],
+  "hi": [
+   -844.0,
+   -1593.0,
+   311.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1341",
+  "label": "EXT_Downpipe",
+  "mesh": "Cylinder",
+  "rays": 8,
+  "lo": [
+   -858.0,
+   -1607.0,
+   310.0
+  ],
+  "hi": [
+   -844.0,
+   -1593.0,
+   447.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1342",
+  "label": "EXT_Downpipe",
+  "mesh": "Cylinder",
+  "rays": 10,
+  "lo": [
+   -858.0,
+   -1607.0,
+   446.0
+  ],
+  "hi": [
+   -844.0,
+   -1593.0,
+   583.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1344",
+  "label": "EXT_Collar",
+  "mesh": "Cylinder",
+  "rays": 1,
+  "lo": [
+   -860.5,
+   -1609.5,
+   -65.0
+  ],
+  "hi": [
+   -841.5,
+   -1590.5,
+   -58.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1345",
+  "label": "EXT_Collar",
+  "mesh": "Cylinder",
+  "rays": 1,
+  "lo": [
+   -860.5,
+   -1609.5,
+   228.0
+  ],
+  "hi": [
+   -841.5,
+   -1590.5,
+   235.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1348",
+  "label": "EXT_Downpipe",
+  "mesh": "Cylinder",
+  "rays": 1,
+  "lo": [
+   -233.0,
+   -1451.0,
+   -234.0
+  ],
+  "hi": [
+   -219.0,
+   -1437.0,
+   -97.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1349",
+  "label": "EXT_Downpipe",
+  "mesh": "Cylinder",
+  "rays": 6,
+  "lo": [
+   -233.0,
+   -1451.0,
+   -98.0
+  ],
+  "hi": [
+   -219.0,
+   -1437.0,
+   39.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_135",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 17,
+  "lo": [
+   -2103.0,
+   -1915.0,
+   562.0
+  ],
+  "hi": [
+   -1531.0,
+   -1489.0,
+   664.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1350",
+  "label": "EXT_Downpipe",
+  "mesh": "Cylinder",
+  "rays": 16,
+  "lo": [
+   -233.0,
+   -1451.0,
+   38.0
+  ],
+  "hi": [
+   -219.0,
+   -1437.0,
+   175.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1351",
+  "label": "EXT_Downpipe",
+  "mesh": "Cylinder",
+  "rays": 17,
+  "lo": [
+   -233.0,
+   -1451.0,
+   174.0
+  ],
+  "hi": [
+   -219.0,
+   -1437.0,
+   311.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1352",
+  "label": "EXT_Downpipe",
+  "mesh": "Cylinder",
+  "rays": 16,
+  "lo": [
+   -233.0,
+   -1451.0,
+   310.0
+  ],
+  "hi": [
+   -219.0,
+   -1437.0,
+   447.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1353",
+  "label": "EXT_Downpipe",
+  "mesh": "Cylinder",
+  "rays": 12,
+  "lo": [
+   -233.0,
+   -1451.0,
+   446.0
+  ],
+  "hi": [
+   -219.0,
+   -1437.0,
+   583.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1355",
+  "label": "EXT_Collar",
+  "mesh": "Cylinder",
+  "rays": 1,
+  "lo": [
+   -235.5,
+   -1453.5,
+   -65.0
+  ],
+  "hi": [
+   -216.5,
+   -1434.5,
+   -58.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1357",
+  "label": "EXT_Collar",
+  "mesh": "Cylinder",
+  "rays": 2,
+  "lo": [
+   -235.5,
+   -1453.5,
+   459.0
+  ],
+  "hi": [
+   -216.5,
+   -1434.5,
+   466.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1359",
+  "label": "EXT_Downpipe",
+  "mesh": "Cylinder",
+  "rays": 1,
+  "lo": [
+   392.0,
+   -1529.0,
+   -234.0
+  ],
+  "hi": [
+   406.0,
+   -1515.0,
+   -97.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_136",
+  "label": "EXT_Mesh_Roof_01",
+  "mesh": "Mesh_Roof_01",
+  "rays": 3,
+  "lo": [
+   -2103.5,
+   -1885.5,
+   656.0
+  ],
+  "hi": [
+   -1530.5,
+   -1464.5,
+   697.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1360",
+  "label": "EXT_Downpipe",
+  "mesh": "Cylinder",
+  "rays": 7,
+  "lo": [
+   392.0,
+   -1529.0,
+   -98.0
+  ],
+  "hi": [
+   406.0,
+   -1515.0,
+   39.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1361",
+  "label": "EXT_Downpipe",
+  "mesh": "Cylinder",
+  "rays": 10,
+  "lo": [
+   392.0,
+   -1529.0,
+   38.0
+  ],
+  "hi": [
+   406.0,
+   -1515.0,
+   175.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1362",
+  "label": "EXT_Downpipe",
+  "mesh": "Cylinder",
+  "rays": 9,
+  "lo": [
+   392.0,
+   -1529.0,
+   174.0
+  ],
+  "hi": [
+   406.0,
+   -1515.0,
+   311.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1363",
+  "label": "EXT_Downpipe",
+  "mesh": "Cylinder",
+  "rays": 12,
+  "lo": [
+   392.0,
+   -1529.0,
+   310.0
+  ],
+  "hi": [
+   406.0,
+   -1515.0,
+   447.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1364",
+  "label": "EXT_Downpipe",
+  "mesh": "Cylinder",
+  "rays": 8,
+  "lo": [
+   392.0,
+   -1529.0,
+   446.0
+  ],
+  "hi": [
+   406.0,
+   -1515.0,
+   583.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1371",
+  "label": "EXT_Downpipe",
+  "mesh": "Cylinder",
+  "rays": 1,
+  "lo": [
+   1017.0,
+   -1607.0,
+   -98.0
+  ],
+  "hi": [
+   1031.0,
+   -1593.0,
+   39.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1372",
+  "label": "EXT_Downpipe",
+  "mesh": "Cylinder",
+  "rays": 2,
+  "lo": [
+   1017.0,
+   -1607.0,
+   38.0
+  ],
+  "hi": [
+   1031.0,
+   -1593.0,
+   175.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1373",
+  "label": "EXT_Downpipe",
+  "mesh": "Cylinder",
+  "rays": 2,
+  "lo": [
+   1017.0,
+   -1607.0,
+   174.0
+  ],
+  "hi": [
+   1031.0,
+   -1593.0,
+   311.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1374",
+  "label": "EXT_Downpipe",
+  "mesh": "Cylinder",
+  "rays": 3,
+  "lo": [
+   1017.0,
+   -1607.0,
+   310.0
+  ],
+  "hi": [
+   1031.0,
+   -1593.0,
+   447.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1375",
+  "label": "EXT_Downpipe",
+  "mesh": "Cylinder",
+  "rays": 2,
+  "lo": [
+   1017.0,
+   -1607.0,
+   446.0
+  ],
+  "hi": [
+   1031.0,
+   -1593.0,
+   583.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_138",
+  "label": "EXT_Mesh_Chimney_Cup",
+  "mesh": "Mesh_Chimney_Cup",
+  "rays": 1,
+  "lo": [
+   -2105.9,
+   -1676.2,
+   723.0
+  ],
+  "hi": [
+   -2032.1,
+   -1595.8,
+   761.5
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1380",
+  "label": "EXT_Downpipe",
+  "mesh": "Cylinder",
+  "rays": 1,
+  "lo": [
+   1642.0,
+   -1451.0,
+   -370.0
+  ],
+  "hi": [
+   1656.0,
+   -1437.0,
+   -233.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1381",
+  "label": "EXT_Downpipe",
+  "mesh": "Cylinder",
+  "rays": 2,
+  "lo": [
+   1642.0,
+   -1451.0,
+   -234.0
+  ],
+  "hi": [
+   1656.0,
+   -1437.0,
+   -97.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1382",
+  "label": "EXT_Downpipe",
+  "mesh": "Cylinder",
+  "rays": 3,
+  "lo": [
+   1642.0,
+   -1451.0,
+   -98.0
+  ],
+  "hi": [
+   1656.0,
+   -1437.0,
+   39.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1383",
+  "label": "EXT_Downpipe",
+  "mesh": "Cylinder",
+  "rays": 6,
+  "lo": [
+   1642.0,
+   -1451.0,
+   38.0
+  ],
+  "hi": [
+   1656.0,
+   -1437.0,
+   175.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1384",
+  "label": "EXT_Downpipe",
+  "mesh": "Cylinder",
+  "rays": 6,
+  "lo": [
+   1642.0,
+   -1451.0,
+   174.0
+  ],
+  "hi": [
+   1656.0,
+   -1437.0,
+   311.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1385",
+  "label": "EXT_Downpipe",
+  "mesh": "Cylinder",
+  "rays": 4,
+  "lo": [
+   1642.0,
+   -1451.0,
+   310.0
+  ],
+  "hi": [
+   1656.0,
+   -1437.0,
+   447.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1386",
+  "label": "EXT_Downpipe",
+  "mesh": "Cylinder",
+  "rays": 5,
+  "lo": [
+   1642.0,
+   -1451.0,
+   446.0
+  ],
+  "hi": [
+   1656.0,
+   -1437.0,
+   583.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1390",
+  "label": "EXT_Collar",
+  "mesh": "Cylinder",
+  "rays": 1,
+  "lo": [
+   1639.5,
+   -1453.5,
+   459.0
+  ],
+  "hi": [
+   1658.5,
+   -1434.5,
+   466.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_140",
+  "label": "EXT_Cylinder",
+  "mesh": "Cylinder",
+  "rays": 1,
+  "lo": [
+   -2066.5,
+   -1646.5,
+   749.0
+  ],
+  "hi": [
+   -2045.5,
+   -1625.5,
+   805.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_141",
+  "label": "EXT_Mesh_Chimney_01",
+  "mesh": "Mesh_Chimney_01",
+  "rays": 6,
+  "lo": [
+   -1616.6,
+   -1679.0,
+   583.0
+  ],
+  "hi": [
+   -1513.4,
+   -1593.0,
+   729.7
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1426",
+  "label": "EXT_Jamb",
+  "mesh": "Cube",
+  "rays": 3,
+  "lo": [
+   -1704.0,
+   -1467.5,
+   265.0
+  ],
+  "hi": [
+   -1694.0,
+   -1438.5,
+   481.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1427",
+  "label": "EXT_Jamb",
+  "mesh": "Cube",
+  "rays": 2,
+  "lo": [
+   -1560.0,
+   -1467.5,
+   265.0
+  ],
+  "hi": [
+   -1550.0,
+   -1438.5,
+   481.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1428",
+  "label": "EXT_Blind",
+  "mesh": "Plane",
+  "rays": 8,
+  "lo": [
+   -1686.5,
+   -1443.0,
+   -18.5
+  ],
+  "hi": [
+   -1567.5,
+   -1443.0,
+   178.5
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1429",
+  "label": "EXT_Blind",
+  "mesh": "Plane",
+  "rays": 4,
+  "lo": [
+   -1686.5,
+   -1443.0,
+   -325.5
+  ],
+  "hi": [
+   -1567.5,
+   -1443.0,
+   -128.5
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1430",
+  "label": "EXT_Jamb",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   -1704.0,
+   -1467.5,
+   -331.0
+  ],
+  "hi": [
+   -1694.0,
+   -1438.5,
+   -115.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1433",
+  "label": "EXT_Slate",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   -1478.0,
+   -1567.5,
+   556.0
+  ],
+  "hi": [
+   -906.0,
+   -1558.5,
+   560.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1434",
+  "label": "EXT_Slate",
+  "mesh": "Cube",
+  "rays": 4,
+  "lo": [
+   -1478.0,
+   -1567.5,
+   574.0
+  ],
+  "hi": [
+   -906.0,
+   -1558.5,
+   578.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1435",
+  "label": "EXT_Slate",
+  "mesh": "Cube",
+  "rays": 7,
+  "lo": [
+   -1478.0,
+   -1567.5,
+   592.0
+  ],
+  "hi": [
+   -906.0,
+   -1558.5,
+   596.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1436",
+  "label": "EXT_Slate",
+  "mesh": "Cube",
+  "rays": 2,
+  "lo": [
+   -1478.0,
+   -1567.5,
+   610.0
+  ],
+  "hi": [
+   -906.0,
+   -1558.5,
+   614.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1437",
+  "label": "EXT_Blind",
+  "mesh": "Plane",
+  "rays": 13,
+  "lo": [
+   -1441.5,
+   -1521.0,
+   246.5
+  ],
+  "hi": [
+   -1322.5,
+   -1521.0,
+   443.5
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1438",
+  "label": "EXT_Blind",
+  "mesh": "Plane",
+  "rays": 24,
+  "lo": [
+   -1251.5,
+   -1521.0,
+   246.5
+  ],
+  "hi": [
+   -1132.5,
+   -1521.0,
+   443.5
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1439",
+  "label": "EXT_Jamb",
+  "mesh": "Cube",
+  "rays": 5,
+  "lo": [
+   -1269.0,
+   -1545.5,
+   241.0
+  ],
+  "hi": [
+   -1259.0,
+   -1516.5,
+   457.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_144",
+  "label": "EXT_Cylinder",
+  "mesh": "Cylinder",
+  "rays": 1,
+  "lo": [
+   -1562.5,
+   -1646.5,
+   749.0
+  ],
+  "hi": [
+   -1541.5,
+   -1625.5,
+   824.3
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1440",
+  "label": "EXT_Jamb",
+  "mesh": "Cube",
+  "rays": 16,
+  "lo": [
+   -1125.0,
+   -1545.5,
+   241.0
+  ],
+  "hi": [
+   -1115.0,
+   -1516.5,
+   457.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1441",
+  "label": "EXT_Blind",
+  "mesh": "Plane",
+  "rays": 63,
+  "lo": [
+   -1061.5,
+   -1521.0,
+   246.5
+  ],
+  "hi": [
+   -942.5,
+   -1521.0,
+   443.5
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1442",
+  "label": "EXT_Jamb",
+  "mesh": "Cube",
+  "rays": 16,
+  "lo": [
+   -1079.0,
+   -1545.5,
+   241.0
+  ],
+  "hi": [
+   -1069.0,
+   -1516.5,
+   457.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1443",
+  "label": "EXT_Jamb",
+  "mesh": "Cube",
+  "rays": 22,
+  "lo": [
+   -935.0,
+   -1545.5,
+   241.0
+  ],
+  "hi": [
+   -925.0,
+   -1516.5,
+   457.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1444",
+  "label": "EXT_Blind",
+  "mesh": "Plane",
+  "rays": 13,
+  "lo": [
+   -1441.5,
+   -1521.0,
+   -42.5
+  ],
+  "hi": [
+   -1322.5,
+   -1521.0,
+   154.5
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1445",
+  "label": "EXT_Jamb",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   -1459.0,
+   -1545.5,
+   -48.0
+  ],
+  "hi": [
+   -1449.0,
+   -1516.5,
+   168.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1446",
+  "label": "EXT_Jamb",
+  "mesh": "Cube",
+  "rays": 4,
+  "lo": [
+   -1315.0,
+   -1545.5,
+   -48.0
+  ],
+  "hi": [
+   -1305.0,
+   -1516.5,
+   168.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1447",
+  "label": "EXT_Blind",
+  "mesh": "Plane",
+  "rays": 24,
+  "lo": [
+   -1251.5,
+   -1521.0,
+   -42.5
+  ],
+  "hi": [
+   -1132.5,
+   -1521.0,
+   154.5
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1448",
+  "label": "EXT_Blind",
+  "mesh": "Plane",
+  "rays": 58,
+  "lo": [
+   -1061.5,
+   -1521.0,
+   -42.5
+  ],
+  "hi": [
+   -942.5,
+   -1521.0,
+   154.5
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1449",
+  "label": "EXT_Blind",
+  "mesh": "Plane",
+  "rays": 2,
+  "lo": [
+   -1441.5,
+   -1521.0,
+   -349.5
+  ],
+  "hi": [
+   -1322.5,
+   -1521.0,
+   -152.5
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_145",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 3,
+  "lo": [
+   -2130.0,
+   -1479.0,
+   514.0
+  ],
+  "hi": [
+   -1504.0,
+   -1451.0,
+   526.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1450",
+  "label": "EXT_Blind",
+  "mesh": "Plane",
+  "rays": 2,
+  "lo": [
+   -1061.5,
+   -1521.0,
+   -349.5
+  ],
+  "hi": [
+   -942.5,
+   -1521.0,
+   -152.5
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1451",
+  "label": "EXT_Jamb",
+  "mesh": "Cube",
+  "rays": 2,
+  "lo": [
+   -1079.0,
+   -1545.5,
+   -355.0
+  ],
+  "hi": [
+   -1069.0,
+   -1516.5,
+   -139.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1452",
+  "label": "EXT_Jamb",
+  "mesh": "Cube",
+  "rays": 2,
+  "lo": [
+   -935.0,
+   -1545.5,
+   -355.0
+  ],
+  "hi": [
+   -925.0,
+   -1516.5,
+   -139.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1454",
+  "label": "EXT_Slate",
+  "mesh": "Cube",
+  "rays": 34,
+  "lo": [
+   -853.0,
+   -1645.5,
+   556.0
+  ],
+  "hi": [
+   -281.0,
+   -1636.5,
+   560.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1455",
+  "label": "EXT_Slate",
+  "mesh": "Cube",
+  "rays": 8,
+  "lo": [
+   -853.0,
+   -1645.5,
+   574.0
+  ],
+  "hi": [
+   -281.0,
+   -1636.5,
+   578.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1456",
+  "label": "EXT_Slate",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   -853.0,
+   -1645.5,
+   592.0
+  ],
+  "hi": [
+   -281.0,
+   -1636.5,
+   596.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1457",
+  "label": "EXT_Slate",
+  "mesh": "Cube",
+  "rays": 21,
+  "lo": [
+   -853.0,
+   -1645.5,
+   610.0
+  ],
+  "hi": [
+   -281.0,
+   -1636.5,
+   614.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1458",
+  "label": "EXT_Blind",
+  "mesh": "Plane",
+  "rays": 120,
+  "lo": [
+   -816.5,
+   -1599.0,
+   246.5
+  ],
+  "hi": [
+   -697.5,
+   -1599.0,
+   443.5
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1459",
+  "label": "EXT_Blind",
+  "mesh": "Plane",
+  "rays": 110,
+  "lo": [
+   -626.5,
+   -1599.0,
+   246.5
+  ],
+  "hi": [
+   -507.5,
+   -1599.0,
+   443.5
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_146",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 6,
+  "lo": [
+   -2079.0,
+   -1475.0,
+   262.0
+  ],
+  "hi": [
+   -1935.0,
+   -1461.0,
+   476.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1460",
+  "label": "EXT_Blind",
+  "mesh": "Plane",
+  "rays": 163,
+  "lo": [
+   -436.5,
+   -1599.0,
+   246.5
+  ],
+  "hi": [
+   -317.5,
+   -1599.0,
+   443.5
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1461",
+  "label": "EXT_Blind",
+  "mesh": "Plane",
+  "rays": 109,
+  "lo": [
+   -816.5,
+   -1599.0,
+   -42.5
+  ],
+  "hi": [
+   -697.5,
+   -1599.0,
+   154.5
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1462",
+  "label": "EXT_Blind",
+  "mesh": "Plane",
+  "rays": 104,
+  "lo": [
+   -626.5,
+   -1599.0,
+   -42.5
+  ],
+  "hi": [
+   -507.5,
+   -1599.0,
+   154.5
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1463",
+  "label": "EXT_Blind",
+  "mesh": "Plane",
+  "rays": 149,
+  "lo": [
+   -436.5,
+   -1599.0,
+   -42.5
+  ],
+  "hi": [
+   -317.5,
+   -1599.0,
+   154.5
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1464",
+  "label": "EXT_Blind",
+  "mesh": "Plane",
+  "rays": 4,
+  "lo": [
+   -816.5,
+   -1599.0,
+   -349.5
+  ],
+  "hi": [
+   -697.5,
+   -1599.0,
+   -152.5
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1467",
+  "label": "EXT_Blind",
+  "mesh": "Plane",
+  "rays": 4,
+  "lo": [
+   -626.5,
+   -1599.0,
+   -349.5
+  ],
+  "hi": [
+   -507.5,
+   -1599.0,
+   -152.5
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1468",
+  "label": "EXT_Jamb",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   -644.0,
+   -1623.5,
+   -355.0
+  ],
+  "hi": [
+   -634.0,
+   -1594.5,
+   -139.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1469",
+  "label": "EXT_Jamb",
+  "mesh": "Cube",
+  "rays": 4,
+  "lo": [
+   -500.0,
+   -1623.5,
+   -355.0
+  ],
+  "hi": [
+   -490.0,
+   -1594.5,
+   -139.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_147",
+  "label": "EXT_Mesh_Window_Frame_01",
+  "mesh": "Mesh_Window_Frame_01",
+  "rays": 4,
+  "lo": [
+   -2079.5,
+   -1468.5,
+   267.0
+  ],
+  "hi": [
+   -1934.5,
+   -1443.5,
+   471.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1470",
+  "label": "EXT_Blind",
+  "mesh": "Plane",
+  "rays": 4,
+  "lo": [
+   -436.5,
+   -1599.0,
+   -349.5
+  ],
+  "hi": [
+   -317.5,
+   -1599.0,
+   -152.5
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1474",
+  "label": "EXT_Slate",
+  "mesh": "Cube",
+  "rays": 15,
+  "lo": [
+   -228.0,
+   -1489.5,
+   580.0
+  ],
+  "hi": [
+   344.0,
+   -1480.5,
+   584.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1476",
+  "label": "EXT_Slate",
+  "mesh": "Cube",
+  "rays": 19,
+  "lo": [
+   -228.0,
+   -1489.5,
+   616.0
+  ],
+  "hi": [
+   344.0,
+   -1480.5,
+   620.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1478",
+  "label": "EXT_Blind",
+  "mesh": "Plane",
+  "rays": 248,
+  "lo": [
+   -191.5,
+   -1443.0,
+   270.5
+  ],
+  "hi": [
+   -72.5,
+   -1443.0,
+   467.5
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1479",
+  "label": "EXT_Jamb",
+  "mesh": "Cube",
+  "rays": 38,
+  "lo": [
+   -209.0,
+   -1467.5,
+   265.0
+  ],
+  "hi": [
+   -199.0,
+   -1438.5,
+   481.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1480",
+  "label": "EXT_Jamb",
+  "mesh": "Cube",
+  "rays": 47,
+  "lo": [
+   -65.0,
+   -1467.5,
+   265.0
+  ],
+  "hi": [
+   -55.0,
+   -1438.5,
+   481.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1481",
+  "label": "EXT_Blind",
+  "mesh": "Plane",
+  "rays": 221,
+  "lo": [
+   -1.5,
+   -1443.0,
+   270.5
+  ],
+  "hi": [
+   117.5,
+   -1443.0,
+   467.5
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1482",
+  "label": "EXT_Blind",
+  "mesh": "Plane",
+  "rays": 164,
+  "lo": [
+   188.5,
+   -1443.0,
+   270.5
+  ],
+  "hi": [
+   307.5,
+   -1443.0,
+   467.5
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1483",
+  "label": "EXT_Jamb",
+  "mesh": "Cube",
+  "rays": 21,
+  "lo": [
+   171.0,
+   -1467.5,
+   265.0
+  ],
+  "hi": [
+   181.0,
+   -1438.5,
+   481.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1484",
+  "label": "EXT_Jamb",
+  "mesh": "Cube",
+  "rays": 15,
+  "lo": [
+   315.0,
+   -1467.5,
+   265.0
+  ],
+  "hi": [
+   325.0,
+   -1438.5,
+   481.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1485",
+  "label": "EXT_Blind",
+  "mesh": "Plane",
+  "rays": 194,
+  "lo": [
+   -191.5,
+   -1443.0,
+   -18.5
+  ],
+  "hi": [
+   -72.5,
+   -1443.0,
+   178.5
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1486",
+  "label": "EXT_Jamb",
+  "mesh": "Cube",
+  "rays": 33,
+  "lo": [
+   -19.0,
+   -1467.5,
+   -24.0
+  ],
+  "hi": [
+   -9.0,
+   -1438.5,
+   192.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1487",
+  "label": "EXT_Jamb",
+  "mesh": "Cube",
+  "rays": 15,
+  "lo": [
+   125.0,
+   -1467.5,
+   -24.0
+  ],
+  "hi": [
+   135.0,
+   -1438.5,
+   192.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1488",
+  "label": "EXT_Blind",
+  "mesh": "Plane",
+  "rays": 126,
+  "lo": [
+   188.5,
+   -1443.0,
+   -18.5
+  ],
+  "hi": [
+   307.5,
+   -1443.0,
+   178.5
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1489",
+  "label": "EXT_Blind",
+  "mesh": "Plane",
+  "rays": 5,
+  "lo": [
+   -191.5,
+   -1443.0,
+   -325.5
+  ],
+  "hi": [
+   -72.5,
+   -1443.0,
+   -128.5
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1490",
+  "label": "EXT_Jamb",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   -209.0,
+   -1467.5,
+   -331.0
+  ],
+  "hi": [
+   -199.0,
+   -1438.5,
+   -115.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1491",
+  "label": "EXT_Jamb",
+  "mesh": "Cube",
+  "rays": 2,
+  "lo": [
+   -65.0,
+   -1467.5,
+   -331.0
+  ],
+  "hi": [
+   -55.0,
+   -1438.5,
+   -115.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1492",
+  "label": "EXT_Blind",
+  "mesh": "Plane",
+  "rays": 6,
+  "lo": [
+   188.5,
+   -1443.0,
+   -325.5
+  ],
+  "hi": [
+   307.5,
+   -1443.0,
+   -128.5
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1495",
+  "label": "EXT_Slate",
+  "mesh": "Cube",
+  "rays": 5,
+  "lo": [
+   397.0,
+   -1567.5,
+   650.0
+  ],
+  "hi": [
+   969.0,
+   -1558.5,
+   654.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1497",
+  "label": "EXT_Slate",
+  "mesh": "Cube",
+  "rays": 30,
+  "lo": [
+   397.0,
+   -1567.5,
+   686.0
+  ],
+  "hi": [
+   969.0,
+   -1558.5,
+   690.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1498",
+  "label": "EXT_Blind",
+  "mesh": "Plane",
+  "rays": 101,
+  "lo": [
+   433.5,
+   -1521.0,
+   322.5
+  ],
+  "hi": [
+   552.5,
+   -1521.0,
+   519.5
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1499",
+  "label": "EXT_Blind",
+  "mesh": "Plane",
+  "rays": 107,
+  "lo": [
+   623.5,
+   -1521.0,
+   322.5
+  ],
+  "hi": [
+   742.5,
+   -1521.0,
+   519.5
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1500",
+  "label": "EXT_Blind",
+  "mesh": "Plane",
+  "rays": 102,
+  "lo": [
+   813.5,
+   -1521.0,
+   322.5
+  ],
+  "hi": [
+   932.5,
+   -1521.0,
+   519.5
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1501",
+  "label": "EXT_Jamb",
+  "mesh": "Cube",
+  "rays": 31,
+  "lo": [
+   796.0,
+   -1545.5,
+   317.0
+  ],
+  "hi": [
+   806.0,
+   -1516.5,
+   533.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1502",
+  "label": "EXT_Jamb",
+  "mesh": "Cube",
+  "rays": 22,
+  "lo": [
+   940.0,
+   -1545.5,
+   317.0
+  ],
+  "hi": [
+   950.0,
+   -1516.5,
+   533.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1503",
+  "label": "EXT_Blind",
+  "mesh": "Plane",
+  "rays": 98,
+  "lo": [
+   433.5,
+   -1521.0,
+   33.5
+  ],
+  "hi": [
+   552.5,
+   -1521.0,
+   230.5
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1504",
+  "label": "EXT_Blind",
+  "mesh": "Plane",
+  "rays": 104,
+  "lo": [
+   623.5,
+   -1521.0,
+   33.5
+  ],
+  "hi": [
+   742.5,
+   -1521.0,
+   230.5
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1505",
+  "label": "EXT_Blind",
+  "mesh": "Plane",
+  "rays": 105,
+  "lo": [
+   813.5,
+   -1521.0,
+   33.5
+  ],
+  "hi": [
+   932.5,
+   -1521.0,
+   230.5
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1506",
+  "label": "EXT_Jamb",
+  "mesh": "Cube",
+  "rays": 33,
+  "lo": [
+   796.0,
+   -1545.5,
+   28.0
+  ],
+  "hi": [
+   806.0,
+   -1516.5,
+   244.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1507",
+  "label": "EXT_Jamb",
+  "mesh": "Cube",
+  "rays": 19,
+  "lo": [
+   940.0,
+   -1545.5,
+   28.0
+  ],
+  "hi": [
+   950.0,
+   -1516.5,
+   244.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1508",
+  "label": "EXT_Jamb",
+  "mesh": "Cube",
+  "rays": 3,
+  "lo": [
+   416.0,
+   -1545.5,
+   -279.0
+  ],
+  "hi": [
+   426.0,
+   -1516.5,
+   -63.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1509",
+  "label": "EXT_Jamb",
+  "mesh": "Cube",
+  "rays": 3,
+  "lo": [
+   560.0,
+   -1545.5,
+   -279.0
+  ],
+  "hi": [
+   570.0,
+   -1516.5,
+   -63.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1510",
+  "label": "EXT_Blind",
+  "mesh": "Plane",
+  "rays": 4,
+  "lo": [
+   623.5,
+   -1521.0,
+   -273.5
+  ],
+  "hi": [
+   742.5,
+   -1521.0,
+   -76.5
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1512",
+  "label": "EXT_Slate",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   1022.0,
+   -1645.5,
+   556.0
+  ],
+  "hi": [
+   1594.0,
+   -1636.5,
+   560.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1513",
+  "label": "EXT_Slate",
+  "mesh": "Cube",
+  "rays": 9,
+  "lo": [
+   1022.0,
+   -1645.5,
+   574.0
+  ],
+  "hi": [
+   1594.0,
+   -1636.5,
+   578.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1514",
+  "label": "EXT_Slate",
+  "mesh": "Cube",
+  "rays": 13,
+  "lo": [
+   1022.0,
+   -1645.5,
+   592.0
+  ],
+  "hi": [
+   1594.0,
+   -1636.5,
+   596.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1515",
+  "label": "EXT_Slate",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   1022.0,
+   -1645.5,
+   610.0
+  ],
+  "hi": [
+   1594.0,
+   -1636.5,
+   614.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1516",
+  "label": "EXT_Blind",
+  "mesh": "Plane",
+  "rays": 91,
+  "lo": [
+   1058.5,
+   -1599.0,
+   246.5
+  ],
+  "hi": [
+   1177.5,
+   -1599.0,
+   443.5
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1517",
+  "label": "EXT_Jamb",
+  "mesh": "Cube",
+  "rays": 22,
+  "lo": [
+   1041.0,
+   -1623.5,
+   241.0
+  ],
+  "hi": [
+   1051.0,
+   -1594.5,
+   457.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1518",
+  "label": "EXT_Jamb",
+  "mesh": "Cube",
+  "rays": 10,
+  "lo": [
+   1185.0,
+   -1623.5,
+   241.0
+  ],
+  "hi": [
+   1195.0,
+   -1594.5,
+   457.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1519",
+  "label": "EXT_Jamb",
+  "mesh": "Cube",
+  "rays": 23,
+  "lo": [
+   1231.0,
+   -1623.5,
+   241.0
+  ],
+  "hi": [
+   1241.0,
+   -1594.5,
+   457.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_152",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 2,
+  "lo": [
+   -2072.0,
+   -1444.5,
+   318.0
+  ],
+  "hi": [
+   -1942.0,
+   -1437.5,
+   323.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1520",
+  "label": "EXT_Jamb",
+  "mesh": "Cube",
+  "rays": 3,
+  "lo": [
+   1375.0,
+   -1623.5,
+   241.0
+  ],
+  "hi": [
+   1385.0,
+   -1594.5,
+   457.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1521",
+  "label": "EXT_Blind",
+  "mesh": "Plane",
+  "rays": 49,
+  "lo": [
+   1438.5,
+   -1599.0,
+   246.5
+  ],
+  "hi": [
+   1557.5,
+   -1599.0,
+   443.5
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1522",
+  "label": "EXT_Blind",
+  "mesh": "Plane",
+  "rays": 88,
+  "lo": [
+   1058.5,
+   -1599.0,
+   -42.5
+  ],
+  "hi": [
+   1177.5,
+   -1599.0,
+   154.5
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1523",
+  "label": "EXT_Jamb",
+  "mesh": "Cube",
+  "rays": 23,
+  "lo": [
+   1041.0,
+   -1623.5,
+   -48.0
+  ],
+  "hi": [
+   1051.0,
+   -1594.5,
+   168.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1524",
+  "label": "EXT_Jamb",
+  "mesh": "Cube",
+  "rays": 9,
+  "lo": [
+   1185.0,
+   -1623.5,
+   -48.0
+  ],
+  "hi": [
+   1195.0,
+   -1594.5,
+   168.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1525",
+  "label": "EXT_Blind",
+  "mesh": "Plane",
+  "rays": 54,
+  "lo": [
+   1248.5,
+   -1599.0,
+   -42.5
+  ],
+  "hi": [
+   1367.5,
+   -1599.0,
+   154.5
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1526",
+  "label": "EXT_Blind",
+  "mesh": "Plane",
+  "rays": 45,
+  "lo": [
+   1438.5,
+   -1599.0,
+   -42.5
+  ],
+  "hi": [
+   1557.5,
+   -1599.0,
+   154.5
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1527",
+  "label": "EXT_Blind",
+  "mesh": "Plane",
+  "rays": 5,
+  "lo": [
+   1058.5,
+   -1599.0,
+   -349.5
+  ],
+  "hi": [
+   1177.5,
+   -1599.0,
+   -152.5
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1528",
+  "label": "EXT_Jamb",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   1041.0,
+   -1623.5,
+   -355.0
+  ],
+  "hi": [
+   1051.0,
+   -1594.5,
+   -139.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1529",
+  "label": "EXT_Jamb",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   1185.0,
+   -1623.5,
+   -355.0
+  ],
+  "hi": [
+   1195.0,
+   -1594.5,
+   -139.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1530",
+  "label": "EXT_Jamb",
+  "mesh": "Cube",
+  "rays": 4,
+  "lo": [
+   1231.0,
+   -1623.5,
+   -355.0
+  ],
+  "hi": [
+   1241.0,
+   -1594.5,
+   -139.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1531",
+  "label": "EXT_Jamb",
+  "mesh": "Cube",
+  "rays": 3,
+  "lo": [
+   1375.0,
+   -1623.5,
+   -355.0
+  ],
+  "hi": [
+   1385.0,
+   -1594.5,
+   -139.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1532",
+  "label": "EXT_Blind",
+  "mesh": "Plane",
+  "rays": 5,
+  "lo": [
+   1438.5,
+   -1599.0,
+   -349.5
+  ],
+  "hi": [
+   1557.5,
+   -1599.0,
+   -152.5
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1533",
+  "label": "EXT_Jamb",
+  "mesh": "Cube",
+  "rays": 2,
+  "lo": [
+   1421.0,
+   -1623.5,
+   -355.0
+  ],
+  "hi": [
+   1431.0,
+   -1594.5,
+   -139.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1534",
+  "label": "EXT_Jamb",
+  "mesh": "Cube",
+  "rays": 2,
+  "lo": [
+   1565.0,
+   -1623.5,
+   -355.0
+  ],
+  "hi": [
+   1575.0,
+   -1594.5,
+   -139.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1535",
+  "label": "EXT_Attic",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   -2622.0,
+   -1654.5,
+   566.0
+  ],
+  "hi": [
+   -2546.0,
+   -1609.5,
+   634.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1541",
+  "label": "EXT_Attic",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   -2326.5,
+   -1611.5,
+   571.0
+  ],
+  "hi": [
+   -2273.5,
+   -1598.5,
+   625.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1545",
+  "label": "EXT_Attic",
+  "mesh": "Cube",
+  "rays": 2,
+  "lo": [
+   -1997.0,
+   -1498.5,
+   590.0
+  ],
+  "hi": [
+   -1921.0,
+   -1453.5,
+   658.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1546",
+  "label": "EXT_Attic",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   -1985.5,
+   -1455.5,
+   595.0
+  ],
+  "hi": [
+   -1932.5,
+   -1442.5,
+   649.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1549",
+  "label": "EXT_Attic",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   -2002.5,
+   -1498.2,
+   650.3
+  ],
+  "hi": [
+   -1915.5,
+   -1429.8,
+   667.7
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1550",
+  "label": "EXT_Attic",
+  "mesh": "Cube",
+  "rays": 3,
+  "lo": [
+   -1713.0,
+   -1498.5,
+   590.0
+  ],
+  "hi": [
+   -1637.0,
+   -1453.5,
+   658.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1551",
+  "label": "EXT_Attic",
+  "mesh": "Cube",
+  "rays": 2,
+  "lo": [
+   -1701.5,
+   -1455.5,
+   595.0
+  ],
+  "hi": [
+   -1648.5,
+   -1442.5,
+   649.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1554",
+  "label": "EXT_Attic",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   -1718.5,
+   -1498.2,
+   650.3
+  ],
+  "hi": [
+   -1631.5,
+   -1429.8,
+   667.7
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1555",
+  "label": "EXT_Attic",
+  "mesh": "Cube",
+  "rays": 2,
+  "lo": [
+   -1372.0,
+   -1576.5,
+   566.0
+  ],
+  "hi": [
+   -1296.0,
+   -1531.5,
+   634.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1556",
+  "label": "EXT_Attic",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   -1360.5,
+   -1533.5,
+   571.0
+  ],
+  "hi": [
+   -1307.5,
+   -1520.5,
+   625.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1557",
+  "label": "EXT_Attic",
+  "mesh": "Cube",
+  "rays": 2,
+  "lo": [
+   -1336.0,
+   -1520.0,
+   571.0
+  ],
+  "hi": [
+   -1332.0,
+   -1516.0,
+   625.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1559",
+  "label": "EXT_Attic",
+  "mesh": "Cube",
+  "rays": 2,
+  "lo": [
+   -1377.5,
+   -1576.2,
+   626.3
+  ],
+  "hi": [
+   -1290.5,
+   -1507.8,
+   643.7
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_156",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 2,
+  "lo": [
+   -2087.5,
+   -1474.5,
+   257.0
+  ],
+  "hi": [
+   -1926.5,
+   -1431.5,
+   269.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1560",
+  "label": "EXT_Attic",
+  "mesh": "Cube",
+  "rays": 12,
+  "lo": [
+   -1088.0,
+   -1576.5,
+   566.0
+  ],
+  "hi": [
+   -1012.0,
+   -1531.5,
+   634.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1561",
+  "label": "EXT_Attic",
+  "mesh": "Cube",
+  "rays": 8,
+  "lo": [
+   -1076.5,
+   -1533.5,
+   571.0
+  ],
+  "hi": [
+   -1023.5,
+   -1520.5,
+   625.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1564",
+  "label": "EXT_Attic",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   -1093.5,
+   -1576.2,
+   626.3
+  ],
+  "hi": [
+   -1006.5,
+   -1507.8,
+   643.7
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1565",
+  "label": "EXT_Attic",
+  "mesh": "Cube",
+  "rays": 8,
+  "lo": [
+   -747.0,
+   -1654.5,
+   566.0
+  ],
+  "hi": [
+   -671.0,
+   -1609.5,
+   634.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1566",
+  "label": "EXT_Attic",
+  "mesh": "Cube",
+  "rays": 9,
+  "lo": [
+   -735.5,
+   -1611.5,
+   571.0
+  ],
+  "hi": [
+   -682.5,
+   -1598.5,
+   625.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1567",
+  "label": "EXT_Attic",
+  "mesh": "Cube",
+  "rays": 2,
+  "lo": [
+   -711.0,
+   -1598.0,
+   571.0
+  ],
+  "hi": [
+   -707.0,
+   -1594.0,
+   625.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1569",
+  "label": "EXT_Attic",
+  "mesh": "Cube",
+  "rays": 6,
+  "lo": [
+   -752.5,
+   -1654.2,
+   626.3
+  ],
+  "hi": [
+   -665.5,
+   -1585.8,
+   643.7
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1570",
+  "label": "EXT_Attic",
+  "mesh": "Cube",
+  "rays": 14,
+  "lo": [
+   -463.0,
+   -1654.5,
+   566.0
+  ],
+  "hi": [
+   -387.0,
+   -1609.5,
+   634.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1571",
+  "label": "EXT_Attic",
+  "mesh": "Cube",
+  "rays": 17,
+  "lo": [
+   -451.5,
+   -1611.5,
+   571.0
+  ],
+  "hi": [
+   -398.5,
+   -1598.5,
+   625.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1572",
+  "label": "EXT_Attic",
+  "mesh": "Cube",
+  "rays": 3,
+  "lo": [
+   -427.0,
+   -1598.0,
+   571.0
+  ],
+  "hi": [
+   -423.0,
+   -1594.0,
+   625.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1574",
+  "label": "EXT_Attic",
+  "mesh": "Cube",
+  "rays": 7,
+  "lo": [
+   -468.5,
+   -1654.2,
+   626.3
+  ],
+  "hi": [
+   -381.5,
+   -1585.8,
+   643.7
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1575",
+  "label": "EXT_Attic",
+  "mesh": "Cube",
+  "rays": 11,
+  "lo": [
+   -122.0,
+   -1498.5,
+   590.0
+  ],
+  "hi": [
+   -46.0,
+   -1453.5,
+   658.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1576",
+  "label": "EXT_Attic",
+  "mesh": "Cube",
+  "rays": 15,
+  "lo": [
+   -110.5,
+   -1455.5,
+   595.0
+  ],
+  "hi": [
+   -57.5,
+   -1442.5,
+   649.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1577",
+  "label": "EXT_Attic",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   -86.0,
+   -1442.0,
+   595.0
+  ],
+  "hi": [
+   -82.0,
+   -1438.0,
+   649.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1578",
+  "label": "EXT_Attic",
+  "mesh": "Cube",
+  "rays": 5,
+  "lo": [
+   -111.5,
+   -1442.0,
+   622.0
+  ],
+  "hi": [
+   -56.5,
+   -1438.0,
+   626.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1579",
+  "label": "EXT_Attic",
+  "mesh": "Cube",
+  "rays": 8,
+  "lo": [
+   -127.5,
+   -1498.2,
+   650.3
+  ],
+  "hi": [
+   -40.5,
+   -1429.8,
+   667.7
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_158",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 3,
+  "lo": [
+   -1889.0,
+   -1475.0,
+   262.0
+  ],
+  "hi": [
+   -1745.0,
+   -1461.0,
+   476.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1580",
+  "label": "EXT_Attic",
+  "mesh": "Cube",
+  "rays": 9,
+  "lo": [
+   162.0,
+   -1498.5,
+   590.0
+  ],
+  "hi": [
+   238.0,
+   -1453.5,
+   658.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1581",
+  "label": "EXT_Attic",
+  "mesh": "Cube",
+  "rays": 17,
+  "lo": [
+   173.5,
+   -1455.5,
+   595.0
+  ],
+  "hi": [
+   226.5,
+   -1442.5,
+   649.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1582",
+  "label": "EXT_Attic",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   198.0,
+   -1442.0,
+   595.0
+  ],
+  "hi": [
+   202.0,
+   -1438.0,
+   649.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1583",
+  "label": "EXT_Attic",
+  "mesh": "Cube",
+  "rays": 3,
+  "lo": [
+   172.5,
+   -1442.0,
+   622.0
+  ],
+  "hi": [
+   227.5,
+   -1438.0,
+   626.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1584",
+  "label": "EXT_Attic",
+  "mesh": "Cube",
+  "rays": 7,
+  "lo": [
+   156.5,
+   -1498.2,
+   650.3
+  ],
+  "hi": [
+   243.5,
+   -1429.8,
+   667.7
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1585",
+  "label": "EXT_Attic",
+  "mesh": "Cube",
+  "rays": 6,
+  "lo": [
+   503.0,
+   -1576.5,
+   642.0
+  ],
+  "hi": [
+   579.0,
+   -1531.5,
+   710.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1586",
+  "label": "EXT_Attic",
+  "mesh": "Cube",
+  "rays": 10,
+  "lo": [
+   514.5,
+   -1533.5,
+   647.0
+  ],
+  "hi": [
+   567.5,
+   -1520.5,
+   701.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1587",
+  "label": "EXT_Attic",
+  "mesh": "Cube",
+  "rays": 2,
+  "lo": [
+   539.0,
+   -1520.0,
+   647.0
+  ],
+  "hi": [
+   543.0,
+   -1516.0,
+   701.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1588",
+  "label": "EXT_Attic",
+  "mesh": "Cube",
+  "rays": 4,
+  "lo": [
+   513.5,
+   -1520.0,
+   674.0
+  ],
+  "hi": [
+   568.5,
+   -1516.0,
+   678.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1589",
+  "label": "EXT_Attic",
+  "mesh": "Cube",
+  "rays": 3,
+  "lo": [
+   497.5,
+   -1576.2,
+   702.3
+  ],
+  "hi": [
+   584.5,
+   -1507.8,
+   719.7
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_159",
+  "label": "EXT_Mesh_Window_Frame_01",
+  "mesh": "Mesh_Window_Frame_01",
+  "rays": 4,
+  "lo": [
+   -1889.5,
+   -1468.5,
+   267.0
+  ],
+  "hi": [
+   -1744.5,
+   -1443.5,
+   471.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1590",
+  "label": "EXT_Attic",
+  "mesh": "Cube",
+  "rays": 8,
+  "lo": [
+   787.0,
+   -1576.5,
+   642.0
+  ],
+  "hi": [
+   863.0,
+   -1531.5,
+   710.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1591",
+  "label": "EXT_Attic",
+  "mesh": "Cube",
+  "rays": 16,
+  "lo": [
+   798.5,
+   -1533.5,
+   647.0
+  ],
+  "hi": [
+   851.5,
+   -1520.5,
+   701.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1593",
+  "label": "EXT_Attic",
+  "mesh": "Cube",
+  "rays": 2,
+  "lo": [
+   797.5,
+   -1520.0,
+   674.0
+  ],
+  "hi": [
+   852.5,
+   -1516.0,
+   678.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1594",
+  "label": "EXT_Attic",
+  "mesh": "Cube",
+  "rays": 3,
+  "lo": [
+   781.5,
+   -1576.2,
+   702.3
+  ],
+  "hi": [
+   868.5,
+   -1507.8,
+   719.7
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1595",
+  "label": "EXT_Attic",
+  "mesh": "Cube",
+  "rays": 9,
+  "lo": [
+   1128.0,
+   -1654.5,
+   566.0
+  ],
+  "hi": [
+   1204.0,
+   -1609.5,
+   634.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1596",
+  "label": "EXT_Attic",
+  "mesh": "Cube",
+  "rays": 12,
+  "lo": [
+   1139.5,
+   -1611.5,
+   571.0
+  ],
+  "hi": [
+   1192.5,
+   -1598.5,
+   625.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1597",
+  "label": "EXT_Attic",
+  "mesh": "Cube",
+  "rays": 4,
+  "lo": [
+   1164.0,
+   -1598.0,
+   571.0
+  ],
+  "hi": [
+   1168.0,
+   -1594.0,
+   625.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1599",
+  "label": "EXT_Attic",
+  "mesh": "Cube",
+  "rays": 5,
+  "lo": [
+   1122.5,
+   -1654.2,
+   626.3
+  ],
+  "hi": [
+   1209.5,
+   -1585.8,
+   643.7
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1600",
+  "label": "EXT_Attic",
+  "mesh": "Cube",
+  "rays": 8,
+  "lo": [
+   1412.0,
+   -1654.5,
+   566.0
+  ],
+  "hi": [
+   1488.0,
+   -1609.5,
+   634.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1601",
+  "label": "EXT_Attic",
+  "mesh": "Cube",
+  "rays": 11,
+  "lo": [
+   1423.5,
+   -1611.5,
+   571.0
+  ],
+  "hi": [
+   1476.5,
+   -1598.5,
+   625.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1602",
+  "label": "EXT_Attic",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   1448.0,
+   -1598.0,
+   571.0
+  ],
+  "hi": [
+   1452.0,
+   -1594.0,
+   625.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1605",
+  "label": "EXT_Attic",
+  "mesh": "Cube",
+  "rays": 5,
+  "lo": [
+   1753.0,
+   -1498.5,
+   552.0
+  ],
+  "hi": [
+   1829.0,
+   -1453.5,
+   620.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1606",
+  "label": "EXT_Attic",
+  "mesh": "Cube",
+  "rays": 8,
+  "lo": [
+   1764.5,
+   -1455.5,
+   557.0
+  ],
+  "hi": [
+   1817.5,
+   -1442.5,
+   611.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1607",
+  "label": "EXT_Attic",
+  "mesh": "Cube",
+  "rays": 2,
+  "lo": [
+   1789.0,
+   -1442.0,
+   557.0
+  ],
+  "hi": [
+   1793.0,
+   -1438.0,
+   611.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1609",
+  "label": "EXT_Attic",
+  "mesh": "Cube",
+  "rays": 5,
+  "lo": [
+   1747.5,
+   -1498.2,
+   612.3
+  ],
+  "hi": [
+   1834.5,
+   -1429.8,
+   629.7
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1610",
+  "label": "EXT_Attic",
+  "mesh": "Cube",
+  "rays": 8,
+  "lo": [
+   2037.0,
+   -1498.5,
+   552.0
+  ],
+  "hi": [
+   2113.0,
+   -1453.5,
+   620.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1611",
+  "label": "EXT_Attic",
+  "mesh": "Cube",
+  "rays": 2,
+  "lo": [
+   2048.5,
+   -1455.5,
+   557.0
+  ],
+  "hi": [
+   2101.5,
+   -1442.5,
+   611.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1612",
+  "label": "EXT_Attic",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   2073.0,
+   -1442.0,
+   557.0
+  ],
+  "hi": [
+   2077.0,
+   -1438.0,
+   611.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1614",
+  "label": "EXT_Attic",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   2031.5,
+   -1498.2,
+   612.3
+  ],
+  "hi": [
+   2118.5,
+   -1429.8,
+   629.7
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1615",
+  "label": "EXT_Attic",
+  "mesh": "Cube",
+  "rays": 3,
+  "lo": [
+   2378.0,
+   -1576.5,
+   590.0
+  ],
+  "hi": [
+   2454.0,
+   -1531.5,
+   658.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1617",
+  "label": "EXT_Attic",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   2414.0,
+   -1520.0,
+   595.0
+  ],
+  "hi": [
+   2418.0,
+   -1516.0,
+   649.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_1620",
+  "label": "EXT_Attic",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   2662.0,
+   -1576.5,
+   590.0
+  ],
+  "hi": [
+   2738.0,
+   -1531.5,
+   658.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_164",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 2,
+  "lo": [
+   -1882.0,
+   -1444.5,
+   318.0
+  ],
+  "hi": [
+   -1752.0,
+   -1437.5,
+   323.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_168",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 3,
+  "lo": [
+   -1897.5,
+   -1474.5,
+   257.0
+  ],
+  "hi": [
+   -1736.5,
+   -1431.5,
+   269.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_17",
+  "label": "EXT_Cylinder",
+  "mesh": "Cylinder",
+  "rays": 1,
+  "lo": [
+   -2691.5,
+   -1802.5,
+   725.0
+  ],
+  "hi": [
+   -2670.5,
+   -1781.5,
+   781.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_170",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 2,
+  "lo": [
+   -1699.0,
+   -1475.0,
+   262.0
+  ],
+  "hi": [
+   -1555.0,
+   -1461.0,
+   476.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_171",
+  "label": "EXT_Mesh_Window_Frame_01",
+  "mesh": "Mesh_Window_Frame_01",
+  "rays": 6,
+  "lo": [
+   -1699.5,
+   -1468.5,
+   267.0
+  ],
+  "hi": [
+   -1554.5,
+   -1443.5,
+   471.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_176",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 2,
+  "lo": [
+   -1692.0,
+   -1444.5,
+   318.0
+  ],
+  "hi": [
+   -1562.0,
+   -1437.5,
+   323.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_180",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 2,
+  "lo": [
+   -1707.5,
+   -1474.5,
+   257.0
+  ],
+  "hi": [
+   -1546.5,
+   -1431.5,
+   269.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_182",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 9,
+  "lo": [
+   -2130.0,
+   -1479.0,
+   225.0
+  ],
+  "hi": [
+   -1504.0,
+   -1451.0,
+   237.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_183",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 6,
+  "lo": [
+   -2079.0,
+   -1475.0,
+   -27.0
+  ],
+  "hi": [
+   -1935.0,
+   -1461.0,
+   187.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_184",
+  "label": "EXT_Mesh_Window_Frame_01",
+  "mesh": "Mesh_Window_Frame_01",
+  "rays": 5,
+  "lo": [
+   -2079.5,
+   -1468.5,
+   -22.0
+  ],
+  "hi": [
+   -1934.5,
+   -1443.5,
+   182.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_185",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   -2071.0,
+   -1444.5,
+   -22.0
+  ],
+  "hi": [
+   -2067.0,
+   -1437.5,
+   180.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_195",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 4,
+  "lo": [
+   -1889.0,
+   -1475.0,
+   -27.0
+  ],
+  "hi": [
+   -1745.0,
+   -1461.0,
+   187.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_196",
+  "label": "EXT_Mesh_Window_Frame_01",
+  "mesh": "Mesh_Window_Frame_01",
+  "rays": 4,
+  "lo": [
+   -1889.5,
+   -1468.5,
+   -22.0
+  ],
+  "hi": [
+   -1744.5,
+   -1443.5,
+   182.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_202",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   -1882.0,
+   -1444.5,
+   79.0
+  ],
+  "hi": [
+   -1752.0,
+   -1437.5,
+   88.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_207",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 2,
+  "lo": [
+   -1699.0,
+   -1475.0,
+   -27.0
+  ],
+  "hi": [
+   -1555.0,
+   -1461.0,
+   187.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_213",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 2,
+  "lo": [
+   -1692.0,
+   -1444.5,
+   29.0
+  ],
+  "hi": [
+   -1562.0,
+   -1437.5,
+   34.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_214",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 2,
+  "lo": [
+   -1692.0,
+   -1444.5,
+   79.0
+  ],
+  "hi": [
+   -1562.0,
+   -1437.5,
+   88.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_219",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 3,
+  "lo": [
+   -2130.0,
+   -1479.0,
+   -82.0
+  ],
+  "hi": [
+   -1504.0,
+   -1451.0,
+   -70.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_22",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 4,
+  "lo": [
+   -2755.0,
+   -1635.0,
+   490.0
+  ],
+  "hi": [
+   -2129.0,
+   -1607.0,
+   502.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_220",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 3,
+  "lo": [
+   -2079.0,
+   -1475.0,
+   -334.0
+  ],
+  "hi": [
+   -1935.0,
+   -1461.0,
+   -120.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_221",
+  "label": "EXT_Mesh_Window_Frame_01",
+  "mesh": "Mesh_Window_Frame_01",
+  "rays": 1,
+  "lo": [
+   -2079.5,
+   -1468.5,
+   -329.0
+  ],
+  "hi": [
+   -1934.5,
+   -1443.5,
+   -125.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_222",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   -2071.0,
+   -1444.5,
+   -329.0
+  ],
+  "hi": [
+   -2067.0,
+   -1437.5,
+   -127.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_228",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   -2072.0,
+   -1444.5,
+   -178.0
+  ],
+  "hi": [
+   -1942.0,
+   -1437.5,
+   -173.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_23",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 2,
+  "lo": [
+   -2704.0,
+   -1631.0,
+   238.0
+  ],
+  "hi": [
+   -2560.0,
+   -1617.0,
+   452.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_231",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 5,
+  "lo": [
+   -2084.5,
+   -1471.0,
+   -125.0
+  ],
+  "hi": [
+   -1929.5,
+   -1443.0,
+   -110.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_232",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 3,
+  "lo": [
+   -1889.0,
+   -1475.0,
+   -334.0
+  ],
+  "hi": [
+   -1745.0,
+   -1461.0,
+   -120.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_233",
+  "label": "EXT_Mesh_Window_Frame_01",
+  "mesh": "Mesh_Window_Frame_01",
+  "rays": 1,
+  "lo": [
+   -1889.5,
+   -1468.5,
+   -329.0
+  ],
+  "hi": [
+   -1744.5,
+   -1443.5,
+   -125.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_24",
+  "label": "EXT_Mesh_Window_Frame_01",
+  "mesh": "Mesh_Window_Frame_01",
+  "rays": 2,
+  "lo": [
+   -2704.5,
+   -1624.5,
+   243.0
+  ],
+  "hi": [
+   -2559.5,
+   -1599.5,
+   447.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_240",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   -1882.0,
+   -1444.5,
+   -178.0
+  ],
+  "hi": [
+   -1752.0,
+   -1437.5,
+   -173.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_243",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 5,
+  "lo": [
+   -1894.5,
+   -1471.0,
+   -125.0
+  ],
+  "hi": [
+   -1739.5,
+   -1443.0,
+   -110.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_25",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 2,
+  "lo": [
+   -2696.0,
+   -1600.5,
+   243.0
+  ],
+  "hi": [
+   -2692.0,
+   -1593.5,
+   445.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_255",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 5,
+  "lo": [
+   -1704.5,
+   -1471.0,
+   -125.0
+  ],
+  "hi": [
+   -1549.5,
+   -1443.0,
+   -110.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_256",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 350,
+  "lo": [
+   -1503.0,
+   -1994.0,
+   -412.0
+  ],
+  "hi": [
+   -881.0,
+   -1548.0,
+   513.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_257",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 45,
+  "lo": [
+   -1508.0,
+   -1994.0,
+   513.0
+  ],
+  "hi": [
+   -876.0,
+   -1514.0,
+   539.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_258",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 64,
+  "lo": [
+   -1478.0,
+   -1993.0,
+   538.0
+  ],
+  "hi": [
+   -906.0,
+   -1567.0,
+   640.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_259",
+  "label": "EXT_Mesh_Roof_01",
+  "mesh": "Mesh_Roof_01",
+  "rays": 8,
+  "lo": [
+   -1478.5,
+   -1963.5,
+   632.0
+  ],
+  "hi": [
+   -905.5,
+   -1542.5,
+   673.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_260",
+  "label": "EXT_Mesh_Chimney_01",
+  "mesh": "Mesh_Chimney_01",
+  "rays": 1,
+  "lo": [
+   -1495.6,
+   -1757.0,
+   559.0
+  ],
+  "hi": [
+   -1392.4,
+   -1671.0,
+   705.7
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_261",
+  "label": "EXT_Mesh_Chimney_Cup",
+  "mesh": "Mesh_Chimney_Cup",
+  "rays": 2,
+  "lo": [
+   -1480.9,
+   -1754.2,
+   699.0
+  ],
+  "hi": [
+   -1407.1,
+   -1673.8,
+   737.5
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_262",
+  "label": "EXT_Cylinder",
+  "mesh": "Cylinder",
+  "rays": 1,
+  "lo": [
+   -1476.5,
+   -1724.5,
+   725.0
+  ],
+  "hi": [
+   -1455.5,
+   -1703.5,
+   810.6
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_264",
+  "label": "EXT_Mesh_Chimney_01",
+  "mesh": "Mesh_Chimney_01",
+  "rays": 14,
+  "lo": [
+   -991.6,
+   -1757.0,
+   559.0
+  ],
+  "hi": [
+   -888.4,
+   -1671.0,
+   705.7
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_266",
+  "label": "EXT_Cylinder",
+  "mesh": "Cylinder",
+  "rays": 1,
+  "lo": [
+   -972.5,
+   -1724.5,
+   725.0
+  ],
+  "hi": [
+   -951.5,
+   -1703.5,
+   805.3
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_267",
+  "label": "EXT_Cylinder",
+  "mesh": "Cylinder",
+  "rays": 3,
+  "lo": [
+   -937.5,
+   -1724.5,
+   725.0
+  ],
+  "hi": [
+   -916.5,
+   -1703.5,
+   774.2
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_268",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 23,
+  "lo": [
+   -1505.0,
+   -1557.0,
+   490.0
+  ],
+  "hi": [
+   -879.0,
+   -1529.0,
+   502.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_269",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 4,
+  "lo": [
+   -1454.0,
+   -1553.0,
+   238.0
+  ],
+  "hi": [
+   -1310.0,
+   -1539.0,
+   452.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_27",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   -2572.0,
+   -1600.5,
+   243.0
+  ],
+  "hi": [
+   -2568.0,
+   -1593.5,
+   445.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_271",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 2,
+  "lo": [
+   -1446.0,
+   -1522.5,
+   243.0
+  ],
+  "hi": [
+   -1442.0,
+   -1515.5,
+   445.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_272",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   -1384.0,
+   -1522.5,
+   243.0
+  ],
+  "hi": [
+   -1380.0,
+   -1515.5,
+   445.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_277",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   -1447.0,
+   -1522.5,
+   394.0
+  ],
+  "hi": [
+   -1317.0,
+   -1515.5,
+   399.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_280",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   -1459.5,
+   -1549.0,
+   447.0
+  ],
+  "hi": [
+   -1304.5,
+   -1521.0,
+   462.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_284",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 2,
+  "lo": [
+   -1194.0,
+   -1522.5,
+   243.0
+  ],
+  "hi": [
+   -1190.0,
+   -1515.5,
+   445.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_285",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 7,
+  "lo": [
+   -1132.0,
+   -1522.5,
+   243.0
+  ],
+  "hi": [
+   -1128.0,
+   -1515.5,
+   445.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_288",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   -1257.0,
+   -1522.5,
+   344.0
+  ],
+  "hi": [
+   -1127.0,
+   -1515.5,
+   353.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_289",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 3,
+  "lo": [
+   -1257.0,
+   -1522.5,
+   394.0
+  ],
+  "hi": [
+   -1127.0,
+   -1515.5,
+   399.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_36",
+  "label": "EXT_Mesh_Window_Frame_01",
+  "mesh": "Mesh_Window_Frame_01",
+  "rays": 2,
+  "lo": [
+   -2514.5,
+   -1624.5,
+   243.0
+  ],
+  "hi": [
+   -2369.5,
+   -1599.5,
+   447.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_45",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   -2522.5,
+   -1630.5,
+   233.0
+  ],
+  "hi": [
+   -2361.5,
+   -1587.5,
+   245.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_458",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 5,
+  "lo": [
+   -1269.5,
+   -1549.0,
+   447.0
+  ],
+  "hi": [
+   -1114.5,
+   -1521.0,
+   462.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_462",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 4,
+  "lo": [
+   -1004.0,
+   -1522.5,
+   243.0
+  ],
+  "hi": [
+   -1000.0,
+   -1515.5,
+   445.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_463",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 16,
+  "lo": [
+   -942.0,
+   -1522.5,
+   243.0
+  ],
+  "hi": [
+   -938.0,
+   -1515.5,
+   445.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_464",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   -1067.0,
+   -1522.5,
+   243.0
+  ],
+  "hi": [
+   -937.0,
+   -1515.5,
+   248.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_466",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 4,
+  "lo": [
+   -1067.0,
+   -1522.5,
+   344.0
+  ],
+  "hi": [
+   -937.0,
+   -1515.5,
+   353.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_467",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 5,
+  "lo": [
+   -1067.0,
+   -1522.5,
+   394.0
+  ],
+  "hi": [
+   -937.0,
+   -1515.5,
+   399.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_469",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 3,
+  "lo": [
+   -1082.5,
+   -1552.5,
+   233.0
+  ],
+  "hi": [
+   -921.5,
+   -1509.5,
+   245.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_470",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 10,
+  "lo": [
+   -1079.5,
+   -1549.0,
+   447.0
+  ],
+  "hi": [
+   -924.5,
+   -1521.0,
+   462.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_471",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 28,
+  "lo": [
+   -1505.0,
+   -1557.0,
+   201.0
+  ],
+  "hi": [
+   -879.0,
+   -1529.0,
+   213.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_474",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 2,
+  "lo": [
+   -1446.0,
+   -1522.5,
+   -46.0
+  ],
+  "hi": [
+   -1442.0,
+   -1515.5,
+   156.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_475",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   -1384.0,
+   -1522.5,
+   -46.0
+  ],
+  "hi": [
+   -1380.0,
+   -1515.5,
+   156.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_479",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   -1447.0,
+   -1522.5,
+   55.0
+  ],
+  "hi": [
+   -1317.0,
+   -1515.5,
+   64.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_482",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 2,
+  "lo": [
+   -1462.5,
+   -1552.5,
+   -56.0
+  ],
+  "hi": [
+   -1301.5,
+   -1509.5,
+   -44.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_484",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 10,
+  "lo": [
+   -1264.0,
+   -1553.0,
+   -51.0
+  ],
+  "hi": [
+   -1120.0,
+   -1539.0,
+   163.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_485",
+  "label": "EXT_Mesh_Window_Frame_01",
+  "mesh": "Mesh_Window_Frame_01",
+  "rays": 1,
+  "lo": [
+   -1264.5,
+   -1546.5,
+   -46.0
+  ],
+  "hi": [
+   -1119.5,
+   -1521.5,
+   158.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_487",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 3,
+  "lo": [
+   -1194.0,
+   -1522.5,
+   -46.0
+  ],
+  "hi": [
+   -1190.0,
+   -1515.5,
+   156.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_488",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 9,
+  "lo": [
+   -1132.0,
+   -1522.5,
+   -46.0
+  ],
+  "hi": [
+   -1128.0,
+   -1515.5,
+   156.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_491",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   -1257.0,
+   -1522.5,
+   55.0
+  ],
+  "hi": [
+   -1127.0,
+   -1515.5,
+   64.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_494",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 2,
+  "lo": [
+   -1272.5,
+   -1552.5,
+   -56.0
+  ],
+  "hi": [
+   -1111.5,
+   -1509.5,
+   -44.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_496",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 14,
+  "lo": [
+   -1074.0,
+   -1553.0,
+   -51.0
+  ],
+  "hi": [
+   -930.0,
+   -1539.0,
+   163.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_499",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 3,
+  "lo": [
+   -1004.0,
+   -1522.5,
+   -46.0
+  ],
+  "hi": [
+   -1000.0,
+   -1515.5,
+   156.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_500",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 13,
+  "lo": [
+   -942.0,
+   -1522.5,
+   -46.0
+  ],
+  "hi": [
+   -938.0,
+   -1515.5,
+   156.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_503",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 2,
+  "lo": [
+   -1067.0,
+   -1522.5,
+   55.0
+  ],
+  "hi": [
+   -937.0,
+   -1515.5,
+   64.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_506",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 2,
+  "lo": [
+   -1082.5,
+   -1552.5,
+   -56.0
+  ],
+  "hi": [
+   -921.5,
+   -1509.5,
+   -44.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_509",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   -1454.0,
+   -1553.0,
+   -358.0
+  ],
+  "hi": [
+   -1310.0,
+   -1539.0,
+   -144.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_512",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   -1384.0,
+   -1522.5,
+   -353.0
+  ],
+  "hi": [
+   -1380.0,
+   -1515.5,
+   -151.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_521",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 5,
+  "lo": [
+   -1264.0,
+   -1553.0,
+   -358.0
+  ],
+  "hi": [
+   -1120.0,
+   -1539.0,
+   -144.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_537",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   -942.0,
+   -1522.5,
+   -353.0
+  ],
+  "hi": [
+   -938.0,
+   -1515.5,
+   -151.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_541",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   -1067.0,
+   -1522.5,
+   -202.0
+  ],
+  "hi": [
+   -937.0,
+   -1515.5,
+   -197.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_545",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 542,
+  "lo": [
+   -878.0,
+   -2072.0,
+   -412.0
+  ],
+  "hi": [
+   -256.0,
+   -1626.0,
+   513.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_546",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 96,
+  "lo": [
+   -883.0,
+   -2072.0,
+   513.0
+  ],
+  "hi": [
+   -251.0,
+   -1592.0,
+   539.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_547",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 121,
+  "lo": [
+   -853.0,
+   -2071.0,
+   538.0
+  ],
+  "hi": [
+   -281.0,
+   -1645.0,
+   640.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_548",
+  "label": "EXT_Mesh_Roof_01",
+  "mesh": "Mesh_Roof_01",
+  "rays": 5,
+  "lo": [
+   -853.5,
+   -2041.5,
+   632.0
+  ],
+  "hi": [
+   -280.5,
+   -1620.5,
+   673.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_551",
+  "label": "EXT_Cylinder",
+  "mesh": "Cylinder",
+  "rays": 3,
+  "lo": [
+   -851.5,
+   -1802.5,
+   725.0
+  ],
+  "hi": [
+   -830.5,
+   -1781.5,
+   806.5
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_552",
+  "label": "EXT_Cylinder",
+  "mesh": "Cylinder",
+  "rays": 1,
+  "lo": [
+   -816.5,
+   -1802.5,
+   725.0
+  ],
+  "hi": [
+   -795.5,
+   -1781.5,
+   806.1
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_553",
+  "label": "EXT_Mesh_Chimney_01",
+  "mesh": "Mesh_Chimney_01",
+  "rays": 12,
+  "lo": [
+   -366.6,
+   -1835.0,
+   559.0
+  ],
+  "hi": [
+   -263.4,
+   -1749.0,
+   705.7
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_555",
+  "label": "EXT_Cylinder",
+  "mesh": "Cylinder",
+  "rays": 4,
+  "lo": [
+   -347.5,
+   -1802.5,
+   725.0
+  ],
+  "hi": [
+   -326.5,
+   -1781.5,
+   812.7
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_556",
+  "label": "EXT_Cylinder",
+  "mesh": "Cylinder",
+  "rays": 3,
+  "lo": [
+   -312.5,
+   -1802.5,
+   725.0
+  ],
+  "hi": [
+   -291.5,
+   -1781.5,
+   799.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_557",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 81,
+  "lo": [
+   -880.0,
+   -1635.0,
+   490.0
+  ],
+  "hi": [
+   -254.0,
+   -1607.0,
+   502.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_558",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 24,
+  "lo": [
+   -829.0,
+   -1631.0,
+   238.0
+  ],
+  "hi": [
+   -685.0,
+   -1617.0,
+   452.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_560",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 8,
+  "lo": [
+   -821.0,
+   -1600.5,
+   243.0
+  ],
+  "hi": [
+   -817.0,
+   -1593.5,
+   445.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_562",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 6,
+  "lo": [
+   -697.0,
+   -1600.5,
+   243.0
+  ],
+  "hi": [
+   -693.0,
+   -1593.5,
+   445.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_563",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 7,
+  "lo": [
+   -822.0,
+   -1600.5,
+   243.0
+  ],
+  "hi": [
+   -692.0,
+   -1593.5,
+   248.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_564",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 6,
+  "lo": [
+   -822.0,
+   -1600.5,
+   294.0
+  ],
+  "hi": [
+   -692.0,
+   -1593.5,
+   299.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_565",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 6,
+  "lo": [
+   -822.0,
+   -1600.5,
+   344.0
+  ],
+  "hi": [
+   -692.0,
+   -1593.5,
+   353.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_568",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 14,
+  "lo": [
+   -837.5,
+   -1630.5,
+   233.0
+  ],
+  "hi": [
+   -676.5,
+   -1587.5,
+   245.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_569",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 18,
+  "lo": [
+   -834.5,
+   -1627.0,
+   447.0
+  ],
+  "hi": [
+   -679.5,
+   -1599.0,
+   462.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_570",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 17,
+  "lo": [
+   -639.0,
+   -1631.0,
+   238.0
+  ],
+  "hi": [
+   -495.0,
+   -1617.0,
+   452.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_571",
+  "label": "EXT_Mesh_Window_Frame_01",
+  "mesh": "Mesh_Window_Frame_01",
+  "rays": 2,
+  "lo": [
+   -639.5,
+   -1624.5,
+   243.0
+  ],
+  "hi": [
+   -494.5,
+   -1599.5,
+   447.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_572",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 4,
+  "lo": [
+   -631.0,
+   -1600.5,
+   243.0
+  ],
+  "hi": [
+   -627.0,
+   -1593.5,
+   445.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_573",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 3,
+  "lo": [
+   -569.0,
+   -1600.5,
+   243.0
+  ],
+  "hi": [
+   -565.0,
+   -1593.5,
+   445.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_574",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 8,
+  "lo": [
+   -507.0,
+   -1600.5,
+   243.0
+  ],
+  "hi": [
+   -503.0,
+   -1593.5,
+   445.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_575",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 6,
+  "lo": [
+   -632.0,
+   -1600.5,
+   243.0
+  ],
+  "hi": [
+   -502.0,
+   -1593.5,
+   248.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_576",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 5,
+  "lo": [
+   -632.0,
+   -1600.5,
+   294.0
+  ],
+  "hi": [
+   -502.0,
+   -1593.5,
+   299.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_577",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 5,
+  "lo": [
+   -632.0,
+   -1600.5,
+   344.0
+  ],
+  "hi": [
+   -502.0,
+   -1593.5,
+   353.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_580",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 8,
+  "lo": [
+   -647.5,
+   -1630.5,
+   233.0
+  ],
+  "hi": [
+   -486.5,
+   -1587.5,
+   245.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_581",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 18,
+  "lo": [
+   -644.5,
+   -1627.0,
+   447.0
+  ],
+  "hi": [
+   -489.5,
+   -1599.0,
+   462.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_582",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 23,
+  "lo": [
+   -449.0,
+   -1631.0,
+   238.0
+  ],
+  "hi": [
+   -305.0,
+   -1617.0,
+   452.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_584",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 7,
+  "lo": [
+   -441.0,
+   -1600.5,
+   243.0
+  ],
+  "hi": [
+   -437.0,
+   -1593.5,
+   445.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_585",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 6,
+  "lo": [
+   -379.0,
+   -1600.5,
+   243.0
+  ],
+  "hi": [
+   -375.0,
+   -1593.5,
+   445.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_586",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 7,
+  "lo": [
+   -317.0,
+   -1600.5,
+   243.0
+  ],
+  "hi": [
+   -313.0,
+   -1593.5,
+   445.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_587",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 4,
+  "lo": [
+   -442.0,
+   -1600.5,
+   243.0
+  ],
+  "hi": [
+   -312.0,
+   -1593.5,
+   248.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_588",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 4,
+  "lo": [
+   -442.0,
+   -1600.5,
+   294.0
+  ],
+  "hi": [
+   -312.0,
+   -1593.5,
+   299.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_589",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 4,
+  "lo": [
+   -442.0,
+   -1600.5,
+   344.0
+  ],
+  "hi": [
+   -312.0,
+   -1593.5,
+   353.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_592",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 9,
+  "lo": [
+   -457.5,
+   -1630.5,
+   233.0
+  ],
+  "hi": [
+   -296.5,
+   -1587.5,
+   245.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_593",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 22,
+  "lo": [
+   -454.5,
+   -1627.0,
+   447.0
+  ],
+  "hi": [
+   -299.5,
+   -1599.0,
+   462.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_594",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 65,
+  "lo": [
+   -880.0,
+   -1635.0,
+   201.0
+  ],
+  "hi": [
+   -254.0,
+   -1607.0,
+   213.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_595",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 19,
+  "lo": [
+   -829.0,
+   -1631.0,
+   -51.0
+  ],
+  "hi": [
+   -685.0,
+   -1617.0,
+   163.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_597",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 7,
+  "lo": [
+   -821.0,
+   -1600.5,
+   -46.0
+  ],
+  "hi": [
+   -817.0,
+   -1593.5,
+   156.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_599",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 5,
+  "lo": [
+   -697.0,
+   -1600.5,
+   -46.0
+  ],
+  "hi": [
+   -693.0,
+   -1593.5,
+   156.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_60",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 2,
+  "lo": [
+   -2704.0,
+   -1631.0,
+   -51.0
+  ],
+  "hi": [
+   -2560.0,
+   -1617.0,
+   163.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_603",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 3,
+  "lo": [
+   -822.0,
+   -1600.5,
+   105.0
+  ],
+  "hi": [
+   -692.0,
+   -1593.5,
+   110.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_607",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 15,
+  "lo": [
+   -639.0,
+   -1631.0,
+   -51.0
+  ],
+  "hi": [
+   -495.0,
+   -1617.0,
+   163.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_608",
+  "label": "EXT_Mesh_Window_Frame_01",
+  "mesh": "Mesh_Window_Frame_01",
+  "rays": 1,
+  "lo": [
+   -639.5,
+   -1624.5,
+   -46.0
+  ],
+  "hi": [
+   -494.5,
+   -1599.5,
+   158.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_609",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 3,
+  "lo": [
+   -631.0,
+   -1600.5,
+   -46.0
+  ],
+  "hi": [
+   -627.0,
+   -1593.5,
+   156.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_61",
+  "label": "EXT_Mesh_Window_Frame_01",
+  "mesh": "Mesh_Window_Frame_01",
+  "rays": 1,
+  "lo": [
+   -2704.5,
+   -1624.5,
+   -46.0
+  ],
+  "hi": [
+   -2559.5,
+   -1599.5,
+   158.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_610",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 3,
+  "lo": [
+   -569.0,
+   -1600.5,
+   -46.0
+  ],
+  "hi": [
+   -565.0,
+   -1593.5,
+   156.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_611",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 6,
+  "lo": [
+   -507.0,
+   -1600.5,
+   -46.0
+  ],
+  "hi": [
+   -503.0,
+   -1593.5,
+   156.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_615",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 4,
+  "lo": [
+   -632.0,
+   -1600.5,
+   105.0
+  ],
+  "hi": [
+   -502.0,
+   -1593.5,
+   110.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_619",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 20,
+  "lo": [
+   -449.0,
+   -1631.0,
+   -51.0
+  ],
+  "hi": [
+   -305.0,
+   -1617.0,
+   163.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_62",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   -2696.0,
+   -1600.5,
+   -46.0
+  ],
+  "hi": [
+   -2692.0,
+   -1593.5,
+   156.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_621",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 7,
+  "lo": [
+   -441.0,
+   -1600.5,
+   -46.0
+  ],
+  "hi": [
+   -437.0,
+   -1593.5,
+   156.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_622",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 5,
+  "lo": [
+   -379.0,
+   -1600.5,
+   -46.0
+  ],
+  "hi": [
+   -375.0,
+   -1593.5,
+   156.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_623",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 6,
+  "lo": [
+   -317.0,
+   -1600.5,
+   -46.0
+  ],
+  "hi": [
+   -313.0,
+   -1593.5,
+   156.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_626",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 4,
+  "lo": [
+   -442.0,
+   -1600.5,
+   55.0
+  ],
+  "hi": [
+   -312.0,
+   -1593.5,
+   64.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_627",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 5,
+  "lo": [
+   -442.0,
+   -1600.5,
+   105.0
+  ],
+  "hi": [
+   -312.0,
+   -1593.5,
+   110.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_631",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 10,
+  "lo": [
+   -880.0,
+   -1635.0,
+   -106.0
+  ],
+  "hi": [
+   -254.0,
+   -1607.0,
+   -94.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_64",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   -2572.0,
+   -1600.5,
+   -46.0
+  ],
+  "hi": [
+   -2568.0,
+   -1593.5,
+   156.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_642",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 2,
+  "lo": [
+   -837.5,
+   -1630.5,
+   -363.0
+  ],
+  "hi": [
+   -676.5,
+   -1587.5,
+   -351.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_643",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 6,
+  "lo": [
+   -834.5,
+   -1627.0,
+   -149.0
+  ],
+  "hi": [
+   -679.5,
+   -1599.0,
+   -134.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_654",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 2,
+  "lo": [
+   -647.5,
+   -1630.5,
+   -363.0
+  ],
+  "hi": [
+   -486.5,
+   -1587.5,
+   -351.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_655",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 4,
+  "lo": [
+   -644.5,
+   -1627.0,
+   -149.0
+  ],
+  "hi": [
+   -489.5,
+   -1599.0,
+   -134.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_658",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   -441.0,
+   -1600.5,
+   -353.0
+  ],
+  "hi": [
+   -437.0,
+   -1593.5,
+   -151.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_666",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 2,
+  "lo": [
+   -457.5,
+   -1630.5,
+   -363.0
+  ],
+  "hi": [
+   -296.5,
+   -1587.5,
+   -351.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_667",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 7,
+  "lo": [
+   -454.5,
+   -1627.0,
+   -149.0
+  ],
+  "hi": [
+   -299.5,
+   -1599.0,
+   -134.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_668",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 1214,
+  "lo": [
+   -253.0,
+   -1916.0,
+   -412.0
+  ],
+  "hi": [
+   369.0,
+   -1470.0,
+   537.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_669",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 228,
+  "lo": [
+   -258.0,
+   -1916.0,
+   537.0
+  ],
+  "hi": [
+   374.0,
+   -1436.0,
+   563.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_670",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 169,
+  "lo": [
+   -228.0,
+   -1915.0,
+   562.0
+  ],
+  "hi": [
+   344.0,
+   -1489.0,
+   664.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_671",
+  "label": "EXT_Mesh_Roof_01",
+  "mesh": "Mesh_Roof_01",
+  "rays": 11,
+  "lo": [
+   -228.5,
+   -1885.5,
+   656.0
+  ],
+  "hi": [
+   344.5,
+   -1464.5,
+   697.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_672",
+  "label": "EXT_Mesh_Chimney_01",
+  "mesh": "Mesh_Chimney_01",
+  "rays": 9,
+  "lo": [
+   -245.6,
+   -1679.0,
+   583.0
+  ],
+  "hi": [
+   -142.4,
+   -1593.0,
+   729.7
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_673",
+  "label": "EXT_Mesh_Chimney_Cup",
+  "mesh": "Mesh_Chimney_Cup",
+  "rays": 1,
+  "lo": [
+   -230.9,
+   -1676.2,
+   723.0
+  ],
+  "hi": [
+   -157.1,
+   -1595.8,
+   761.5
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_674",
+  "label": "EXT_Cylinder",
+  "mesh": "Cylinder",
+  "rays": 2,
+  "lo": [
+   -226.5,
+   -1646.5,
+   749.0
+  ],
+  "hi": [
+   -205.5,
+   -1625.5,
+   790.1
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_676",
+  "label": "EXT_Mesh_Chimney_01",
+  "mesh": "Mesh_Chimney_01",
+  "rays": 6,
+  "lo": [
+   258.4,
+   -1679.0,
+   583.0
+  ],
+  "hi": [
+   361.6,
+   -1593.0,
+   729.7
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_678",
+  "label": "EXT_Cylinder",
+  "mesh": "Cylinder",
+  "rays": 1,
+  "lo": [
+   277.5,
+   -1646.5,
+   749.0
+  ],
+  "hi": [
+   298.5,
+   -1625.5,
+   798.3
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_679",
+  "label": "EXT_Cylinder",
+  "mesh": "Cylinder",
+  "rays": 2,
+  "lo": [
+   312.5,
+   -1646.5,
+   749.0
+  ],
+  "hi": [
+   333.5,
+   -1625.5,
+   805.5
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_680",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 96,
+  "lo": [
+   -255.0,
+   -1479.0,
+   514.0
+  ],
+  "hi": [
+   371.0,
+   -1451.0,
+   526.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_681",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 7,
+  "lo": [
+   -204.0,
+   -1475.0,
+   262.0
+  ],
+  "hi": [
+   -60.0,
+   -1461.0,
+   476.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_683",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 5,
+  "lo": [
+   -196.0,
+   -1444.5,
+   267.0
+  ],
+  "hi": [
+   -192.0,
+   -1437.5,
+   469.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_684",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 13,
+  "lo": [
+   -134.0,
+   -1444.5,
+   267.0
+  ],
+  "hi": [
+   -130.0,
+   -1437.5,
+   469.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_686",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 7,
+  "lo": [
+   -197.0,
+   -1444.5,
+   267.0
+  ],
+  "hi": [
+   -67.0,
+   -1437.5,
+   272.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_687",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 11,
+  "lo": [
+   -197.0,
+   -1444.5,
+   318.0
+  ],
+  "hi": [
+   -67.0,
+   -1437.5,
+   323.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_688",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 7,
+  "lo": [
+   -197.0,
+   -1444.5,
+   368.0
+  ],
+  "hi": [
+   -67.0,
+   -1437.5,
+   377.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_689",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 14,
+  "lo": [
+   -197.0,
+   -1444.5,
+   418.0
+  ],
+  "hi": [
+   -67.0,
+   -1437.5,
+   423.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_690",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 16,
+  "lo": [
+   -197.0,
+   -1444.5,
+   468.0
+  ],
+  "hi": [
+   -67.0,
+   -1437.5,
+   473.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_691",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 19,
+  "lo": [
+   -212.5,
+   -1474.5,
+   257.0
+  ],
+  "hi": [
+   -51.5,
+   -1431.5,
+   269.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_692",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 16,
+  "lo": [
+   -209.5,
+   -1471.0,
+   471.0
+  ],
+  "hi": [
+   -54.5,
+   -1443.0,
+   486.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_693",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 36,
+  "lo": [
+   -14.0,
+   -1475.0,
+   262.0
+  ],
+  "hi": [
+   130.0,
+   -1461.0,
+   476.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_695",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 7,
+  "lo": [
+   -6.0,
+   -1444.5,
+   267.0
+  ],
+  "hi": [
+   -2.0,
+   -1437.5,
+   469.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_696",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 9,
+  "lo": [
+   56.0,
+   -1444.5,
+   267.0
+  ],
+  "hi": [
+   60.0,
+   -1437.5,
+   469.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_697",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 10,
+  "lo": [
+   118.0,
+   -1444.5,
+   267.0
+  ],
+  "hi": [
+   122.0,
+   -1437.5,
+   469.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_698",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 7,
+  "lo": [
+   -7.0,
+   -1444.5,
+   267.0
+  ],
+  "hi": [
+   123.0,
+   -1437.5,
+   272.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_699",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 9,
+  "lo": [
+   -7.0,
+   -1444.5,
+   318.0
+  ],
+  "hi": [
+   123.0,
+   -1437.5,
+   323.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_7",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 4,
+  "lo": [
+   -3750.0,
+   -1800.0,
+   -439.0
+  ],
+  "hi": [
+   3750.0,
+   -200.0,
+   -414.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_700",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 2,
+  "lo": [
+   -7.0,
+   -1444.5,
+   368.0
+  ],
+  "hi": [
+   123.0,
+   -1437.5,
+   377.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_701",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 13,
+  "lo": [
+   -7.0,
+   -1444.5,
+   418.0
+  ],
+  "hi": [
+   123.0,
+   -1437.5,
+   423.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_702",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 15,
+  "lo": [
+   -7.0,
+   -1444.5,
+   468.0
+  ],
+  "hi": [
+   123.0,
+   -1437.5,
+   473.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_703",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 15,
+  "lo": [
+   -22.5,
+   -1474.5,
+   257.0
+  ],
+  "hi": [
+   138.5,
+   -1431.5,
+   269.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_704",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 18,
+  "lo": [
+   -19.5,
+   -1471.0,
+   471.0
+  ],
+  "hi": [
+   135.5,
+   -1443.0,
+   486.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_705",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 5,
+  "lo": [
+   176.0,
+   -1475.0,
+   262.0
+  ],
+  "hi": [
+   320.0,
+   -1461.0,
+   476.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_707",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 20,
+  "lo": [
+   184.0,
+   -1444.5,
+   267.0
+  ],
+  "hi": [
+   188.0,
+   -1437.5,
+   469.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_708",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 8,
+  "lo": [
+   246.0,
+   -1444.5,
+   267.0
+  ],
+  "hi": [
+   250.0,
+   -1437.5,
+   469.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_709",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 4,
+  "lo": [
+   308.0,
+   -1444.5,
+   267.0
+  ],
+  "hi": [
+   312.0,
+   -1437.5,
+   469.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_710",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 6,
+  "lo": [
+   183.0,
+   -1444.5,
+   267.0
+  ],
+  "hi": [
+   313.0,
+   -1437.5,
+   272.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_711",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 9,
+  "lo": [
+   183.0,
+   -1444.5,
+   318.0
+  ],
+  "hi": [
+   313.0,
+   -1437.5,
+   323.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_713",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 12,
+  "lo": [
+   183.0,
+   -1444.5,
+   418.0
+  ],
+  "hi": [
+   313.0,
+   -1437.5,
+   423.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_714",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 8,
+  "lo": [
+   183.0,
+   -1444.5,
+   468.0
+  ],
+  "hi": [
+   313.0,
+   -1437.5,
+   473.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_715",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 12,
+  "lo": [
+   167.5,
+   -1474.5,
+   257.0
+  ],
+  "hi": [
+   328.5,
+   -1431.5,
+   269.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_716",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 13,
+  "lo": [
+   170.5,
+   -1471.0,
+   471.0
+  ],
+  "hi": [
+   325.5,
+   -1443.0,
+   486.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_717",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 17,
+  "lo": [
+   -255.0,
+   -1479.0,
+   225.0
+  ],
+  "hi": [
+   371.0,
+   -1451.0,
+   237.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_718",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 37,
+  "lo": [
+   -204.0,
+   -1475.0,
+   -27.0
+  ],
+  "hi": [
+   -60.0,
+   -1461.0,
+   187.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_72",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   -2514.0,
+   -1631.0,
+   -51.0
+  ],
+  "hi": [
+   -2370.0,
+   -1617.0,
+   163.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_720",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 4,
+  "lo": [
+   -196.0,
+   -1444.5,
+   -22.0
+  ],
+  "hi": [
+   -192.0,
+   -1437.5,
+   180.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_721",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 9,
+  "lo": [
+   -134.0,
+   -1444.5,
+   -22.0
+  ],
+  "hi": [
+   -130.0,
+   -1437.5,
+   180.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_724",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 18,
+  "lo": [
+   -197.0,
+   -1444.5,
+   29.0
+  ],
+  "hi": [
+   -67.0,
+   -1437.5,
+   34.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_725",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 28,
+  "lo": [
+   -197.0,
+   -1444.5,
+   79.0
+  ],
+  "hi": [
+   -67.0,
+   -1437.5,
+   88.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_726",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 3,
+  "lo": [
+   -197.0,
+   -1444.5,
+   129.0
+  ],
+  "hi": [
+   -67.0,
+   -1437.5,
+   134.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_729",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 47,
+  "lo": [
+   -209.5,
+   -1471.0,
+   182.0
+  ],
+  "hi": [
+   -54.5,
+   -1443.0,
+   197.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_73",
+  "label": "EXT_Mesh_Window_Frame_01",
+  "mesh": "Mesh_Window_Frame_01",
+  "rays": 2,
+  "lo": [
+   -2514.5,
+   -1624.5,
+   -46.0
+  ],
+  "hi": [
+   -2369.5,
+   -1599.5,
+   158.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_730",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 86,
+  "lo": [
+   -14.0,
+   -1475.0,
+   -27.0
+  ],
+  "hi": [
+   130.0,
+   -1461.0,
+   187.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_731",
+  "label": "EXT_Mesh_Window_Frame_01",
+  "mesh": "Mesh_Window_Frame_01",
+  "rays": 95,
+  "lo": [
+   -14.5,
+   -1468.5,
+   -22.0
+  ],
+  "hi": [
+   130.5,
+   -1443.5,
+   182.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_732",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 6,
+  "lo": [
+   -6.0,
+   -1444.5,
+   -22.0
+  ],
+  "hi": [
+   -2.0,
+   -1437.5,
+   180.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_733",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 8,
+  "lo": [
+   56.0,
+   -1444.5,
+   -22.0
+  ],
+  "hi": [
+   60.0,
+   -1437.5,
+   180.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_734",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 8,
+  "lo": [
+   118.0,
+   -1444.5,
+   -22.0
+  ],
+  "hi": [
+   122.0,
+   -1437.5,
+   180.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_736",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 17,
+  "lo": [
+   -7.0,
+   -1444.5,
+   29.0
+  ],
+  "hi": [
+   123.0,
+   -1437.5,
+   34.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_737",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 22,
+  "lo": [
+   -7.0,
+   -1444.5,
+   79.0
+  ],
+  "hi": [
+   123.0,
+   -1437.5,
+   88.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_738",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 4,
+  "lo": [
+   -7.0,
+   -1444.5,
+   129.0
+  ],
+  "hi": [
+   123.0,
+   -1437.5,
+   134.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_741",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 45,
+  "lo": [
+   -19.5,
+   -1471.0,
+   182.0
+  ],
+  "hi": [
+   135.5,
+   -1443.0,
+   197.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_742",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 21,
+  "lo": [
+   176.0,
+   -1475.0,
+   -27.0
+  ],
+  "hi": [
+   320.0,
+   -1461.0,
+   187.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_744",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 18,
+  "lo": [
+   184.0,
+   -1444.5,
+   -22.0
+  ],
+  "hi": [
+   188.0,
+   -1437.5,
+   180.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_745",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 8,
+  "lo": [
+   246.0,
+   -1444.5,
+   -22.0
+  ],
+  "hi": [
+   250.0,
+   -1437.5,
+   180.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_746",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 3,
+  "lo": [
+   308.0,
+   -1444.5,
+   -22.0
+  ],
+  "hi": [
+   312.0,
+   -1437.5,
+   180.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_748",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 15,
+  "lo": [
+   183.0,
+   -1444.5,
+   29.0
+  ],
+  "hi": [
+   313.0,
+   -1437.5,
+   34.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_749",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 21,
+  "lo": [
+   183.0,
+   -1444.5,
+   79.0
+  ],
+  "hi": [
+   313.0,
+   -1437.5,
+   88.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_750",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 4,
+  "lo": [
+   183.0,
+   -1444.5,
+   129.0
+  ],
+  "hi": [
+   313.0,
+   -1437.5,
+   134.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_753",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 27,
+  "lo": [
+   170.5,
+   -1471.0,
+   182.0
+  ],
+  "hi": [
+   325.5,
+   -1443.0,
+   197.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_754",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 19,
+  "lo": [
+   -255.0,
+   -1479.0,
+   -82.0
+  ],
+  "hi": [
+   371.0,
+   -1451.0,
+   -70.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_763",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 3,
+  "lo": [
+   -197.0,
+   -1444.5,
+   -178.0
+  ],
+  "hi": [
+   -67.0,
+   -1437.5,
+   -173.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_766",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 9,
+  "lo": [
+   -209.5,
+   -1471.0,
+   -125.0
+  ],
+  "hi": [
+   -54.5,
+   -1443.0,
+   -110.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_767",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 5,
+  "lo": [
+   -14.0,
+   -1475.0,
+   -334.0
+  ],
+  "hi": [
+   130.0,
+   -1461.0,
+   -120.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_775",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 3,
+  "lo": [
+   -7.0,
+   -1444.5,
+   -178.0
+  ],
+  "hi": [
+   123.0,
+   -1437.5,
+   -173.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_778",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 8,
+  "lo": [
+   -19.5,
+   -1471.0,
+   -125.0
+  ],
+  "hi": [
+   135.5,
+   -1443.0,
+   -110.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_779",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 3,
+  "lo": [
+   176.0,
+   -1475.0,
+   -334.0
+  ],
+  "hi": [
+   320.0,
+   -1461.0,
+   -120.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_787",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 2,
+  "lo": [
+   183.0,
+   -1444.5,
+   -178.0
+  ],
+  "hi": [
+   313.0,
+   -1437.5,
+   -173.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_790",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 7,
+  "lo": [
+   170.5,
+   -1471.0,
+   -125.0
+  ],
+  "hi": [
+   325.5,
+   -1443.0,
+   -110.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_791",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 604,
+  "lo": [
+   372.0,
+   -1994.0,
+   -412.0
+  ],
+  "hi": [
+   994.0,
+   -1548.0,
+   589.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_792",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 142,
+  "lo": [
+   367.0,
+   -1994.0,
+   589.0
+  ],
+  "hi": [
+   999.0,
+   -1514.0,
+   615.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_793",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 126,
+  "lo": [
+   397.0,
+   -1993.0,
+   614.0
+  ],
+  "hi": [
+   969.0,
+   -1567.0,
+   716.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_794",
+  "label": "EXT_Mesh_Roof_01",
+  "mesh": "Mesh_Roof_01",
+  "rays": 8,
+  "lo": [
+   396.5,
+   -1963.5,
+   708.0
+  ],
+  "hi": [
+   969.5,
+   -1542.5,
+   749.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_795",
+  "label": "EXT_Mesh_Chimney_01",
+  "mesh": "Mesh_Chimney_01",
+  "rays": 5,
+  "lo": [
+   379.4,
+   -1757.0,
+   635.0
+  ],
+  "hi": [
+   482.6,
+   -1671.0,
+   781.7
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_796",
+  "label": "EXT_Mesh_Chimney_Cup",
+  "mesh": "Mesh_Chimney_Cup",
+  "rays": 3,
+  "lo": [
+   394.1,
+   -1754.2,
+   775.0
+  ],
+  "hi": [
+   467.9,
+   -1673.8,
+   813.5
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_797",
+  "label": "EXT_Cylinder",
+  "mesh": "Cylinder",
+  "rays": 1,
+  "lo": [
+   398.5,
+   -1724.5,
+   801.0
+  ],
+  "hi": [
+   419.5,
+   -1703.5,
+   889.4
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_798",
+  "label": "EXT_Cylinder",
+  "mesh": "Cylinder",
+  "rays": 1,
+  "lo": [
+   433.5,
+   -1724.5,
+   801.0
+  ],
+  "hi": [
+   454.5,
+   -1703.5,
+   892.3
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_799",
+  "label": "EXT_Mesh_Chimney_01",
+  "mesh": "Mesh_Chimney_01",
+  "rays": 1,
+  "lo": [
+   883.4,
+   -1757.0,
+   635.0
+  ],
+  "hi": [
+   986.6,
+   -1671.0,
+   781.7
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_8",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 76,
+  "lo": [
+   -3750.0,
+   -1422.5,
+   -414.0
+  ],
+  "hi": [
+   3750.0,
+   -1197.5,
+   -397.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_80",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   -2507.0,
+   -1600.5,
+   105.0
+  ],
+  "hi": [
+   -2377.0,
+   -1593.5,
+   110.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_800",
+  "label": "EXT_Mesh_Chimney_Cup",
+  "mesh": "Mesh_Chimney_Cup",
+  "rays": 2,
+  "lo": [
+   898.1,
+   -1754.2,
+   775.0
+  ],
+  "hi": [
+   971.9,
+   -1673.8,
+   813.5
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_801",
+  "label": "EXT_Cylinder",
+  "mesh": "Cylinder",
+  "rays": 1,
+  "lo": [
+   902.5,
+   -1724.5,
+   801.0
+  ],
+  "hi": [
+   923.5,
+   -1703.5,
+   866.1
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_802",
+  "label": "EXT_Cylinder",
+  "mesh": "Cylinder",
+  "rays": 1,
+  "lo": [
+   937.5,
+   -1724.5,
+   801.0
+  ],
+  "hi": [
+   958.5,
+   -1703.5,
+   888.7
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_803",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 22,
+  "lo": [
+   370.0,
+   -1557.0,
+   566.0
+  ],
+  "hi": [
+   996.0,
+   -1529.0,
+   578.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_804",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 15,
+  "lo": [
+   421.0,
+   -1553.0,
+   314.0
+  ],
+  "hi": [
+   565.0,
+   -1539.0,
+   528.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_806",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 6,
+  "lo": [
+   429.0,
+   -1522.5,
+   319.0
+  ],
+  "hi": [
+   433.0,
+   -1515.5,
+   521.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_807",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 2,
+  "lo": [
+   491.0,
+   -1522.5,
+   319.0
+  ],
+  "hi": [
+   495.0,
+   -1515.5,
+   521.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_808",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 12,
+  "lo": [
+   553.0,
+   -1522.5,
+   319.0
+  ],
+  "hi": [
+   557.0,
+   -1515.5,
+   521.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_809",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 3,
+  "lo": [
+   428.0,
+   -1522.5,
+   319.0
+  ],
+  "hi": [
+   558.0,
+   -1515.5,
+   324.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_811",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 3,
+  "lo": [
+   428.0,
+   -1522.5,
+   420.0
+  ],
+  "hi": [
+   558.0,
+   -1515.5,
+   429.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_812",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 12,
+  "lo": [
+   428.0,
+   -1522.5,
+   470.0
+  ],
+  "hi": [
+   558.0,
+   -1515.5,
+   475.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_813",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 15,
+  "lo": [
+   428.0,
+   -1522.5,
+   520.0
+  ],
+  "hi": [
+   558.0,
+   -1515.5,
+   525.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_814",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 19,
+  "lo": [
+   412.5,
+   -1552.5,
+   309.0
+  ],
+  "hi": [
+   573.5,
+   -1509.5,
+   321.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_815",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 12,
+  "lo": [
+   415.5,
+   -1549.0,
+   523.0
+  ],
+  "hi": [
+   570.5,
+   -1521.0,
+   538.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_816",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 22,
+  "lo": [
+   611.0,
+   -1553.0,
+   314.0
+  ],
+  "hi": [
+   755.0,
+   -1539.0,
+   528.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_818",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 5,
+  "lo": [
+   619.0,
+   -1522.5,
+   319.0
+  ],
+  "hi": [
+   623.0,
+   -1515.5,
+   521.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_819",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 10,
+  "lo": [
+   681.0,
+   -1522.5,
+   319.0
+  ],
+  "hi": [
+   685.0,
+   -1515.5,
+   521.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_820",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 12,
+  "lo": [
+   743.0,
+   -1522.5,
+   319.0
+  ],
+  "hi": [
+   747.0,
+   -1515.5,
+   521.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_821",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 4,
+  "lo": [
+   618.0,
+   -1522.5,
+   319.0
+  ],
+  "hi": [
+   748.0,
+   -1515.5,
+   324.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_823",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 4,
+  "lo": [
+   618.0,
+   -1522.5,
+   420.0
+  ],
+  "hi": [
+   748.0,
+   -1515.5,
+   429.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_824",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 11,
+  "lo": [
+   618.0,
+   -1522.5,
+   470.0
+  ],
+  "hi": [
+   748.0,
+   -1515.5,
+   475.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_825",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 17,
+  "lo": [
+   618.0,
+   -1522.5,
+   520.0
+  ],
+  "hi": [
+   748.0,
+   -1515.5,
+   525.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_826",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 15,
+  "lo": [
+   602.5,
+   -1552.5,
+   309.0
+  ],
+  "hi": [
+   763.5,
+   -1509.5,
+   321.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_827",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 13,
+  "lo": [
+   605.5,
+   -1549.0,
+   523.0
+  ],
+  "hi": [
+   760.5,
+   -1521.0,
+   538.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_830",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 15,
+  "lo": [
+   809.0,
+   -1522.5,
+   319.0
+  ],
+  "hi": [
+   813.0,
+   -1515.5,
+   521.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_831",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 7,
+  "lo": [
+   871.0,
+   -1522.5,
+   319.0
+  ],
+  "hi": [
+   875.0,
+   -1515.5,
+   521.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_832",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 6,
+  "lo": [
+   933.0,
+   -1522.5,
+   319.0
+  ],
+  "hi": [
+   937.0,
+   -1515.5,
+   521.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_833",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 6,
+  "lo": [
+   808.0,
+   -1522.5,
+   319.0
+  ],
+  "hi": [
+   938.0,
+   -1515.5,
+   324.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_835",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 6,
+  "lo": [
+   808.0,
+   -1522.5,
+   420.0
+  ],
+  "hi": [
+   938.0,
+   -1515.5,
+   429.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_836",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 10,
+  "lo": [
+   808.0,
+   -1522.5,
+   470.0
+  ],
+  "hi": [
+   938.0,
+   -1515.5,
+   475.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_837",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 17,
+  "lo": [
+   808.0,
+   -1522.5,
+   520.0
+  ],
+  "hi": [
+   938.0,
+   -1515.5,
+   525.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_838",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 15,
+  "lo": [
+   792.5,
+   -1552.5,
+   309.0
+  ],
+  "hi": [
+   953.5,
+   -1509.5,
+   321.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_839",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 8,
+  "lo": [
+   795.5,
+   -1549.0,
+   523.0
+  ],
+  "hi": [
+   950.5,
+   -1521.0,
+   538.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_840",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 71,
+  "lo": [
+   370.0,
+   -1557.0,
+   277.0
+  ],
+  "hi": [
+   996.0,
+   -1529.0,
+   289.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_841",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 15,
+  "lo": [
+   421.0,
+   -1553.0,
+   25.0
+  ],
+  "hi": [
+   565.0,
+   -1539.0,
+   239.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_843",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 6,
+  "lo": [
+   429.0,
+   -1522.5,
+   30.0
+  ],
+  "hi": [
+   433.0,
+   -1515.5,
+   232.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_844",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 2,
+  "lo": [
+   491.0,
+   -1522.5,
+   30.0
+  ],
+  "hi": [
+   495.0,
+   -1515.5,
+   232.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_845",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 10,
+  "lo": [
+   553.0,
+   -1522.5,
+   30.0
+  ],
+  "hi": [
+   557.0,
+   -1515.5,
+   232.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_846",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 6,
+  "lo": [
+   428.0,
+   -1522.5,
+   30.0
+  ],
+  "hi": [
+   558.0,
+   -1515.5,
+   35.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_847",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 8,
+  "lo": [
+   428.0,
+   -1522.5,
+   81.0
+  ],
+  "hi": [
+   558.0,
+   -1515.5,
+   86.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_848",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 20,
+  "lo": [
+   428.0,
+   -1522.5,
+   131.0
+  ],
+  "hi": [
+   558.0,
+   -1515.5,
+   140.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_850",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 3,
+  "lo": [
+   428.0,
+   -1522.5,
+   231.0
+  ],
+  "hi": [
+   558.0,
+   -1515.5,
+   236.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_851",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 22,
+  "lo": [
+   412.5,
+   -1552.5,
+   20.0
+  ],
+  "hi": [
+   573.5,
+   -1509.5,
+   32.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_852",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 5,
+  "lo": [
+   415.5,
+   -1549.0,
+   234.0
+  ],
+  "hi": [
+   570.5,
+   -1521.0,
+   249.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_853",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 24,
+  "lo": [
+   611.0,
+   -1553.0,
+   25.0
+  ],
+  "hi": [
+   755.0,
+   -1539.0,
+   239.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_855",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 5,
+  "lo": [
+   619.0,
+   -1522.5,
+   30.0
+  ],
+  "hi": [
+   623.0,
+   -1515.5,
+   232.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_856",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 11,
+  "lo": [
+   681.0,
+   -1522.5,
+   30.0
+  ],
+  "hi": [
+   685.0,
+   -1515.5,
+   232.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_857",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 13,
+  "lo": [
+   743.0,
+   -1522.5,
+   30.0
+  ],
+  "hi": [
+   747.0,
+   -1515.5,
+   232.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_858",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 5,
+  "lo": [
+   618.0,
+   -1522.5,
+   30.0
+  ],
+  "hi": [
+   748.0,
+   -1515.5,
+   35.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_859",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 6,
+  "lo": [
+   618.0,
+   -1522.5,
+   81.0
+  ],
+  "hi": [
+   748.0,
+   -1515.5,
+   86.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_860",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 23,
+  "lo": [
+   618.0,
+   -1522.5,
+   131.0
+  ],
+  "hi": [
+   748.0,
+   -1515.5,
+   140.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_862",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 4,
+  "lo": [
+   618.0,
+   -1522.5,
+   231.0
+  ],
+  "hi": [
+   748.0,
+   -1515.5,
+   236.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_863",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 18,
+  "lo": [
+   602.5,
+   -1552.5,
+   20.0
+  ],
+  "hi": [
+   763.5,
+   -1509.5,
+   32.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_864",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 7,
+  "lo": [
+   605.5,
+   -1549.0,
+   234.0
+  ],
+  "hi": [
+   760.5,
+   -1521.0,
+   249.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_867",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 13,
+  "lo": [
+   809.0,
+   -1522.5,
+   30.0
+  ],
+  "hi": [
+   813.0,
+   -1515.5,
+   232.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_868",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 6,
+  "lo": [
+   871.0,
+   -1522.5,
+   30.0
+  ],
+  "hi": [
+   875.0,
+   -1515.5,
+   232.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_869",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 6,
+  "lo": [
+   933.0,
+   -1522.5,
+   30.0
+  ],
+  "hi": [
+   937.0,
+   -1515.5,
+   232.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_870",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 5,
+  "lo": [
+   808.0,
+   -1522.5,
+   30.0
+  ],
+  "hi": [
+   938.0,
+   -1515.5,
+   35.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_871",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 7,
+  "lo": [
+   808.0,
+   -1522.5,
+   81.0
+  ],
+  "hi": [
+   938.0,
+   -1515.5,
+   86.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_872",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 19,
+  "lo": [
+   808.0,
+   -1522.5,
+   131.0
+  ],
+  "hi": [
+   938.0,
+   -1515.5,
+   140.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_874",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 5,
+  "lo": [
+   808.0,
+   -1522.5,
+   231.0
+  ],
+  "hi": [
+   938.0,
+   -1515.5,
+   236.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_875",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 18,
+  "lo": [
+   792.5,
+   -1552.5,
+   20.0
+  ],
+  "hi": [
+   953.5,
+   -1509.5,
+   32.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_876",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 9,
+  "lo": [
+   795.5,
+   -1549.0,
+   234.0
+  ],
+  "hi": [
+   950.5,
+   -1521.0,
+   249.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_877",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 32,
+  "lo": [
+   370.0,
+   -1557.0,
+   -30.0
+  ],
+  "hi": [
+   996.0,
+   -1529.0,
+   -18.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_878",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 5,
+  "lo": [
+   421.0,
+   -1553.0,
+   -282.0
+  ],
+  "hi": [
+   565.0,
+   -1539.0,
+   -68.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_886",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 6,
+  "lo": [
+   428.0,
+   -1522.5,
+   -126.0
+  ],
+  "hi": [
+   558.0,
+   -1515.5,
+   -121.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_888",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 4,
+  "lo": [
+   412.5,
+   -1552.5,
+   -287.0
+  ],
+  "hi": [
+   573.5,
+   -1509.5,
+   -275.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_890",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 2,
+  "lo": [
+   611.0,
+   -1553.0,
+   -282.0
+  ],
+  "hi": [
+   755.0,
+   -1539.0,
+   -68.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_893",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 2,
+  "lo": [
+   681.0,
+   -1522.5,
+   -277.0
+  ],
+  "hi": [
+   685.0,
+   -1515.5,
+   -75.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_894",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   743.0,
+   -1522.5,
+   -277.0
+  ],
+  "hi": [
+   747.0,
+   -1515.5,
+   -75.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_898",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 7,
+  "lo": [
+   618.0,
+   -1522.5,
+   -126.0
+  ],
+  "hi": [
+   748.0,
+   -1515.5,
+   -121.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_900",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 2,
+  "lo": [
+   602.5,
+   -1552.5,
+   -287.0
+  ],
+  "hi": [
+   763.5,
+   -1509.5,
+   -275.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_902",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 11,
+  "lo": [
+   801.0,
+   -1553.0,
+   -282.0
+  ],
+  "hi": [
+   945.0,
+   -1539.0,
+   -68.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_904",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   809.0,
+   -1522.5,
+   -277.0
+  ],
+  "hi": [
+   813.0,
+   -1515.5,
+   -75.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_905",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   871.0,
+   -1522.5,
+   -277.0
+  ],
+  "hi": [
+   875.0,
+   -1515.5,
+   -75.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_906",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   933.0,
+   -1522.5,
+   -277.0
+  ],
+  "hi": [
+   937.0,
+   -1515.5,
+   -75.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_910",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 6,
+  "lo": [
+   808.0,
+   -1522.5,
+   -126.0
+  ],
+  "hi": [
+   938.0,
+   -1515.5,
+   -121.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_912",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 2,
+  "lo": [
+   792.5,
+   -1552.5,
+   -287.0
+  ],
+  "hi": [
+   953.5,
+   -1509.5,
+   -275.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_914",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 171,
+  "lo": [
+   997.0,
+   -2072.0,
+   -412.0
+  ],
+  "hi": [
+   1619.0,
+   -1626.0,
+   513.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_915",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 31,
+  "lo": [
+   992.0,
+   -2072.0,
+   513.0
+  ],
+  "hi": [
+   1624.0,
+   -1592.0,
+   539.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_916",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 78,
+  "lo": [
+   1022.0,
+   -2071.0,
+   538.0
+  ],
+  "hi": [
+   1594.0,
+   -1645.0,
+   640.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_917",
+  "label": "EXT_Mesh_Roof_01",
+  "mesh": "Mesh_Roof_01",
+  "rays": 5,
+  "lo": [
+   1021.5,
+   -2041.5,
+   632.0
+  ],
+  "hi": [
+   1594.5,
+   -1620.5,
+   673.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_922",
+  "label": "EXT_Mesh_Chimney_01",
+  "mesh": "Mesh_Chimney_01",
+  "rays": 3,
+  "lo": [
+   1508.4,
+   -1835.0,
+   559.0
+  ],
+  "hi": [
+   1611.6,
+   -1749.0,
+   705.7
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_923",
+  "label": "EXT_Mesh_Chimney_Cup",
+  "mesh": "Mesh_Chimney_Cup",
+  "rays": 2,
+  "lo": [
+   1523.1,
+   -1832.2,
+   699.0
+  ],
+  "hi": [
+   1596.9,
+   -1751.8,
+   737.5
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_924",
+  "label": "EXT_Cylinder",
+  "mesh": "Cylinder",
+  "rays": 3,
+  "lo": [
+   1527.5,
+   -1802.5,
+   725.0
+  ],
+  "hi": [
+   1548.5,
+   -1781.5,
+   765.6
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_926",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 50,
+  "lo": [
+   995.0,
+   -1635.0,
+   490.0
+  ],
+  "hi": [
+   1621.0,
+   -1607.0,
+   502.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_929",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 5,
+  "lo": [
+   1054.0,
+   -1600.5,
+   243.0
+  ],
+  "hi": [
+   1058.0,
+   -1593.5,
+   445.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_930",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 3,
+  "lo": [
+   1116.0,
+   -1600.5,
+   243.0
+  ],
+  "hi": [
+   1120.0,
+   -1593.5,
+   445.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_931",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 4,
+  "lo": [
+   1178.0,
+   -1600.5,
+   243.0
+  ],
+  "hi": [
+   1182.0,
+   -1593.5,
+   445.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_937",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 6,
+  "lo": [
+   1037.5,
+   -1630.5,
+   233.0
+  ],
+  "hi": [
+   1198.5,
+   -1587.5,
+   245.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_938",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 12,
+  "lo": [
+   1040.5,
+   -1627.0,
+   447.0
+  ],
+  "hi": [
+   1195.5,
+   -1599.0,
+   462.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_939",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 18,
+  "lo": [
+   1236.0,
+   -1631.0,
+   238.0
+  ],
+  "hi": [
+   1380.0,
+   -1617.0,
+   452.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_940",
+  "label": "EXT_Mesh_Window_Frame_01",
+  "mesh": "Mesh_Window_Frame_01",
+  "rays": 39,
+  "lo": [
+   1235.5,
+   -1624.5,
+   243.0
+  ],
+  "hi": [
+   1380.5,
+   -1599.5,
+   447.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_941",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 4,
+  "lo": [
+   1244.0,
+   -1600.5,
+   243.0
+  ],
+  "hi": [
+   1248.0,
+   -1593.5,
+   445.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_942",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 11,
+  "lo": [
+   1306.0,
+   -1600.5,
+   243.0
+  ],
+  "hi": [
+   1310.0,
+   -1593.5,
+   445.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_949",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 8,
+  "lo": [
+   1227.5,
+   -1630.5,
+   233.0
+  ],
+  "hi": [
+   1388.5,
+   -1587.5,
+   245.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_950",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 5,
+  "lo": [
+   1230.5,
+   -1627.0,
+   447.0
+  ],
+  "hi": [
+   1385.5,
+   -1599.0,
+   462.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_951",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 22,
+  "lo": [
+   1426.0,
+   -1631.0,
+   238.0
+  ],
+  "hi": [
+   1570.0,
+   -1617.0,
+   452.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_953",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   1434.0,
+   -1600.5,
+   243.0
+  ],
+  "hi": [
+   1438.0,
+   -1593.5,
+   445.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_954",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 2,
+  "lo": [
+   1496.0,
+   -1600.5,
+   243.0
+  ],
+  "hi": [
+   1500.0,
+   -1593.5,
+   445.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_961",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 6,
+  "lo": [
+   1417.5,
+   -1630.5,
+   233.0
+  ],
+  "hi": [
+   1578.5,
+   -1587.5,
+   245.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_962",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 6,
+  "lo": [
+   1420.5,
+   -1627.0,
+   447.0
+  ],
+  "hi": [
+   1575.5,
+   -1599.0,
+   462.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_963",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 67,
+  "lo": [
+   995.0,
+   -1635.0,
+   201.0
+  ],
+  "hi": [
+   1621.0,
+   -1607.0,
+   213.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_966",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 5,
+  "lo": [
+   1054.0,
+   -1600.5,
+   -46.0
+  ],
+  "hi": [
+   1058.0,
+   -1593.5,
+   156.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_967",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 3,
+  "lo": [
+   1116.0,
+   -1600.5,
+   -46.0
+  ],
+  "hi": [
+   1120.0,
+   -1593.5,
+   156.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_968",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 4,
+  "lo": [
+   1178.0,
+   -1600.5,
+   -46.0
+  ],
+  "hi": [
+   1182.0,
+   -1593.5,
+   156.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_97",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 2,
+  "lo": [
+   -2704.0,
+   -1631.0,
+   -358.0
+  ],
+  "hi": [
+   -2560.0,
+   -1617.0,
+   -144.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_971",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 5,
+  "lo": [
+   1053.0,
+   -1600.5,
+   55.0
+  ],
+  "hi": [
+   1183.0,
+   -1593.5,
+   64.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_972",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 5,
+  "lo": [
+   1053.0,
+   -1600.5,
+   105.0
+  ],
+  "hi": [
+   1183.0,
+   -1593.5,
+   110.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_976",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 17,
+  "lo": [
+   1236.0,
+   -1631.0,
+   -51.0
+  ],
+  "hi": [
+   1380.0,
+   -1617.0,
+   163.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_977",
+  "label": "EXT_Mesh_Window_Frame_01",
+  "mesh": "Mesh_Window_Frame_01",
+  "rays": 1,
+  "lo": [
+   1235.5,
+   -1624.5,
+   -46.0
+  ],
+  "hi": [
+   1380.5,
+   -1599.5,
+   158.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_978",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 7,
+  "lo": [
+   1244.0,
+   -1600.5,
+   -46.0
+  ],
+  "hi": [
+   1248.0,
+   -1593.5,
+   156.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_979",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 10,
+  "lo": [
+   1306.0,
+   -1600.5,
+   -46.0
+  ],
+  "hi": [
+   1310.0,
+   -1593.5,
+   156.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_983",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 6,
+  "lo": [
+   1243.0,
+   -1600.5,
+   55.0
+  ],
+  "hi": [
+   1373.0,
+   -1593.5,
+   64.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_984",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 4,
+  "lo": [
+   1243.0,
+   -1600.5,
+   105.0
+  ],
+  "hi": [
+   1373.0,
+   -1593.5,
+   110.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_988",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 24,
+  "lo": [
+   1426.0,
+   -1631.0,
+   -51.0
+  ],
+  "hi": [
+   1570.0,
+   -1617.0,
+   163.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_99",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   -2696.0,
+   -1600.5,
+   -353.0
+  ],
+  "hi": [
+   -2692.0,
+   -1593.5,
+   -151.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_990",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 1,
+  "lo": [
+   1434.0,
+   -1600.5,
+   -46.0
+  ],
+  "hi": [
+   1438.0,
+   -1593.5,
+   156.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_991",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 2,
+  "lo": [
+   1496.0,
+   -1600.5,
+   -46.0
+  ],
+  "hi": [
+   1500.0,
+   -1593.5,
+   156.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_995",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 5,
+  "lo": [
+   1433.0,
+   -1600.5,
+   55.0
+  ],
+  "hi": [
+   1563.0,
+   -1593.5,
+   64.0
+  ],
+  "flags": []
+ },
+ {
+  "name": "StaticMeshActor_996",
+  "label": "EXT_Cube",
+  "mesh": "Cube",
+  "rays": 4,
+  "lo": [
+   1433.0,
+   -1600.5,
+   105.0
+  ],
+  "hi": [
+   1563.0,
+   -1593.5,
+   110.0
+  ],
+  "flags": []
+ }
+]

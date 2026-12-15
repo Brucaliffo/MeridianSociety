@@ -1,0 +1,69 @@
+{
+ "before": {
+  "corner": {
+   "sky": 160
+  },
+  "joint N": {
+   "sky": 40
+  },
+  "joint S": {
+   "sky": 100
+  },
+  "joint E": {
+   "sky": 40
+  },
+  "joint W": {
+   "sky": 80
+  },
+  "ceiling line": {
+   "sky": 70
+  },
+  "floor line": {
+   "sky": 60
+  }
+ },
+ "after": {
+  "corner": {
+   "VIIB_Backing_15": 40,
+   "VIIB_Backing_13": 40,
+   "VIIB_Backing_14": 40,
+   "VIIB_Backing_12": 40
+  },
+  "joint N": {
+   "VIIB_Seam_00": 15,
+   "VIIB_Seam_01": 17,
+   "MS_SM_PaintingMedium": 8
+  },
+  "joint S": {
+   "VIIB_Seam_03": 15,
+   "VIIB_Seam_04": 25,
+   "VIIB_Seam_09": 15,
+   "VIIB_Seam_10": 25,
+   "VIIB_Seam_06": 15,
+   "VIIB_Seam_07": 5
+  },
+  "joint E": {
+   "VIIB_Seam_12": 15,
+   "VIIB_Seam_13": 25
+  },
+  "joint W": {
+   "VIIB_Seam_15": 15,
+   "VIIB_Seam_16": 25,
+   "VIIB_Seam_18": 15,
+   "VIIB_Seam_19": 25
+  },
+  "ceiling line": {
+   "VIIB_Backing_10": 64,
+   "VIIB_Backing_15": 2,
+   "VIIB_Backing_14": 2,
+   "VIIB_Backing_13": 2
+  },
+  "floor line": {
+   "VIIB_Backing_11": 52,
+   "VIIB_Backing_15": 2,
+   "VIIB_Backing_13": 2,
+   "VIIB_Backing_02": 2,
+   "VIIB_Backing_03": 2
+  }
+ }
+}

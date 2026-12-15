@@ -26,6 +26,9 @@
 #include "Components/PrimitiveComponent.h"
 #include "PhysicsEngine/BodySetup.h"
 #include "Engine/OverlapResult.h"
+#include "UnrealClient.h"
+#include "GameFramework/CharacterMovementComponent.h"
+#include "Misc/DefaultValueHelper.h"
 
 DEFINE_LOG_CATEGORY_STATIC(LogMeridian, Log, All);
 
@@ -156,6 +159,8 @@ void AMeridianPlayerController::BeginPlay()
         if (FParse::Value(FCommandLine::Get(), TEXT("MeridianFov="), Fov)) FieldOfView = Fov;
         if (FParse::Param(FCommandLine::Get(), TEXT("MeridianHeadBob"))) bHeadBob = true;
         if (FParse::Param(FCommandLine::Get(), TEXT("MeridianTour"))) StartTour();
+        FString ShotFile;
+        if (FParse::Value(FCommandLine::Get(), TEXT("MeridianShots="), ShotFile)) StartShots(ShotFile);
     }
 }
 
@@ -314,7 +319,83 @@ void AMeridianPlayerController::PlayerTick(float DeltaTime)
 {
     Super::PlayerTick(DeltaTime);
     if (bTouring) TickTour(DeltaTime);
+    if (ShotIndex >= 0) TickShots(DeltaTime);
     if (bCollisionView) DrawCollision();
+}
+
+// ---------------------------------------------------------------- inspection shots (environment QA)
+void AMeridianPlayerController::StartShots(const FString& File)
+{
+    TArray<FString> Lines;
+    if (!FFileHelper::LoadFileToStringArray(Lines, *File)) { UE_LOG(LogMeridian, Error, TEXT("Shot list %s not found"), *File); return; }
+    for (const FString& L : Lines)
+    {
+        TArray<FString> T;
+        L.ParseIntoArrayWS(T);
+        if (T.Num() < 5 || T[0].StartsWith(TEXT("#"))) continue;
+        FInspectShot S;
+        S.Name = T[0];
+        S.Pos = FVector2D(FCString::Atof(*T[1]), FCString::Atof(*T[2]));
+        S.Yaw = FCString::Atof(*T[3]);
+        S.Pitch = FCString::Atof(*T[4]);
+        if (T.Num() > 5) S.Turn = FCString::Atof(*T[5]);
+        if (T.Num() > 7) S.Walk = FVector2D(FCString::Atof(*T[6]), FCString::Atof(*T[7])).GetSafeNormal();
+        Shots.Add(S);
+    }
+    FString Tag = TEXT("shots");
+    FParse::Value(FCommandLine::Get(), TEXT("MeridianShotTag="), Tag);
+    FParse::Value(FCommandLine::Get(), TEXT("MeridianShotSettle="), ShotSettle);
+    ShotDir = FPaths::ConvertRelativePathToFull(FPaths::ProjectSavedDir() / TEXT("Shots") / Tag);
+    IFileManager::Get().MakeDirectory(*ShotDir, true);
+    ShotIndex = 0;
+    ShotPhase = 0;
+    ShotClock = -4.f;   // first shot: streaming, shaders and Lumen warm-up
+    ShotLog.Add(TEXT("name,x,y,z,eye_z,yaw,pitch,speed"));
+}
+
+void AMeridianPlayerController::TickShots(float DeltaTime)
+{
+    AMeridianCharacter* C = Explorer();
+    if (!C) return;
+    if (ShotIndex >= Shots.Num())
+    {
+        FFileHelper::SaveStringToFile(FString::Join(ShotLog, TEXT("\n")), *(ShotDir / TEXT("poses.csv")));
+        UE_LOG(LogMeridian, Display, TEXT("Inspection shots finished: %d"), Shots.Num());
+        ShotIndex = -1;
+        QuitToDesktop();
+        return;
+    }
+    const FInspectShot& S = Shots[ShotIndex];
+    if (ShotPhase == 0)
+    {
+        // Place the character on the floor (capsule centre at half height) and aim. Turning shots start behind the target yaw.
+        const float Start = S.Yaw - S.Turn * ShotSettle;
+        C->TeleportTo(FVector(S.Pos.X, S.Pos.Y, C->GetDefaultHalfHeight() + 1.f), FRotator(0.f, Start, 0.f), false, true);
+        C->GetCharacterMovement()->StopMovementImmediately();
+        SetControlRotation(FRotator(S.Pitch, Start, 0.f));
+        ShotPhase = 1;
+        ShotClock = FMath::Min(ShotClock, 0.f);
+        return;
+    }
+    ShotClock += DeltaTime;
+    if (ShotPhase == 1)
+    {
+        if (S.Turn != 0.f) SetControlRotation(FRotator(S.Pitch, GetControlRotation().Yaw + S.Turn * DeltaTime, 0.f));
+        if (!S.Walk.IsZero()) C->AddMovementInput(FVector(S.Walk, 0.f), 1.f);
+        if (ShotClock >= ShotSettle)
+        {
+            FScreenshotRequest::RequestScreenshot(ShotDir / S.Name + TEXT(".png"), false, false);
+            const FVector P = C->GetActorLocation();
+            const FRotator R = GetControlRotation().GetNormalized();
+            ShotLog.Add(FString::Printf(TEXT("%s,%.1f,%.1f,%.1f,%.1f,%.2f,%.2f,%.1f"), *S.Name, P.X, P.Y, P.Z, P.Z + C->BaseEyeHeight, R.Yaw, R.Pitch, C->GetVelocity().Size2D()));
+            ShotPhase = 2;
+        }
+        return;
+    }
+    // Phase 2: one frame for the screenshot to be written, then the next shot.
+    ++ShotIndex;
+    ShotPhase = 0;
+    ShotClock = 0.f;
 }
 
 void AMeridianPlayerController::TickTour(float DeltaTime)

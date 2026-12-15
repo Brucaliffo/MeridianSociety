@@ -1,0 +1,376 @@
+[
+ {
+  "a": "MS_Surface",
+  "b": "MS_Surface",
+  "normal": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "offset": -288.0,
+  "overlap_cm2": 9296.0
+ },
+ {
+  "a": "MS_SM_Vintage_Wall_Module_3x3",
+  "b": "MS_SM_Vintage_Wall_Module_1_5x3",
+  "normal": [
+   -0.0,
+   0.0,
+   -1.0
+  ],
+  "offset": 0.0,
+  "overlap_cm2": 380.4
+ },
+ {
+  "a": "MS_SM_Vintage_Floor_Module_3x3",
+  "b": "MS_SM_PersianCarpet_Big",
+  "normal": [
+   -0.0,
+   -0.0,
+   1.0
+  ],
+  "offset": 0.0,
+  "overlap_cm2": 334.0
+ },
+ {
+  "a": "MS_SM_Vintage_Wall_Module_3x3",
+  "b": "MS_SM_Vintage_Wall_Module_3x3",
+  "normal": [
+   -0.0,
+   0.0,
+   -1.0
+  ],
+  "offset": 0.0,
+  "overlap_cm2": 190.4
+ },
+ {
+  "a": "MS_SM_Vintage_Wall_Module_1_5x3",
+  "b": "MS_SM_Vintage_Wall_Module_1_5x3",
+  "normal": [
+   -0.0,
+   0.0,
+   -1.0
+  ],
+  "offset": 0.0,
+  "overlap_cm2": 190.0
+ },
+ {
+  "a": "MS_SM_Vintage_Celing_Module_3x3",
+  "b": "MS_SM_Vintage_Wall_Module_3x3",
+  "normal": [
+   -0.0,
+   -1.0,
+   0.0
+  ],
+  "offset": 250.0,
+  "overlap_cm2": 108.5
+ },
+ {
+  "a": "MS_SM_Vintage_Celing_Module_3x3",
+  "b": "MS_SM_Vintage_Wall_Module_3x3",
+  "normal": [
+   -0.0,
+   -1.0,
+   0.0
+  ],
+  "offset": 0.0,
+  "overlap_cm2": 108.5
+ },
+ {
+  "a": "MS_SM_Vintage_Celing_Module_3x3",
+  "b": "MS_SM_Vintage_Wall_Module_3x3",
+  "normal": [
+   1.0,
+   -0.0,
+   -0.0
+  ],
+  "offset": 0.0,
+  "overlap_cm2": 108.5
+ },
+ {
+  "a": "MS_SM_Vintage_Celing_Module_3x3",
+  "b": "MS_SM_Vintage_Wall_Module_3x3",
+  "normal": [
+   1.0,
+   -0.0,
+   -0.0
+  ],
+  "offset": 300.0,
+  "overlap_cm2": 108.5
+ },
+ {
+  "a": "MS_SM_Vintage_Celing_Module_3x3",
+  "b": "MS_SM_Vintage_Wall_Module_1_5x3",
+  "normal": [
+   -0.0,
+   1.0,
+   -0.0
+  ],
+  "offset": 250.0,
+  "overlap_cm2": 107.8
+ },
+ {
+  "a": "MS_SM_Vintage_Celing_Module_3x3",
+  "b": "MS_SM_Vintage_Wall_Module_1_5x3",
+  "normal": [
+   -1.0,
+   -0.0,
+   -0.0
+  ],
+  "offset": 300.0,
+  "overlap_cm2": 107.8
+ },
+ {
+  "a": "MS_SM_Vintage_Celing_Module_3x3",
+  "b": "MS_SM_Vintage_Wall_Module_3x3",
+  "normal": [
+   -0.0,
+   1.0,
+   -0.0
+  ],
+  "offset": 0.0,
+  "overlap_cm2": 104.7
+ },
+ {
+  "a": "MS_SM_Vintage_Celing_Module_3x3",
+  "b": "MS_SM_Vintage_Wall_Module_3x3",
+  "normal": [
+   -0.0,
+   1.0,
+   -0.0
+  ],
+  "offset": 250.0,
+  "overlap_cm2": 104.7
+ },
+ {
+  "a": "MS_SM_Vintage_Celing_Module_3x3",
+  "b": "MS_SM_Vintage_Wall_Module_3x3",
+  "normal": [
+   -1.0,
+   -0.0,
+   -0.0
+  ],
+  "offset": 300.0,
+  "overlap_cm2": 104.7
+ },
+ {
+  "a": "MS_SM_Vintage_Celing_Module_3x3",
+  "b": "MS_SM_Vintage_Wall_Module_3x3",
+  "normal": [
+   -1.0,
+   -0.0,
+   -0.0
+  ],
+  "offset": 0.0,
+  "overlap_cm2": 104.7
+ },
+ {
+  "a": "MS_SM_Vintage_Celing_Module_3x3",
+  "b": "MS_SM_Vintage_Wall_Module_1_5x3",
+  "normal": [
+   -0.0,
+   -1.0,
+   0.0
+  ],
+  "offset": 250.0,
+  "overlap_cm2": 104.0
+ },
+ {
+  "a": "MS_SM_Vintage_Celing_Module_3x3",
+  "b": "MS_SM_Vintage_Wall_Module_1_5x3",
+  "normal": [
+   1.0,
+   -0.0,
+   -0.0
+  ],
+  "offset": 300.0,
+  "overlap_cm2": 104.0
+ },
+ {
+  "a": "MS_SM_Vintage_Celing_Module_3x3",
+  "b": "MS_SM_Vintage_Wall_Module_Window01_1_5x3",
+  "normal": [
+   -1.0,
+   -0.0,
+   -0.0
+  ],
+  "offset": 0.0,
+  "overlap_cm2": 59.1
+ },
+ {
+  "a": "MS_SM_Vintage_Celing_Module_3x3",
+  "b": "MS_SM_Vintage_Wall_Module_Window01_1_5x3",
+  "normal": [
+   1.0,
+   -0.0,
+   -0.0
+  ],
+  "offset": 0.0,
+  "overlap_cm2": 57.1
+ },
+ {
+  "a": "MS_Mesh_Book",
+  "b": "MS_Mesh_Book",
+  "normal": [
+   -0.0,
+   1.0,
+   0.0
+  ],
+  "offset": -189.55,
+  "overlap_cm2": 38.6
+ },
+ {
+  "a": "MS_Mesh_Book",
+  "b": "MS_Mesh_Book",
+  "normal": [
+   -0.0,
+   1.0,
+   0.0
+  ],
+  "offset": -132.35,
+  "overlap_cm2": 36.7
+ },
+ {
+  "a": "MS_Mesh_Book",
+  "b": "MS_Mesh_Book",
+  "normal": [
+   -0.0,
+   -1.0,
+   -0.0
+  ],
+  "offset": 189.95,
+  "overlap_cm2": 33.1
+ },
+ {
+  "a": "MS_SM_Vintage_Wall_Module_3x3",
+  "b": "MS_SM_Vintage_Wall_Module_1_5x3",
+  "normal": [
+   -0.0,
+   0.0,
+   1.0
+  ],
+  "offset": 8.1,
+  "overlap_cm2": 26.2
+ },
+ {
+  "a": "MS_SM_Vintage_Wall_Module_3x3",
+  "b": "MS_SM_Vintage_Wall_Module_1_5x3",
+  "normal": [
+   -0.0,
+   -0.0,
+   -1.0
+  ],
+  "offset": -83.95,
+  "overlap_cm2": 25.0
+ },
+ {
+  "a": "MS_Mesh_Book",
+  "b": "MS_Mesh_Book",
+  "normal": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "offset": 149.05,
+  "overlap_cm2": 24.2
+ },
+ {
+  "a": "MS_Mesh_Book",
+  "b": "MS_Mesh_Book",
+  "normal": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "offset": 201.05,
+  "overlap_cm2": 22.6
+ },
+ {
+  "a": "MS_Mesh_Book",
+  "b": "MS_Mesh_Book",
+  "normal": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "offset": 169.9,
+  "overlap_cm2": 20.2
+ },
+ {
+  "a": "MS_Mesh_Book",
+  "b": "MS_Mesh_Book",
+  "normal": [
+   -0.0,
+   1.0,
+   0.0
+  ],
+  "offset": -168.75,
+  "overlap_cm2": 13.3
+ },
+ {
+  "a": "MS_SM_Vintage_Wall_Module_3x3",
+  "b": "MS_SM_Vintage_Wall_Module_3x3",
+  "normal": [
+   -0.0,
+   0.0,
+   1.0
+  ],
+  "offset": 8.1,
+  "overlap_cm2": 13.1
+ },
+ {
+  "a": "MS_SM_Vintage_Wall_Module_1_5x3",
+  "b": "MS_SM_Vintage_Wall_Module_1_5x3",
+  "normal": [
+   -0.0,
+   0.0,
+   1.0
+  ],
+  "offset": 8.1,
+  "overlap_cm2": 13.1
+ },
+ {
+  "a": "MS_SM_Vintage_Wall_Module_3x3",
+  "b": "MS_SM_Vintage_Wall_Module_3x3",
+  "normal": [
+   -0.0,
+   -0.0,
+   -1.0
+  ],
+  "offset": -83.95,
+  "overlap_cm2": 12.5
+ },
+ {
+  "a": "MS_SM_Vintage_Wall_Module_1_5x3",
+  "b": "MS_SM_Vintage_Wall_Module_1_5x3",
+  "normal": [
+   -0.0,
+   -0.0,
+   -1.0
+  ],
+  "offset": -83.95,
+  "overlap_cm2": 12.5
+ },
+ {
+  "a": "MS_Mesh_Book",
+  "b": "MS_Mesh_Book",
+  "normal": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "offset": -147.95,
+  "overlap_cm2": 12.3
+ },
+ {
+  "a": "MS_Mesh_Book",
+  "b": "MS_Mesh_Book",
+  "normal": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "offset": 195.85,
+  "overlap_cm2": 9.9
+ }
+]

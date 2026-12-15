@@ -1,0 +1,58 @@
+{
+ "corner_ne_up": [
+  547,
+  1017
+ ],
+ "corner_nw_up": [
+  99,
+  7
+ ],
+ "corner_se_up": [
+  461,
+  87
+ ],
+ "corner_sw_up": [
+  641,
+  1
+ ],
+ "corner_ne_down": [
+  2722,
+  1989
+ ],
+ "corner_nw_down": [
+  45,
+  24
+ ],
+ "corner_se_down": [
+  5141,
+  5121
+ ],
+ "corner_sw_down": [
+  90,
+  95
+ ],
+ "seam_north_mid": [
+  10570,
+  10873
+ ],
+ "seam_east_mid": [
+  3955,
+  4555
+ ],
+ "skirting_north": [
+  9723,
+  7918
+ ],
+ "skirting_west": [
+  1489,
+  1388
+ ],
+ "window_wall_mid": [
+  246,
+  267
+ ],
+ "door_frame": [
+  81,
+  79
+ ]
+}

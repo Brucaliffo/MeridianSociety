@@ -1,0 +1,48 @@
+# name x y yaw pitch [turn walk_x walk_y]
+paint_north_oblique_w -160 110 23.53 5.07
+paint_north_oblique_e 180 190 169.61 0.00
+paint_long_close 140 190 79.32 36.56
+paint_square_close -120 130 85.95 -5.04
+paint_medium_side -120 130 46.83 10.96
+paint_fireplace_side 180 60 45.49 33.62
+paint_fireplace_side2 180 190 -50.75 30.96
+mantel_front 180 120 -1.25 -31.32
+mantel_oblique_s 180 40 59.79 -15.29
+mantel_oblique_n 180 190 -57.06 -16.46
+mantel_low 120 120 -0.54 -15.30
+window_w_level -80 -210 -89.27 12.99
+window_w_up -80 -210 -89.01 53.36
+window_w_left -20 -210 -134.26 18.29
+window_e_level 70 -210 -89.27 12.99
+window_e_up 70 -210 -89.01 53.36
+window_e_right 20 -210 -45.74 18.29
+window_far -30 -80 -86.70 17.08
+window_far_up -30 -120 -86.42 36.05
+corner_ne_up 170 190 24.78 48.18
+corner_ne_down 170 190 24.78 -49.90
+corner_nw_up -160 110 135.00 38.94
+corner_nw_down -160 110 135.00 -40.65
+corner_se_up 140 -200 -17.35 43.67
+corner_se_down 140 -200 -17.35 -45.40
+corner_sw_up -260 -160 -113.96 58.39
+corner_sw_down -260 -160 -113.96 -59.91
+ceiling_centre -20 50 -44.27 80.67
+ceiling_north 20 130 99.46 53.60
+ceiling_east 130 -40 0.00 44.14
+seam_north_mid 50 170 122.01 -11.97
+seam_east_mid 180 10 -4.76 -9.43
+skirting_north -150 120 20.38 -23.84
+skirting_west -190 80 -111.45 -28.74
+door_frame -200 0 180.00 16.70
+door_frame_up -240 20 -161.57 64.06
+window_frame_w -120 -210 -41.63 -18.38
+window_frame_e 120 -210 -138.37 -18.38
+window_wall_mid 0 -210 -90.00 63.43
+bookshelf_side 160 -130 13.91 15.50
+desk_close 120 -60 180.00 -49.82
+floor_overview -230 -40 14.74 -23.40
+move_turn_ne 170 190 24.78 42.24 25 0 0
+move_turn_sw -260 -160 -113.96 52.85 -25 0 0
+move_turn_window 0 -200 -100.62 17.72 20 0 0
+move_walk_north -160 110 23.53 10.06 0 1 0
+move_walk_mantel 150 40 46.11 -12.85 0 0 1

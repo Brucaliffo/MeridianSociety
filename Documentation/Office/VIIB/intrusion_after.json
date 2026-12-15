@@ -1,0 +1,81 @@
+{
+ "MS_Mesh_Curtain_05 _314": {},
+ "MS_Mesh_Curtain_06 _315": {},
+ "MS_SM_PaintingLong _419": {},
+ "MS_SM_PaintingMedium _420": {},
+ "MS_SM_PaintingSquare _421": {},
+ "MS_Mesh_Chandelier _425": {
+  "MS_SM_Vintage_Celing_Module_3x3": 116
+ },
+ "MS_SM_Desk_01a _426": {
+  "MS_SM_PersianCarpet_Big": 406,
+  "MS_Mesh_Table_Lamp": 288,
+  "MS_Mesh_Manuscript_05": 9,
+  "MS_SM_BookPile16": 24,
+  "MS_SM_Camera": 229,
+  "MS_Mesh_Manuscript_01": 16,
+  "MS_Mesh_Manuscript_03": 3,
+  "MS_Mesh_Manuscript_04": 19,
+  "MS_Mesh_Picture_07": 64,
+  "MS_SM_BookPile": 72,
+  "MS_Blotter": 6
+ },
+ "MS_Mesh_Table_Lamp _428": {
+  "MS_SM_Desk_01a": 5,
+  "MS_Mesh_Manuscript_05": 3,
+  "MS_SM_BookPile": 98
+ },
+ "MS_Mesh_Notebook _429": {
+  "MS_Mesh_Manuscript_02": 9,
+  "MS_Register": 4554
+ },
+ "MS_Mesh_Inkwell _430": {
+  "MS_Mesh_Manuscript_02": 3
+ },
+ "MS_Mesh_Pen _431": {},
+ "MS_Mesh_Manuscript_05 _432": {
+  "MS_SM_Desk_01a": 15,
+  "MS_Mesh_Table_Lamp": 56,
+  "MS_SM_MagnifyingGlass_01a": 2296
+ },
+ "MS_Mesh_PaperFolder _433": {
+  "MS_Mesh_Manuscript_02": 2,
+  "MS_Memorandum": 23958
+ },
+ "MS_SM_BookPile16 _434": {},
+ "MS_SM_Camera _435": {
+  "MS_Mesh_Manuscript_02": 1
+ },
+ "MS_SM_Pipe_01a _436": {},
+ "MS_Mesh_Manuscript_02 _437": {
+  "MS_Mesh_Notebook": 5,
+  "MS_Mesh_PaperFolder": 25,
+  "MS_SM_Camera": 63,
+  "MS_Register": 1772
+ },
+ "MS_SM_PaintingMedium _443": {},
+ "MS_Mesh_Clock _444": {},
+ "MS_Mesh_Candlestick_01 _445": {},
+ "MS_Mesh_Candlestick_01 _446": {},
+ "MS_SM_MagnifyingGlass_01a _447": {},
+ "MS_Mesh_Newspaper _448": {},
+ "MS_Mesh_Manuscript_04 _449": {
+  "MS_SM_Desk_01a": 12
+ },
+ "MS_Mesh_Picture_07 _450": {
+  "MS_SM_Desk_01a": 12
+ },
+ "MS_SM_BookPile _451": {
+  "MS_SM_Desk_01a": 33
+ },
+ "MS_Mesh_Picture_06 _453": {},
+ "MS_Mesh_Wall_Lamp_01 _456": {},
+ "MS_Memorandum or_0": {
+  "MS_Mesh_PaperFolder": 32
+ },
+ "MS_Blotter or_3": {},
+ "MS_Register or_5": {
+  "MS_Mesh_Notebook": 72,
+  "MS_SM_MagnifyingGlass_01a": 264
+ }
+}
