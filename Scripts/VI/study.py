@@ -45,6 +45,20 @@ if P['nd']:
     g.static_mesh_component.set_static_mesh(u.load_asset('/Engine/BasicShapes/Plane'))
     g.set_actor_rotation(R(roll=90,pitch=0,yaw=0),False);g.set_actor_scale3d(V(2*e.x/100,2*e.z/100,1))
     g.static_mesh_component.set_material(0,gel);g.static_mesh_component.set_editor_property('cast_shadow',False)
+# 4c. Film-set window soft light (variants): a large diffuse source filling each window opening, facing into the room,
+# standing in for the sky light a real window would let in beyond what the calibrated dome gives through Lumen.
+ws=P.get('window_soft')
+if ws:
+  wt=kelvin_rgb(ws['k']);g=sum(wt)/3;wt=[x+(g-x)*ws.get('desat',0) for x in wt];n=max(wt);wt=[x/n for x in wt]
+  for q in [a for a in actors() if a.get_actor_label()=='MS_Surface']:
+    o,e=q.get_actor_bounds(False)
+    rl=EAS.spawn_actor_from_class(u.RectLight,V(o.x,ws['y'],o.z));rl.set_actor_label('VI_WindowSoft')
+    rl.set_actor_rotation(R(roll=0,pitch=0,yaw=90),False)
+    lc=rl.rect_light_component;lc.set_intensity_units(u.LightUnits.CANDELAS);lc.set_intensity(float(ws['cd']))
+    lc.set_light_color(u.LinearColor(*wt,1));lc.set_use_temperature(False)
+    lc.set_editor_property('source_width',2*e.x*ws.get('scale',1.));lc.set_editor_property('source_height',2*e.z*ws.get('scale',1.))
+    lc.set_editor_property('barn_door_angle',88.);lc.set_attenuation_radius(1200.)
+    lc.set_editor_property('volumetric_scattering_intensity',float(ws.get('vol',0.)))
 # 5. Practicals: real sources, period colour temperatures; constant intensity when lit.
 p=P['practicals']
 dl=dict(F['desk'],**P.get('desk_lamp',{}))

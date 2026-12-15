@@ -448,6 +448,52 @@
      0.001
     ]
    }
+  },
+  "B4": {
+   "base": "B1",
+   "name": "B4 · Window-led realism",
+   "time": "Thursday 9 November 1905, 16:35, rain easing, the fire burning low",
+   "sky": {
+    "horizon": 2.6
+   },
+   "window_soft": {
+    "cd": 4.5,
+    "k": 7200,
+    "desat": 0.45,
+    "y": -246,
+    "scale": 1.0,
+    "vol": 0.4
+   },
+   "practicals": {
+    "desk": 9
+   },
+   "desk_lamp": {
+    "radius": 8
+   },
+   "fire_light": {
+    "flame": {
+     "cd": 2.4,
+     "k": 2550,
+     "radius": 28,
+     "vol": 0.4
+    },
+    "embers": {
+     "cd": 2.4,
+     "k": 2350,
+     "radius": 22,
+     "vol": 0.2
+    }
+   },
+   "practical_vol": 0.5,
+   "fog": {
+    "vol_extinction": 0.1
+   },
+   "grade": {
+    "le_high": 0.5,
+    "le_shadow": 0.74,
+    "contrast": 0.98,
+    "toe": 0.47
+   }
   }
  },
  "fixed": {

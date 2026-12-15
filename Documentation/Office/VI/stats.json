@@ -208,5 +208,35 @@
   "iso": 88200,
   "fstop": 4.0,
   "focal": 24
+ },
+ "B4-Wide": {
+  "median": 33.3,
+  "mean": 42.8,
+  "black": 0.3,
+  "clip": 0.08,
+  "ev100": 0.6,
+  "iso": 99300,
+  "fstop": 5.6,
+  "focal": 18
+ },
+ "B4-Desk": {
+  "median": 27.1,
+  "mean": 37.2,
+  "black": 0.0,
+  "clip": 0.14,
+  "ev100": 0.6,
+  "iso": 50700,
+  "fstop": 4.0,
+  "focal": 32
+ },
+ "B4-Window": {
+  "median": 25.1,
+  "mean": 41.5,
+  "black": 0.2,
+  "clip": 0.0,
+  "ev100": 0.3,
+  "iso": 62400,
+  "fstop": 4.0,
+  "focal": 24
  }
 }

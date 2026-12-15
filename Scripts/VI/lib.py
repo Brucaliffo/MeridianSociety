@@ -20,7 +20,7 @@ def fresh_study(c):
   in_study()
   for q in actors():
     l=q.get_actor_label()
-    if l.startswith(('VI_SkyDome','VI_SkyLight','VI_GasLamp','VI_NDGel','VI_DeskLamp')):EAS.destroy_actor(q)
+    if l.startswith(('VI_SkyDome','VI_SkyLight','VI_GasLamp','VI_NDGel','VI_DeskLamp','VI_WindowSoft')):EAS.destroy_actor(q)
 def light(label):
   q=find(label);return q.get_component_by_class(u.LightComponent)
 def set_light(label,on=True,cd=None,k=None,rgb=None,radius=None,vol=None,spec=None,shadow_res=None):
