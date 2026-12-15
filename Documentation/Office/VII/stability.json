@@ -1,0 +1,10 @@
+{
+ "frames": 2260,
+ "still_frames": 401,
+ "moving_frames": 1858,
+ "still_change_mean": 0.08,
+ "still_change_p99": 0.56,
+ "still_pixels_changing_over_6_pct": 0.061,
+ "moving_change_median": 6.96,
+ "largest_single_frame_jump": 35.93
+}

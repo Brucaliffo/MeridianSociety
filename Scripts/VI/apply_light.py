@@ -11,6 +11,7 @@ sky=mi('MI_VI_Sky_'+c,sky_material(),{'Luminance':s['horizon'],'Curve':s['curve'
 dome=EAS.spawn_actor_from_class(u.StaticMeshActor,V(0,0,0));dome.set_actor_label('VI_SkyDome')
 smc=dome.static_mesh_component;smc.set_static_mesh(u.load_asset('/Engine/BasicShapes/Sphere'));dome.set_actor_scale3d(V(3000,3000,3000))
 smc.set_material(0,sky);smc.set_editor_property('cast_shadow',False);smc.set_editor_property('affect_distance_field_lighting',False)
+smc.set_collision_profile_name('NoCollision');smc.set_collision_enabled(u.CollisionEnabled.NO_COLLISION)  # the player spawns inside the dome
 sl=EAS.spawn_actor_from_class(u.SkyLight,V(0,-400,600));sl.set_actor_label('VI_SkyLight')
 k=sl.light_component;k.set_mobility(u.ComponentMobility.MOVABLE)
 k.set_editor_property('real_time_capture',True);k.set_editor_property('intensity',1.)
