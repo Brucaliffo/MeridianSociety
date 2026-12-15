@@ -1,0 +1,35 @@
+{
+ "count": 1449,
+ "missing": [],
+ "unknown": [
+  "/Game/ArchVis/Mesh/Test/Round_Table"
+ ],
+ "applied": {
+  "SeatPad": [
+   "M_Bottle"
+  ],
+  "Blotter": [
+   "M_DeskFelt"
+  ],
+  "Curtain_05": [
+   "MI_Meridian_Claret",
+   "Inst_Curtain_02"
+  ],
+  "Armchair": [
+   "MI_Meridian_Chester"
+  ],
+  "Carpet": [
+   "M_Madder"
+  ],
+  "Brooklyn": [
+   "M_Club"
+  ],
+  "MS_Surface": [
+   "M_Runoff"
+  ],
+  "Fireplace_02": [
+   "M_Hob"
+  ]
+ },
+ "outside": 1234
+}

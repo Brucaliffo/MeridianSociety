@@ -1,0 +1,242 @@
+{
+ "/Game/FabricCollection/Materials/Fabric/Fabric_Felt/ColorVariants/MI_FeltFine_07Green": {
+  "scalar": {
+   "Custom": "0.5",
+   "UVTile": "1.0",
+   "Normal_Multiply": "1.0",
+   "RoughnessMultiply": "1.0",
+   "GradientIndex": "7.0",
+   "BaseColor_Brightness": "1.0",
+   "FUZ_CoreDarkness": "0.949999988079071",
+   "FUZ_Power": "5.0",
+   "FUZ_EdgeBrightness": "1.0",
+   "Metallic": "0.0",
+   "Emis_Brightness": "1.0",
+   "Emis_Power": "1.0",
+   "SSAmount": "0.8952379822731018",
+   "Hue Shift": "2.629601001739502",
+   "MetallicMultiply": "1.0",
+   "FresnelExponent": "1.0",
+   "SSMaskInfluence": "0.7619050145149231",
+   "Max Expensive Steps Debug Color": "32.0",
+   "Height Ratio": "0.10000000149011612",
+   "Min Steps": "8.0",
+   "Max Steps": "32.0",
+   "SpecularRange": "0.0",
+   "Reference Plane": "1.0",
+   "AO Influence": "1.0",
+   "OpacityMult": "1.0"
+  },
+  "vector": {
+   "SubsurfaceColor": "<Struct 'LinearColor' (0x000001DB20F5E138) {r: 0.028162, g: 0.093750, b: 0.031488, a: 1.000000}>",
+   "Emis_Color": "<Struct 'LinearColor' (0x000001DB20F5E188) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>",
+   "BaseColor_Colorize": "<Struct 'LinearColor' (0x000001DB20F5E138) {r: 1.000000, g: 1.000000, b: 1.000000, a: 0.000000}>",
+   "X,Y Scale": "<Struct 'LinearColor' (0x000001DB20F5E188) {r: 1.000000, g: 1.000000, b: 0.000000, a: 1.000000}>",
+   "X,Y Offset": "<Struct 'LinearColor' (0x000001DB20F5E138) {r: 1.000000, g: 1.000000, b: 0.000000, a: 1.000000}>"
+  },
+  "texture": {
+   "Tex_RoughPack": [
+    "T_Fabric_FeltFine_ORG",
+    4096,
+    4096,
+    "<TextureCompressionSettings.TC_DEFAULT: 0>"
+   ],
+   "Tex_Normal": [
+    "T_Fabric_FeltFine_N",
+    4096,
+    4096,
+    "<TextureCompressionSettings.TC_NORMALMAP: 1>"
+   ],
+   "Tex_BaseColor": [
+    "T_Fabric_Felt_BC",
+    4096,
+    4096,
+    "<TextureCompressionSettings.TC_DEFAULT: 0>"
+   ],
+   "Tex_GradientMap": [
+    "T_Fabric_FeltFine_GC",
+    256,
+    64,
+    "<TextureCompressionSettings.TC_DEFAULT: 0>"
+   ],
+   "Tex_Emissive": [
+    "T_Fabric_FeltFine_E",
+    4096,
+    4096,
+    "<TextureCompressionSettings.TC_DEFAULT: 0>"
+   ],
+   "Tex_Height": [
+    "T_Fabric_FeltFine_BCH",
+    4096,
+    4096,
+    "<TextureCompressionSettings.TC_DEFAULT: 0>"
+   ],
+   "Tex_AmbientOcclusion": [
+    "T_Fabric_FeltFine_AO",
+    4096,
+    4096,
+    "<TextureCompressionSettings.TC_GRAYSCALE: 3>"
+   ]
+  }
+ },
+ "/Game/FabricCollection/Materials/Fabric/Fabric_Velvet/ColorVariants/MI_Velvet_01Red": {
+  "scalar": {
+   "Custom": "0.5",
+   "UVTile": "1.0",
+   "Normal_Multiply": "1.0",
+   "RoughnessMultiply": "1.0",
+   "GradientIndex": "1.0",
+   "BaseColor_Brightness": "1.0",
+   "FUZ_CoreDarkness": "1.0",
+   "FUZ_Power": "3.0",
+   "FUZ_EdgeBrightness": "1.0",
+   "Metallic": "0.0",
+   "Emis_Brightness": "1.760735034942627",
+   "Emis_Power": "2.0",
+   "SSAmount": "0.5",
+   "Hue Shift": "0.0",
+   "MetallicMultiply": "1.0",
+   "FresnelExponent": "0.5",
+   "SSMaskInfluence": "0.38095200061798096",
+   "Max Expensive Steps Debug Color": "32.0",
+   "Height Ratio": "0.05714299902319908",
+   "Min Steps": "8.0",
+   "Max Steps": "32.0",
+   "SpecularRange": "1.0",
+   "Reference Plane": "1.0",
+   "AO Influence": "1.0",
+   "OpacityMult": "1.0"
+  },
+  "vector": {
+   "SubsurfaceColor": "<Struct 'LinearColor' (0x000001DB20F5E278) {r: 0.015625, g: 0.000993, b: 0.000488, a: 1.000000}>",
+   "Emis_Color": "<Struct 'LinearColor' (0x000001DB20F5E2C8) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>",
+   "BaseColor_Colorize": "<Struct 'LinearColor' (0x000001DB20F5E278) {r: 1.000000, g: 1.000000, b: 1.000000, a: 0.000000}>",
+   "X,Y Scale": "<Struct 'LinearColor' (0x000001DB20F5E2C8) {r: 1.000000, g: 1.000000, b: 0.000000, a: 1.000000}>",
+   "X,Y Offset": "<Struct 'LinearColor' (0x000001DB20F5E278) {r: 1.000000, g: 1.000000, b: 0.000000, a: 1.000000}>"
+  },
+  "texture": {
+   "Tex_RoughPack": [
+    "T_Fabric_Velvet_ORG",
+    4096,
+    4096,
+    "<TextureCompressionSettings.TC_DEFAULT: 0>"
+   ],
+   "Tex_Normal": [
+    "T_Fabric_Velvet_N",
+    4096,
+    4096,
+    "<TextureCompressionSettings.TC_NORMALMAP: 1>"
+   ],
+   "Tex_BaseColor": [
+    "T_Fabric_Felt_BC",
+    4096,
+    4096,
+    "<TextureCompressionSettings.TC_DEFAULT: 0>"
+   ],
+   "Tex_GradientMap": [
+    "T_Fabric_Velvet_GC",
+    256,
+    64,
+    "<TextureCompressionSettings.TC_DEFAULT: 0>"
+   ],
+   "Tex_Emissive": [
+    "T_Fabric_Velvet_E",
+    4096,
+    4096,
+    "<TextureCompressionSettings.TC_DEFAULT: 0>"
+   ],
+   "Tex_Height": [
+    "T_Fabric_Velvet_BCH",
+    4096,
+    4096,
+    "<TextureCompressionSettings.TC_DEFAULT: 0>"
+   ],
+   "Tex_AmbientOcclusion": [
+    "T_Fabric_Velvet_AO",
+    4096,
+    4096,
+    "<TextureCompressionSettings.TC_GRAYSCALE: 3>"
+   ]
+  }
+ },
+ "/Game/FabricCollection/Materials/Fabric/Fabric_Velvet/ColorVariants/MI_Velvet_07Green": {
+  "scalar": {
+   "Custom": "0.5",
+   "UVTile": "1.0",
+   "Normal_Multiply": "1.0",
+   "RoughnessMultiply": "1.0",
+   "GradientIndex": "7.0",
+   "BaseColor_Brightness": "1.0",
+   "FUZ_CoreDarkness": "1.0",
+   "FUZ_Power": "3.0",
+   "FUZ_EdgeBrightness": "1.0",
+   "Metallic": "0.0",
+   "Emis_Brightness": "1.760735034942627",
+   "Emis_Power": "2.0",
+   "SSAmount": "0.5",
+   "Hue Shift": "2.629601001739502",
+   "MetallicMultiply": "1.0",
+   "FresnelExponent": "0.5",
+   "SSMaskInfluence": "0.38095200061798096",
+   "Max Expensive Steps Debug Color": "32.0",
+   "Height Ratio": "0.05714299902319908",
+   "Min Steps": "8.0",
+   "Max Steps": "32.0",
+   "SpecularRange": "1.0",
+   "Reference Plane": "1.0",
+   "AO Influence": "1.0",
+   "OpacityMult": "1.0"
+  },
+  "vector": {
+   "SubsurfaceColor": "<Struct 'LinearColor' (0x000001DB20F5E3B8) {r: 0.004231, g: 0.041667, b: 0.000000, a: 1.000000}>",
+   "Emis_Color": "<Struct 'LinearColor' (0x000001DB20F5E408) {r: 1.000000, g: 1.000000, b: 1.000000, a: 1.000000}>",
+   "BaseColor_Colorize": "<Struct 'LinearColor' (0x000001DB20F5E3B8) {r: 1.000000, g: 1.000000, b: 1.000000, a: 0.000000}>",
+   "X,Y Scale": "<Struct 'LinearColor' (0x000001DB20F5E408) {r: 1.000000, g: 1.000000, b: 0.000000, a: 1.000000}>",
+   "X,Y Offset": "<Struct 'LinearColor' (0x000001DB20F5E3B8) {r: 1.000000, g: 1.000000, b: 0.000000, a: 1.000000}>"
+  },
+  "texture": {
+   "Tex_RoughPack": [
+    "T_Fabric_Velvet_ORG",
+    4096,
+    4096,
+    "<TextureCompressionSettings.TC_DEFAULT: 0>"
+   ],
+   "Tex_Normal": [
+    "T_Fabric_Velvet_N",
+    4096,
+    4096,
+    "<TextureCompressionSettings.TC_NORMALMAP: 1>"
+   ],
+   "Tex_BaseColor": [
+    "T_Fabric_Felt_BC",
+    4096,
+    4096,
+    "<TextureCompressionSettings.TC_DEFAULT: 0>"
+   ],
+   "Tex_GradientMap": [
+    "T_Fabric_Velvet_GC",
+    256,
+    64,
+    "<TextureCompressionSettings.TC_DEFAULT: 0>"
+   ],
+   "Tex_Emissive": [
+    "T_Fabric_Velvet_E",
+    4096,
+    4096,
+    "<TextureCompressionSettings.TC_DEFAULT: 0>"
+   ],
+   "Tex_Height": [
+    "T_Fabric_Velvet_BCH",
+    4096,
+    4096,
+    "<TextureCompressionSettings.TC_DEFAULT: 0>"
+   ],
+   "Tex_AmbientOcclusion": [
+    "T_Fabric_Velvet_AO",
+    4096,
+    4096,
+    "<TextureCompressionSettings.TC_GRAYSCALE: 3>"
+   ]
+  }
+ }
+}

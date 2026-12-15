@@ -1,0 +1,15 @@
+for q in actors:
+ if isinstance(q,u.CineCameraActor) and q.get_actor_label().startswith('MS_'):
+  cc=q.get_cine_camera_component()
+  pp=cc.get_editor_property('post_process_settings')
+  put(pp,override_lumen_diffuse_color_boost=True,lumen_diffuse_color_boost=1.04)
+  cc.set_editor_property('post_process_settings',pp)
+c=comp(find('Mesh_Table_Lamp'))
+c.modify()
+c.set_cast_shadow(False)
+light=next(x for x in actors if x.get_actor_label()=='MS_Desk')
+light.set_actor_location(V(39,5,111.5),False,True)
+cc=light.get_component_by_class(u.LightComponent)
+cc.set_intensity(12.8)
+put(cc,source_radius=6.9,specular_scale=.68)
+assert l.save_current_level()

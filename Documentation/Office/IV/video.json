@@ -1,0 +1,12 @@
+{
+ "file": "Meridian-IV-UHD.mp4",
+ "bytes": 94763375,
+ "frames": 672,
+ "fps": 24,
+ "size": [
+  3840,
+  2160
+ ],
+ "duration": 28.0,
+ "codec": "h264"
+}

@@ -1,0 +1,3549 @@
+[
+  {
+    "package": "/Game/Meridian/Maps/L_DetectiveOffice",
+    "kind": "World",
+    "file": "Content/Meridian/Maps/L_DetectiveOffice.umap",
+    "sha256": "9f7afc3286fa470c3ac13dd474e2717e0f1cb8bc139771b0187831cf66d580f4",
+    "bytes": 305704,
+    "dependencies": [
+      "/Game/Meridian/Art/M_Rain",
+      "/Game/Meridian/Art/M_Soot",
+      "/Game/SICKA_mansion/Materials/MI_PersianCarpets_V2",
+      "/Game/SICKA_mansion/StaticMeshes/SM_BookPile",
+      "/Game/SICKA_mansion/StaticMeshes/SM_BookPile1",
+      "/Game/SICKA_mansion/StaticMeshes/SM_BookPile16",
+      "/Game/SICKA_mansion/StaticMeshes/SM_BookPile18",
+      "/Game/SICKA_mansion/StaticMeshes/SM_BookPile4",
+      "/Game/SICKA_mansion/StaticMeshes/SM_BookPile6",
+      "/Game/SICKA_mansion/StaticMeshes/SM_BookPile8",
+      "/Game/SICKA_mansion/StaticMeshes/SM_Bookshelf_Double",
+      "/Game/SICKA_mansion/StaticMeshes/SM_BrooklynSofa_Small",
+      "/Game/SICKA_mansion/StaticMeshes/SM_Gramophone",
+      "/Game/SICKA_mansion/StaticMeshes/SM_GrandpaClock",
+      "/Game/SICKA_mansion/StaticMeshes/SM_PaintingLong",
+      "/Game/SICKA_mansion/StaticMeshes/SM_PaintingMedium",
+      "/Game/SICKA_mansion/StaticMeshes/SM_PaintingSquare",
+      "/Game/SICKA_mansion/StaticMeshes/SM_PersianCarpet_Big",
+      "/Game/SICKA_mansion/StaticMeshes/SM_TravelCase_Basic",
+      "/Game/Victorian_House/Particles/P_Fire",
+      "/Game/VintageRoom/Meshes/SM_Camera",
+      "/Game/VintageRoom/Meshes/SM_Desk_01a",
+      "/Game/VintageRoom/Meshes/SM_MagnifyingGlass_01a",
+      "/Game/VintageRoom/Meshes/SM_Pipe_01a",
+      "/Game/VintageRoom/Meshes/SM_Side_Table_01",
+      "/Game/VintageRoom/Meshes/SM_Suitcase",
+      "/Game/VintageRoom/Meshes/SM_Vintage_Celing_Module_3x3",
+      "/Game/VintageRoom/Meshes/SM_Vintage_Door01",
+      "/Game/VintageRoom/Meshes/SM_Vintage_Floor_Module_3x3",
+      "/Game/VintageRoom/Meshes/SM_Vintage_Wall_Module_1_5x3",
+      "/Game/VintageRoom/Meshes/SM_Vintage_Wall_Module_3x3",
+      "/Game/VintageRoom/Meshes/SM_Vintage_Wall_Module_Door01_1_5x3",
+      "/Game/VintageRoom/Meshes/SM_Vintage_Wall_Module_Window01_1_5x3",
+      "/Game/Victorian_House/Materials/Instance/Inst_Book_01",
+      "/Game/Victorian_House/Materials/Instance/Inst_Book_02",
+      "/Game/Victorian_House/Materials/Instance/Inst_Book_03",
+      "/Game/Victorian_House/Materials/Instance/Inst_Book_05",
+      "/Game/Victorian_House/Materials/Instance/Inst_Book_06",
+      "/Game/Victorian_House/Materials/Instance/Inst_Book_08",
+      "/Game/Victorian_House/Materials/Instance/Inst_Book_09",
+      "/Game/Victorian_House/Materials/Instance/Inst_Book_10",
+      "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book",
+      "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Candlestick_01",
+      "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Chandelier",
+      "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Clock",
+      "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Coals",
+      "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Curtain_05",
+      "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Curtain_06",
+      "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_FireplaceItems_01",
+      "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_FireplaceItems_02",
+      "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Fireplace_02",
+      "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Fireplace_03",
+      "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Flower_04",
+      "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Inkwell",
+      "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Logs",
+      "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Manuscript_01",
+      "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Manuscript_02",
+      "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Manuscript_03",
+      "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Manuscript_04",
+      "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Manuscript_05",
+      "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Newspaper",
+      "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Newspapers",
+      "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Notebook",
+      "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_PaperFolder",
+      "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Pen",
+      "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Picture_06",
+      "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Picture_07",
+      "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Table_Lamp",
+      "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Wall_Lamp_01",
+      "/Game/Victorian_House/Meshes/Furniture/Mesh_Armchair_02",
+      "/Game/Meridian/Art/M_Memorandum"
+    ]
+  },
+  {
+    "package": "/Game/Meridian/Art/M_Memorandum",
+    "kind": "Material",
+    "file": "Content/Meridian/Art/M_Memorandum.uasset",
+    "sha256": "c309b3152e802bc95753cf40665bf18b1d20aec856b1b14235725ac5c86aa115",
+    "bytes": 15222,
+    "dependencies": [
+      "/Game/Meridian/Art/T_Memorandum"
+    ]
+  },
+  {
+    "package": "/Game/Meridian/Art/T_Memorandum",
+    "kind": "Texture2D",
+    "file": "Content/Meridian/Art/T_Memorandum.uasset",
+    "sha256": "ad648090109d8d920e118f812c22036f601b4cb3ae24b1e07649d41f564b679e",
+    "bytes": 303809,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Meshes/Furniture/Mesh_Armchair_02",
+    "kind": "StaticMesh",
+    "file": "Content/Victorian_House/Meshes/Furniture/Mesh_Armchair_02.uasset",
+    "sha256": "349754efb574e06d4e55bb1edba03e7fe82beb83801af2bc94478d03549879b1",
+    "bytes": 2446428,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Instance/Inst_Armchair_02"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Materials/Instance/Inst_Armchair_02",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/Victorian_House/Materials/Instance/Inst_Armchair_02.uasset",
+    "sha256": "9043145bbbd6bbaae1b8754d951f76911c41d2114026558044eda250e976fff8",
+    "bytes": 142303,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Mat_Props",
+      "/Game/Victorian_House/Textures/T_Armchair_ARM_02",
+      "/Game/Victorian_House/Textures/T_Armchair_D_02",
+      "/Game/Victorian_House/Textures/T_Armchair_ID_02",
+      "/Game/Victorian_House/Textures/T_Armchair_N_02",
+      "/Game/Victorian_House/Textures/T_Wood_N"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Wood_N",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Wood_N.uasset",
+    "sha256": "d4cf1379373aee0f88ac15f345bbb7a0d22513f2baef2f2c9e00cc060b2801b9",
+    "bytes": 4225068,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Armchair_N_02",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Armchair_N_02.uasset",
+    "sha256": "084643a95dcaf4267dd8911a9d05f5a2e9bdaf97afb7ebe06f2bbaffcf0a9d27",
+    "bytes": 5560704,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Armchair_ID_02",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Armchair_ID_02.uasset",
+    "sha256": "eb73197d3a959edea8fa8133249fce3d5d880314d5f795f6497abba51dcdb12d",
+    "bytes": 60372,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Armchair_D_02",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Armchair_D_02.uasset",
+    "sha256": "81e08fde89af3f3a68fd1420a1c066c4263556a476cfc615eea2d61a95af9d69",
+    "bytes": 4670651,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Armchair_ARM_02",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Armchair_ARM_02.uasset",
+    "sha256": "bb689c618262f3da328b9e2762ab644889f74d675681c0941558054232bbc50c",
+    "bytes": 5814174,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Materials/Mat_Props",
+    "kind": "Material",
+    "file": "Content/Victorian_House/Materials/Mat_Props.uasset",
+    "sha256": "76dd7d90d055203758efe0f424348f921bc8d08e61a48d1566997a0b66037c02",
+    "bytes": 120402,
+    "dependencies": [
+      "/Game/Victorian_House/Textures/T_Default_Normal",
+      "/Game/Victorian_House/Textures/T_Default_Textured"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Default_Textured",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Default_Textured.uasset",
+    "sha256": "43ae317f1d184978c9b84e689f7f427440072887ac8b3a38996d4fc3b926541f",
+    "bytes": 4864,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Default_Normal",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Default_Normal.uasset",
+    "sha256": "26c4687a10c1d66fb0eaadb6286787f9fd4ed2bf8289a574d9d68fb22f317a8b",
+    "bytes": 5180,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Wall_Lamp_01",
+    "kind": "StaticMesh",
+    "file": "Content/Victorian_House/Meshes/DecorativeElements/Mesh_Wall_Lamp_01.uasset",
+    "sha256": "72cc1bae78730e3b17a785e9ea7513b36fef9ec7cd5179b9a928524296420a67",
+    "bytes": 475808,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Instance/Inst_Wall_Lamp",
+      "/Game/Victorian_House/Materials/Instance/Tiling/Inst_Glass_02",
+      "/Game/Victorian_House/Materials/Instance/Tiling/Inst_Plastic_Glossy_02"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Materials/Instance/Tiling/Inst_Plastic_Glossy_02",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/Victorian_House/Materials/Instance/Tiling/Inst_Plastic_Glossy_02.uasset",
+    "sha256": "4a300c53a6920619b6e26ae8f71306ff976f913016391bbd55d7d472cafc72e0",
+    "bytes": 111699,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Mat_Base",
+      "/Game/Victorian_House/Textures/T_Default_Normal",
+      "/Game/Victorian_House/Textures/T_Dirt_M_03",
+      "/Game/Victorian_House/Textures/T_Dirt_M_04"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Dirt_M_04",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Dirt_M_04.uasset",
+    "sha256": "b784ab7b5eff21e3b3b77408f31ba0629a507830a0746e96cccafacd5a2ef5e7",
+    "bytes": 921067,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Dirt_M_03",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Dirt_M_03.uasset",
+    "sha256": "2834c63bd36ac0f48be4c556b0823ab397bc73582c8e527d3d6b4e42afb004bf",
+    "bytes": 5195374,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Materials/Mat_Base",
+    "kind": "Material",
+    "file": "Content/Victorian_House/Materials/Mat_Base.uasset",
+    "sha256": "0a2a8a2b4b75c3ef092e07e73f2eec82ee6c21fba43209a365cc6d796fe18d62",
+    "bytes": 101795,
+    "dependencies": [
+      "/Game/Victorian_House/Textures/T_Default_Textured",
+      "/Game/Victorian_House/Materials/Functions/AOMask",
+      "/Game/Victorian_House/Materials/Functions/BaseTexture",
+      "/Game/Victorian_House/Materials/Functions/ColorTexture",
+      "/Game/Victorian_House/Materials/Functions/Dirt",
+      "/Game/Victorian_House/Materials/Functions/Metallic",
+      "/Game/Victorian_House/Materials/Functions/Normal",
+      "/Game/Victorian_House/Materials/Functions/Roughness"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Materials/Functions/Roughness",
+    "kind": "MaterialFunction",
+    "file": "Content/Victorian_House/Materials/Functions/Roughness.uasset",
+    "sha256": "4d453767d1defebbbd5c25ab1981d3a43fe6aa3a6b25bf0d985ae969c7bddf3b",
+    "bytes": 78901,
+    "dependencies": [
+      "/Game/Victorian_House/Textures/T_Default_Textured",
+      "/Game/Victorian_House/Materials/Functions/AOMask"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Materials/Functions/AOMask",
+    "kind": "MaterialFunction",
+    "file": "Content/Victorian_House/Materials/Functions/AOMask.uasset",
+    "sha256": "04f11a3245468261dc59f28e54bedd9bca828f06dbc393499c7f1f6d5ec20bbc",
+    "bytes": 50783,
+    "dependencies": [
+      "/Game/Victorian_House/Textures/T_Default_Textured"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Materials/Functions/Normal",
+    "kind": "MaterialFunction",
+    "file": "Content/Victorian_House/Materials/Functions/Normal.uasset",
+    "sha256": "21292afec07c658d9d7569e7112e2ae6e0a4ed816037f996f9ce8234bd10ab8c",
+    "bytes": 79114,
+    "dependencies": [
+      "/Game/Victorian_House/Textures/T_Default_Normal",
+      "/Game/Victorian_House/Materials/Functions/AOMask"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Materials/Functions/Metallic",
+    "kind": "MaterialFunction",
+    "file": "Content/Victorian_House/Materials/Functions/Metallic.uasset",
+    "sha256": "f37b7a3e5d55aeeb292f21d5ac09fe8b2efb69baa2597706bbcaa9a3104fdae4",
+    "bytes": 40934,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Functions/AOMask"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Materials/Functions/Dirt",
+    "kind": "MaterialFunction",
+    "file": "Content/Victorian_House/Materials/Functions/Dirt.uasset",
+    "sha256": "744668d6c61b6a08a25188a1e8bb88b01d46329ab4e823084ce540fda6c25e91",
+    "bytes": 67478,
+    "dependencies": [
+      "/Game/Victorian_House/Textures/T_Default_Textured"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Materials/Functions/ColorTexture",
+    "kind": "MaterialFunction",
+    "file": "Content/Victorian_House/Materials/Functions/ColorTexture.uasset",
+    "sha256": "993eda0dd487db7f2f9936795a25b94b3bf501ddde4398c50218d608c179fb1a",
+    "bytes": 69376,
+    "dependencies": [
+      "/Game/Victorian_House/Textures/T_Default_Textured"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Materials/Functions/BaseTexture",
+    "kind": "MaterialFunction",
+    "file": "Content/Victorian_House/Materials/Functions/BaseTexture.uasset",
+    "sha256": "7cd0794133f90b8cdde1b4b9c85351185dcee4ab65e4b557494b84a61e71685c",
+    "bytes": 65061,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Functions/AOMask",
+      "/Game/Victorian_House/Materials/Functions/ColorTexture",
+      "/Game/Victorian_House/Materials/Functions/Dirt"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Materials/Instance/Tiling/Inst_Glass_02",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/Victorian_House/Materials/Instance/Tiling/Inst_Glass_02.uasset",
+    "sha256": "3b8ac4c24b1b23e30f22267d9b5241e34dd9e52baee170709231a77c53eb9f98",
+    "bytes": 79879,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Mat_Glass",
+      "/Game/Victorian_House/Textures/T_Dirt_M_04"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Materials/Mat_Glass",
+    "kind": "Material",
+    "file": "Content/Victorian_House/Materials/Mat_Glass.uasset",
+    "sha256": "8fa3adc3dd280a370db1656f1a1737e78345e7a4f06ba78dfab0b098a581bba1",
+    "bytes": 116656,
+    "dependencies": [
+      "/Game/Victorian_House/Textures/T_Default_Textured",
+      "/Game/Victorian_House/Textures/T_Dirt_M_03"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Materials/Instance/Inst_Wall_Lamp",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/Victorian_House/Materials/Instance/Inst_Wall_Lamp.uasset",
+    "sha256": "189b9452e12fce408c6c7fb5149963607bfe94755834c9c30262d2d8527235a1",
+    "bytes": 127648,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Mat_Props",
+      "/Game/Victorian_House/Textures/T_Wall_Lamp_ARM",
+      "/Game/Victorian_House/Textures/T_Wall_Lamp_D",
+      "/Game/Victorian_House/Textures/T_Wall_Lamp_N"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Wall_Lamp_N",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Wall_Lamp_N.uasset",
+    "sha256": "d14dd5162300bb27555bb0aae5ff68cb9751b74ca14c75b1b1a382756978ec97",
+    "bytes": 230695,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Wall_Lamp_D",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Wall_Lamp_D.uasset",
+    "sha256": "f62fb5228cf6e73ab7545f575f12b5663536ebb680e001894d20b7a68b7ba531",
+    "bytes": 515667,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Wall_Lamp_ARM",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Wall_Lamp_ARM.uasset",
+    "sha256": "c69c8f11ab4e733ae300c0d0e4842c5ca387ded29b4135328eb8614b8aa06107",
+    "bytes": 355557,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Table_Lamp",
+    "kind": "StaticMesh",
+    "file": "Content/Victorian_House/Meshes/DecorativeElements/Mesh_Table_Lamp.uasset",
+    "sha256": "944ad5725ebb2a5ddb28faf4da764874e9516f425a76a6e53bb6f3e9beac2016",
+    "bytes": 557683,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Instance/Inst_Table_Lamp",
+      "/Game/Victorian_House/Materials/Instance/Tiling/Inst_Plastic_Glossy_01"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Materials/Instance/Tiling/Inst_Plastic_Glossy_01",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/Victorian_House/Materials/Instance/Tiling/Inst_Plastic_Glossy_01.uasset",
+    "sha256": "818bbd9bb36078ea7a73dfafdd08a9f424a2f247080e6549443aacb451519c06",
+    "bytes": 124497,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Mat_Base",
+      "/Game/Victorian_House/Textures/T_Default_Normal",
+      "/Game/Victorian_House/Textures/T_Dirt_M_03",
+      "/Game/Victorian_House/Textures/T_Dirt_M_04"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Materials/Instance/Inst_Table_Lamp",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/Victorian_House/Materials/Instance/Inst_Table_Lamp.uasset",
+    "sha256": "588c12eabd8b4d554d20bfefc97e23fbfd28f42ce51794dcb743edccd9a10b9e",
+    "bytes": 139577,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Mat_Props",
+      "/Game/Victorian_House/Textures/T_Table_Lamp_ARM",
+      "/Game/Victorian_House/Textures/T_Table_Lamp_D",
+      "/Game/Victorian_House/Textures/T_Table_Lamp_N"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Table_Lamp_N",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Table_Lamp_N.uasset",
+    "sha256": "4530ad91aea21840ef85ed7ce14635939a13a30b1e34952a9cdf524a7efc2acd",
+    "bytes": 1050966,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Table_Lamp_D",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Table_Lamp_D.uasset",
+    "sha256": "9c9c3297c408290e36babb4f3d18f07d35cf9c541c34fec0fb4f714311bfc11f",
+    "bytes": 1727755,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Table_Lamp_ARM",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Table_Lamp_ARM.uasset",
+    "sha256": "2286a596eb681e39c74198a9e09479c6ea82e3861c5c95190c2422214bebb285",
+    "bytes": 1348212,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Picture_07",
+    "kind": "StaticMesh",
+    "file": "Content/Victorian_House/Meshes/DecorativeElements/Mesh_Picture_07.uasset",
+    "sha256": "6d5f47bac48250e3340c1e7d86187a2d69e870007ab08b9e81fdac8f979dfd53",
+    "bytes": 135372,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Instance/Inst_Picture_13",
+      "/Game/Victorian_House/Materials/Instance/Inst_Picture_Gold_02",
+      "/Game/Victorian_House/Materials/Instance/Tiling/Inst_Canvas",
+      "/Game/Victorian_House/Materials/Instance/Tiling/Inst_Glass_01"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Materials/Instance/Tiling/Inst_Glass_01",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/Victorian_House/Materials/Instance/Tiling/Inst_Glass_01.uasset",
+    "sha256": "da71b1ec84ed132076a475f7515f6725bca0256db8b17a22dd0d001afd4ac9b2",
+    "bytes": 92460,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Mat_Glass",
+      "/Game/Victorian_House/Textures/T_Dirt_M_04"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Materials/Instance/Tiling/Inst_Canvas",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/Victorian_House/Materials/Instance/Tiling/Inst_Canvas.uasset",
+    "sha256": "53a3bcb9e1aa543758b12f4f6e6fa2f96f1f5ab42baa3b96e0bc64b3e802d7e5",
+    "bytes": 169838,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Mat_Simple",
+      "/Game/Victorian_House/Textures/T_Canvas_D",
+      "/Game/Victorian_House/Textures/T_Canvas_N",
+      "/Game/Victorian_House/Textures/T_Dirt_M_01"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Dirt_M_01",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Dirt_M_01.uasset",
+    "sha256": "1bc1bcc582e36d16e80a071bd83f298e4bcbd297d161c56ea9038d6bd7c427f3",
+    "bytes": 3924967,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Canvas_N",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Canvas_N.uasset",
+    "sha256": "011a4305fb8be07092aa863e1f86a1eb6b6c454386d60ea7fa5ac3f723c77148",
+    "bytes": 961271,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Canvas_D",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Canvas_D.uasset",
+    "sha256": "3eec1a45445c9b4e3596b50229f75e86d7e914c64a9e184dc4aff7837c497978",
+    "bytes": 923488,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Materials/Mat_Simple",
+    "kind": "Material",
+    "file": "Content/Victorian_House/Materials/Mat_Simple.uasset",
+    "sha256": "33a75b4d0dcc8b07385e9a106350fe13a774d58c10cf18042d764a568eeb7016",
+    "bytes": 122215,
+    "dependencies": [
+      "/Game/Victorian_House/Textures/T_Default_Normal",
+      "/Game/Victorian_House/Textures/T_Default_Textured"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Materials/Instance/Inst_Picture_Gold_02",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/Victorian_House/Materials/Instance/Inst_Picture_Gold_02.uasset",
+    "sha256": "6bf5affbd34a9e895afa4168963b06da2976b6fcefac8b616ef25ae184662b14",
+    "bytes": 139350,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Mat_Props",
+      "/Game/Victorian_House/Textures/T_Default_Normal",
+      "/Game/Victorian_House/Textures/T_Picture_Gold_ARM_02",
+      "/Game/Victorian_House/Textures/T_Picture_Gold_D_02",
+      "/Game/Victorian_House/Textures/T_Wood_N"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Picture_Gold_D_02",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Picture_Gold_D_02.uasset",
+    "sha256": "4b08b374e0a4fe15ed86f55e87eeb2f69f36a40ebe7a2f5faa5732fb9be6b389",
+    "bytes": 553010,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Picture_Gold_ARM_02",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Picture_Gold_ARM_02.uasset",
+    "sha256": "01878491d3ee4fd4b43027c3f0ecdb03b100011af9ede9052d24d4f4f0859c67",
+    "bytes": 416806,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Materials/Instance/Inst_Picture_13",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/Victorian_House/Materials/Instance/Inst_Picture_13.uasset",
+    "sha256": "025ee8c372ffb9d181a7f127384da105eca886a71566b249506a8382d23f344a",
+    "bytes": 135329,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Mat_Base",
+      "/Game/Victorian_House/Textures/T_Default_Normal",
+      "/Game/Victorian_House/Textures/T_Dirt_M_01",
+      "/Game/Victorian_House/Textures/T_Picture_13"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Picture_13",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Picture_13.uasset",
+    "sha256": "dc48f84b325b3dfa98433fae0d7fbc8c21d36d324b90c6e1fbaede52e1db0da0",
+    "bytes": 589094,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Picture_06",
+    "kind": "StaticMesh",
+    "file": "Content/Victorian_House/Meshes/DecorativeElements/Mesh_Picture_06.uasset",
+    "sha256": "406550c5bf05e79c1b426211fb68ab34acb06db0ca12722100d09893ec3861cb",
+    "bytes": 135594,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Instance/Inst_Picture_12",
+      "/Game/Victorian_House/Materials/Instance/Inst_Picture_Gold_02",
+      "/Game/Victorian_House/Materials/Instance/Tiling/Inst_Canvas",
+      "/Game/Victorian_House/Materials/Instance/Tiling/Inst_Glass_02"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Materials/Instance/Inst_Picture_12",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/Victorian_House/Materials/Instance/Inst_Picture_12.uasset",
+    "sha256": "9dd20c3b8776af26dbad23a2c51914d67dd32e37adf26a2cd097b576a8cde3a9",
+    "bytes": 119487,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Mat_Base",
+      "/Game/Victorian_House/Textures/T_Default_Normal",
+      "/Game/Victorian_House/Textures/T_Dirt_M_01",
+      "/Game/Victorian_House/Textures/T_Picture_12"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Picture_12",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Picture_12.uasset",
+    "sha256": "ac87f33b752d9569fb4d8c252394274aca9a49af120e9e4ed2a580d9c9a550e0",
+    "bytes": 461693,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Pen",
+    "kind": "StaticMesh",
+    "file": "Content/Victorian_House/Meshes/DecorativeElements/Mesh_Pen.uasset",
+    "sha256": "0c8491814073feb191e879f35a968453e4c48cd343865254a65e4dd2234eb3cc",
+    "bytes": 121284,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Instance/Inst_Inkwell"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Materials/Instance/Inst_Inkwell",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/Victorian_House/Materials/Instance/Inst_Inkwell.uasset",
+    "sha256": "763159b3064fcf686b0ae2274a341183d975edc53abdc3b99b87aa27b33b0d5f",
+    "bytes": 139205,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Mat_Props",
+      "/Game/Victorian_House/Textures/T_Inkwell_ARM",
+      "/Game/Victorian_House/Textures/T_Inkwell_D",
+      "/Game/Victorian_House/Textures/T_Inkwell_ID",
+      "/Game/Victorian_House/Textures/T_Inkwell_N"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Inkwell_N",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Inkwell_N.uasset",
+    "sha256": "43864c3379fa47a4ca23eec7d907a3416ca841e92fb157b5e7ee5048f7f1c9a1",
+    "bytes": 215142,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Inkwell_ID",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Inkwell_ID.uasset",
+    "sha256": "50e01b819af58e3aee1650667eea806c7fe4c6eec837c7fe268621785f12ebcd",
+    "bytes": 12776,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Inkwell_D",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Inkwell_D.uasset",
+    "sha256": "11d398eb96cf9c39f844c0ca0826aeb5e6e13d004a70c71b17d64800de11f36f",
+    "bytes": 352329,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Inkwell_ARM",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Inkwell_ARM.uasset",
+    "sha256": "b32ab47ffc61548459612cf0a566a56753e3c3fdb2e9f4928d05c69500a76385",
+    "bytes": 374428,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_PaperFolder",
+    "kind": "StaticMesh",
+    "file": "Content/Victorian_House/Meshes/DecorativeElements/Mesh_PaperFolder.uasset",
+    "sha256": "b7e94d497661092895fa2a683ca61eda870ff43cdc9f8efbc699862e9cfd167f",
+    "bytes": 148043,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Instance/Inst_PaperFolder",
+      "/Game/Victorian_House/Materials/Instance/Tiling/Inst_Rope_01"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Materials/Instance/Tiling/Inst_Rope_01",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/Victorian_House/Materials/Instance/Tiling/Inst_Rope_01.uasset",
+    "sha256": "484f9460c8dce35fe92de954953f8425c3985689619536095f2d48f1b8c8d201",
+    "bytes": 170532,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Mat_Cloth",
+      "/Game/Victorian_House/Textures/T_Rope_D",
+      "/Game/Victorian_House/Textures/T_Rope_N"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Rope_N",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Rope_N.uasset",
+    "sha256": "357f59afa12c5a7b8b729d878ae6899c4a9bab7dce5f9488b240e09b13ec8da2",
+    "bytes": 295276,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Rope_D",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Rope_D.uasset",
+    "sha256": "f320b99d278c03c60e80ef36ab0e4fba008e7285b0c4df371e3d900f6eadc2c0",
+    "bytes": 254846,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Materials/Mat_Cloth",
+    "kind": "Material",
+    "file": "Content/Victorian_House/Materials/Mat_Cloth.uasset",
+    "sha256": "d72414e8a80c614f883f310156f8c6bf6cd75ac7358a330373fc8c67e647cffd",
+    "bytes": 110070,
+    "dependencies": [
+      "/Game/Victorian_House/Textures/T_Default_Normal",
+      "/Game/Victorian_House/Textures/T_Default_Textured"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Materials/Instance/Inst_PaperFolder",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/Victorian_House/Materials/Instance/Inst_PaperFolder.uasset",
+    "sha256": "8bf61f41a2ba7d4d408e9fff447279928255bb32630ae52f59c4c1c0ae71ddd8",
+    "bytes": 136058,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Mat_Props",
+      "/Game/Victorian_House/Textures/T_Default_Textured",
+      "/Game/Victorian_House/Textures/T_PaperFolder_ARM",
+      "/Game/Victorian_House/Textures/T_PaperFolder_D",
+      "/Game/Victorian_House/Textures/T_PaperFolder_ID",
+      "/Game/Victorian_House/Textures/T_PaperFolder_N"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_PaperFolder_N",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_PaperFolder_N.uasset",
+    "sha256": "3e8d0808de0090837b2a938dea14d992fea6c6e94df992e2feb1e74d21efc8d4",
+    "bytes": 1832088,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_PaperFolder_ID",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_PaperFolder_ID.uasset",
+    "sha256": "73b661a552d2a185429a252b15c6847db36df6d444f4eac23847391d7eee3625",
+    "bytes": 11706,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_PaperFolder_D",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_PaperFolder_D.uasset",
+    "sha256": "dde2e74a469aac7d2df685cd53600a6615f8303c8ced1b301bf438eb31fabdf6",
+    "bytes": 1927310,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_PaperFolder_ARM",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_PaperFolder_ARM.uasset",
+    "sha256": "12d934c6a570248d9a9f55a997f56a9a000a6e99ada39181e8a3bd8cf21864cb",
+    "bytes": 358208,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Notebook",
+    "kind": "StaticMesh",
+    "file": "Content/Victorian_House/Meshes/DecorativeElements/Mesh_Notebook.uasset",
+    "sha256": "e9c8daf5f830d993b9cce3fd19dcaa50816bd94d2070d1fc481fcde587808c9b",
+    "bytes": 132142,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Instance/Inst_Manuscript_05",
+      "/Game/Victorian_House/Materials/Instance/Inst_Notebook_01"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Materials/Instance/Inst_Notebook_01",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/Victorian_House/Materials/Instance/Inst_Notebook_01.uasset",
+    "sha256": "1bdad63d5d7378b209558c8309e843622259d98e523f681f589a78beeba303e2",
+    "bytes": 139440,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Mat_Props",
+      "/Game/Victorian_House/Textures/T_Notebook_ARM",
+      "/Game/Victorian_House/Textures/T_Notebook_D_01",
+      "/Game/Victorian_House/Textures/T_Notebook_N_01"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Notebook_N_01",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Notebook_N_01.uasset",
+    "sha256": "d5225e090bd2ef33e1212f70f68dd4003e7d6acc00465e3e775a42e21cd61cc3",
+    "bytes": 440145,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Notebook_D_01",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Notebook_D_01.uasset",
+    "sha256": "289d62c7ff493d283e4297ae3919485da5286e945f6d5c95544480abfbda81bf",
+    "bytes": 1912892,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Notebook_ARM",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Notebook_ARM.uasset",
+    "sha256": "913206c6c5dc0ec096fb447504fc1c9395b7f50aea71dc7a2e8135af782f5d81",
+    "bytes": 1043981,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Materials/Instance/Inst_Manuscript_05",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/Victorian_House/Materials/Instance/Inst_Manuscript_05.uasset",
+    "sha256": "4cdbf3e1568074fb6f488c7d722a47dd1ce3630709606310d5b77259296e5b83",
+    "bytes": 156743,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Mat_Props",
+      "/Game/Victorian_House/Textures/T_Manuscript_D_05"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Manuscript_D_05",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Manuscript_D_05.uasset",
+    "sha256": "51762eb0261691215c885984414021a8839b95b3822d5092b67c224a55ea9d39",
+    "bytes": 1122469,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Newspapers",
+    "kind": "StaticMesh",
+    "file": "Content/Victorian_House/Meshes/DecorativeElements/Mesh_Newspapers.uasset",
+    "sha256": "50d52da1a45ba38dced59721cdef1b303f2713e397ef9eef5d607e3a21acd05e",
+    "bytes": 171767,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Instance/Inst_Newspapers",
+      "/Game/Victorian_House/Materials/Instance/Tiling/Inst_Rope_03"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Materials/Instance/Tiling/Inst_Rope_03",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/Victorian_House/Materials/Instance/Tiling/Inst_Rope_03.uasset",
+    "sha256": "0f143e8bfcb31f68f762b8dd1311e089b4c5e81f44e9ae4d65b1c3f47b2c2ac2",
+    "bytes": 179017,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Mat_Cloth",
+      "/Game/Victorian_House/Textures/T_Default_Textured",
+      "/Game/Victorian_House/Textures/T_Rope_D",
+      "/Game/Victorian_House/Textures/T_Rope_N"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Materials/Instance/Inst_Newspapers",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/Victorian_House/Materials/Instance/Inst_Newspapers.uasset",
+    "sha256": "48bc84d24d88583fac6a26e8b104800dcb0a1990097c0bfdedb337328cc3eabd",
+    "bytes": 149843,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Mat_Props",
+      "/Game/Victorian_House/Textures/T_Default_Normal",
+      "/Game/Victorian_House/Textures/T_Default_Textured",
+      "/Game/Victorian_House/Textures/T_Newspapers_D",
+      "/Game/Victorian_House/Textures/T_Newspapers_N"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Newspapers_N",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Newspapers_N.uasset",
+    "sha256": "e3b31d33868bee805eb09c8891298523584c01c5103de6352cdc41805700d878",
+    "bytes": 605930,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Newspapers_D",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Newspapers_D.uasset",
+    "sha256": "90e2d5c3d4a7b2dc7f14956f8344cecc29453c1de58a2266d09f43f2d253a295",
+    "bytes": 1318927,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Newspaper",
+    "kind": "StaticMesh",
+    "file": "Content/Victorian_House/Meshes/DecorativeElements/Mesh_Newspaper.uasset",
+    "sha256": "0dcb9f64151153a07dfb2ff9c64a49c7f0a148bb5eed3df4f2d195c157810ba3",
+    "bytes": 120051,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Instance/Inst_Newspaper_01"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Materials/Instance/Inst_Newspaper_01",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/Victorian_House/Materials/Instance/Inst_Newspaper_01.uasset",
+    "sha256": "efb4251e89478b4e58efc264677a11ac67ad1747be47d94341b16a011b2869cc",
+    "bytes": 169156,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Mat_Props",
+      "/Game/Victorian_House/Textures/T_Default_Normal",
+      "/Game/Victorian_House/Textures/T_Default_Textured",
+      "/Game/Victorian_House/Textures/T_Newspaper_D_01"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Newspaper_D_01",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Newspaper_D_01.uasset",
+    "sha256": "cae0d4ad557ddc95ab637a3a6fcbfbb8634217484f01568eefe6000e07d3f885",
+    "bytes": 757796,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Manuscript_05",
+    "kind": "StaticMesh",
+    "file": "Content/Victorian_House/Meshes/DecorativeElements/Mesh_Manuscript_05.uasset",
+    "sha256": "0b43f5015a5e7f509e032854a13a080545c0de69b681807de0c489541ff6225a",
+    "bytes": 97769,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Instance/Inst_Manuscript_01",
+      "/Game/Victorian_House/Materials/Instance/Inst_Manuscript_02",
+      "/Game/Victorian_House/Materials/Instance/Inst_Manuscript_03"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Materials/Instance/Inst_Manuscript_03",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/Victorian_House/Materials/Instance/Inst_Manuscript_03.uasset",
+    "sha256": "4fa38ae47f3a7b6b377830b776d0f7d3e8e29ff4c82aa36beb8b7ace057bcfb7",
+    "bytes": 152805,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Mat_Props",
+      "/Game/Victorian_House/Textures/T_Default_Normal",
+      "/Game/Victorian_House/Textures/T_Default_Textured",
+      "/Game/Victorian_House/Textures/T_Manuscript_D_03"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Manuscript_D_03",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Manuscript_D_03.uasset",
+    "sha256": "afd1a8a833f19be3b5c5b73b0c2d0d5b306c9504ae91d9e40ec0e1b9db042a5b",
+    "bytes": 675931,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Materials/Instance/Inst_Manuscript_02",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/Victorian_House/Materials/Instance/Inst_Manuscript_02.uasset",
+    "sha256": "e26e1bca714415df09b5dfcc0f40b7fba666de1fbce76928482fdaabbe570ad3",
+    "bytes": 131262,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Mat_Props",
+      "/Game/Victorian_House/Textures/T_Default_Normal",
+      "/Game/Victorian_House/Textures/T_Manuscript_D_02",
+      "/Game/Victorian_House/Textures/T_Manuscript_M_02"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Manuscript_M_02",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Manuscript_M_02.uasset",
+    "sha256": "a9b4ec2ed26b5ee5e5cf002c3ee54b2cc81353c01123b228907e72b4b1871cf0",
+    "bytes": 17329,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Manuscript_D_02",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Manuscript_D_02.uasset",
+    "sha256": "a6c52aad48263025edc31cb323533814b33ad4e2159fbb4f342b767f84bd8af6",
+    "bytes": 837756,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Materials/Instance/Inst_Manuscript_01",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/Victorian_House/Materials/Instance/Inst_Manuscript_01.uasset",
+    "sha256": "fca10ec3e525b295c8ee4ef6d7d55aa1e917305b99e5a6f4c1f56aef5613db56",
+    "bytes": 163703,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Mat_Props",
+      "/Game/Victorian_House/Textures/T_Default_Normal",
+      "/Game/Victorian_House/Textures/T_Manuscript_D_01",
+      "/Game/Victorian_House/Textures/T_Manuscript_M_01"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Manuscript_M_01",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Manuscript_M_01.uasset",
+    "sha256": "c98060000fbbb5d68a603e3a26352afac60076eb5cf09740f71219587ec67b53",
+    "bytes": 14354,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Manuscript_D_01",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Manuscript_D_01.uasset",
+    "sha256": "e6e928444aefeccd4dc2578b599da9958170eb4f34495aeb2a3dec3c054fbd7f",
+    "bytes": 787666,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Manuscript_04",
+    "kind": "StaticMesh",
+    "file": "Content/Victorian_House/Meshes/DecorativeElements/Mesh_Manuscript_04.uasset",
+    "sha256": "209e7f984e64867e9f170bcf98738de2a96caf9aed516fbf3b04e88c4fd77b18",
+    "bytes": 128686,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Instance/Inst_Manuscript_05"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Manuscript_03",
+    "kind": "StaticMesh",
+    "file": "Content/Victorian_House/Meshes/DecorativeElements/Mesh_Manuscript_03.uasset",
+    "sha256": "ab111d4f4678511dd87def147319fd981af8c2693dee2cd00345e4d8ec16735e",
+    "bytes": 81528,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Instance/Inst_Manuscript_02"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Manuscript_02",
+    "kind": "StaticMesh",
+    "file": "Content/Victorian_House/Meshes/DecorativeElements/Mesh_Manuscript_02.uasset",
+    "sha256": "6b0a91117f84e9289ca8f5bf21b05d6c3b229fbedea5c180d895794b113dc6f9",
+    "bytes": 83261,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Instance/Inst_Manuscript_03"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Manuscript_01",
+    "kind": "StaticMesh",
+    "file": "Content/Victorian_House/Meshes/DecorativeElements/Mesh_Manuscript_01.uasset",
+    "sha256": "bd07d4fb7a078140f5aedf177cd7949a168577440fc775c24bbad153c5d138e5",
+    "bytes": 82477,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Instance/Inst_Manuscript_01"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Logs",
+    "kind": "StaticMesh",
+    "file": "Content/Victorian_House/Meshes/DecorativeElements/Mesh_Logs.uasset",
+    "sha256": "b6bc655edb25dcc3a3e40d9777ba492838b1a44cf31589c22b6af0d4e7ac0f6c",
+    "bytes": 174067,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Instance/Tiling/Inst_Firewood_01"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Materials/Instance/Tiling/Inst_Firewood_01",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/Victorian_House/Materials/Instance/Tiling/Inst_Firewood_01.uasset",
+    "sha256": "e9c09aba1f23760eba204471aa3050469c85205166b4a87c115c8d252be7d75f",
+    "bytes": 189825,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Mat_Firewood",
+      "/Game/Victorian_House/Textures/T_Firewood_D",
+      "/Game/Victorian_House/Textures/T_Firewood_M",
+      "/Game/Victorian_House/Textures/T_Firewood_N"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Firewood_N",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Firewood_N.uasset",
+    "sha256": "e4d8ae2e56458d7855beeb8acecce9b260b3c76c2295bdfc1b9e84e0f3f0418b",
+    "bytes": 2720948,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Firewood_M",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Firewood_M.uasset",
+    "sha256": "a6fb21a8e7459d92bb9fbfe286d6d61fe680fea5b3f901a63c0775a772ef50ef",
+    "bytes": 703771,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Firewood_D",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Firewood_D.uasset",
+    "sha256": "69bb72204c7822c812487e3e60e2a451dbf4c27aa5d33e3331f9fc9f99c82088",
+    "bytes": 1815916,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Materials/Mat_Firewood",
+    "kind": "Material",
+    "file": "Content/Victorian_House/Materials/Mat_Firewood.uasset",
+    "sha256": "7e3e27f928559e3beb54c0feb2a213a75de67e0378ff734f5fd3bed219ef31c3",
+    "bytes": 192797,
+    "dependencies": [
+      "/Game/Victorian_House/Textures/T_Firewood_D",
+      "/Game/Victorian_House/Textures/T_Firewood_M",
+      "/Game/Victorian_House/Textures/T_Firewood_N"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Inkwell",
+    "kind": "StaticMesh",
+    "file": "Content/Victorian_House/Meshes/DecorativeElements/Mesh_Inkwell.uasset",
+    "sha256": "662d622ad464be98162423e893c918fe7d8e35dc4921ca6a272ff87fd02588c5",
+    "bytes": 212451,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Instance/Inst_Inkwell"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Flower_04",
+    "kind": "StaticMesh",
+    "file": "Content/Victorian_House/Meshes/DecorativeElements/Mesh_Flower_04.uasset",
+    "sha256": "a86cceaa4113cdb2a1a695f168e7c193266a855a952da131bb6173e6ede8c73c",
+    "bytes": 1773829,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Instance/Inst_Flower_04",
+      "/Game/Victorian_House/Materials/Instance/Tiling/Inst_Wood"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Materials/Instance/Tiling/Inst_Wood",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/Victorian_House/Materials/Instance/Tiling/Inst_Wood.uasset",
+    "sha256": "72e640f2061f23401a567a2372b4243ef1f1308e1379abf1b127ed1e042e6d1d",
+    "bytes": 138346,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Mat_Base",
+      "/Game/Victorian_House/Textures/T_Concrete_D_02",
+      "/Game/Victorian_House/Textures/T_Concrete_N_02",
+      "/Game/Victorian_House/Textures/T_Default_Textured",
+      "/Game/Victorian_House/Textures/T_Dirt_M_01",
+      "/Game/Victorian_House/Textures/T_Wood_D",
+      "/Game/Victorian_House/Textures/T_Wood_N"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Wood_D",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Wood_D.uasset",
+    "sha256": "eccbde0a5d4d8ad7541a2e52b4b79ad0c36a12209d85b1c04b891ecf02b73af3",
+    "bytes": 7844063,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Concrete_N_02",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Concrete_N_02.uasset",
+    "sha256": "9c3da244a9a1599f99288e254f1d68af0cc67a2fd89ca95fddf822b573094187",
+    "bytes": 13181365,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Concrete_D_02",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Concrete_D_02.uasset",
+    "sha256": "805473f5a7ce33dbe1746a1ad42d35c75738c2446ae65fe8d36eb9175ed4af2d",
+    "bytes": 8972491,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Materials/Instance/Inst_Flower_04",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/Victorian_House/Materials/Instance/Inst_Flower_04.uasset",
+    "sha256": "cb9d5848e14901173165d9cafda79211d7fd5c4083b1775eb62a0b628ef63941",
+    "bytes": 15552,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Mat_Props",
+      "/Game/Victorian_House/Textures/T_Leaf_ARM_01",
+      "/Game/Victorian_House/Textures/T_Leaf_D_01",
+      "/Game/Victorian_House/Textures/T_Leaf_N_01"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Leaf_N_01",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Leaf_N_01.uasset",
+    "sha256": "2e109080264d27f02d287e3a65b4fa8624b1ecd35c35fba2021093d2877775e2",
+    "bytes": 458785,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Leaf_D_01",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Leaf_D_01.uasset",
+    "sha256": "b60adc6c2e7d465b05190dba6a46bc30d4816098e1d00e2d5dd30163ec1acc20",
+    "bytes": 445246,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Leaf_ARM_01",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Leaf_ARM_01.uasset",
+    "sha256": "afaca579e7c931564f5cc9f12c1f15b12bf47f291b6f26ed497ba986cb2a4928",
+    "bytes": 194938,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Fireplace_03",
+    "kind": "StaticMesh",
+    "file": "Content/Victorian_House/Meshes/DecorativeElements/Mesh_Fireplace_03.uasset",
+    "sha256": "09781f4e90783dfaee096b5d2c03f9fb687b51c252569317ff467fbab7e0c296",
+    "bytes": 508851,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Instance/Inst_Fireplace_03"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Materials/Instance/Inst_Fireplace_03",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/Victorian_House/Materials/Instance/Inst_Fireplace_03.uasset",
+    "sha256": "f42a34b4f4ab9e739ee7ebb50281d6694241c8a19e98c90079033896edcb6320",
+    "bytes": 142842,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Mat_Props",
+      "/Game/Victorian_House/Textures/T_Fireplace_ARM_03",
+      "/Game/Victorian_House/Textures/T_Fireplace_D_03",
+      "/Game/Victorian_House/Textures/T_Fireplace_ID_03",
+      "/Game/Victorian_House/Textures/T_Fireplace_N_03",
+      "/Game/Victorian_House/Textures/T_Wood_N"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Fireplace_N_03",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Fireplace_N_03.uasset",
+    "sha256": "18f4a732d6212a6d65c1285f7c94be873bf1192e39485d93bfa3c75c632426c5",
+    "bytes": 5272183,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Fireplace_ID_03",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Fireplace_ID_03.uasset",
+    "sha256": "ad3f761f5d178697dcb2b77e21b73ab354637295d6f86ebd088452092e3be329",
+    "bytes": 40157,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Fireplace_D_03",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Fireplace_D_03.uasset",
+    "sha256": "2d702add3c991488acadb73099f70878888a219cb0544a3ce8c4f78e5e7cf4a7",
+    "bytes": 6375880,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Fireplace_ARM_03",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Fireplace_ARM_03.uasset",
+    "sha256": "222a2d15701d95797eba76e78005b012805b4ce45ae2803a93e940fe32db5a64",
+    "bytes": 5734086,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Fireplace_02",
+    "kind": "StaticMesh",
+    "file": "Content/Victorian_House/Meshes/DecorativeElements/Mesh_Fireplace_02.uasset",
+    "sha256": "59ebf580970c069c6c71236737c35b21e1ca57d86bf0246aeafbf2d42cab3dfc",
+    "bytes": 517144,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Instance/Inst_Fireplace_02"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Materials/Instance/Inst_Fireplace_02",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/Victorian_House/Materials/Instance/Inst_Fireplace_02.uasset",
+    "sha256": "2e74af2298984339918321407c06f990f55eb4360385591e6efa096d705a4d1a",
+    "bytes": 144474,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Mat_Props",
+      "/Game/Victorian_House/Textures/T_Fireplace_ARM_02",
+      "/Game/Victorian_House/Textures/T_Fireplace_D_02",
+      "/Game/Victorian_House/Textures/T_Fireplace_ID_02",
+      "/Game/Victorian_House/Textures/T_Fireplace_N_02",
+      "/Game/Victorian_House/Textures/T_Wood_N"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Fireplace_N_02",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Fireplace_N_02.uasset",
+    "sha256": "bfbc48495593f5aef2634da46238b2598c40d5e8511e997258ef98d64a4ba130",
+    "bytes": 6386751,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Fireplace_ID_02",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Fireplace_ID_02.uasset",
+    "sha256": "3458f4f6874aa1d6eb69f5ce41cb9145b6239f61cc67b3c2b40438eb82c8d0cf",
+    "bytes": 21879,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Fireplace_D_02",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Fireplace_D_02.uasset",
+    "sha256": "f01517348469f216a496149a6520ca81384a5e3eabd31fa8c7859f740504a443",
+    "bytes": 6979669,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Fireplace_ARM_02",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Fireplace_ARM_02.uasset",
+    "sha256": "befc460e6c1ba287e100c75ca6f581c238c26f70217d5f9fce5696e08a9ffaec",
+    "bytes": 5889711,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_FireplaceItems_02",
+    "kind": "StaticMesh",
+    "file": "Content/Victorian_House/Meshes/DecorativeElements/Mesh_FireplaceItems_02.uasset",
+    "sha256": "9fb29a2980df48a51fc3b2535f00296329656e8c0b960df48fe2ee4b0e0bdad7",
+    "bytes": 494647,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Instance/Inst_FireplaceItems"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Materials/Instance/Inst_FireplaceItems",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/Victorian_House/Materials/Instance/Inst_FireplaceItems.uasset",
+    "sha256": "fe5719591bf3cac0e5da37b70ddbc77be5d64b57b77927959964ef6b435564bc",
+    "bytes": 140994,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Mat_Props",
+      "/Game/Victorian_House/Textures/T_FireplaceItems_ARM",
+      "/Game/Victorian_House/Textures/T_FireplaceItems_D",
+      "/Game/Victorian_House/Textures/T_FireplaceItems_ID",
+      "/Game/Victorian_House/Textures/T_FireplaceItems_N"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_FireplaceItems_N",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_FireplaceItems_N.uasset",
+    "sha256": "f8f11eb90d455724defd7438588e7d2b6bc811fa1c9a25d3b43dd14b771941c8",
+    "bytes": 640526,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_FireplaceItems_ID",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_FireplaceItems_ID.uasset",
+    "sha256": "3a34881ded76a574dd2d9fe3f56275467996763a006ffe181d0da3d1dc75a3c3",
+    "bytes": 25114,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_FireplaceItems_D",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_FireplaceItems_D.uasset",
+    "sha256": "3781f2f2f34ad4b4a365e3a15a3e5ce63411195807ff436cc37c8be28064be83",
+    "bytes": 1334310,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_FireplaceItems_ARM",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_FireplaceItems_ARM.uasset",
+    "sha256": "8293eed9f4f940ac26e8240d85f3974fc6609b84404922495c08ba1f96369fe1",
+    "bytes": 1717429,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_FireplaceItems_01",
+    "kind": "StaticMesh",
+    "file": "Content/Victorian_House/Meshes/DecorativeElements/Mesh_FireplaceItems_01.uasset",
+    "sha256": "e628469f475dcc627a38b5778677a1dc8a8d24cbba4eb2b9659407d1263d063a",
+    "bytes": 280039,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Instance/Inst_FireplaceItems"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Curtain_06",
+    "kind": "StaticMesh",
+    "file": "Content/Victorian_House/Meshes/DecorativeElements/Mesh_Curtain_06.uasset",
+    "sha256": "96bf7015253a14f92e48ef4671468af6c964cb815d4c143c6d4f4564b45f45ad",
+    "bytes": 480015,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Instance/Tiling/Inst_Curtain_01",
+      "/Game/Victorian_House/Materials/Instance/Tiling/Inst_Curtain_02"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Materials/Instance/Tiling/Inst_Curtain_02",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/Victorian_House/Materials/Instance/Tiling/Inst_Curtain_02.uasset",
+    "sha256": "5d645c7b91a3b5b336c9100b17f1731e5ba623aa0479860a667c15309ad6bae9",
+    "bytes": 135901,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Mat_Cloth",
+      "/Game/Victorian_House/Textures/T_ClothTile_N_01",
+      "/Game/Victorian_House/Textures/T_Curtain_D_01"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Curtain_D_01",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Curtain_D_01.uasset",
+    "sha256": "46575f1f842eb951981a3bccbae317761ce5aa23604a1976b16b43b8bf1c1c9e",
+    "bytes": 296050,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_ClothTile_N_01",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_ClothTile_N_01.uasset",
+    "sha256": "de68bbda102f840fda849c1039c009e380085ac667c70251dede299c147a7bac",
+    "bytes": 3075974,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Materials/Instance/Tiling/Inst_Curtain_01",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/Victorian_House/Materials/Instance/Tiling/Inst_Curtain_01.uasset",
+    "sha256": "26d84fd6ba476fb278a9745cf425fb1fc9c38da0433d3aed02cb0f4f6f385504",
+    "bytes": 164076,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Mat_Cloth",
+      "/Game/Victorian_House/Textures/T_ClothTile_N_01",
+      "/Game/Victorian_House/Textures/T_Curtain_D_01"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Curtain_05",
+    "kind": "StaticMesh",
+    "file": "Content/Victorian_House/Meshes/DecorativeElements/Mesh_Curtain_05.uasset",
+    "sha256": "1d63d71df659aca81110a0d9fea7bda0cda9835778d0f7154425cd9af6045dec",
+    "bytes": 479949,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Instance/Tiling/Inst_Curtain_01",
+      "/Game/Victorian_House/Materials/Instance/Tiling/Inst_Curtain_02"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Coals",
+    "kind": "StaticMesh",
+    "file": "Content/Victorian_House/Meshes/DecorativeElements/Mesh_Coals.uasset",
+    "sha256": "d71e70be14cbf39e1b44e2fa58b8a29b01087d4ac1804f27e5aa70d0294440ca",
+    "bytes": 428257,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Instance/Tiling/Inst_Firewood_01",
+      "/Game/Victorian_House/Materials/Instance/Tiling/Inst_Firewood_02"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Materials/Instance/Tiling/Inst_Firewood_02",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/Victorian_House/Materials/Instance/Tiling/Inst_Firewood_02.uasset",
+    "sha256": "a29f02ec429b36f46b001da998bbc4bbc1524f858fd4674551230d675d3624b9",
+    "bytes": 171871,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Mat_Firewood",
+      "/Game/Victorian_House/Textures/T_Firewood_D",
+      "/Game/Victorian_House/Textures/T_Firewood_M",
+      "/Game/Victorian_House/Textures/T_Firewood_N"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Clock",
+    "kind": "StaticMesh",
+    "file": "Content/Victorian_House/Meshes/DecorativeElements/Mesh_Clock.uasset",
+    "sha256": "d5616dadda5505ed23dfe7c23f22c65c8e7c75eb1e9e41fb7c8ceff75838ce42",
+    "bytes": 700998,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Instance/Inst_Clock",
+      "/Game/Victorian_House/Materials/Instance/Inst_ClockFace",
+      "/Game/Victorian_House/Materials/Instance/Tiling/Inst_GlassClock"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Materials/Instance/Tiling/Inst_GlassClock",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/Victorian_House/Materials/Instance/Tiling/Inst_GlassClock.uasset",
+    "sha256": "730e4d96214b81078636c127443ea4462a6b249e08edeeeb576d43ac53b56345",
+    "bytes": 99656,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Mat_Glass",
+      "/Game/Victorian_House/Textures/T_Dirt_M_04"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Materials/Instance/Inst_ClockFace",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/Victorian_House/Materials/Instance/Inst_ClockFace.uasset",
+    "sha256": "f8e8bf1c6a0be17db99266b5fc6a89ff07794886a2d1ce24f391968e5bbbd8fa",
+    "bytes": 114277,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Mat_Simple",
+      "/Game/Victorian_House/Textures/T_ClockFace_D_01",
+      "/Game/Victorian_House/Textures/T_ClockFace_N_01",
+      "/Game/Victorian_House/Textures/T_Concrete_N_01"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Concrete_N_01",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Concrete_N_01.uasset",
+    "sha256": "0de31b9ce3d96459ff052afc82c0af0adbeb9443483d5f90be36a6c72d152e34",
+    "bytes": 2801739,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_ClockFace_N_01",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_ClockFace_N_01.uasset",
+    "sha256": "683fd52871a551859625900b5e20a881cf1776c59e849ad0c2ca5e08a8924238",
+    "bytes": 162839,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_ClockFace_D_01",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_ClockFace_D_01.uasset",
+    "sha256": "6364476f1abc0446a34bdb9965285c6679ff2f63c740f7fbc2829db8203462a4",
+    "bytes": 89584,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Materials/Instance/Inst_Clock",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/Victorian_House/Materials/Instance/Inst_Clock.uasset",
+    "sha256": "3554b8fceb33af410ae5463b4a9dd6951394ffd48bf7a4a643b6deacd37b1f19",
+    "bytes": 127026,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Mat_Props",
+      "/Game/Victorian_House/Textures/T_Clock_ARM_01",
+      "/Game/Victorian_House/Textures/T_Clock_D_01",
+      "/Game/Victorian_House/Textures/T_Clock_ID_01",
+      "/Game/Victorian_House/Textures/T_Clock_N_01",
+      "/Game/Victorian_House/Textures/T_Wood_N"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Clock_N_01",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Clock_N_01.uasset",
+    "sha256": "40e62ee17a0c37f379441edb242f185f2f3caba3489384f06c5126697aec6c7f",
+    "bytes": 1075702,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Clock_ID_01",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Clock_ID_01.uasset",
+    "sha256": "065d848b986b425a77e34d55777b5d8d28b205bbdad3c02aea04b71873965c72",
+    "bytes": 36567,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Clock_D_01",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Clock_D_01.uasset",
+    "sha256": "ec54ffc579047ae787b02809d39229234dbab49a61f33980f7da6af90b552f25",
+    "bytes": 1490755,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Clock_ARM_01",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Clock_ARM_01.uasset",
+    "sha256": "1756216bfba14456830ef479355066fd2225adffc02f7b3cd3082cbd2d27908f",
+    "bytes": 1436551,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Chandelier",
+    "kind": "StaticMesh",
+    "file": "Content/Victorian_House/Meshes/DecorativeElements/Mesh_Chandelier.uasset",
+    "sha256": "c5f55e83f7062d24031de3799a9ab32b8d8605b979040692416dd1f72ddcc361",
+    "bytes": 2360305,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Instance/Inst_Chandelier",
+      "/Game/Victorian_House/Materials/Instance/Tiling/Inst_Plastic_Glossy_02"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Materials/Instance/Inst_Chandelier",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/Victorian_House/Materials/Instance/Inst_Chandelier.uasset",
+    "sha256": "27d5131942451676fe694a8128fa0f466b72d44eb6332e1f087d349b50b5629b",
+    "bytes": 140150,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Mat_Props",
+      "/Game/Victorian_House/Textures/T_Chandelier_ARM",
+      "/Game/Victorian_House/Textures/T_Chandelier_D",
+      "/Game/Victorian_House/Textures/T_Chandelier_ID",
+      "/Game/Victorian_House/Textures/T_Chandelier_N",
+      "/Game/Victorian_House/Textures/T_Wood_N"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Chandelier_N",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Chandelier_N.uasset",
+    "sha256": "b5ef41507b63ee2fa6ebdb44ccf96ab423a7f986077fa66650183c2a82e4664a",
+    "bytes": 3774372,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Chandelier_ID",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Chandelier_ID.uasset",
+    "sha256": "d97cc7105f450518863161348682a5a989fbb6c48d4da4118e46f3c21f118683",
+    "bytes": 30819,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Chandelier_D",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Chandelier_D.uasset",
+    "sha256": "0ff335d9ab281ea1c3f7d7b0b0a5f27de5a6956e51e3641dee279873414770c5",
+    "bytes": 1287866,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Chandelier_ARM",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Chandelier_ARM.uasset",
+    "sha256": "2388c8aa89a11f1e0032119eede481aacbe00251df4250e28e825741a91f988b",
+    "bytes": 1158293,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Candlestick_01",
+    "kind": "StaticMesh",
+    "file": "Content/Victorian_House/Meshes/DecorativeElements/Mesh_Candlestick_01.uasset",
+    "sha256": "fcfb2d3214acb46915bd2acfa6a56e9de13eddf77e01d6c1ac1e38c13017f945",
+    "bytes": 401023,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Instance/Inst_Candlestick_01"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Materials/Instance/Inst_Candlestick_01",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/Victorian_House/Materials/Instance/Inst_Candlestick_01.uasset",
+    "sha256": "78bff87ddd54d56d28ede9c682117a05cd922fd07f2d6116199188bb635a556b",
+    "bytes": 134120,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Mat_Props",
+      "/Game/Victorian_House/Textures/T_Candlestick_ARM_01",
+      "/Game/Victorian_House/Textures/T_Candlestick_D_01",
+      "/Game/Victorian_House/Textures/T_Candlestick_N_01"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Candlestick_N_01",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Candlestick_N_01.uasset",
+    "sha256": "58b10a0d3e263bdcbbcbcb7855bebb96e51ab87b43eb6ee0631a8a01dc93621e",
+    "bytes": 344394,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Candlestick_D_01",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Candlestick_D_01.uasset",
+    "sha256": "54fc754f81319570920d693428d572b19c4d321e1da7db44d68b271c403649ad",
+    "bytes": 552088,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Candlestick_ARM_01",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Candlestick_ARM_01.uasset",
+    "sha256": "e84490649555c1bc8279a6a81dbe2d1c9c624b808be1086a6a0e8a6fba8351c6",
+    "bytes": 460664,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book",
+    "kind": "StaticMesh",
+    "file": "Content/Victorian_House/Meshes/DecorativeElements/Mesh_Book.uasset",
+    "sha256": "fff6d3569567bd71412ef8a91346d77f6c497e3699784bfa8b912f72fe3a8488",
+    "bytes": 122744,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Instance/Inst_Book_01"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Materials/Instance/Inst_Book_01",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/Victorian_House/Materials/Instance/Inst_Book_01.uasset",
+    "sha256": "adb58a213148d421cced3637b460180b2f6f646adf88712b326c26f7a20402e5",
+    "bytes": 136711,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Mat_Props",
+      "/Game/Victorian_House/Textures/T_Book_ARM",
+      "/Game/Victorian_House/Textures/T_Book_D_01",
+      "/Game/Victorian_House/Textures/T_Book_N_01"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Book_N_01",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Book_N_01.uasset",
+    "sha256": "2ba25fe2019a4dcaea13b657fdffa64e6e111f808af524b247d3dd5ea34244c3",
+    "bytes": 726060,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Book_D_01",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Book_D_01.uasset",
+    "sha256": "79ae0791e96b7d70ca8cfd1671840e1720d06336d685ed421ddb97cafca93ba9",
+    "bytes": 647662,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Book_ARM",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Book_ARM.uasset",
+    "sha256": "72fd07251da6c0c2cac1e3213aa553d478d9586033aead5a7216aef9f5f9f20d",
+    "bytes": 433325,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Materials/Instance/Inst_Book_10",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/Victorian_House/Materials/Instance/Inst_Book_10.uasset",
+    "sha256": "bfb494d7bcd96a18e61872cf6e94ad228ec6eca2b85ffcd82bc76d74141ddf54",
+    "bytes": 145873,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Mat_Props",
+      "/Game/Victorian_House/Textures/T_Book_ARM",
+      "/Game/Victorian_House/Textures/T_Book_D_10",
+      "/Game/Victorian_House/Textures/T_Book_N_10"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Book_N_10",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Book_N_10.uasset",
+    "sha256": "ecb60c6e557f71f195d1a5b46f5fe8c2417157ef108ca5e9a9caccf1b49af5ab",
+    "bytes": 777198,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Book_D_10",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Book_D_10.uasset",
+    "sha256": "4deb001a61d8f33bbbfe744a6934d2f2403c3fb07efe2085ac6e7f91e11b73c0",
+    "bytes": 615455,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Materials/Instance/Inst_Book_09",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/Victorian_House/Materials/Instance/Inst_Book_09.uasset",
+    "sha256": "ef93a44aefd5a2550d3691018c4b645f9606b1516a8c6c4ca66c37d757b052e7",
+    "bytes": 137835,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Mat_Props",
+      "/Game/Victorian_House/Textures/T_Book_ARM",
+      "/Game/Victorian_House/Textures/T_Book_D_09",
+      "/Game/Victorian_House/Textures/T_Book_N_09"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Book_N_09",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Book_N_09.uasset",
+    "sha256": "b62e84d3830a35815b1165e96fe40335996c770b8428d93930718ab16c825f03",
+    "bytes": 770471,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Book_D_09",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Book_D_09.uasset",
+    "sha256": "3358048133e67a55792bcfeb2b4df91be1280f0c44912209620f0abaa953e6a5",
+    "bytes": 659450,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Materials/Instance/Inst_Book_08",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/Victorian_House/Materials/Instance/Inst_Book_08.uasset",
+    "sha256": "5f8081ed121707e811d2725a4eb390ee1965c26dbb357e70ad13b02747c9c7af",
+    "bytes": 150464,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Mat_Props",
+      "/Game/Victorian_House/Textures/T_Book_ARM",
+      "/Game/Victorian_House/Textures/T_Book_D_08",
+      "/Game/Victorian_House/Textures/T_Book_N_08"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Book_N_08",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Book_N_08.uasset",
+    "sha256": "7fc8ce842ef3b6e9b642c5f2ba8dc5e88691af53a15f03ea921f9a8454fa06cb",
+    "bytes": 797756,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Book_D_08",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Book_D_08.uasset",
+    "sha256": "da4e1b81cbc781c80fd94e9ca912f8b368a5ec27d6a8879ce09cae7cf65ba267",
+    "bytes": 747520,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Materials/Instance/Inst_Book_06",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/Victorian_House/Materials/Instance/Inst_Book_06.uasset",
+    "sha256": "f85dc4fe2f105b99f47e7cb5a8a7e6046243021271b50f8bbe803f583a193612",
+    "bytes": 152364,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Mat_Props",
+      "/Game/Victorian_House/Textures/T_Book_ARM",
+      "/Game/Victorian_House/Textures/T_Book_D_06",
+      "/Game/Victorian_House/Textures/T_Book_N_06"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Book_N_06",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Book_N_06.uasset",
+    "sha256": "344035a57e3c3864728e1e7c02434655cb725ad5f1268955c9fa6cf5ef221fc4",
+    "bytes": 783032,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Book_D_06",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Book_D_06.uasset",
+    "sha256": "ad09f9a92a8c56759a835382470bf4ef23b40a617a404e92b09f1ba6b14155c0",
+    "bytes": 694281,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Materials/Instance/Inst_Book_05",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/Victorian_House/Materials/Instance/Inst_Book_05.uasset",
+    "sha256": "6cc96ffd153a7332d7d64fdd250bcc807e048c7a781614fa8a0733d901f43a68",
+    "bytes": 146166,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Mat_Props",
+      "/Game/Victorian_House/Textures/T_Book_ARM",
+      "/Game/Victorian_House/Textures/T_Book_D_05",
+      "/Game/Victorian_House/Textures/T_Book_N_05"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Book_N_05",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Book_N_05.uasset",
+    "sha256": "ee1e6aba751fb5cdcce31186cb72dd9031cdf2bb7ab9af57782c6f18cab85361",
+    "bytes": 798183,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Book_D_05",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Book_D_05.uasset",
+    "sha256": "981f72fd8ddfe5f3477f5862d78c11fa70667315d07bc4521e807f6f96de7283",
+    "bytes": 656509,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Materials/Instance/Inst_Book_03",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/Victorian_House/Materials/Instance/Inst_Book_03.uasset",
+    "sha256": "86e7c8a8a24b48d2f0e9cd589f324cc753385dd1e3106d50cfb906d47cbca064",
+    "bytes": 145859,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Mat_Props",
+      "/Game/Victorian_House/Textures/T_Book_ARM",
+      "/Game/Victorian_House/Textures/T_Book_D_03",
+      "/Game/Victorian_House/Textures/T_Book_N_03"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Book_N_03",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Book_N_03.uasset",
+    "sha256": "600e6145ee8f634332f35cc11bf6f3eb238fbe970ede816575ce0dd9ce2cab39",
+    "bytes": 710960,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Book_D_03",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Book_D_03.uasset",
+    "sha256": "929fee5044c7d2808e0424ffd51cd7b2fe433cc4d48b1fab20c021b807a51725",
+    "bytes": 661683,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Materials/Instance/Inst_Book_02",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/Victorian_House/Materials/Instance/Inst_Book_02.uasset",
+    "sha256": "c0354dbca4764a5e9cef0a8c63f359aad78be8966051eeb197b40abc8e8bb4d8",
+    "bytes": 145991,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Mat_Props",
+      "/Game/Victorian_House/Textures/T_Book_ARM",
+      "/Game/Victorian_House/Textures/T_Book_D_02",
+      "/Game/Victorian_House/Textures/T_Book_N_02"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Book_N_02",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Book_N_02.uasset",
+    "sha256": "4aa63f224e8182023dac1895990919dac4c3e9295c2bf2fa2eafcdb641f76c5b",
+    "bytes": 768902,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Book_D_02",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Book_D_02.uasset",
+    "sha256": "809da074faa79e5324aadaca0a3086e3dce11130354a19d0e67e177785ab9bb4",
+    "bytes": 680445,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/VintageRoom/Meshes/SM_Vintage_Wall_Module_Window01_1_5x3",
+    "kind": "StaticMesh",
+    "file": "Content/VintageRoom/Meshes/SM_Vintage_Wall_Module_Window01_1_5x3.uasset",
+    "sha256": "21c97db2edb42352734245e59b90e291665769bd1f434472856af75284628380",
+    "bytes": 1025370,
+    "dependencies": [
+      "/Game/VintageRoom/Materials/MI_Vintage_Door_Wooden_Parts",
+      "/Game/VintageRoom/Materials/MI_Vintage_OuterWall",
+      "/Game/VintageRoom/Materials/MI_Vintage_OuterWall_Skirting",
+      "/Game/VintageRoom/Materials/MI_Vintage_WallPaper01",
+      "/Game/VintageRoom/Materials/MI_Vintage_Wall_WindowGlass",
+      "/Game/VintageRoom/Materials/MI_Vintage_Wall_Wooden_Parts"
+    ]
+  },
+  {
+    "package": "/Game/VintageRoom/Materials/MI_Vintage_Wall_Wooden_Parts",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/VintageRoom/Materials/MI_Vintage_Wall_Wooden_Parts.uasset",
+    "sha256": "f56bdbd8bf915d791f343da6e876ceaf2193d686113fb6c74352918a1fff99be",
+    "bytes": 148012,
+    "dependencies": [
+      "/Game/VintageRoom/Materials/MM_Basic_PBR",
+      "/Game/VintageRoom/Textures/T_Wall_Wooden_Parts_2K_B",
+      "/Game/VintageRoom/Textures/T_Wall_Wooden_Parts_2K_N",
+      "/Game/VintageRoom/Textures/T_Wall_Wooden_Parts_2K_ORM"
+    ]
+  },
+  {
+    "package": "/Game/VintageRoom/Textures/T_Wall_Wooden_Parts_2K_ORM",
+    "kind": "Texture2D",
+    "file": "Content/VintageRoom/Textures/T_Wall_Wooden_Parts_2K_ORM.uasset",
+    "sha256": "1c302ea60bc9d27fae1a8ca1b9893d5e4a44747cdf8c884153c61eb74f223956",
+    "bytes": 5715699,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/VintageRoom/Textures/T_Wall_Wooden_Parts_2K_N",
+    "kind": "Texture2D",
+    "file": "Content/VintageRoom/Textures/T_Wall_Wooden_Parts_2K_N.uasset",
+    "sha256": "620f739c24ef85f77aec925dcbec61c0eeeafed13231c58937412b60aa90c490",
+    "bytes": 6405321,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/VintageRoom/Textures/T_Wall_Wooden_Parts_2K_B",
+    "kind": "Texture2D",
+    "file": "Content/VintageRoom/Textures/T_Wall_Wooden_Parts_2K_B.uasset",
+    "sha256": "aa03880a6e83597d2a468d4f7fc6563f1b1a4e6f499923eda6f5094c34328304",
+    "bytes": 7272814,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/VintageRoom/Materials/MM_Basic_PBR",
+    "kind": "Material",
+    "file": "Content/VintageRoom/Materials/MM_Basic_PBR.uasset",
+    "sha256": "4b6c3e2ed90ebb07350f5fb89132a92bbfe35d5299712c72503499888b225756",
+    "bytes": 130502,
+    "dependencies": [
+      "/Game/VintageRoom/Materials/MF_Channel_Masks",
+      "/Game/VintageRoom/Materials/MF_Channel_Masks_Emission",
+      "/Game/VintageRoom/Materials/MF_RemapValues",
+      "/Game/VintageRoom/Textures/T_F_B",
+      "/Game/VintageRoom/Textures/T_F_N",
+      "/Game/VintageRoom/Textures/T_F_ORM",
+      "/Game/VintageRoom/Textures/T_Mask",
+      "/Game/VintageRoom/Textures/T_RGB_Mask"
+    ]
+  },
+  {
+    "package": "/Game/VintageRoom/Textures/T_RGB_Mask",
+    "kind": "Texture2D",
+    "file": "Content/VintageRoom/Textures/T_RGB_Mask.uasset",
+    "sha256": "9156228e4f0a26cc7e6a3c505bf4b4fcc70b02b3bc8a16f75a591e1ac3bd1883",
+    "bytes": 19436,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/VintageRoom/Textures/T_Mask",
+    "kind": "Texture2D",
+    "file": "Content/VintageRoom/Textures/T_Mask.uasset",
+    "sha256": "e3e55c10516c2a6a248a88727349625ec1e9a3bfe3c75d659c73bb597f57338f",
+    "bytes": 23469,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/VintageRoom/Textures/T_F_ORM",
+    "kind": "Texture2D",
+    "file": "Content/VintageRoom/Textures/T_F_ORM.uasset",
+    "sha256": "2dc4c99a82b2737ac26aa97abcf3eb1ea1fa60ef7de5bdffc61fa1ce09a1f889",
+    "bytes": 31268,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/VintageRoom/Textures/T_F_N",
+    "kind": "Texture2D",
+    "file": "Content/VintageRoom/Textures/T_F_N.uasset",
+    "sha256": "ccd7bd7eee77dafba95be1917d05a00b5bdcfb99fd367880dd731baead83e211",
+    "bytes": 3921,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/VintageRoom/Textures/T_F_B",
+    "kind": "Texture2D",
+    "file": "Content/VintageRoom/Textures/T_F_B.uasset",
+    "sha256": "1eda12a53a377efd48e7fd000c102576b8959462ef891d3150911697c2f2c1ba",
+    "bytes": 21154,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/VintageRoom/Materials/MF_RemapValues",
+    "kind": "MaterialFunction",
+    "file": "Content/VintageRoom/Materials/MF_RemapValues.uasset",
+    "sha256": "12c14f9bcfa8dc702c2eddff9a87efff8e68f41d8943918bbbe2fd6c257fd87c",
+    "bytes": 78844,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/VintageRoom/Materials/MF_Channel_Masks_Emission",
+    "kind": "MaterialFunction",
+    "file": "Content/VintageRoom/Materials/MF_Channel_Masks_Emission.uasset",
+    "sha256": "db242329365cc31a91662048cd9e40e1233db9bcb6d8f587643787ffc95150e0",
+    "bytes": 50563,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/VintageRoom/Materials/MF_Channel_Masks",
+    "kind": "MaterialFunction",
+    "file": "Content/VintageRoom/Materials/MF_Channel_Masks.uasset",
+    "sha256": "30ffffb4f997f40ffe526e54d6f92f8a24e47f33db0949e86bf1567e64586123",
+    "bytes": 85558,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/VintageRoom/Materials/MI_Vintage_Wall_WindowGlass",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/VintageRoom/Materials/MI_Vintage_Wall_WindowGlass.uasset",
+    "sha256": "84135a9ca6d88c9bb90b1d9c73cc4bb44bc0101ace818218246e6db452ef9d42",
+    "bytes": 118042,
+    "dependencies": [
+      "/Game/VintageRoom/Materials/MM_Basic_PBR_Translucency",
+      "/Game/VintageRoom/Textures/T_Windows_2K_B",
+      "/Game/VintageRoom/Textures/T_Windows_2K_N",
+      "/Game/VintageRoom/Textures/T_Windows_2K_O",
+      "/Game/VintageRoom/Textures/T_Windows_2K_ORM"
+    ]
+  },
+  {
+    "package": "/Game/VintageRoom/Textures/T_Windows_2K_ORM",
+    "kind": "Texture2D",
+    "file": "Content/VintageRoom/Textures/T_Windows_2K_ORM.uasset",
+    "sha256": "d4ae6442fff27eb881ea31733b7d9296c085c34bb7f742221d0626144ccd0f7d",
+    "bytes": 3042661,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/VintageRoom/Textures/T_Windows_2K_O",
+    "kind": "Texture2D",
+    "file": "Content/VintageRoom/Textures/T_Windows_2K_O.uasset",
+    "sha256": "b3927cbdfcecdb08ffa68956f987184e513e1c8aca33f123c070f292cc338952",
+    "bytes": 1980451,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/VintageRoom/Textures/T_Windows_2K_N",
+    "kind": "Texture2D",
+    "file": "Content/VintageRoom/Textures/T_Windows_2K_N.uasset",
+    "sha256": "830c2d20ace0d057b7fe0e2b0f9503190acb1a469118d2d038246a366cbdb228",
+    "bytes": 5860,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/VintageRoom/Textures/T_Windows_2K_B",
+    "kind": "Texture2D",
+    "file": "Content/VintageRoom/Textures/T_Windows_2K_B.uasset",
+    "sha256": "ea92d8ca5a4ef8c183e20dca768ce9a37517ef083efb829377c6cff3631f5a22",
+    "bytes": 4074599,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/VintageRoom/Materials/MM_Basic_PBR_Translucency",
+    "kind": "Material",
+    "file": "Content/VintageRoom/Materials/MM_Basic_PBR_Translucency.uasset",
+    "sha256": "8cd170c3226cb2a208b8a5bcbce33e1c18b1182a62f639fbe9e0d786b5d79d9b",
+    "bytes": 111801,
+    "dependencies": [
+      "/Game/VintageRoom/Materials/MF_RemapValues",
+      "/Game/VintageRoom/Textures/T_F_B",
+      "/Game/VintageRoom/Textures/T_F_N",
+      "/Game/VintageRoom/Textures/T_F_ORM",
+      "/Game/VintageRoom/Textures/T_RGB_Mask"
+    ]
+  },
+  {
+    "package": "/Game/VintageRoom/Materials/MI_Vintage_WallPaper01",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/VintageRoom/Materials/MI_Vintage_WallPaper01.uasset",
+    "sha256": "e8512995b6fae335eaace36020b77c7d0d8ac4a37feac15df62907bbc74613d5",
+    "bytes": 148850,
+    "dependencies": [
+      "/Game/VintageRoom/Materials/MM_Basic_PBR",
+      "/Game/VintageRoom/Textures/T_WallPaper_2K_B",
+      "/Game/VintageRoom/Textures/T_WallPaper_2K_N",
+      "/Game/VintageRoom/Textures/T_WallPaper_2K_ORM"
+    ]
+  },
+  {
+    "package": "/Game/VintageRoom/Textures/T_WallPaper_2K_ORM",
+    "kind": "Texture2D",
+    "file": "Content/VintageRoom/Textures/T_WallPaper_2K_ORM.uasset",
+    "sha256": "aef931557d6288bd5346612e1e7a09eee2a19fa3a860004acc4fb1c74ead8bd8",
+    "bytes": 5165670,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/VintageRoom/Textures/T_WallPaper_2K_N",
+    "kind": "Texture2D",
+    "file": "Content/VintageRoom/Textures/T_WallPaper_2K_N.uasset",
+    "sha256": "5b587376c743313c23fb47054668256933f37e27cb56172fae8f0c437cdb9940",
+    "bytes": 11083614,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/VintageRoom/Textures/T_WallPaper_2K_B",
+    "kind": "Texture2D",
+    "file": "Content/VintageRoom/Textures/T_WallPaper_2K_B.uasset",
+    "sha256": "12a27423aabe9daec57f083131ecc31453b97f7ebada1ffb5d9739d7f69a05dd",
+    "bytes": 10270372,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/VintageRoom/Materials/MI_Vintage_OuterWall_Skirting",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/VintageRoom/Materials/MI_Vintage_OuterWall_Skirting.uasset",
+    "sha256": "ef334c6ff35210efd6592dfe0577034facb5d164be9b43f5c6331b0ded73c990",
+    "bytes": 150974,
+    "dependencies": [
+      "/Game/VintageRoom/Materials/MM_Basic_PBR",
+      "/Game/VintageRoom/Textures/T_Wall_CrossSections_2K_B",
+      "/Game/VintageRoom/Textures/T_Wall_CrossSections_2K_N",
+      "/Game/VintageRoom/Textures/T_Wall_CrossSections_2K_O",
+      "/Game/VintageRoom/Textures/T_Wall_CrossSections_2K_ORM"
+    ]
+  },
+  {
+    "package": "/Game/VintageRoom/Textures/T_Wall_CrossSections_2K_ORM",
+    "kind": "Texture2D",
+    "file": "Content/VintageRoom/Textures/T_Wall_CrossSections_2K_ORM.uasset",
+    "sha256": "9b287ef683da36be591a863017fa7abddd5aaf0256a19fad6b085b6fa26e71c0",
+    "bytes": 3664597,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/VintageRoom/Textures/T_Wall_CrossSections_2K_O",
+    "kind": "Texture2D",
+    "file": "Content/VintageRoom/Textures/T_Wall_CrossSections_2K_O.uasset",
+    "sha256": "7dc83e161a6d51e016ca7061a69e988797e41a3c4fcab8a29744b05a55ca46d9",
+    "bytes": 44649,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/VintageRoom/Textures/T_Wall_CrossSections_2K_N",
+    "kind": "Texture2D",
+    "file": "Content/VintageRoom/Textures/T_Wall_CrossSections_2K_N.uasset",
+    "sha256": "c85853d310886926c9f3caaecf9e653ef936acb552bdd8c149c07cb0266eb92a",
+    "bytes": 11348908,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/VintageRoom/Textures/T_Wall_CrossSections_2K_B",
+    "kind": "Texture2D",
+    "file": "Content/VintageRoom/Textures/T_Wall_CrossSections_2K_B.uasset",
+    "sha256": "b4ed43e99298917b8a9f5492e8397b2f4fb66ae946add9dc675af2952447cf85",
+    "bytes": 7649865,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/VintageRoom/Materials/MI_Vintage_OuterWall",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/VintageRoom/Materials/MI_Vintage_OuterWall.uasset",
+    "sha256": "c407a7aa803c56c2d33ba88a08035ecafda2c722af8ac952a480ba29e6b6c7b4",
+    "bytes": 127189,
+    "dependencies": [
+      "/Game/VintageRoom/Materials/MM_Basic_PBR",
+      "/Game/VintageRoom/Textures/T_Outer_Wall_2K_B",
+      "/Game/VintageRoom/Textures/T_Outer_Wall_2K_N",
+      "/Game/VintageRoom/Textures/T_Outer_Wall_2K_ORM"
+    ]
+  },
+  {
+    "package": "/Game/VintageRoom/Textures/T_Outer_Wall_2K_ORM",
+    "kind": "Texture2D",
+    "file": "Content/VintageRoom/Textures/T_Outer_Wall_2K_ORM.uasset",
+    "sha256": "bc7677e66d18bb9b666132be52ce1ac1b900293da01582b76a387b35e8181983",
+    "bytes": 4749982,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/VintageRoom/Textures/T_Outer_Wall_2K_N",
+    "kind": "Texture2D",
+    "file": "Content/VintageRoom/Textures/T_Outer_Wall_2K_N.uasset",
+    "sha256": "4730a69dd1cb252676e5734605a2337ea02014fbcffd5394723d88723e96b596",
+    "bytes": 9655986,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/VintageRoom/Textures/T_Outer_Wall_2K_B",
+    "kind": "Texture2D",
+    "file": "Content/VintageRoom/Textures/T_Outer_Wall_2K_B.uasset",
+    "sha256": "823027198edda578de3b77d46d6ca30e0dd5e0b0820e52b0fc836861372d82a9",
+    "bytes": 8320133,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/VintageRoom/Materials/MI_Vintage_Door_Wooden_Parts",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/VintageRoom/Materials/MI_Vintage_Door_Wooden_Parts.uasset",
+    "sha256": "e3a90cc72a20bc83f83959f254f313e6ee57c8a602c8a908c7dd7d3b0be92154",
+    "bytes": 135649,
+    "dependencies": [
+      "/Game/VintageRoom/Materials/MM_Basic_PBR",
+      "/Game/VintageRoom/Textures/T_Door_Parts_2K_B",
+      "/Game/VintageRoom/Textures/T_Door_Parts_2K_N",
+      "/Game/VintageRoom/Textures/T_Door_Parts_2K_ORM"
+    ]
+  },
+  {
+    "package": "/Game/VintageRoom/Textures/T_Door_Parts_2K_ORM",
+    "kind": "Texture2D",
+    "file": "Content/VintageRoom/Textures/T_Door_Parts_2K_ORM.uasset",
+    "sha256": "b4725bdd8d94707bca4733dff7eae5856c64307e305d95ea5c6515240243a016",
+    "bytes": 5260610,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/VintageRoom/Textures/T_Door_Parts_2K_N",
+    "kind": "Texture2D",
+    "file": "Content/VintageRoom/Textures/T_Door_Parts_2K_N.uasset",
+    "sha256": "5e1ccf2a234797c3d90da0fef8f50f56a646091818a4686e48531a98c5cbb607",
+    "bytes": 6667329,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/VintageRoom/Textures/T_Door_Parts_2K_B",
+    "kind": "Texture2D",
+    "file": "Content/VintageRoom/Textures/T_Door_Parts_2K_B.uasset",
+    "sha256": "39b30554c7651e36247fb3751a6bcbedea8c40a3f841ab6ab384d10a159e963a",
+    "bytes": 7724010,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/VintageRoom/Meshes/SM_Vintage_Wall_Module_Door01_1_5x3",
+    "kind": "StaticMesh",
+    "file": "Content/VintageRoom/Meshes/SM_Vintage_Wall_Module_Door01_1_5x3.uasset",
+    "sha256": "9180086e7d167a38c535e2c773246ef0bbddf1b775925483a383330d2b803e0f",
+    "bytes": 864866,
+    "dependencies": [
+      "/Game/VintageRoom/Materials/MI_Vintage_Door_Wooden_Parts",
+      "/Game/VintageRoom/Materials/MI_Vintage_OuterWall",
+      "/Game/VintageRoom/Materials/MI_Vintage_OuterWall_Skirting",
+      "/Game/VintageRoom/Materials/MI_Vintage_WallPaper01",
+      "/Game/VintageRoom/Materials/MI_Vintage_Wall_Wooden_Parts",
+      "/Game/VintageRoom/Meshes/SM_Vintage_Door01"
+    ]
+  },
+  {
+    "package": "/Game/VintageRoom/Meshes/SM_Vintage_Door01",
+    "kind": "StaticMesh",
+    "file": "Content/VintageRoom/Meshes/SM_Vintage_Door01.uasset",
+    "sha256": "9b7bbd2f478263dd9907aa0e928d00c6f4d43efbd3e1e7079fd34fa2578f7c4b",
+    "bytes": 1701819,
+    "dependencies": [
+      "/Game/VintageRoom/Materials/MI_Vintage_Door_Wooden_Parts"
+    ]
+  },
+  {
+    "package": "/Game/VintageRoom/Meshes/SM_Vintage_Wall_Module_3x3",
+    "kind": "StaticMesh",
+    "file": "Content/VintageRoom/Meshes/SM_Vintage_Wall_Module_3x3.uasset",
+    "sha256": "83acb0599530244c61f88aa092417c7ac0f2856819b27f999f086d5f3fc28ba6",
+    "bytes": 345335,
+    "dependencies": [
+      "/Game/VintageRoom/Materials/MI_Vintage_Door_Wooden_Parts",
+      "/Game/VintageRoom/Materials/MI_Vintage_OuterWall",
+      "/Game/VintageRoom/Materials/MI_Vintage_OuterWall_Skirting",
+      "/Game/VintageRoom/Materials/MI_Vintage_WallPaper01",
+      "/Game/VintageRoom/Materials/MI_Vintage_Wall_Wooden_Parts"
+    ]
+  },
+  {
+    "package": "/Game/VintageRoom/Meshes/SM_Vintage_Wall_Module_1_5x3",
+    "kind": "StaticMesh",
+    "file": "Content/VintageRoom/Meshes/SM_Vintage_Wall_Module_1_5x3.uasset",
+    "sha256": "5f611a8f9f62575c6b997071586ba114e52315690688f7c2d97a997d62f0c714",
+    "bytes": 275314,
+    "dependencies": [
+      "/Game/VintageRoom/Materials/MI_Vintage_Door_Wooden_Parts",
+      "/Game/VintageRoom/Materials/MI_Vintage_OuterWall",
+      "/Game/VintageRoom/Materials/MI_Vintage_OuterWall_Skirting",
+      "/Game/VintageRoom/Materials/MI_Vintage_WallPaper01",
+      "/Game/VintageRoom/Materials/MI_Vintage_Wall_Wooden_Parts"
+    ]
+  },
+  {
+    "package": "/Game/VintageRoom/Meshes/SM_Vintage_Floor_Module_3x3",
+    "kind": "StaticMesh",
+    "file": "Content/VintageRoom/Meshes/SM_Vintage_Floor_Module_3x3.uasset",
+    "sha256": "707003c3d5b373fd07de82c7377da10499e1426e59204fba6410fbba7c030d92",
+    "bytes": 122826,
+    "dependencies": [
+      "/Game/VintageRoom/Materials/MI_Vintage_Floor01"
+    ]
+  },
+  {
+    "package": "/Game/VintageRoom/Materials/MI_Vintage_Floor01",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/VintageRoom/Materials/MI_Vintage_Floor01.uasset",
+    "sha256": "d2cb63b9d25a060e169d7a7a782f14f1ed6ce9ac14fd390fc296a56c24752d20",
+    "bytes": 151783,
+    "dependencies": [
+      "/Game/VintageRoom/Materials/MM_Basic_PBR",
+      "/Game/VintageRoom/Textures/T_Plank_Floor_2K_B",
+      "/Game/VintageRoom/Textures/T_Plank_Floor_2K_N",
+      "/Game/VintageRoom/Textures/T_Plank_Floor_2K_ORM"
+    ]
+  },
+  {
+    "package": "/Game/VintageRoom/Textures/T_Plank_Floor_2K_ORM",
+    "kind": "Texture2D",
+    "file": "Content/VintageRoom/Textures/T_Plank_Floor_2K_ORM.uasset",
+    "sha256": "942b20fa4c516490c8fe87379e15f377464d25e7b0c385c2edc25114fd460ae5",
+    "bytes": 4243086,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/VintageRoom/Textures/T_Plank_Floor_2K_N",
+    "kind": "Texture2D",
+    "file": "Content/VintageRoom/Textures/T_Plank_Floor_2K_N.uasset",
+    "sha256": "4e661997a5feb40f1d21d33bf0a682de8d2f9f6f27b53f1313a0edbbe9463470",
+    "bytes": 6599984,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/VintageRoom/Textures/T_Plank_Floor_2K_B",
+    "kind": "Texture2D",
+    "file": "Content/VintageRoom/Textures/T_Plank_Floor_2K_B.uasset",
+    "sha256": "294a84610e02c35d238352495ac973b15a12179cb8e680697279f5c45faaec42",
+    "bytes": 7164609,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/VintageRoom/Meshes/SM_Vintage_Celing_Module_3x3",
+    "kind": "StaticMesh",
+    "file": "Content/VintageRoom/Meshes/SM_Vintage_Celing_Module_3x3.uasset",
+    "sha256": "ada5fae758e36c86339e391395730e9ffe9b6a830786cde6a00c3cae33c11784",
+    "bytes": 219972,
+    "dependencies": [
+      "/Game/VintageRoom/Materials/MI_Vintage_Ceiling_Plaster",
+      "/Game/VintageRoom/Materials/MI_Vintage_Door_Wooden_Parts"
+    ]
+  },
+  {
+    "package": "/Game/VintageRoom/Materials/MI_Vintage_Ceiling_Plaster",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/VintageRoom/Materials/MI_Vintage_Ceiling_Plaster.uasset",
+    "sha256": "f8c0933e5dea72458a4dd497bd26b78ba6dcbf0463b11cc7061df4ef46b4fcf4",
+    "bytes": 146265,
+    "dependencies": [
+      "/Game/VintageRoom/Materials/MM_Basic_PBR",
+      "/Game/VintageRoom/Textures/T_Ceiling_Plaster_2K_B",
+      "/Game/VintageRoom/Textures/T_Ceiling_Plaster_2K_N",
+      "/Game/VintageRoom/Textures/T_Ceiling_Plaster_2K_ORM"
+    ]
+  },
+  {
+    "package": "/Game/VintageRoom/Textures/T_Ceiling_Plaster_2K_ORM",
+    "kind": "Texture2D",
+    "file": "Content/VintageRoom/Textures/T_Ceiling_Plaster_2K_ORM.uasset",
+    "sha256": "697e292d9e43110f454992defd2d906042401973d5328ab14ea1e0bdeb45116d",
+    "bytes": 3093428,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/VintageRoom/Textures/T_Ceiling_Plaster_2K_N",
+    "kind": "Texture2D",
+    "file": "Content/VintageRoom/Textures/T_Ceiling_Plaster_2K_N.uasset",
+    "sha256": "35a17e84de68b83ff16d8f1669be616d4f738b2d3fa3d944aece52b6bd1c4e3d",
+    "bytes": 10812483,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/VintageRoom/Textures/T_Ceiling_Plaster_2K_B",
+    "kind": "Texture2D",
+    "file": "Content/VintageRoom/Textures/T_Ceiling_Plaster_2K_B.uasset",
+    "sha256": "a9be3c806ae13ac634b754ec8270642e7b879576ef4bc8ae85a6282c1d01dbe9",
+    "bytes": 6825823,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/VintageRoom/Meshes/SM_Suitcase",
+    "kind": "StaticMesh",
+    "file": "Content/VintageRoom/Meshes/SM_Suitcase.uasset",
+    "sha256": "f955a5cc0aa8fb54cb2ee0597a13d259e4928ed27308cafff0068a9beafbf3d9",
+    "bytes": 5887328,
+    "dependencies": [
+      "/Game/VintageRoom/Materials/MI_Suitcase"
+    ]
+  },
+  {
+    "package": "/Game/VintageRoom/Materials/MI_Suitcase",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/VintageRoom/Materials/MI_Suitcase.uasset",
+    "sha256": "3e267e0fa5c6b69a794d40c737fe9e62969c7b044312031361a266f9145eaa40",
+    "bytes": 147273,
+    "dependencies": [
+      "/Game/VintageRoom/Materials/MM_Basic_PBR",
+      "/Game/VintageRoom/Textures/T_Suitcase_01a_4096_B",
+      "/Game/VintageRoom/Textures/T_Suitcase_01a_4096_N",
+      "/Game/VintageRoom/Textures/T_Suitcase_01a_4096_O",
+      "/Game/VintageRoom/Textures/T_Suitcase_01a_4096_ORM"
+    ]
+  },
+  {
+    "package": "/Game/VintageRoom/Textures/T_Suitcase_01a_4096_ORM",
+    "kind": "Texture2D",
+    "file": "Content/VintageRoom/Textures/T_Suitcase_01a_4096_ORM.uasset",
+    "sha256": "217b187dd05a8771ee131ee0e37b490c0b7f0457ab39cb5311231dafef8ea605",
+    "bytes": 26666871,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/VintageRoom/Textures/T_Suitcase_01a_4096_O",
+    "kind": "Texture2D",
+    "file": "Content/VintageRoom/Textures/T_Suitcase_01a_4096_O.uasset",
+    "sha256": "87b28dac3fba70a599eefd7ce84dc9a5f23ef3ea60fd0284ae98b4d2ce07addd",
+    "bytes": 1737370,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/VintageRoom/Textures/T_Suitcase_01a_4096_N",
+    "kind": "Texture2D",
+    "file": "Content/VintageRoom/Textures/T_Suitcase_01a_4096_N.uasset",
+    "sha256": "b6fa13821bc5669eb6db9424cc479503f63b4c1694ab7b2f6946a9df71165adf",
+    "bytes": 74694718,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/VintageRoom/Textures/T_Suitcase_01a_4096_B",
+    "kind": "Texture2D",
+    "file": "Content/VintageRoom/Textures/T_Suitcase_01a_4096_B.uasset",
+    "sha256": "a3964b4bcaae9f07973a214599549d869797e0c487ccc7e2d0e32860aff46404",
+    "bytes": 80731804,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/VintageRoom/Meshes/SM_Side_Table_01",
+    "kind": "StaticMesh",
+    "file": "Content/VintageRoom/Meshes/SM_Side_Table_01.uasset",
+    "sha256": "2001dc7fd059b453595543f7583c3e95efd9d779f3ff8509ee2303ee7043e338",
+    "bytes": 2212067,
+    "dependencies": [
+      "/Game/VintageRoom/Materials/MI_SideTable"
+    ]
+  },
+  {
+    "package": "/Game/VintageRoom/Materials/MI_SideTable",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/VintageRoom/Materials/MI_SideTable.uasset",
+    "sha256": "6f8f21948bfe1cfcba85bd37e4efd334e5b2d053049dadc6a4f3610d48b2bb45",
+    "bytes": 141069,
+    "dependencies": [
+      "/Game/VintageRoom/Materials/MM_Basic_PBR",
+      "/Game/VintageRoom/Textures/T_Side_Table_01_4K_B",
+      "/Game/VintageRoom/Textures/T_Side_Table_01_4K_N",
+      "/Game/VintageRoom/Textures/T_Side_Table_01_4K_ORM"
+    ]
+  },
+  {
+    "package": "/Game/VintageRoom/Textures/T_Side_Table_01_4K_ORM",
+    "kind": "Texture2D",
+    "file": "Content/VintageRoom/Textures/T_Side_Table_01_4K_ORM.uasset",
+    "sha256": "8f21f455cf069e325f17b27a379b8722e3d29876269b979198d0cc5dd5e48d50",
+    "bytes": 27888885,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/VintageRoom/Textures/T_Side_Table_01_4K_N",
+    "kind": "Texture2D",
+    "file": "Content/VintageRoom/Textures/T_Side_Table_01_4K_N.uasset",
+    "sha256": "fd1bd2345983c4b0f336b0691c76526db85619c81b1d71929a082de5b31c5d57",
+    "bytes": 25350844,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/VintageRoom/Textures/T_Side_Table_01_4K_B",
+    "kind": "Texture2D",
+    "file": "Content/VintageRoom/Textures/T_Side_Table_01_4K_B.uasset",
+    "sha256": "ff67f5a3e52802940f5f236667839545dd942a8371a15a1138534e567a0af73a",
+    "bytes": 31301114,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/VintageRoom/Meshes/SM_Pipe_01a",
+    "kind": "StaticMesh",
+    "file": "Content/VintageRoom/Meshes/SM_Pipe_01a.uasset",
+    "sha256": "c68efc8ee010213b19422d9364461c10b919c1373d0ecf4065546df7dbacf83a",
+    "bytes": 972748,
+    "dependencies": [
+      "/Game/VintageRoom/Materials/MI_Pipe"
+    ]
+  },
+  {
+    "package": "/Game/VintageRoom/Materials/MI_Pipe",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/VintageRoom/Materials/MI_Pipe.uasset",
+    "sha256": "8e99f4495c001e365a095abc07fbd888da9fdca3e5865b75dfaa07db33081a95",
+    "bytes": 137519,
+    "dependencies": [
+      "/Game/VintageRoom/Materials/MM_Basic_PBR",
+      "/Game/VintageRoom/Textures/T_Pipe_01a_2048_B",
+      "/Game/VintageRoom/Textures/T_Pipe_01a_2048_N",
+      "/Game/VintageRoom/Textures/T_Pipe_01a_2048_ORM"
+    ]
+  },
+  {
+    "package": "/Game/VintageRoom/Textures/T_Pipe_01a_2048_ORM",
+    "kind": "Texture2D",
+    "file": "Content/VintageRoom/Textures/T_Pipe_01a_2048_ORM.uasset",
+    "sha256": "b4aa7cf2f80468d7905b8ee45369a24d4e3dd7a02dae3eb4f8c90770b83797e9",
+    "bytes": 5251171,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/VintageRoom/Textures/T_Pipe_01a_2048_N",
+    "kind": "Texture2D",
+    "file": "Content/VintageRoom/Textures/T_Pipe_01a_2048_N.uasset",
+    "sha256": "95b6dd5ac3c03ef3c12804968a67e85cbcdbaa3fe17be7a859407e9619e99496",
+    "bytes": 3633196,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/VintageRoom/Textures/T_Pipe_01a_2048_B",
+    "kind": "Texture2D",
+    "file": "Content/VintageRoom/Textures/T_Pipe_01a_2048_B.uasset",
+    "sha256": "80b56237617c7183faf676cbb6113013368c6eb4f4121c12c05a795fce95e50f",
+    "bytes": 7488079,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/VintageRoom/Meshes/SM_MagnifyingGlass_01a",
+    "kind": "StaticMesh",
+    "file": "Content/VintageRoom/Meshes/SM_MagnifyingGlass_01a.uasset",
+    "sha256": "4940e5e09b84fcf371dc324c6547c0ab7e68936bed9d663eec9831f60c6e167b",
+    "bytes": 951158,
+    "dependencies": [
+      "/Game/VintageRoom/Materials/MI_MagnifyingGlass_a",
+      "/Game/VintageRoom/Materials/MI_MagnifyingGlass_b"
+    ]
+  },
+  {
+    "package": "/Game/VintageRoom/Materials/MI_MagnifyingGlass_b",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/VintageRoom/Materials/MI_MagnifyingGlass_b.uasset",
+    "sha256": "37652fdfbdd8134f6d77a64b8255e1a263ef17c92b4d2241644c11556ea85b93",
+    "bytes": 135596,
+    "dependencies": [
+      "/Game/VintageRoom/Materials/MM_Basic_PBR",
+      "/Game/VintageRoom/Textures/T_MagnifyingGlass_01a_Glass_2048_B",
+      "/Game/VintageRoom/Textures/T_MagnifyingGlass_01a_Glass_2048_N",
+      "/Game/VintageRoom/Textures/T_MagnifyingGlass_01a_Glass_2048_O",
+      "/Game/VintageRoom/Textures/T_MagnifyingGlass_01a_Glass_2048_ORM"
+    ]
+  },
+  {
+    "package": "/Game/VintageRoom/Textures/T_MagnifyingGlass_01a_Glass_2048_ORM",
+    "kind": "Texture2D",
+    "file": "Content/VintageRoom/Textures/T_MagnifyingGlass_01a_Glass_2048_ORM.uasset",
+    "sha256": "093fae067c51ec865ad721c36fa2d6f93e278a547adb8ab4a1a4a1e54c8eb9f0",
+    "bytes": 2883923,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/VintageRoom/Textures/T_MagnifyingGlass_01a_Glass_2048_O",
+    "kind": "Texture2D",
+    "file": "Content/VintageRoom/Textures/T_MagnifyingGlass_01a_Glass_2048_O.uasset",
+    "sha256": "216c90fb7b6eaf38d3caeb4a81f7f5f10e01774ac0573ff4cce4e573b8094972",
+    "bytes": 1831984,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/VintageRoom/Textures/T_MagnifyingGlass_01a_Glass_2048_N",
+    "kind": "Texture2D",
+    "file": "Content/VintageRoom/Textures/T_MagnifyingGlass_01a_Glass_2048_N.uasset",
+    "sha256": "8f8b4f0c54eee881cec7125e795f9d380f030dba6de1c3b58ea87e7a526c27b6",
+    "bytes": 1588237,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/VintageRoom/Textures/T_MagnifyingGlass_01a_Glass_2048_B",
+    "kind": "Texture2D",
+    "file": "Content/VintageRoom/Textures/T_MagnifyingGlass_01a_Glass_2048_B.uasset",
+    "sha256": "bdcd9851a1fe897752814656728ac4c76d948f801143fdb5f6b465bc7bcbace1",
+    "bytes": 1286191,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/VintageRoom/Materials/MI_MagnifyingGlass_a",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/VintageRoom/Materials/MI_MagnifyingGlass_a.uasset",
+    "sha256": "36f61a24f1ffb20b41ee2162bc518137167a860a9e0da54cf21cb9f3e5eae30d",
+    "bytes": 145888,
+    "dependencies": [
+      "/Game/VintageRoom/Materials/MM_Basic_PBR",
+      "/Game/VintageRoom/Textures/T_MagnifyingGlass_01a_2048_B",
+      "/Game/VintageRoom/Textures/T_MagnifyingGlass_01a_2048_N",
+      "/Game/VintageRoom/Textures/T_MagnifyingGlass_01a_2048_ORM"
+    ]
+  },
+  {
+    "package": "/Game/VintageRoom/Textures/T_MagnifyingGlass_01a_2048_ORM",
+    "kind": "Texture2D",
+    "file": "Content/VintageRoom/Textures/T_MagnifyingGlass_01a_2048_ORM.uasset",
+    "sha256": "4ba2eeb19558d296fde7533d2054154c3f83faf07c95127e026196bd8653c020",
+    "bytes": 6982377,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/VintageRoom/Textures/T_MagnifyingGlass_01a_2048_N",
+    "kind": "Texture2D",
+    "file": "Content/VintageRoom/Textures/T_MagnifyingGlass_01a_2048_N.uasset",
+    "sha256": "77d97b824be2cd60977265198e5a462006d1bb0e9bb7e89a1ef2f0ebc65b1a96",
+    "bytes": 7293434,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/VintageRoom/Textures/T_MagnifyingGlass_01a_2048_B",
+    "kind": "Texture2D",
+    "file": "Content/VintageRoom/Textures/T_MagnifyingGlass_01a_2048_B.uasset",
+    "sha256": "1d57211a31cf1c6937d6ea5c1945bfbfa201637e2d1fd5cae0ee5684fdc5f08b",
+    "bytes": 7990601,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/VintageRoom/Meshes/SM_Desk_01a",
+    "kind": "StaticMesh",
+    "file": "Content/VintageRoom/Meshes/SM_Desk_01a.uasset",
+    "sha256": "d8c1ea51aaf8a2810a182654e033a54e54dabb3db87291bfa829dbdcfa384b32",
+    "bytes": 10679484,
+    "dependencies": [
+      "/Game/VintageRoom/Materials/MI_Desk"
+    ]
+  },
+  {
+    "package": "/Game/VintageRoom/Materials/MI_Desk",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/VintageRoom/Materials/MI_Desk.uasset",
+    "sha256": "fc47567445b0993e68a6b55161fe56a24bc2ae733c957387f3daf95c83c4077e",
+    "bytes": 147431,
+    "dependencies": [
+      "/Game/VintageRoom/Materials/MM_Basic_PBR",
+      "/Game/VintageRoom/Textures/T_MAT_DESK01a_4096_B",
+      "/Game/VintageRoom/Textures/T_MAT_DESK01a_4096_N",
+      "/Game/VintageRoom/Textures/T_MAT_DESK01a_4096_ORM"
+    ]
+  },
+  {
+    "package": "/Game/VintageRoom/Textures/T_MAT_DESK01a_4096_ORM",
+    "kind": "Texture2D",
+    "file": "Content/VintageRoom/Textures/T_MAT_DESK01a_4096_ORM.uasset",
+    "sha256": "e8d475d4c18bb440be39faf4a9fc845ffed7d7f060630d6f9fc6b89e09a2e68d",
+    "bytes": 24733930,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/VintageRoom/Textures/T_MAT_DESK01a_4096_N",
+    "kind": "Texture2D",
+    "file": "Content/VintageRoom/Textures/T_MAT_DESK01a_4096_N.uasset",
+    "sha256": "9d409e92b83578fb6955ed200c8dd0f409b750cdc59eb473f094dd2be3187142",
+    "bytes": 21652715,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/VintageRoom/Textures/T_MAT_DESK01a_4096_B",
+    "kind": "Texture2D",
+    "file": "Content/VintageRoom/Textures/T_MAT_DESK01a_4096_B.uasset",
+    "sha256": "5511d9d9066050919533c75b36683f5c43a63704a8e5d77a88bc6d6f57d953e2",
+    "bytes": 35070025,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/VintageRoom/Meshes/SM_Camera",
+    "kind": "StaticMesh",
+    "file": "Content/VintageRoom/Meshes/SM_Camera.uasset",
+    "sha256": "61fa7229d399f0ae94b69d453bd71240c443d3934feaf76a6bf7a8ac09c370f5",
+    "bytes": 10794093,
+    "dependencies": [
+      "/Game/VintageRoom/Materials/MI_CameraUP"
+    ]
+  },
+  {
+    "package": "/Game/VintageRoom/Materials/MI_CameraUP",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/VintageRoom/Materials/MI_CameraUP.uasset",
+    "sha256": "5747abbe381ef24c16cba7305efdefd87b9ac89cec6faf673d942cb065d4c18c",
+    "bytes": 142167,
+    "dependencies": [
+      "/Game/VintageRoom/Materials/MM_Basic_PBR",
+      "/Game/VintageRoom/Textures/T_Camera_02a_4096_B",
+      "/Game/VintageRoom/Textures/T_Camera_02a_4096_N",
+      "/Game/VintageRoom/Textures/T_Camera_02a_4096_ORM"
+    ]
+  },
+  {
+    "package": "/Game/VintageRoom/Textures/T_Camera_02a_4096_ORM",
+    "kind": "Texture2D",
+    "file": "Content/VintageRoom/Textures/T_Camera_02a_4096_ORM.uasset",
+    "sha256": "543b835f894bf93706f6c843de9d702349f0622cc16f450208b137c500efd310",
+    "bytes": 17731797,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/VintageRoom/Textures/T_Camera_02a_4096_N",
+    "kind": "Texture2D",
+    "file": "Content/VintageRoom/Textures/T_Camera_02a_4096_N.uasset",
+    "sha256": "554fc615cd44e0a6d5c51799fb4d1020c4ec923580bcfa7902fc05991bf88589",
+    "bytes": 16904107,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/VintageRoom/Textures/T_Camera_02a_4096_B",
+    "kind": "Texture2D",
+    "file": "Content/VintageRoom/Textures/T_Camera_02a_4096_B.uasset",
+    "sha256": "2feb3cd8912a18279ad2dbe2f195a73df9f0129fa209553ba385f71929e2776e",
+    "bytes": 21103388,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Particles/P_Fire",
+    "kind": "ParticleSystem",
+    "file": "Content/Victorian_House/Particles/P_Fire.uasset",
+    "sha256": "af980b63aae6f27c4533e839b4cdff91efcfc4be2e112573082c9bc5db038bcd",
+    "bytes": 304195,
+    "dependencies": [
+      "/Game/Victorian_House/Materials/Mat_Fire",
+      "/Game/Victorian_House/Materials/Mat_Heat_Distortion",
+      "/Game/Victorian_House/Materials/Mat_Radial_Gradient",
+      "/Game/Victorian_House/Materials/Mat_Smoke"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Materials/Mat_Smoke",
+    "kind": "Material",
+    "file": "Content/Victorian_House/Materials/Mat_Smoke.uasset",
+    "sha256": "30756280b42b3d0519b1c6bd7c54e9e528b993f085f9a28c295018b57142415c",
+    "bytes": 99668,
+    "dependencies": [
+      "/Game/Victorian_House/Textures/T_Smoke_D",
+      "/Game/Victorian_House/Textures/T_Smoke_SubUV"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Smoke_SubUV",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Smoke_SubUV.uasset",
+    "sha256": "8cc83d5317675eaa289fe616e223c71297d633f9f8abc045e98134cd52a616b3",
+    "bytes": 2646794,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Smoke_D",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Smoke_D.uasset",
+    "sha256": "bf28b37658c23261b4546c2aa4f65a98c7db8a0dbcca91909323d112f76cd720",
+    "bytes": 111988,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Materials/Mat_Radial_Gradient",
+    "kind": "Material",
+    "file": "Content/Victorian_House/Materials/Mat_Radial_Gradient.uasset",
+    "sha256": "52b4fbbe7a7ed574c49ce94c64e2b794d6c0c7f3f2e2f9259566fad8d9f8337f",
+    "bytes": 78627,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Materials/Mat_Heat_Distortion",
+    "kind": "Material",
+    "file": "Content/Victorian_House/Materials/Mat_Heat_Distortion.uasset",
+    "sha256": "c9a224b71a78c5753f2ddcb5ee2cfb6ce1f20b6aace3790348d3c7d0b4beb033",
+    "bytes": 80513,
+    "dependencies": [
+      "/Game/Victorian_House/Textures/T_Noise_N"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Noise_N",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Noise_N.uasset",
+    "sha256": "839cfd0f7eead72ff7a6aea79e3175fd342c7baee3f40fd8edbf5a686f6741f1",
+    "bytes": 251107,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Materials/Mat_Fire",
+    "kind": "Material",
+    "file": "Content/Victorian_House/Materials/Mat_Fire.uasset",
+    "sha256": "b3dbc5681d924a79a69e823a2b5f140dd7ea0fbf843edb696409597acd0dd729",
+    "bytes": 97040,
+    "dependencies": [
+      "/Game/Victorian_House/Textures/T_Fire_D",
+      "/Game/Victorian_House/Textures/T_Fire_SubUV"
+    ]
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Fire_SubUV",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Fire_SubUV.uasset",
+    "sha256": "b00e37cf80e42da062b853a53669d039bf19ae1c4ee273db93d3dda2a414b626",
+    "bytes": 532046,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Victorian_House/Textures/T_Fire_D",
+    "kind": "Texture2D",
+    "file": "Content/Victorian_House/Textures/T_Fire_D.uasset",
+    "sha256": "0448ba80e0956a77d6ce0cf36970d0da22edf6710247aa033bea76e37d7d536e",
+    "bytes": 574900,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/SICKA_mansion/StaticMeshes/SM_TravelCase_Basic",
+    "kind": "StaticMesh",
+    "file": "Content/SICKA_mansion/StaticMeshes/SM_TravelCase_Basic.uasset",
+    "sha256": "a4a0a34a3b622520436ee9e633c5ec636ffa572c166651fe71e9902e524d55b1",
+    "bytes": 848108,
+    "dependencies": [
+      "/Game/SICKA_mansion/Materials/MI_TravelCase_V2"
+    ]
+  },
+  {
+    "package": "/Game/SICKA_mansion/Materials/MI_TravelCase_V2",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/SICKA_mansion/Materials/MI_TravelCase_V2.uasset",
+    "sha256": "1fbac75b285c2e7c1736f56eba6ee52822d3f6cbaca3f95fd907657189b0457f",
+    "bytes": 117855,
+    "dependencies": [
+      "/Game/SICKA_mansion/Materials/M_Props",
+      "/Game/SICKA_mansion/Textures/T_Chandelier_Emissive",
+      "/Game/SICKA_mansion/Textures/T_Fur_Disp",
+      "/Game/SICKA_mansion/Textures/T_TravelCase_BaseColor_V2",
+      "/Game/SICKA_mansion/Textures/T_TravelCase_Normal",
+      "/Game/SICKA_mansion/Textures/T_TravelCase_ORM",
+      "/Game/SICKA_mansion/Textures/T_Wallset_BaseColor",
+      "/Game/SICKA_mansion/Textures/T_Wallset_Normal",
+      "/Game/SICKA_mansion/Textures/T_Wallset_ORM"
+    ]
+  },
+  {
+    "package": "/Game/SICKA_mansion/Textures/T_Wallset_ORM",
+    "kind": "Texture2D",
+    "file": "Content/SICKA_mansion/Textures/T_Wallset_ORM.uasset",
+    "sha256": "0bd723f8101b53096d969e53ce58b171a456f49c212e4a5c87c075ef3fffcd52",
+    "bytes": 15774735,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/SICKA_mansion/Textures/T_Wallset_Normal",
+    "kind": "Texture2D",
+    "file": "Content/SICKA_mansion/Textures/T_Wallset_Normal.uasset",
+    "sha256": "7e228839fe0404ee16667d18b698931d9e7f9b99b74ad9c13448aced3133f496",
+    "bytes": 10928296,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/SICKA_mansion/Textures/T_Wallset_BaseColor",
+    "kind": "Texture2D",
+    "file": "Content/SICKA_mansion/Textures/T_Wallset_BaseColor.uasset",
+    "sha256": "584fbdaa2c1c8874ccd0d2a2a65d61bfeb2cdfce8410a784301df904efbb5d08",
+    "bytes": 19564961,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/SICKA_mansion/Textures/T_TravelCase_ORM",
+    "kind": "Texture2D",
+    "file": "Content/SICKA_mansion/Textures/T_TravelCase_ORM.uasset",
+    "sha256": "bd4d867eb442c9b9693e39858df036ecd45b15f2a924459adc49025989ed38ac",
+    "bytes": 5128701,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/SICKA_mansion/Textures/T_TravelCase_Normal",
+    "kind": "Texture2D",
+    "file": "Content/SICKA_mansion/Textures/T_TravelCase_Normal.uasset",
+    "sha256": "dbc14d5ef09b92ddc6e99c8284e5963c256bfd73ced8c860008e4d9a6c11e905",
+    "bytes": 9453866,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/SICKA_mansion/Textures/T_TravelCase_BaseColor_V2",
+    "kind": "Texture2D",
+    "file": "Content/SICKA_mansion/Textures/T_TravelCase_BaseColor_V2.uasset",
+    "sha256": "5a52002ebb9d0bb461ee2f34ba7a20994a88aaeb5cd3b54c58d936c311501ea9",
+    "bytes": 5438745,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/SICKA_mansion/Textures/T_Fur_Disp",
+    "kind": "Texture2D",
+    "file": "Content/SICKA_mansion/Textures/T_Fur_Disp.uasset",
+    "sha256": "95e0fbde7087c876075cbee4c62e3d185fe4a23b55610af3d170de2d307209a0",
+    "bytes": 5929222,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/SICKA_mansion/Textures/T_Chandelier_Emissive",
+    "kind": "Texture2D",
+    "file": "Content/SICKA_mansion/Textures/T_Chandelier_Emissive.uasset",
+    "sha256": "387ec698599a8b96efeaf95012454bc65f80bffa15fdc55c6c303dfda9da2bfa",
+    "bytes": 34277,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/SICKA_mansion/Materials/M_Props",
+    "kind": "Material",
+    "file": "Content/SICKA_mansion/Materials/M_Props.uasset",
+    "sha256": "eb2324dd446e413ca3a1e5964bf8756216ee4b9127a812e73a16632451a31176",
+    "bytes": 172829,
+    "dependencies": [
+      "/Game/SICKA_mansion/Textures/T_Chandelier_Emissive",
+      "/Game/SICKA_mansion/Textures/T_Furr_Normal",
+      "/Game/SICKA_mansion/Textures/T_Wallset_BaseColor",
+      "/Game/SICKA_mansion/Textures/T_Wallset_Normal",
+      "/Game/SICKA_mansion/Textures/T_Wallset_ORM"
+    ]
+  },
+  {
+    "package": "/Game/SICKA_mansion/Textures/T_Furr_Normal",
+    "kind": "Texture2D",
+    "file": "Content/SICKA_mansion/Textures/T_Furr_Normal.uasset",
+    "sha256": "beff0d444cf2d39e3ac1941c7236c2f212dcc631415fa81d9fe7394b454919c8",
+    "bytes": 46365034,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/SICKA_mansion/StaticMeshes/SM_PersianCarpet_Big",
+    "kind": "StaticMesh",
+    "file": "Content/SICKA_mansion/StaticMeshes/SM_PersianCarpet_Big.uasset",
+    "sha256": "ac1a5482cd3a22056f18d16eb543edee352a202f6e15258cd0bb29123c33b794",
+    "bytes": 205062,
+    "dependencies": [
+      "/Game/SICKA_mansion/Materials/MI_PersianCarpets_V3"
+    ]
+  },
+  {
+    "package": "/Game/SICKA_mansion/Materials/MI_PersianCarpets_V3",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/SICKA_mansion/Materials/MI_PersianCarpets_V3.uasset",
+    "sha256": "05f757461987c1fc0d0e2b14da61852964d86b9d3776b65dfae9c4dad438441d",
+    "bytes": 155560,
+    "dependencies": [
+      "/Game/SICKA_mansion/Materials/M_Props",
+      "/Game/SICKA_mansion/Textures/T_Chandelier_Emissive",
+      "/Game/SICKA_mansion/Textures/T_Fur_Disp",
+      "/Game/SICKA_mansion/Textures/T_persianCarpetV3_BaseColor",
+      "/Game/SICKA_mansion/Textures/T_persianCarpetV3_Normal",
+      "/Game/SICKA_mansion/Textures/T_persianCarpetV3_ORM",
+      "/Game/SICKA_mansion/Textures/T_Wallset_BaseColor",
+      "/Game/SICKA_mansion/Textures/T_Wallset_Normal",
+      "/Game/SICKA_mansion/Textures/T_Wallset_ORM"
+    ]
+  },
+  {
+    "package": "/Game/SICKA_mansion/Textures/T_persianCarpetV3_ORM",
+    "kind": "Texture2D",
+    "file": "Content/SICKA_mansion/Textures/T_persianCarpetV3_ORM.uasset",
+    "sha256": "fb717bc9df7535f6c77c427ba500dba87c0081f56d27f2308dfcc81303e3f524",
+    "bytes": 1272282,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/SICKA_mansion/Textures/T_persianCarpetV3_Normal",
+    "kind": "Texture2D",
+    "file": "Content/SICKA_mansion/Textures/T_persianCarpetV3_Normal.uasset",
+    "sha256": "9795ba63eb317e3ab835c02e8e72375541ec8b1756d5c0c1adf921f43b361a55",
+    "bytes": 11918962,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/SICKA_mansion/Textures/T_persianCarpetV3_BaseColor",
+    "kind": "Texture2D",
+    "file": "Content/SICKA_mansion/Textures/T_persianCarpetV3_BaseColor.uasset",
+    "sha256": "733f60587d1accc161115f88bb06ac8e4046ffcd487de8b3d355dead01f801f5",
+    "bytes": 7971659,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/SICKA_mansion/StaticMeshes/SM_PaintingSquare",
+    "kind": "StaticMesh",
+    "file": "Content/SICKA_mansion/StaticMeshes/SM_PaintingSquare.uasset",
+    "sha256": "a00afc018666fff780ca6969763fe761cdc5719e8f28451a98f4f0c191ad92bf",
+    "bytes": 125960,
+    "dependencies": [
+      "/Game/SICKA_mansion/Materials/MI_OilPaints_Set1",
+      "/Game/SICKA_mansion/Materials/MI_Paintings"
+    ]
+  },
+  {
+    "package": "/Game/SICKA_mansion/Materials/MI_Paintings",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/SICKA_mansion/Materials/MI_Paintings.uasset",
+    "sha256": "d3e118e0a1b8b90905a9897985f2452307c9b0c69d8e1654da798b2e80aeebf8",
+    "bytes": 128695,
+    "dependencies": [
+      "/Game/SICKA_mansion/Materials/M_Props",
+      "/Game/SICKA_mansion/Textures/T_Chandelier_Emissive",
+      "/Game/SICKA_mansion/Textures/T_Fur_Disp",
+      "/Game/SICKA_mansion/Textures/T_Paintings_BaseColor",
+      "/Game/SICKA_mansion/Textures/T_Paintings_Normal",
+      "/Game/SICKA_mansion/Textures/T_Paintings_ORM",
+      "/Game/SICKA_mansion/Textures/T_Wallset_BaseColor",
+      "/Game/SICKA_mansion/Textures/T_Wallset_Normal",
+      "/Game/SICKA_mansion/Textures/T_Wallset_ORM"
+    ]
+  },
+  {
+    "package": "/Game/SICKA_mansion/Textures/T_Paintings_ORM",
+    "kind": "Texture2D",
+    "file": "Content/SICKA_mansion/Textures/T_Paintings_ORM.uasset",
+    "sha256": "49297b481cb7fd536983b4b14d2ffce5042f248cf7c253b5ca0a5bc220f81be5",
+    "bytes": 4484687,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/SICKA_mansion/Textures/T_Paintings_Normal",
+    "kind": "Texture2D",
+    "file": "Content/SICKA_mansion/Textures/T_Paintings_Normal.uasset",
+    "sha256": "d549ca6e3cb7614ad9a6e5b7e0c4064672faa1702663e030506cfa204f9dd4d0",
+    "bytes": 4106646,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/SICKA_mansion/Textures/T_Paintings_BaseColor",
+    "kind": "Texture2D",
+    "file": "Content/SICKA_mansion/Textures/T_Paintings_BaseColor.uasset",
+    "sha256": "cb2a84f1f3318b9b0ca9aac94191ee6f7c2fddc97f32a9d46c3dbfdf08d2211d",
+    "bytes": 6727245,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/SICKA_mansion/Materials/MI_OilPaints_Set1",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/SICKA_mansion/Materials/MI_OilPaints_Set1.uasset",
+    "sha256": "7238e8b0eeeda2b311d9fc184a0fa9a2fa81a38c6eaecf8317bdb7083d130254",
+    "bytes": 121672,
+    "dependencies": [
+      "/Game/SICKA_mansion/Materials/M_OilPaints",
+      "/Game/SICKA_mansion/Textures/T_OilpaintSet1",
+      "/Game/SICKA_mansion/Textures/T_SeamlessNormal"
+    ]
+  },
+  {
+    "package": "/Game/SICKA_mansion/Textures/T_SeamlessNormal",
+    "kind": "Texture2D",
+    "file": "Content/SICKA_mansion/Textures/T_SeamlessNormal.uasset",
+    "sha256": "99ca5ea486bfe5c1ecd25d1036ccfab3d10d1226e9122d32452d11d820c1989e",
+    "bytes": 9115667,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/SICKA_mansion/Textures/T_OilpaintSet1",
+    "kind": "Texture2D",
+    "file": "Content/SICKA_mansion/Textures/T_OilpaintSet1.uasset",
+    "sha256": "f3b46f45f54b7de3c39059ae2827ecf2d28f6c935490b3f09b0a172a60a76d99",
+    "bytes": 3820564,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/SICKA_mansion/Materials/M_OilPaints",
+    "kind": "Material",
+    "file": "Content/SICKA_mansion/Materials/M_OilPaints.uasset",
+    "sha256": "edc3c456499b70464477cd5abbe66c5456cbd87fa3b8cb050a0b09eaf8d11f38",
+    "bytes": 135665,
+    "dependencies": [
+      "/Game/SICKA_mansion/Textures/T_OilpaintSet1",
+      "/Game/SICKA_mansion/Textures/T_SeamlessNormal"
+    ]
+  },
+  {
+    "package": "/Game/SICKA_mansion/StaticMeshes/SM_PaintingMedium",
+    "kind": "StaticMesh",
+    "file": "Content/SICKA_mansion/StaticMeshes/SM_PaintingMedium.uasset",
+    "sha256": "885d6d571701c3cbeb4fbca4917bd55959934656f930d5a421340c645b6e1981",
+    "bytes": 137834,
+    "dependencies": [
+      "/Game/SICKA_mansion/Materials/MI_OilPaints_Set1",
+      "/Game/SICKA_mansion/Materials/MI_Paintings"
+    ]
+  },
+  {
+    "package": "/Game/SICKA_mansion/StaticMeshes/SM_PaintingLong",
+    "kind": "StaticMesh",
+    "file": "Content/SICKA_mansion/StaticMeshes/SM_PaintingLong.uasset",
+    "sha256": "dc813f30d2e914cd5b1496c1a1a821401cbe68d70690ce67bc0d20f605d8487c",
+    "bytes": 137737,
+    "dependencies": [
+      "/Game/SICKA_mansion/Materials/MI_OilPaints_Set1",
+      "/Game/SICKA_mansion/Materials/MI_Paintings"
+    ]
+  },
+  {
+    "package": "/Game/SICKA_mansion/StaticMeshes/SM_GrandpaClock",
+    "kind": "StaticMesh",
+    "file": "Content/SICKA_mansion/StaticMeshes/SM_GrandpaClock.uasset",
+    "sha256": "92c043b39eadc8b026765caa4a22d695d650e31e466763012641a2808b91329a",
+    "bytes": 1087713,
+    "dependencies": [
+      "/Game/SICKA_mansion/Materials/MI_GlassProp",
+      "/Game/SICKA_mansion/Materials/MI_GrandpaClock"
+    ]
+  },
+  {
+    "package": "/Game/SICKA_mansion/Materials/MI_GrandpaClock",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/SICKA_mansion/Materials/MI_GrandpaClock.uasset",
+    "sha256": "8653e0617f75641349954d202cd53167099e15be1df69d10d12083719a59a822",
+    "bytes": 132445,
+    "dependencies": [
+      "/Game/SICKA_mansion/Materials/M_Props",
+      "/Game/SICKA_mansion/Textures/T_Chandelier_Emissive",
+      "/Game/SICKA_mansion/Textures/T_Fur_Disp",
+      "/Game/SICKA_mansion/Textures/T_GrandpaClock_BaseColor",
+      "/Game/SICKA_mansion/Textures/T_GrandpaClock_Normal",
+      "/Game/SICKA_mansion/Textures/T_GrandpaClock_ORM",
+      "/Game/SICKA_mansion/Textures/T_Wallset_BaseColor",
+      "/Game/SICKA_mansion/Textures/T_Wallset_Normal",
+      "/Game/SICKA_mansion/Textures/T_Wallset_ORM"
+    ]
+  },
+  {
+    "package": "/Game/SICKA_mansion/Textures/T_GrandpaClock_ORM",
+    "kind": "Texture2D",
+    "file": "Content/SICKA_mansion/Textures/T_GrandpaClock_ORM.uasset",
+    "sha256": "49198a0d60323a6b632a1a42caca296eb66cb9ebfd7dc2f05a3326e2ffa40b16",
+    "bytes": 4597325,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/SICKA_mansion/Textures/T_GrandpaClock_Normal",
+    "kind": "Texture2D",
+    "file": "Content/SICKA_mansion/Textures/T_GrandpaClock_Normal.uasset",
+    "sha256": "c2d9c3567ce8be49a4dee60480e3140410197ca17fd5646d8d38bef68a87b114",
+    "bytes": 5329071,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/SICKA_mansion/Textures/T_GrandpaClock_BaseColor",
+    "kind": "Texture2D",
+    "file": "Content/SICKA_mansion/Textures/T_GrandpaClock_BaseColor.uasset",
+    "sha256": "d51bf227ffd64c2c5c6aba7561e176c8136f3e10d9eb2a0a87510bcb356c7b58",
+    "bytes": 5135223,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/SICKA_mansion/Materials/MI_GlassProp",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/SICKA_mansion/Materials/MI_GlassProp.uasset",
+    "sha256": "9945cfc71a8c389d44f5eb25a9bde6992453a1b371b4619056dbac16b8d4cd1d",
+    "bytes": 87558,
+    "dependencies": [
+      "/Game/SICKA_mansion/Materials/M_GlassMaster",
+      "/Game/SICKA_mansion/Textures/T_Grunge"
+    ]
+  },
+  {
+    "package": "/Game/SICKA_mansion/Textures/T_Grunge",
+    "kind": "Texture2D",
+    "file": "Content/SICKA_mansion/Textures/T_Grunge.uasset",
+    "sha256": "7bbd21b3f2fb09e5eda7a3ff97c1e9496d0e0d1d09f418afa6984d6fb197cb1b",
+    "bytes": 707600,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/SICKA_mansion/Materials/M_GlassMaster",
+    "kind": "Material",
+    "file": "Content/SICKA_mansion/Materials/M_GlassMaster.uasset",
+    "sha256": "c0a55a354b52cffff6b13ac62f7f3d39a0dfb2c26e3bc708722071bfd8f2bf9e",
+    "bytes": 117832,
+    "dependencies": [
+      "/Game/SICKA_mansion/Textures/T_Grunge"
+    ]
+  },
+  {
+    "package": "/Game/SICKA_mansion/StaticMeshes/SM_Gramophone",
+    "kind": "StaticMesh",
+    "file": "Content/SICKA_mansion/StaticMeshes/SM_Gramophone.uasset",
+    "sha256": "d2630759f9408ec08af2be213382be38e830e7901b5cc621d32b07e3256097a6",
+    "bytes": 1571029,
+    "dependencies": [
+      "/Game/SICKA_mansion/Materials/MI_Gramophone"
+    ]
+  },
+  {
+    "package": "/Game/SICKA_mansion/Materials/MI_Gramophone",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/SICKA_mansion/Materials/MI_Gramophone.uasset",
+    "sha256": "e75dfe64557500c04514d10851e5293d2d5d87a9c37e0185b7b47451da635b5c",
+    "bytes": 133701,
+    "dependencies": [
+      "/Game/SICKA_mansion/Materials/M_Props",
+      "/Game/SICKA_mansion/Textures/T_Chandelier_Emissive",
+      "/Game/SICKA_mansion/Textures/T_Furr_Normal",
+      "/Game/SICKA_mansion/Textures/T_Gramophone_BaseColor",
+      "/Game/SICKA_mansion/Textures/T_Gramophone_Normal",
+      "/Game/SICKA_mansion/Textures/T_Gramophone_ORM",
+      "/Game/SICKA_mansion/Textures/T_Wallset_BaseColor",
+      "/Game/SICKA_mansion/Textures/T_Wallset_Normal",
+      "/Game/SICKA_mansion/Textures/T_Wallset_ORM"
+    ]
+  },
+  {
+    "package": "/Game/SICKA_mansion/Textures/T_Gramophone_ORM",
+    "kind": "Texture2D",
+    "file": "Content/SICKA_mansion/Textures/T_Gramophone_ORM.uasset",
+    "sha256": "3a20e7875bca0c0d6b45e241f153f12314af23de0e4c55dd9d55ee8c55d8cb22",
+    "bytes": 5339503,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/SICKA_mansion/Textures/T_Gramophone_Normal",
+    "kind": "Texture2D",
+    "file": "Content/SICKA_mansion/Textures/T_Gramophone_Normal.uasset",
+    "sha256": "6b198e8203f2e3d0f2fbde0351c2672d63381e5a0ae5b06ae9e4058956d2b7b0",
+    "bytes": 6452303,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/SICKA_mansion/Textures/T_Gramophone_BaseColor",
+    "kind": "Texture2D",
+    "file": "Content/SICKA_mansion/Textures/T_Gramophone_BaseColor.uasset",
+    "sha256": "90da02278e74f5c5309f9a10bac19fae15b1c452e3c7afee393d142544e6410e",
+    "bytes": 5166304,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/SICKA_mansion/StaticMeshes/SM_BrooklynSofa_Small",
+    "kind": "StaticMesh",
+    "file": "Content/SICKA_mansion/StaticMeshes/SM_BrooklynSofa_Small.uasset",
+    "sha256": "5dfa8737f9032deca8e74064e6398a12a5c9901fb0310277fdf5b0593740edae",
+    "bytes": 265624,
+    "dependencies": [
+      "/Game/SICKA_mansion/Materials/MI_SofaCollection"
+    ]
+  },
+  {
+    "package": "/Game/SICKA_mansion/Materials/MI_SofaCollection",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/SICKA_mansion/Materials/MI_SofaCollection.uasset",
+    "sha256": "0a76b28a4e3c0701af8b51929f141dbd451975651067c8fad307bbb07a51fbdc",
+    "bytes": 136135,
+    "dependencies": [
+      "/Game/SICKA_mansion/Materials/M_Props",
+      "/Game/SICKA_mansion/Textures/T_Chandelier_Emissive",
+      "/Game/SICKA_mansion/Textures/T_Fur_Disp",
+      "/Game/SICKA_mansion/Textures/T_SofaCollection_BaseColor",
+      "/Game/SICKA_mansion/Textures/T_SofaCollection_Normal",
+      "/Game/SICKA_mansion/Textures/T_SofaCollection_ORM",
+      "/Game/SICKA_mansion/Textures/T_Wallset_BaseColor",
+      "/Game/SICKA_mansion/Textures/T_Wallset_Normal",
+      "/Game/SICKA_mansion/Textures/T_Wallset_ORM"
+    ]
+  },
+  {
+    "package": "/Game/SICKA_mansion/Textures/T_SofaCollection_ORM",
+    "kind": "Texture2D",
+    "file": "Content/SICKA_mansion/Textures/T_SofaCollection_ORM.uasset",
+    "sha256": "7e63a2f58884140163849d529f4bd2feb246c6fb8be75d0baac29f589ae9f407",
+    "bytes": 13749542,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/SICKA_mansion/Textures/T_SofaCollection_Normal",
+    "kind": "Texture2D",
+    "file": "Content/SICKA_mansion/Textures/T_SofaCollection_Normal.uasset",
+    "sha256": "a9893bff7ad107a8436cc1e71f01953ffa57572b77b22762d366e8680d0f7d77",
+    "bytes": 13481652,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/SICKA_mansion/Textures/T_SofaCollection_BaseColor",
+    "kind": "Texture2D",
+    "file": "Content/SICKA_mansion/Textures/T_SofaCollection_BaseColor.uasset",
+    "sha256": "2d3bc8e22e483a958c53831b85e6f5881796055d8481f3798bd8eff4dce0932a",
+    "bytes": 8803954,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/SICKA_mansion/StaticMeshes/SM_Bookshelf_Double",
+    "kind": "StaticMesh",
+    "file": "Content/SICKA_mansion/StaticMeshes/SM_Bookshelf_Double.uasset",
+    "sha256": "48419b3a716925c7ea4a230356907938f76346bf82b53dd43faa4266221cb111",
+    "bytes": 315823,
+    "dependencies": [
+      "/Game/SICKA_mansion/Materials/MI_Bookshelf"
+    ]
+  },
+  {
+    "package": "/Game/SICKA_mansion/Materials/MI_Bookshelf",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/SICKA_mansion/Materials/MI_Bookshelf.uasset",
+    "sha256": "a5b9b418416758d1606211c2c37556f4aa4f93f14d55f4e36bca59cf6dc41da9",
+    "bytes": 127152,
+    "dependencies": [
+      "/Game/SICKA_mansion/Materials/M_Props",
+      "/Game/SICKA_mansion/Textures/T_Bookshelf_BaseColor",
+      "/Game/SICKA_mansion/Textures/T_Bookshelf_Normal",
+      "/Game/SICKA_mansion/Textures/T_Bookshelf_ORM",
+      "/Game/SICKA_mansion/Textures/T_Chandelier_Emissive",
+      "/Game/SICKA_mansion/Textures/T_Fur_Disp",
+      "/Game/SICKA_mansion/Textures/T_Wallset_BaseColor",
+      "/Game/SICKA_mansion/Textures/T_Wallset_Normal",
+      "/Game/SICKA_mansion/Textures/T_Wallset_ORM"
+    ]
+  },
+  {
+    "package": "/Game/SICKA_mansion/Textures/T_Bookshelf_ORM",
+    "kind": "Texture2D",
+    "file": "Content/SICKA_mansion/Textures/T_Bookshelf_ORM.uasset",
+    "sha256": "55f3a15d526a561155a0b2d94369d48ccd87698e8ea6045976dc542e1b2f75db",
+    "bytes": 14708719,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/SICKA_mansion/Textures/T_Bookshelf_Normal",
+    "kind": "Texture2D",
+    "file": "Content/SICKA_mansion/Textures/T_Bookshelf_Normal.uasset",
+    "sha256": "138587db25ec21ce531b96a6ee212c67d837f78480c543414377b56f25898de5",
+    "bytes": 3970584,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/SICKA_mansion/Textures/T_Bookshelf_BaseColor",
+    "kind": "Texture2D",
+    "file": "Content/SICKA_mansion/Textures/T_Bookshelf_BaseColor.uasset",
+    "sha256": "71e967edb4be68f29d28b7609f20189a08d78e1c3b073980c071f928617fa838",
+    "bytes": 20312210,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/SICKA_mansion/StaticMeshes/SM_BookPile8",
+    "kind": "StaticMesh",
+    "file": "Content/SICKA_mansion/StaticMeshes/SM_BookPile8.uasset",
+    "sha256": "b0e58ddd04ad03be2f349d01652fcdc8e3c09c2b837b7fcbcad960ed5468172e",
+    "bytes": 103684,
+    "dependencies": [
+      "/Game/SICKA_mansion/Materials/MI_Bookpiles"
+    ]
+  },
+  {
+    "package": "/Game/SICKA_mansion/Materials/MI_Bookpiles",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/SICKA_mansion/Materials/MI_Bookpiles.uasset",
+    "sha256": "d7cad322a227230c9cb877c5105d2c85767aec27c5a5ae922c4610ac6fdda4fb",
+    "bytes": 119566,
+    "dependencies": [
+      "/Game/SICKA_mansion/Materials/M_Props",
+      "/Game/SICKA_mansion/Textures/T_BookPile_BaseColor",
+      "/Game/SICKA_mansion/Textures/T_BookPile_Normal",
+      "/Game/SICKA_mansion/Textures/T_BookPile_ORM",
+      "/Game/SICKA_mansion/Textures/T_Chandelier_Emissive",
+      "/Game/SICKA_mansion/Textures/T_Fur_Disp",
+      "/Game/SICKA_mansion/Textures/T_Wallset_BaseColor",
+      "/Game/SICKA_mansion/Textures/T_Wallset_Normal",
+      "/Game/SICKA_mansion/Textures/T_Wallset_ORM"
+    ]
+  },
+  {
+    "package": "/Game/SICKA_mansion/Textures/T_BookPile_ORM",
+    "kind": "Texture2D",
+    "file": "Content/SICKA_mansion/Textures/T_BookPile_ORM.uasset",
+    "sha256": "f3b6681c4644cc1685133e89200246adc75d0d49d129e1a9dc0f3b12adb64854",
+    "bytes": 7958665,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/SICKA_mansion/Textures/T_BookPile_Normal",
+    "kind": "Texture2D",
+    "file": "Content/SICKA_mansion/Textures/T_BookPile_Normal.uasset",
+    "sha256": "bccfa158b3c2f42abd425050c6f7e5132d3174d4ce9a17940691d58e2fc5d833",
+    "bytes": 32538097,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/SICKA_mansion/Textures/T_BookPile_BaseColor",
+    "kind": "Texture2D",
+    "file": "Content/SICKA_mansion/Textures/T_BookPile_BaseColor.uasset",
+    "sha256": "89506540461c65521f6796b12aec54b3f0e2f7a845a433e2547479197285e8e3",
+    "bytes": 13330822,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/SICKA_mansion/StaticMeshes/SM_BookPile6",
+    "kind": "StaticMesh",
+    "file": "Content/SICKA_mansion/StaticMeshes/SM_BookPile6.uasset",
+    "sha256": "9f2429e76903d3dc99f4e336caa6c3e7840e2081ba327a98f393aba9d5272461",
+    "bytes": 122167,
+    "dependencies": [
+      "/Game/SICKA_mansion/Materials/MI_Bookpiles"
+    ]
+  },
+  {
+    "package": "/Game/SICKA_mansion/StaticMeshes/SM_BookPile4",
+    "kind": "StaticMesh",
+    "file": "Content/SICKA_mansion/StaticMeshes/SM_BookPile4.uasset",
+    "sha256": "9fdac795815f8f142555d842cc6799db326947e419356b7b3a3836e0d37571d9",
+    "bytes": 140872,
+    "dependencies": [
+      "/Game/SICKA_mansion/Materials/MI_Bookpiles"
+    ]
+  },
+  {
+    "package": "/Game/SICKA_mansion/StaticMeshes/SM_BookPile18",
+    "kind": "StaticMesh",
+    "file": "Content/SICKA_mansion/StaticMeshes/SM_BookPile18.uasset",
+    "sha256": "222b671ddd35ffc93e8189ea665c4a0912a501c15965d66d1973eb0c0f288d67",
+    "bytes": 106282,
+    "dependencies": [
+      "/Game/SICKA_mansion/Materials/MI_Bookpiles"
+    ]
+  },
+  {
+    "package": "/Game/SICKA_mansion/StaticMeshes/SM_BookPile16",
+    "kind": "StaticMesh",
+    "file": "Content/SICKA_mansion/StaticMeshes/SM_BookPile16.uasset",
+    "sha256": "6a056437d1862c42d1049d58c4684186d491530e37ac24708e145a27c1b615cd",
+    "bytes": 109955,
+    "dependencies": [
+      "/Game/SICKA_mansion/Materials/MI_Bookpiles"
+    ]
+  },
+  {
+    "package": "/Game/SICKA_mansion/StaticMeshes/SM_BookPile1",
+    "kind": "StaticMesh",
+    "file": "Content/SICKA_mansion/StaticMeshes/SM_BookPile1.uasset",
+    "sha256": "4ad7708fb08687f5e1b809f901f40338d108525261c597b3d6c268c5942518c1",
+    "bytes": 148969,
+    "dependencies": [
+      "/Game/SICKA_mansion/Materials/MI_Bookpiles"
+    ]
+  },
+  {
+    "package": "/Game/SICKA_mansion/StaticMeshes/SM_BookPile",
+    "kind": "StaticMesh",
+    "file": "Content/SICKA_mansion/StaticMeshes/SM_BookPile.uasset",
+    "sha256": "3678a2eceb9f36ae5e9b917e28a08adfc9ca25faf810fa18992f9e5ea0f190e6",
+    "bytes": 90953,
+    "dependencies": [
+      "/Game/SICKA_mansion/Materials/MI_Bookpiles"
+    ]
+  },
+  {
+    "package": "/Game/SICKA_mansion/Materials/MI_PersianCarpets_V2",
+    "kind": "MaterialInstanceConstant",
+    "file": "Content/SICKA_mansion/Materials/MI_PersianCarpets_V2.uasset",
+    "sha256": "f5777781dc0fbdf25a9307241a4b76f912d500e690b46b6eddffa9cf985718a3",
+    "bytes": 156161,
+    "dependencies": [
+      "/Game/SICKA_mansion/Materials/M_Props",
+      "/Game/SICKA_mansion/Textures/T_Chandelier_Emissive",
+      "/Game/SICKA_mansion/Textures/T_Fur_Disp",
+      "/Game/SICKA_mansion/Textures/T_persianCarpetV2_BaseColor",
+      "/Game/SICKA_mansion/Textures/T_persianCarpetV2_Normal",
+      "/Game/SICKA_mansion/Textures/T_persianCarpetV2_ORM",
+      "/Game/SICKA_mansion/Textures/T_Wallset_BaseColor",
+      "/Game/SICKA_mansion/Textures/T_Wallset_Normal",
+      "/Game/SICKA_mansion/Textures/T_Wallset_ORM"
+    ]
+  },
+  {
+    "package": "/Game/SICKA_mansion/Textures/T_persianCarpetV2_ORM",
+    "kind": "Texture2D",
+    "file": "Content/SICKA_mansion/Textures/T_persianCarpetV2_ORM.uasset",
+    "sha256": "3266b7589648e3a04680876aa0b670d6614aa51c360e9445895b79ab95f3896c",
+    "bytes": 1273165,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/SICKA_mansion/Textures/T_persianCarpetV2_Normal",
+    "kind": "Texture2D",
+    "file": "Content/SICKA_mansion/Textures/T_persianCarpetV2_Normal.uasset",
+    "sha256": "3a5c80c73a485e7b055af60e5024c21a36c3b093e86c3cf6a7994bae04cde4f1",
+    "bytes": 12004661,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/SICKA_mansion/Textures/T_persianCarpetV2_BaseColor",
+    "kind": "Texture2D",
+    "file": "Content/SICKA_mansion/Textures/T_persianCarpetV2_BaseColor.uasset",
+    "sha256": "f80ebf9877e20425e5a5876a672b1f7bbac6c2bd707117643af5c499b97b4537",
+    "bytes": 7171403,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Meridian/Art/M_Soot",
+    "kind": "Material",
+    "file": "Content/Meridian/Art/M_Soot.uasset",
+    "sha256": "23451a3e78e9ef6f592113a1c113281397757b25e94064cf3c9e7982e79aff55",
+    "bytes": 7803,
+    "dependencies": []
+  },
+  {
+    "package": "/Game/Meridian/Art/M_Rain",
+    "kind": "Material",
+    "file": "Content/Meridian/Art/M_Rain.uasset",
+    "sha256": "64911dc10fc885a29cedaf4879620386d0922d3f755a36fac8c351c59b29787e",
+    "bytes": 10510,
+    "dependencies": [
+      "/Game/Meridian/Art/T_Rain"
+    ]
+  },
+  {
+    "package": "/Game/Meridian/Art/T_Rain",
+    "kind": "Texture2D",
+    "file": "Content/Meridian/Art/T_Rain.uasset",
+    "sha256": "8db4aa1bd7bd7489b34f56fd504826e6d7f459ca208e44670091f9082941bdce",
+    "bytes": 2762478,
+    "dependencies": []
+  }
+]

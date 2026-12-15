@@ -1,0 +1,8 @@
+[
+ 2064,
+ "<Struct 'TriangleID' (0x000001DAFF527440) {id_value: 3}>",
+ "<Struct 'PolygonGroupID' (0x000001DAFF52CE20) {id_value: 0}>",
+ "[{id_value: 9}, {id_value: 10}, {id_value: 11}]",
+ "<Struct 'PolygonGroupID' (0x000001DAFF524C28) {id_value: 0}>",
+ "<Struct 'Vector2D' (0x000001DB20FAC658) {x: 0.600586, y: 0.010185}>"
+]

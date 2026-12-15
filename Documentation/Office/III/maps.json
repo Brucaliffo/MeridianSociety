@@ -1,0 +1,782 @@
+{
+ "MI_Vintage_Floor01": [
+  "MS_SM_Vintage_Floor_Module_3x3",
+  {
+   "ORM": "T_Plank_Floor_2K_ORM",
+   "Normal": "T_Plank_Floor_2K_N",
+   "Base Color": "T_Plank_Floor_2K_B",
+   "Emission Texture": "T_Mask",
+   "Rim Mask01": "T_RGB_Mask",
+   "Opacity Mask": "T_RGB_Mask",
+   "Color Mask01": "T_RGB_Mask",
+   "Emission Mask01": "T_RGB_Mask"
+  }
+ ],
+ "MI_Vintage_Ceiling_Plaster": [
+  "MS_SM_Vintage_Celing_Module_3x3",
+  {
+   "ORM": "T_Ceiling_Plaster_2K_ORM",
+   "Normal": "T_Ceiling_Plaster_2K_N",
+   "Base Color": "T_Ceiling_Plaster_2K_B",
+   "Emission Texture": "T_Mask",
+   "Rim Mask01": "T_RGB_Mask",
+   "Opacity Mask": "T_RGB_Mask",
+   "Color Mask01": "T_RGB_Mask",
+   "Emission Mask01": "T_RGB_Mask"
+  }
+ ],
+ "MI_Vintage_Door_Wooden_Parts": [
+  "MS_SM_Vintage_Door01",
+  {
+   "ORM": "T_Door_Parts_2K_ORM",
+   "Normal": "T_Door_Parts_2K_N",
+   "Base Color": "T_Door_Parts_2K_B",
+   "Emission Texture": "T_Mask",
+   "Rim Mask01": "T_RGB_Mask",
+   "Opacity Mask": "T_RGB_Mask",
+   "Color Mask01": "T_RGB_Mask",
+   "Emission Mask01": "T_RGB_Mask"
+  }
+ ],
+ "MI_Vintage_WallPaper01": [
+  "MS_SM_Vintage_Wall_Module_1_5x3",
+  {
+   "ORM": "T_WallPaper_2K_ORM",
+   "Normal": "T_WallPaper_2K_N",
+   "Base Color": "T_WallPaper_2K_B",
+   "Emission Texture": "T_Mask",
+   "Rim Mask01": "T_RGB_Mask",
+   "Opacity Mask": "T_RGB_Mask",
+   "Color Mask01": "T_RGB_Mask",
+   "Emission Mask01": "T_RGB_Mask"
+  }
+ ],
+ "MI_Vintage_OuterWall": [
+  "MS_SM_Vintage_Wall_Module_1_5x3",
+  {
+   "ORM": "T_Outer_Wall_2K_ORM",
+   "Normal": "T_Outer_Wall_2K_N",
+   "Base Color": "T_Outer_Wall_2K_B",
+   "Emission Texture": "T_Mask",
+   "Rim Mask01": "T_RGB_Mask",
+   "Opacity Mask": "T_RGB_Mask",
+   "Color Mask01": "T_RGB_Mask",
+   "Emission Mask01": "T_RGB_Mask"
+  }
+ ],
+ "MI_Vintage_OuterWall_Skirting": [
+  "MS_SM_Vintage_Wall_Module_1_5x3",
+  {
+   "ORM": "T_Wall_CrossSections_2K_ORM",
+   "Normal": "T_Wall_CrossSections_2K_N",
+   "Base Color": "T_Wall_CrossSections_2K_B",
+   "Emission Texture": "T_Mask",
+   "Rim Mask01": "T_RGB_Mask",
+   "Opacity Mask": "T_Wall_CrossSections_2K_O",
+   "Color Mask01": "T_RGB_Mask",
+   "Emission Mask01": "T_RGB_Mask"
+  }
+ ],
+ "MI_Vintage_Wall_Wooden_Parts": [
+  "MS_SM_Vintage_Wall_Module_1_5x3",
+  {
+   "ORM": "T_Wall_Wooden_Parts_2K_ORM",
+   "Normal": "T_Wall_Wooden_Parts_2K_N",
+   "Base Color": "T_Wall_Wooden_Parts_2K_B",
+   "Emission Texture": "T_Mask",
+   "Rim Mask01": "T_RGB_Mask",
+   "Opacity Mask": "T_RGB_Mask",
+   "Color Mask01": "T_RGB_Mask",
+   "Emission Mask01": "T_RGB_Mask"
+  }
+ ],
+ "MI_Vintage_Wall_WindowGlass": [
+  "MS_SM_Vintage_Wall_Module_Window01_1_5x3",
+  {
+   "ORM": "T_Windows_2K_ORM",
+   "Norm": "T_Windows_2K_N",
+   "Opacity Mask": "T_Windows_2K_O",
+   "Base Color": "T_Windows_2K_B"
+  }
+ ],
+ "MI_Meridian_Claret": [
+  "MS_Mesh_Curtain_06",
+  {
+   "Tex_RoughPack": "T_Fabric_Velvet_ORG",
+   "Tex_Normal": "T_Fabric_Velvet_N",
+   "Tex_BaseColor": "T_Fabric_Felt_BC",
+   "Tex_GradientMap": "T_Fabric_Velvet_GC",
+   "Tex_Emissive": "T_Fabric_Velvet_E",
+   "Tex_Height": "T_Fabric_Velvet_BCH",
+   "Tex_AmbientOcclusion": "T_Fabric_Velvet_AO"
+  }
+ ],
+ "Inst_Curtain_02": [
+  "MS_Mesh_Curtain_06",
+  {
+   "AO": "T_Default_Textured",
+   "Texture": "T_Curtain_D_01",
+   "Normal": "T_ClothTile_N_01",
+   "DetailNormal": "T_Default_Normal"
+  }
+ ],
+ "MI_PersianCarpets_V2": [
+  "MS_SM_PersianCarpet_Big",
+  {
+   "BaseColor": "T_persianCarpetV2_BaseColor",
+   "Normal": "T_persianCarpetV2_Normal",
+   "ORM": "T_persianCarpetV2_ORM",
+   "EmissiveMask": "T_Chandelier_Emissive",
+   "FurrNormal": "T_Furr_Normal"
+  }
+ ],
+ "MI_Bookshelf": [
+  "MS_SM_Bookshelf_Double",
+  {
+   "BaseColor": "T_Bookshelf_BaseColor",
+   "Normal": "T_Bookshelf_Normal",
+   "ORM": "T_Bookshelf_ORM",
+   "EmissiveMask": "T_Chandelier_Emissive",
+   "FurrNormal": "T_Furr_Normal"
+  }
+ ],
+ "Inst_Book_02": [
+  "MS_Mesh_Book",
+  {
+   "AO/Rough/Met": "T_Book_ARM",
+   "Texture": "T_Book_D_02",
+   "ID": "T_Default_Textured",
+   "Opacity Mask": "T_Default_Textured",
+   "DetailNormal": "T_Default_Normal",
+   "Normal": "T_Book_N_02"
+  }
+ ],
+ "Inst_Book_01": [
+  "MS_Mesh_Book",
+  {
+   "AO/Rough/Met": "T_Book_ARM",
+   "Texture": "T_Book_D_01",
+   "ID": "T_Default_Textured",
+   "Opacity Mask": "T_Default_Textured",
+   "DetailNormal": "T_Default_Normal",
+   "Normal": "T_Book_N_01"
+  }
+ ],
+ "Inst_Book_05": [
+  "MS_Mesh_Book",
+  {
+   "AO/Rough/Met": "T_Book_ARM",
+   "Texture": "T_Book_D_05",
+   "ID": "T_Default_Textured",
+   "Opacity Mask": "T_Default_Textured",
+   "DetailNormal": "T_Default_Normal",
+   "Normal": "T_Book_N_05"
+  }
+ ],
+ "Inst_Book_03": [
+  "MS_Mesh_Book",
+  {
+   "AO/Rough/Met": "T_Book_ARM",
+   "Texture": "T_Book_D_03",
+   "ID": "T_Default_Textured",
+   "Opacity Mask": "T_Default_Textured",
+   "DetailNormal": "T_Default_Normal",
+   "Normal": "T_Book_N_03"
+  }
+ ],
+ "Inst_Book_06": [
+  "MS_Mesh_Book",
+  {
+   "AO/Rough/Met": "T_Book_ARM",
+   "Texture": "T_Book_D_06",
+   "ID": "T_Default_Textured",
+   "Opacity Mask": "T_Default_Textured",
+   "DetailNormal": "T_Default_Normal",
+   "Normal": "T_Book_N_06"
+  }
+ ],
+ "Inst_Book_08": [
+  "MS_Mesh_Book",
+  {
+   "AO/Rough/Met": "T_Book_ARM",
+   "Texture": "T_Book_D_08",
+   "ID": "T_Default_Textured",
+   "Opacity Mask": "T_Default_Textured",
+   "DetailNormal": "T_Default_Normal",
+   "Normal": "T_Book_N_08"
+  }
+ ],
+ "Inst_Book_09": [
+  "MS_Mesh_Book",
+  {
+   "AO/Rough/Met": "T_Book_ARM",
+   "Texture": "T_Book_D_09",
+   "ID": "T_Default_Textured",
+   "Opacity Mask": "T_Default_Textured",
+   "DetailNormal": "T_Default_Normal",
+   "Normal": "T_Book_N_09"
+  }
+ ],
+ "MI_Bookpiles": [
+  "MS_SM_BookPile18",
+  {
+   "BaseColor": "T_BookPile_BaseColor",
+   "Normal": "T_BookPile_Normal",
+   "ORM": "T_BookPile_ORM",
+   "EmissiveMask": "T_Chandelier_Emissive",
+   "FurrNormal": "T_Furr_Normal"
+  }
+ ],
+ "Inst_Book_10": [
+  "MS_Mesh_Book",
+  {
+   "AO/Rough/Met": "T_Book_ARM",
+   "Texture": "T_Book_D_10",
+   "ID": "T_Default_Textured",
+   "Opacity Mask": "T_Default_Textured",
+   "DetailNormal": "T_Default_Normal",
+   "Normal": "T_Book_N_10"
+  }
+ ],
+ "Inst_Fireplace_03": [
+  "MS_Mesh_Fireplace_03",
+  {
+   "AO/Rough/Met": "T_Fireplace_ARM_03",
+   "Texture": "T_Fireplace_D_03",
+   "ID": "T_Fireplace_ID_03",
+   "Opacity Mask": "T_Default_Textured",
+   "DetailNormal": "T_Wood_N",
+   "Normal": "T_Fireplace_N_03"
+  }
+ ],
+ "Inst_Fireplace_02": [
+  "MS_Mesh_Fireplace_02",
+  {
+   "AO/Rough/Met": "T_Fireplace_ARM_02",
+   "Texture": "T_Fireplace_D_02",
+   "ID": "T_Fireplace_ID_02",
+   "Opacity Mask": "T_Default_Textured",
+   "DetailNormal": "T_Wood_N",
+   "Normal": "T_Fireplace_N_02"
+  }
+ ],
+ "Inst_Firewood_01": [
+  "MS_Mesh_Logs",
+  {}
+ ],
+ "Inst_Firewood_02": [
+  "MS_Mesh_Coals",
+  {}
+ ],
+ "Inst_FireplaceItems": [
+  "MS_Mesh_FireplaceItems_02",
+  {
+   "AO/Rough/Met": "T_FireplaceItems_ARM",
+   "Texture": "T_FireplaceItems_D",
+   "ID": "T_FireplaceItems_ID",
+   "Opacity Mask": "T_Default_Textured",
+   "DetailNormal": "T_Default_Normal",
+   "Normal": "T_FireplaceItems_N"
+  }
+ ],
+ "MI_GrandpaClock": [
+  "MS_SM_GrandpaClock",
+  {
+   "BaseColor": "T_GrandpaClock_BaseColor",
+   "Normal": "T_GrandpaClock_Normal",
+   "ORM": "T_GrandpaClock_ORM",
+   "EmissiveMask": "T_Chandelier_Emissive",
+   "FurrNormal": "T_Furr_Normal"
+  }
+ ],
+ "MI_GlassProp": [
+  "MS_SM_GrandpaClock",
+  {
+   "Grunge Texture": "T_Grunge"
+  }
+ ],
+ "MI_Paintings": [
+  "MS_SM_PaintingMedium",
+  {
+   "BaseColor": "T_Paintings_BaseColor",
+   "Normal": "T_Paintings_Normal",
+   "ORM": "T_Paintings_ORM",
+   "EmissiveMask": "T_Chandelier_Emissive",
+   "FurrNormal": "T_Furr_Normal"
+  }
+ ],
+ "MI_OilPaints_Set1": [
+  "MS_SM_PaintingMedium",
+  {
+   "BaseColor": "T_OilpaintSet1",
+   "Normal": "T_SeamlessNormal"
+  }
+ ],
+ "MI_Meridian_Hide": [
+  "MS_SM_BrooklynSofa_Small",
+  {
+   "BaseColor": "T_SofaCollection_BaseColor",
+   "Normal": "T_SofaCollection_Normal",
+   "ORM": "T_SofaCollection_ORM",
+   "EmissiveMask": "T_Chandelier_Emissive",
+   "FurrNormal": "T_Furr_Normal"
+  }
+ ],
+ "MI_SideTable": [
+  "MS_SM_Side_Table_01",
+  {
+   "ORM": "T_Side_Table_01_4K_ORM",
+   "Normal": "T_Side_Table_01_4K_N",
+   "Base Color": "T_Side_Table_01_4K_B",
+   "Emission Texture": "T_Mask",
+   "Rim Mask01": "T_RGB_Mask",
+   "Opacity Mask": "T_RGB_Mask",
+   "Color Mask01": "T_RGB_Mask",
+   "Emission Mask01": "T_RGB_Mask"
+  }
+ ],
+ "Inst_Flower_04": [
+  "MS_Mesh_Flower_04",
+  {
+   "AO/Rough/Met": "T_Leaf_ARM_01",
+   "Texture": "T_Leaf_D_01",
+   "ID": "T_Default_Textured",
+   "Opacity Mask": "T_Default_Textured",
+   "DetailNormal": "T_Default_Normal",
+   "Normal": "T_Leaf_N_01"
+  }
+ ],
+ "Inst_Wood": [
+  "MS_Mesh_Flower_04",
+  {
+   "01.Mask": "T_Dirt_M_01",
+   "06.TextureDirt": "T_Concrete_D_02",
+   "01.Texture": "T_Wood_D",
+   "07.RoughnessMask": "T_Dirt_M_01",
+   "11.RoughnessDirtMask": "T_Default_Textured",
+   "12.Normal": "T_Wood_N",
+   "16.NormalDirt": "T_Concrete_N_02",
+   "04.Opacity Mask": "T_Default_Textured"
+  }
+ ],
+ "Inst_Chandelier": [
+  "MS_Mesh_Chandelier",
+  {
+   "AO/Rough/Met": "T_Chandelier_ARM",
+   "Texture": "T_Chandelier_D",
+   "ID": "T_Chandelier_ID",
+   "Opacity Mask": "T_Default_Textured",
+   "DetailNormal": "T_Wood_N",
+   "Normal": "T_Chandelier_N"
+  }
+ ],
+ "Inst_Plastic_Glossy_02": [
+  "MS_Mesh_Wall_Lamp_01",
+  {
+   "01.Mask": "T_Dirt_M_03",
+   "06.TextureDirt": "T_Default_Textured",
+   "01.Texture": "T_Default_Textured",
+   "07.RoughnessMask": "T_Dirt_M_04",
+   "11.RoughnessDirtMask": "T_Dirt_M_04",
+   "12.Normal": "T_Default_Normal",
+   "16.NormalDirt": "T_Default_Normal",
+   "04.Opacity Mask": "T_Default_Textured"
+  }
+ ],
+ "MI_Meridian_Walnut": [
+  "MS_SM_Desk_01a",
+  {
+   "ORM": "T_MAT_DESK01a_4096_ORM",
+   "Normal": "T_MAT_DESK01a_4096_N",
+   "Base Color": "T_MAT_DESK01a_4096_B",
+   "Emission Texture": "T_Mask",
+   "Rim Mask01": "T_RGB_Mask",
+   "Opacity Mask": "T_RGB_Mask",
+   "Color Mask01": "T_RGB_Mask",
+   "Emission Mask01": "T_RGB_Mask"
+  }
+ ],
+ "MI_Meridian_Chester": [
+  "MS_Mesh_Armchair_02",
+  {
+   "AO/Rough/Met": "T_Armchair_ARM_02",
+   "Texture": "T_Armchair_D_02",
+   "ID": "T_Armchair_ID_02",
+   "Opacity Mask": "T_Default_Textured",
+   "DetailNormal": "T_Wood_N",
+   "Normal": "T_Armchair_N_02"
+  }
+ ],
+ "Inst_Table_Lamp": [
+  "MS_Mesh_Table_Lamp",
+  {
+   "AO/Rough/Met": "T_Table_Lamp_ARM",
+   "Texture": "T_Table_Lamp_D",
+   "ID": "T_Default_Textured",
+   "Opacity Mask": "T_Default_Textured",
+   "DetailNormal": "T_Default_Normal",
+   "Normal": "T_Table_Lamp_N"
+  }
+ ],
+ "Inst_Plastic_Glossy_01": [
+  "MS_Mesh_Table_Lamp",
+  {
+   "01.Mask": "T_Dirt_M_03",
+   "06.TextureDirt": "T_Default_Textured",
+   "01.Texture": "T_Default_Textured",
+   "07.RoughnessMask": "T_Dirt_M_04",
+   "11.RoughnessDirtMask": "T_Dirt_M_04",
+   "12.Normal": "T_Default_Normal",
+   "16.NormalDirt": "T_Default_Normal",
+   "04.Opacity Mask": "T_Default_Textured"
+  }
+ ],
+ "Inst_Notebook_01": [
+  "MS_Mesh_Notebook",
+  {
+   "AO/Rough/Met": "T_Notebook_ARM",
+   "Texture": "T_Notebook_D_01",
+   "ID": "T_Default_Textured",
+   "Opacity Mask": "T_Default_Textured",
+   "DetailNormal": "T_Default_Normal",
+   "Normal": "T_Notebook_N_01"
+  }
+ ],
+ "Inst_Manuscript_05": [
+  "MS_Mesh_Manuscript_04",
+  {
+   "AO/Rough/Met": "T_Default_Textured",
+   "Texture": "T_Manuscript_D_05",
+   "ID": "T_Default_Textured",
+   "Opacity Mask": "T_Default_Textured",
+   "DetailNormal": "T_Default_Normal",
+   "Normal": "T_Default_Normal"
+  }
+ ],
+ "Inst_Inkwell": [
+  "MS_Mesh_Pen",
+  {
+   "AO/Rough/Met": "T_Inkwell_ARM",
+   "Texture": "T_Inkwell_D",
+   "ID": "T_Inkwell_ID",
+   "Opacity Mask": "T_Default_Textured",
+   "DetailNormal": "T_Default_Normal",
+   "Normal": "T_Inkwell_N"
+  }
+ ],
+ "Inst_Manuscript_01": [
+  "MS_Mesh_Manuscript_01",
+  {
+   "AO/Rough/Met": "T_Default_Textured",
+   "Texture": "T_Manuscript_D_01",
+   "ID": "T_Default_Textured",
+   "Opacity Mask": "T_Manuscript_M_01",
+   "DetailNormal": "T_Default_Normal",
+   "Normal": "T_Default_Normal"
+  }
+ ],
+ "Inst_Manuscript_02": [
+  "MS_Mesh_Manuscript_03",
+  {
+   "AO/Rough/Met": "T_Default_Textured",
+   "Texture": "T_Manuscript_D_02",
+   "ID": "T_Default_Textured",
+   "Opacity Mask": "T_Manuscript_M_02",
+   "DetailNormal": "T_Default_Normal",
+   "Normal": "T_Default_Normal"
+  }
+ ],
+ "Inst_Manuscript_03": [
+  "MS_Mesh_Manuscript_02",
+  {
+   "AO/Rough/Met": "T_Default_Textured",
+   "Texture": "T_Manuscript_D_03",
+   "ID": "T_Default_Textured",
+   "Opacity Mask": "T_Default_Textured",
+   "DetailNormal": "T_Default_Normal",
+   "Normal": "T_Default_Normal"
+  }
+ ],
+ "Inst_PaperFolder": [
+  "MS_Mesh_PaperFolder",
+  {
+   "AO/Rough/Met": "T_PaperFolder_ARM",
+   "Texture": "T_PaperFolder_D",
+   "ID": "T_PaperFolder_ID",
+   "Opacity Mask": "T_Default_Textured",
+   "DetailNormal": "T_Default_Normal",
+   "Normal": "T_PaperFolder_N"
+  }
+ ],
+ "Inst_Rope_01": [
+  "MS_Mesh_PaperFolder",
+  {
+   "AO": "T_Default_Textured",
+   "Texture": "T_Rope_D",
+   "Normal": "T_Rope_N",
+   "DetailNormal": "T_Default_Normal"
+  }
+ ],
+ "MI_CameraUP": [
+  "MS_SM_Camera",
+  {
+   "ORM": "T_Camera_02a_4096_ORM",
+   "Normal": "T_Camera_02a_4096_N",
+   "Base Color": "T_Camera_02a_4096_B",
+   "Emission Texture": "T_Mask",
+   "Rim Mask01": "T_RGB_Mask",
+   "Opacity Mask": "T_RGB_Mask",
+   "Color Mask01": "T_RGB_Mask",
+   "Emission Mask01": "T_RGB_Mask"
+  }
+ ],
+ "MI_Pipe": [
+  "MS_SM_Pipe_01a",
+  {
+   "ORM": "T_Pipe_01a_2048_ORM",
+   "Normal": "T_Pipe_01a_2048_N",
+   "Base Color": "T_Pipe_01a_2048_B",
+   "Emission Texture": "T_Mask",
+   "Rim Mask01": "T_RGB_Mask",
+   "Opacity Mask": "T_RGB_Mask",
+   "Color Mask01": "T_RGB_Mask",
+   "Emission Mask01": "T_RGB_Mask"
+  }
+ ],
+ "MI_Gramophone": [
+  "MS_SM_Gramophone",
+  {
+   "BaseColor": "T_Gramophone_BaseColor",
+   "Normal": "T_Gramophone_Normal",
+   "ORM": "T_Gramophone_ORM",
+   "EmissiveMask": "T_Chandelier_Emissive",
+   "FurrNormal": "T_Furr_Normal"
+  }
+ ],
+ "MI_Suitcase": [
+  "MS_SM_Suitcase",
+  {
+   "ORM": "T_Suitcase_01a_4096_ORM",
+   "Normal": "T_Suitcase_01a_4096_N",
+   "Base Color": "T_Suitcase_01a_4096_B",
+   "Emission Texture": "T_Mask",
+   "Rim Mask01": "T_RGB_Mask",
+   "Opacity Mask": "T_Suitcase_01a_4096_O",
+   "Color Mask01": "T_RGB_Mask",
+   "Emission Mask01": "T_RGB_Mask"
+  }
+ ],
+ "Inst_Clock": [
+  "MS_Mesh_Clock",
+  {
+   "AO/Rough/Met": "T_Clock_ARM_01",
+   "Texture": "T_Clock_D_01",
+   "ID": "T_Clock_ID_01",
+   "Opacity Mask": "T_Default_Textured",
+   "DetailNormal": "T_Wood_N",
+   "Normal": "T_Clock_N_01"
+  }
+ ],
+ "Inst_GlassClock": [
+  "MS_Mesh_Clock",
+  {
+   "RoughnessMask": "T_Dirt_M_04"
+  }
+ ],
+ "Inst_ClockFace": [
+  "MS_Mesh_Clock",
+  {
+   "Texture": "T_ClockFace_D_01",
+   "MaskRoughness": "T_ClockFace_D_01",
+   "Opacity Mask": "T_Default_Textured",
+   "DetailNormal": "T_Concrete_N_01",
+   "Normal": "T_ClockFace_N_01",
+   "MaskEmissive": "T_Default_Textured"
+  }
+ ],
+ "Inst_Candlestick_01": [
+  "MS_Mesh_Candlestick_01",
+  {
+   "AO/Rough/Met": "T_Candlestick_ARM_01",
+   "Texture": "T_Candlestick_D_01",
+   "ID": "T_Default_Textured",
+   "Opacity Mask": "T_Default_Textured",
+   "DetailNormal": "T_Default_Normal",
+   "Normal": "T_Candlestick_N_01"
+  }
+ ],
+ "MI_MagnifyingGlass_b": [
+  "MS_SM_MagnifyingGlass_01a",
+  {
+   "ORM": "T_MagnifyingGlass_01a_Glass_2048_ORM",
+   "Normal": "T_MagnifyingGlass_01a_Glass_2048_N",
+   "Base Color": "T_MagnifyingGlass_01a_Glass_2048_B",
+   "Emission Texture": "T_Mask",
+   "Rim Mask01": "T_RGB_Mask",
+   "Opacity Mask": "T_MagnifyingGlass_01a_Glass_2048_O",
+   "Color Mask01": "T_RGB_Mask",
+   "Emission Mask01": "T_RGB_Mask"
+  }
+ ],
+ "MI_MagnifyingGlass_a": [
+  "MS_SM_MagnifyingGlass_01a",
+  {
+   "ORM": "T_MagnifyingGlass_01a_2048_ORM",
+   "Normal": "T_MagnifyingGlass_01a_2048_N",
+   "Base Color": "T_MagnifyingGlass_01a_2048_B",
+   "Emission Texture": "T_Mask",
+   "Rim Mask01": "T_RGB_Mask",
+   "Opacity Mask": "T_RGB_Mask",
+   "Color Mask01": "T_RGB_Mask",
+   "Emission Mask01": "T_RGB_Mask"
+  }
+ ],
+ "Inst_Newspaper_01": [
+  "MS_Mesh_Newspaper",
+  {
+   "AO/Rough/Met": "T_Default_Textured",
+   "Texture": "T_Newspaper_D_01",
+   "ID": "T_Default_Textured",
+   "Opacity Mask": "T_Default_Textured",
+   "DetailNormal": "T_Default_Normal",
+   "Normal": "T_Default_Normal"
+  }
+ ],
+ "Inst_Picture_Gold_02": [
+  "MS_Mesh_Picture_06",
+  {
+   "AO/Rough/Met": "T_Picture_Gold_ARM_02",
+   "Texture": "T_Picture_Gold_D_02",
+   "ID": "T_Default_Textured",
+   "Opacity Mask": "T_Default_Textured",
+   "DetailNormal": "T_Wood_N",
+   "Normal": "T_Default_Normal"
+  }
+ ],
+ "Inst_Glass_01": [
+  "MS_Mesh_Picture_07",
+  {
+   "RoughnessMask": "T_Dirt_M_04"
+  }
+ ],
+ "Inst_Picture_13": [
+  "MS_Mesh_Picture_07",
+  {
+   "01.Mask": "T_Default_Textured",
+   "06.TextureDirt": "T_Default_Textured",
+   "01.Texture": "T_Picture_13",
+   "07.RoughnessMask": "T_Dirt_M_01",
+   "11.RoughnessDirtMask": "T_Default_Textured",
+   "12.Normal": "T_Default_Normal",
+   "16.NormalDirt": "T_Default_Normal",
+   "04.Opacity Mask": "T_Default_Textured"
+  }
+ ],
+ "Inst_Canvas": [
+  "MS_Mesh_Picture_06",
+  {
+   "Texture": "T_Canvas_D",
+   "MaskRoughness": "T_Dirt_M_01",
+   "Opacity Mask": "T_Default_Textured",
+   "DetailNormal": "T_Default_Normal",
+   "Normal": "T_Canvas_N",
+   "MaskEmissive": "T_Default_Textured"
+  }
+ ],
+ "Inst_Glass_02": [
+  "MS_Mesh_Wall_Lamp_01",
+  {
+   "RoughnessMask": "T_Dirt_M_04"
+  }
+ ],
+ "Inst_Picture_12": [
+  "MS_Mesh_Picture_06",
+  {
+   "01.Mask": "T_Default_Textured",
+   "06.TextureDirt": "T_Default_Textured",
+   "01.Texture": "T_Picture_12",
+   "07.RoughnessMask": "T_Dirt_M_01",
+   "11.RoughnessDirtMask": "T_Default_Textured",
+   "12.Normal": "T_Default_Normal",
+   "16.NormalDirt": "T_Default_Normal",
+   "04.Opacity Mask": "T_Default_Textured"
+  }
+ ],
+ "Inst_Newspapers": [
+  "MS_Mesh_Newspapers",
+  {
+   "AO/Rough/Met": "T_Default_Textured",
+   "Texture": "T_Newspapers_D",
+   "ID": "T_Default_Textured",
+   "Opacity Mask": "T_Default_Textured",
+   "DetailNormal": "T_Newspapers_N",
+   "Normal": "T_Default_Normal"
+  }
+ ],
+ "Inst_Rope_03": [
+  "MS_Mesh_Newspapers",
+  {
+   "AO": "T_Default_Textured",
+   "Texture": "T_Rope_D",
+   "Normal": "T_Rope_N",
+   "DetailNormal": "T_Default_Normal"
+  }
+ ],
+ "Inst_Wall_Lamp": [
+  "MS_Mesh_Wall_Lamp_01",
+  {
+   "AO/Rough/Met": "T_Wall_Lamp_ARM",
+   "Texture": "T_Wall_Lamp_D",
+   "ID": "T_Default_Textured",
+   "Opacity Mask": "T_Default_Textured",
+   "DetailNormal": "T_Default_Normal",
+   "Normal": "T_Wall_Lamp_N"
+  }
+ ],
+ "MI_TravelCase_V2": [
+  "MS_SM_TravelCase_Basic",
+  {
+   "BaseColor": "T_TravelCase_BaseColor_V2",
+   "Normal": "T_TravelCase_Normal",
+   "ORM": "T_TravelCase_ORM",
+   "EmissiveMask": "T_Chandelier_Emissive",
+   "FurrNormal": "T_Furr_Normal"
+  }
+ ],
+ "MI_Meridian_Bottle": [
+  "MS_SeatPad",
+  {
+   "Tex_RoughPack": "T_Fabric_Velvet_ORG",
+   "Tex_Normal": "T_Fabric_Velvet_N",
+   "Tex_BaseColor": "T_Fabric_Felt_BC",
+   "Tex_GradientMap": "T_Fabric_Velvet_GC",
+   "Tex_Emissive": "T_Fabric_Velvet_E",
+   "Tex_Height": "T_Fabric_Velvet_BCH",
+   "Tex_AmbientOcclusion": "T_Fabric_Velvet_AO"
+  }
+ ],
+ "MI_Meridian_Trim": [
+  "MS_Lumbar",
+  {
+   "Tex_RoughPack": "T_Fabric_Velvet_ORG",
+   "Tex_Normal": "T_Fabric_Velvet_N",
+   "Tex_BaseColor": "T_Fabric_Felt_BC",
+   "Tex_GradientMap": "T_Fabric_Velvet_GC",
+   "Tex_Emissive": "T_Fabric_Velvet_E",
+   "Tex_Height": "T_Fabric_Velvet_BCH",
+   "Tex_AmbientOcclusion": "T_Fabric_Velvet_AO"
+  }
+ ],
+ "MI_Meridian_Baize": [
+  "MS_Blotter",
+  {
+   "Tex_RoughPack": "T_Fabric_FeltFine_ORG",
+   "Tex_Normal": "T_Fabric_FeltFine_N",
+   "Tex_BaseColor": "T_Fabric_Felt_BC",
+   "Tex_GradientMap": "T_Fabric_FeltFine_GC",
+   "Tex_Emissive": "T_Fabric_FeltFine_E",
+   "Tex_Height": "T_Fabric_FeltFine_BCH",
+   "Tex_AmbientOcclusion": "T_Fabric_FeltFine_AO"
+  }
+ ]
+}

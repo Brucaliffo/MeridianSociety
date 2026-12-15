@@ -1,0 +1,86 @@
+{
+ "MI_Desk": {
+  "Specular": 0.5,
+  "Emission Intensity": 0.0,
+  "Rim Falloff": 5.0,
+  "Rim Base Opacity": 0.0,
+  "Rim Opacity": 1.0,
+  "Normal Strength": 1.0
+ },
+ "MI_SofaCollection": {
+  "Roughness Contrast": 0.0,
+  "Roughness MIN": 0.20000000298023224,
+  "Roughness MAX": 0.949999988079071,
+  "Metallic MIN": 0.0,
+  "Metallic MAX": 1.0,
+  "Metallic Contrast": 0.0,
+  "Normal Intensity": 1.0,
+  "Emissive Power": 4.0,
+  "FurrNormal Intensity": 1.0,
+  "FurrTile": 4.0
+ },
+ "Inst_Armchair_02": {
+  "Specular": 0.5,
+  "MinRough (Red Channel)": 1.0,
+  "MaxRough (Red Channel)": 0.0,
+  "MaxRough (Green Channel)": 0.20000000298023224,
+  "MinRough (Green Channel)": 0.800000011920929,
+  "MaxRough (Blue Channel)": 0.8999999761581421,
+  "MinRough (Blue Channel)": 0.20000000298023224,
+  "NormalPower": -0.5,
+  "DetailPower": 3.0,
+  "DetailScale": 1.5
+ },
+ "MI_Vintage_Wall_Wooden_Parts": {
+  "Specular": 0.5,
+  "Emission Intensity": 0.0,
+  "Rim Falloff": 5.0,
+  "Rim Base Opacity": 0.0,
+  "Rim Opacity": 1.0,
+  "Normal Strength": 1.0
+ },
+ "MI_Vintage_WallPaper01": {
+  "Specular": 0.5,
+  "Emission Intensity": 0.0,
+  "Rim Falloff": 5.0,
+  "Rim Base Opacity": 0.0,
+  "Rim Opacity": 1.0,
+  "Normal Strength": 1.0
+ },
+ "MI_Vintage_OuterWall": {
+  "Specular": 0.5,
+  "Emission Intensity": 0.0,
+  "Rim Falloff": 5.0,
+  "Rim Base Opacity": 0.0,
+  "Rim Opacity": 1.0,
+  "Normal Strength": 1.0
+ },
+ "MI_Vintage_OuterWall_Skirting": {
+  "Specular": 0.5,
+  "Emission Intensity": 0.0,
+  "Rim Falloff": 5.0,
+  "Rim Base Opacity": 0.0,
+  "Rim Opacity": 1.0,
+  "Normal Strength": 1.0
+ },
+ "MI_Vintage_Door_Wooden_Parts": {
+  "Specular": 0.5,
+  "Emission Intensity": 0.0,
+  "Rim Falloff": 5.0,
+  "Rim Base Opacity": 0.0,
+  "Rim Opacity": 1.0,
+  "Normal Strength": 1.0
+ },
+ "MI_Bookshelf": {
+  "Roughness Contrast": 0.0,
+  "Roughness MIN": 0.15000000596046448,
+  "Roughness MAX": 0.8500000238418579,
+  "Metallic MIN": 0.0,
+  "Metallic MAX": 1.0,
+  "Metallic Contrast": 0.0,
+  "Normal Intensity": 1.0,
+  "Emissive Power": 4.0,
+  "FurrNormal Intensity": 1.0,
+  "FurrTile": 4.0
+ }
+}

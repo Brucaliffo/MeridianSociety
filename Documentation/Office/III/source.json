@@ -1,0 +1,402 @@
+{
+ "Inst_Brick_01": [
+  [
+   "04.BiasDirt",
+   "05.PowerDirt",
+   "03.ScaleMask",
+   "02.RotatorMask",
+   "09.ScaleDirt",
+   "08.RotatorDirt",
+   "04.Rotator",
+   "05.Scale",
+   "10.MetallicDirt",
+   "06.Metallic",
+   "16.Specular",
+   "09.RoughnessWhite",
+   "08.RoughnessBlack",
+   "10.RoughnessRotator",
+   "11.RoughnessScale",
+   "12.RoughnessBlack",
+   "13.RoughnessWhite",
+   "15.RoughnessDirtScale",
+   "14.RoughnessDirtRotator",
+   "15.NormalScale",
+   "19.NormalScaleDirt",
+   "13.NormalPower",
+   "17.PowerNormalDirt",
+   "14.NormalRotator",
+   "18.NormalRotatorDirt",
+   "01.Rotator",
+   "02.Scale",
+   "PowerEmissive"
+  ],
+  {
+   "01.Mask": "T_Dirt_M_01",
+   "06.TextureDirt": "T_Stone_D",
+   "01.Texture": "T_Brick_D_01",
+   "07.RoughnessMask": "T_Dirt_M_01",
+   "11.RoughnessDirtMask": "T_Default_Textured",
+   "12.Normal": "T_Brick_N_01",
+   "16.NormalDirt": "T_Default_Normal",
+   "04.Opacity Mask": "T_Default_Textured"
+  }
+ ],
+ "Inst_Brick_02": [
+  [
+   "04.BiasDirt",
+   "05.PowerDirt",
+   "03.ScaleMask",
+   "02.RotatorMask",
+   "09.ScaleDirt",
+   "08.RotatorDirt",
+   "04.Rotator",
+   "05.Scale",
+   "10.MetallicDirt",
+   "06.Metallic",
+   "16.Specular",
+   "09.RoughnessWhite",
+   "08.RoughnessBlack",
+   "10.RoughnessRotator",
+   "11.RoughnessScale",
+   "12.RoughnessBlack",
+   "13.RoughnessWhite",
+   "15.RoughnessDirtScale",
+   "14.RoughnessDirtRotator",
+   "15.NormalScale",
+   "19.NormalScaleDirt",
+   "13.NormalPower",
+   "17.PowerNormalDirt",
+   "14.NormalRotator",
+   "18.NormalRotatorDirt",
+   "01.Rotator",
+   "02.Scale",
+   "PowerEmissive"
+  ],
+  {
+   "01.Mask": "T_Default_Textured",
+   "06.TextureDirt": "T_Default_Textured",
+   "01.Texture": "T_Brick_D_02",
+   "07.RoughnessMask": "T_Dirt_M_01",
+   "11.RoughnessDirtMask": "T_Default_Textured",
+   "12.Normal": "T_Brick_N_02",
+   "16.NormalDirt": "T_Default_Normal",
+   "04.Opacity Mask": "T_Default_Textured"
+  }
+ ],
+ "Inst_Tile_Stone": [
+  [
+   "04.BiasDirt",
+   "05.PowerDirt",
+   "03.ScaleMask",
+   "02.RotatorMask",
+   "09.ScaleDirt",
+   "08.RotatorDirt",
+   "04.Rotator",
+   "05.Scale",
+   "10.MetallicDirt",
+   "06.Metallic",
+   "09.RoughnessWhite",
+   "08.RoughnessBlack",
+   "10.RoughnessRotator",
+   "11.RoughnessScale",
+   "12.RoughnessBlack",
+   "13.RoughnessWhite",
+   "15.RoughnessDirtScale",
+   "14.RoughnessDirtRotator",
+   "15.NormalScale",
+   "19.NormalScaleDirt",
+   "13.NormalPower",
+   "17.PowerNormalDirt",
+   "14.NormalRotator",
+   "18.NormalRotatorDirt",
+   "06.MetallicDamage",
+   "05.ScaleDamage",
+   "14.PowerNormalVertex",
+   "04.RotatorDamage",
+   "02.RoughnessWater",
+   "09.RoughnessFineWhite",
+   "08.RoughnessFineBlack",
+   "11.RoughnessMaskRotator",
+   "12.RoughnessMaskScale",
+   "10.RoughnessDamage (alpha channel)",
+   "04.PowerNormalWater",
+   "05.Sharpness",
+   "06.WaterHeightPower",
+   "03.SpecularWater",
+   "01.RougnessGrime",
+   "04.GrimeHeightPower",
+   "03.Sharpness",
+   "03.GrimeMask\\WaterMaskScale",
+   "02.PowerNormalGrime"
+  ],
+  {
+   "01.Mask": "T_Default_Textured",
+   "06.TextureDirt": "T_Rust_D",
+   "01.Texture": "T_Tile_Stone_D",
+   "07.RoughnessMask": "T_Tile_Stone_R",
+   "11.RoughnessDirtMask": "T_Default_Textured",
+   "12.Normal": "T_Tile_Stone_N",
+   "16.NormalDirt": "T_Rust_N",
+   "01.TextureDamage": "T_Tile_Stone_Damage_D",
+   "13.NormalDamage": "T_Tile_Stone_Damage_N",
+   "07.RoughnessFineMask": "T_Tile_Stone_Damage_R",
+   "01.TexturedHeight": "T_Tile_Stone_Damage_H",
+   "02.GrimeMask\\WaterMask": "T_Dirt_M_01"
+  }
+ ],
+ "Mesh_Chimney_01": [
+  [
+   120.0,
+   100.0,
+   170.64
+  ],
+  [
+   "Inst_Roof_02",
+   "Inst_Brick_01",
+   "Inst_Concrete_01"
+  ]
+ ],
+ "Mesh_Chimney_Cup": [
+  [
+   115.17,
+   125.64,
+   60.2
+  ],
+  [
+   "Inst_Roof_02"
+  ]
+ ],
+ "Mesh_Fence_01": [
+  [
+   80.0,
+   80.0,
+   271.89
+  ],
+  [
+   "Inst_Brick_01",
+   "Inst_StainedMetal_02",
+   "Inst_Concrete_01"
+  ]
+ ],
+ "Mesh_Molding_Exterior_01": [
+  [
+   1421.1,
+   1671.1,
+   40.18
+  ],
+  [
+   "Inst_Concrete_01"
+  ]
+ ],
+ "Mesh_Roof_01": [
+  [
+   333.99,
+   790.0,
+   49.55
+  ],
+  [
+   "Inst_Roof_01"
+  ]
+ ],
+ "Mesh_Street_light_01": [
+  [
+   57.15,
+   56.78,
+   374.99
+  ],
+  [
+   "Inst_Street_light_01",
+   "Inst_Plastic_Glossy_03"
+  ]
+ ],
+ "Mesh_Window_01": [
+  [
+   4.0,
+   114.34,
+   109.67
+  ],
+  [
+   "Inst_Window_01",
+   "Inst_Glass_02"
+  ]
+ ],
+ "Mesh_Window_Decor_01": [
+  [
+   27.58,
+   303.84,
+   360.0
+  ],
+  [
+   "Inst_Window_Decor_01"
+  ]
+ ],
+ "Mesh_Window_Frame_01": [
+  [
+   31.54,
+   160.0,
+   260.0
+  ],
+  [
+   "Inst_Glass_01",
+   "Inst_Window_01"
+  ]
+ ],
+ "MI_Meridian_Bottle": [
+  [
+   "Custom",
+   "UVTile",
+   "Normal_Multiply",
+   "RoughnessMultiply",
+   "GradientIndex",
+   "BaseColor_Brightness",
+   "FUZ_CoreDarkness",
+   "FUZ_Power",
+   "FUZ_EdgeBrightness",
+   "Metallic",
+   "Emis_Brightness",
+   "Emis_Power",
+   "SSAmount",
+   "Hue Shift",
+   "MetallicMultiply",
+   "FresnelExponent",
+   "SSMaskInfluence",
+   "Max Expensive Steps Debug Color",
+   "Height Ratio",
+   "Min Steps",
+   "Max Steps",
+   "SpecularRange",
+   "Reference Plane",
+   "AO Influence",
+   "OpacityMult"
+  ],
+  {
+   "Tex_RoughPack": "T_Fabric_Velvet_ORG",
+   "Tex_Normal": "T_Fabric_Velvet_N",
+   "Tex_BaseColor": "T_Fabric_Felt_BC",
+   "Tex_GradientMap": "T_Fabric_Velvet_GC",
+   "Tex_Emissive": "T_Fabric_Velvet_E",
+   "Tex_Height": "T_Fabric_Velvet_BCH",
+   "Tex_AmbientOcclusion": "T_Fabric_Velvet_AO"
+  }
+ ],
+ "MI_Meridian_Baize": [
+  [
+   "Custom",
+   "UVTile",
+   "Normal_Multiply",
+   "RoughnessMultiply",
+   "GradientIndex",
+   "BaseColor_Brightness",
+   "FUZ_CoreDarkness",
+   "FUZ_Power",
+   "FUZ_EdgeBrightness",
+   "Metallic",
+   "Emis_Brightness",
+   "Emis_Power",
+   "SSAmount",
+   "Hue Shift",
+   "MetallicMultiply",
+   "FresnelExponent",
+   "SSMaskInfluence",
+   "Max Expensive Steps Debug Color",
+   "Height Ratio",
+   "Min Steps",
+   "Max Steps",
+   "SpecularRange",
+   "Reference Plane",
+   "AO Influence",
+   "OpacityMult"
+  ],
+  {
+   "Tex_RoughPack": "T_Fabric_FeltFine_ORG",
+   "Tex_Normal": "T_Fabric_FeltFine_N",
+   "Tex_BaseColor": "T_Fabric_Felt_BC",
+   "Tex_GradientMap": "T_Fabric_FeltFine_GC",
+   "Tex_Emissive": "T_Fabric_FeltFine_E",
+   "Tex_Height": "T_Fabric_FeltFine_BCH",
+   "Tex_AmbientOcclusion": "T_Fabric_FeltFine_AO"
+  }
+ ],
+ "MI_PersianCarpets_V2": [
+  [
+   "Roughness Contrast",
+   "Roughness MIN",
+   "Roughness MAX",
+   "Metallic MIN",
+   "Metallic MAX",
+   "Metallic Contrast",
+   "Normal Intensity",
+   "Emissive Power",
+   "FurrNormal Intensity",
+   "FurrTile"
+  ],
+  {
+   "BaseColor": "T_persianCarpetV2_BaseColor",
+   "Normal": "T_persianCarpetV2_Normal",
+   "ORM": "T_persianCarpetV2_ORM",
+   "EmissiveMask": "T_Chandelier_Emissive",
+   "FurrNormal": "T_Furr_Normal"
+  }
+ ],
+ "MI_Meridian_Walnut": [
+  [
+   "Specular",
+   "Emission Intensity",
+   "Rim Falloff",
+   "Rim Base Opacity",
+   "Rim Opacity",
+   "Normal Strength"
+  ],
+  {
+   "ORM": "T_MAT_DESK01a_4096_ORM",
+   "Normal": "T_MAT_DESK01a_4096_N",
+   "Base Color": "T_MAT_DESK01a_4096_B",
+   "Emission Texture": "T_Mask",
+   "Rim Mask01": "T_RGB_Mask",
+   "Opacity Mask": "T_RGB_Mask",
+   "Color Mask01": "T_RGB_Mask",
+   "Emission Mask01": "T_RGB_Mask"
+  }
+ ],
+ "MI_Vintage_WallPaper01": [
+  [
+   "Specular",
+   "Emission Intensity",
+   "Rim Falloff",
+   "Rim Base Opacity",
+   "Rim Opacity",
+   "Normal Strength"
+  ],
+  {
+   "ORM": "T_WallPaper_2K_ORM",
+   "Normal": "T_WallPaper_2K_N",
+   "Base Color": "T_WallPaper_2K_B",
+   "Emission Texture": "T_Mask",
+   "Rim Mask01": "T_RGB_Mask",
+   "Opacity Mask": "T_RGB_Mask",
+   "Color Mask01": "T_RGB_Mask",
+   "Emission Mask01": "T_RGB_Mask"
+  }
+ ],
+ "MI_Meridian_Hide": [
+  [
+   "Roughness Contrast",
+   "Roughness MIN",
+   "Roughness MAX",
+   "Metallic MIN",
+   "Metallic MAX",
+   "Metallic Contrast",
+   "Normal Intensity",
+   "Emissive Power",
+   "FurrNormal Intensity",
+   "FurrTile"
+  ],
+  {
+   "BaseColor": "T_SofaCollection_BaseColor",
+   "Normal": "T_SofaCollection_Normal",
+   "ORM": "T_SofaCollection_ORM",
+   "EmissiveMask": "T_Chandelier_Emissive",
+   "FurrNormal": "T_Furr_Normal"
+  }
+ ]
+}

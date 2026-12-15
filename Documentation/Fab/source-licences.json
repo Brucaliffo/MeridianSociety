@@ -1,0 +1,124 @@
+{
+  "date": "2026-12-15",
+  "basis": "Owned in authenticated Fab My Library. Labels are listing metadata, not proof of the particular grant. Retain acquisition records. No new terms accepted. Do not redistribute source assets.",
+  "sources": [
+    {
+      "folder": "SICKA_mansion",
+      "listingId": "a9141c51-b4f0-4260-a762-326446710d8a",
+      "name": "SICKA MANSION",
+      "seller": "SICKA",
+      "fabUrl": "https://www.fab.com/listings/a9141c51-b4f0-4260-a762-326446710d8a",
+      "licenses": [
+        "personal",
+        "professional",
+        "legacy-uem"
+      ],
+      "distributionMethod": "complete_project",
+      "packages": 65,
+      "status": "Installed in UE 5.9 staging",
+      "sourceVersion": "5.9",
+      "method": "Epic Games Launcher Create Project",
+      "stagedAssets": 565,
+      "demo": "MAP_Mansion"
+    },
+    {
+      "folder": "Victorian_House",
+      "listingId": "b2760e03-30d9-42fb-be3f-857c21e3acc4",
+      "name": "Modular Victorian House",
+      "seller": "ZhenyaChistovsky",
+      "fabUrl": "https://www.fab.com/listings/b2760e03-30d9-42fb-be3f-857c21e3acc4",
+      "licenses": [
+        "personal",
+        "professional",
+        "legacy-uem"
+      ],
+      "distributionMethod": "complete_project",
+      "packages": 248,
+      "status": "Production including selected exterior architecture and lamp from local licensed staging copy",
+      "sourceVersion": "5.8",
+      "method": "Epic Games Launcher Create Project",
+      "stagedAssets": 1980,
+      "demo": "Demonstration_Map"
+    },
+    {
+      "folder": "VintageRoom",
+      "listingId": "881f6a80-ab70-4147-a513-55633fbd5f08",
+      "name": "Vintage Room ( Vintage Room Retro Interior Antique Vintages Antique Old Classic)",
+      "seller": "Cosmos by Leartes",
+      "fabUrl": "https://www.fab.com/listings/881f6a80-ab70-4147-a513-55633fbd5f08",
+      "licenses": [
+        "personal",
+        "professional",
+        "legacy-uem"
+      ],
+      "distributionMethod": "asset_pack",
+      "packages": 87,
+      "status": "Installed in UE 5.9 staging",
+      "sourceVersion": "5.8",
+      "method": "FabToolset.InstallFabListing",
+      "stagedAssets": 400,
+      "demo": "Showcase"
+    },
+    {
+      "folder": "OfficeScene",
+      "listingId": "c8ef3191-e74f-48a0-bcb8-fe2572286446",
+      "name": "Office Scene",
+      "seller": "Jaime Perez",
+      "fabUrl": "https://www.fab.com/listings/c8ef3191-e74f-48a0-bcb8-fe2572286446",
+      "licenses": [
+        "personal",
+        "professional",
+        "legacy-uem"
+      ],
+      "distributionMethod": "asset_pack",
+      "packages": 0,
+      "status": "Installed in UE 5.9 staging",
+      "sourceVersion": "5.8",
+      "method": "FabToolset.InstallFabListing",
+      "stagedAssets": 207,
+      "demo": "tests"
+    },
+    {
+      "folder": "Mediterranean",
+      "listingId": "896520e3-ebf0-4a3c-a4ef-7aa0aa552cf8",
+      "name": "Mediterranean Rustic Interior",
+      "seller": "Jaime Perez",
+      "fabUrl": "https://www.fab.com/listings/896520e3-ebf0-4a3c-a4ef-7aa0aa552cf8",
+      "licenses": [
+        "personal",
+        "professional",
+        "legacy-uem"
+      ],
+      "distributionMethod": "asset_pack",
+      "packages": 0,
+      "status": "Installed in UE 5.9 staging",
+      "sourceVersion": "5.8",
+      "method": "FabToolset.InstallFabListing",
+      "stagedAssets": 182,
+      "demo": "Mediterranean"
+    },
+    {
+      "folder": "FabricCollection",
+      "listingId": "9459d4f5-cf73-4593-b501-d8aec791420a",
+      "name": "56 Fabric & Textile Materials (4K PBR Collection)",
+      "seller": "RonanMahonArt",
+      "fabUrl": "https://www.fab.com/listings/9459d4f5-cf73-4593-b501-d8aec791420a",
+      "licenses": [
+        "personal",
+        "professional",
+        "legacy-uem"
+      ],
+      "distributionMethod": "asset_pack",
+      "packages": 20,
+      "status": "Production. Claret and green velvet, green fine felt, original dependencies",
+      "sourceVersion": "5.9",
+      "method": "FabToolset.InstallFabListing",
+      "stagedAssets": 2620,
+      "demo": "TheFabricCollection-Scans"
+    }
+  ],
+  "revision": "04 / active level, LS_Plates and LS_Meridian_Rain dependencies",
+  "unlisted": [],
+  "projectOwned": 49,
+  "phaseIV": "No new Fab acquisitions, purchases, licence acceptances or Megascans downloads. Vendor packages are byte-identical to the approved III inventory; all changes are project-owned under /Game/Meridian."
+}

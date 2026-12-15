@@ -1,0 +1,50 @@
+{
+ "note": "1920x1080, camera MS_Plate0, frame 0. Lumen uses 4 temporal samples; path tracer 256 and 512 spp, no denoise setting changed. Masked: fireplace opening and desk photo frames.",
+ "lumenVsPT512": {
+  "meanAbsDiff8bit": 4.63,
+  "pctPixelsOver10": 8.69,
+  "meanLuminanceRatio": 0.921
+ },
+ "lumenVsPT512Unmasked": {
+  "meanAbsDiff8bit": 4.83,
+  "pctPixelsOver10": 9.02,
+  "meanLuminanceRatio": 0.916
+ },
+ "pt256VsPT512": {
+  "meanAbsDiff8bit": 0.58,
+  "pctPixelsOver10": 0.02,
+  "meanLuminanceRatio": 0.999
+ },
+ "regions": {
+  "window": {
+   "meanAbsDiff8bit": 7.98,
+   "pctPixelsOver10": 23.91,
+   "meanLuminanceRatio": 0.904
+  },
+  "bookcase": {
+   "meanAbsDiff8bit": 3.5,
+   "pctPixelsOver10": 3.36,
+   "meanLuminanceRatio": 0.912
+  },
+  "desk": {
+   "meanAbsDiff8bit": 5.67,
+   "pctPixelsOver10": 9.11,
+   "meanLuminanceRatio": 0.906
+  },
+  "rug": {
+   "meanAbsDiff8bit": 6.43,
+   "pctPixelsOver10": 21.03,
+   "meanLuminanceRatio": 1.132
+  },
+  "hearthSurround": {
+   "meanAbsDiff8bit": 2.34,
+   "pctPixelsOver10": 1.02,
+   "meanLuminanceRatio": 0.992
+  },
+  "wallRight": {
+   "meanAbsDiff8bit": 6.77,
+   "pctPixelsOver10": 7.77,
+   "meanLuminanceRatio": 0.558
+  }
+ }
+}

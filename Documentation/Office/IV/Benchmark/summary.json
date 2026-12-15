@@ -1,0 +1,90 @@
+{
+ "1080p": {
+  "frames": 1500,
+  "warmupDiscarded": 300,
+  "FrameTime": {
+   "mean": 9.42,
+   "median": 9.4,
+   "p95": 9.97,
+   "p99": 10.22,
+   "max": 10.65
+  },
+  "GameThreadTime": {
+   "mean": 1.49,
+   "median": 1.47,
+   "p95": 1.6,
+   "p99": 1.71,
+   "max": 1.88
+  },
+  "RenderThreadTime": {
+   "mean": 9.41,
+   "median": 9.4,
+   "p95": 9.96,
+   "p99": 10.21,
+   "max": 10.64
+  },
+  "GPUTime": {
+   "mean": 8.92,
+   "median": 8.9,
+   "p95": 9.15,
+   "p99": 9.39,
+   "max": 9.56
+  },
+  "RHIThreadTime": {
+   "mean": 2.09,
+   "median": 2.03,
+   "p95": 2.47,
+   "p99": 2.66,
+   "max": 2.93
+  },
+  "fps": {
+   "mean": 106.2,
+   "p95frame": 100.3
+  },
+  "gpuPasses": []
+ },
+ "2160p": {
+  "frames": 1500,
+  "warmupDiscarded": 300,
+  "FrameTime": {
+   "mean": 31.32,
+   "median": 31.29,
+   "p95": 32.39,
+   "p99": 33.38,
+   "max": 34.47
+  },
+  "GameThreadTime": {
+   "mean": 1.64,
+   "median": 1.6,
+   "p95": 1.87,
+   "p99": 2.3,
+   "max": 4.11
+  },
+  "RenderThreadTime": {
+   "mean": 31.31,
+   "median": 31.27,
+   "p95": 32.25,
+   "p99": 33.07,
+   "max": 33.98
+  },
+  "GPUTime": {
+   "mean": 30.77,
+   "median": 30.73,
+   "p95": 31.33,
+   "p99": 31.79,
+   "max": 32.44
+  },
+  "RHIThreadTime": {
+   "mean": 2.05,
+   "median": 1.95,
+   "p95": 2.56,
+   "p99": 3.04,
+   "max": 3.79
+  },
+  "fps": {
+   "mean": 31.9,
+   "p95frame": 30.9
+  },
+  "gpuPasses": []
+ }
+}

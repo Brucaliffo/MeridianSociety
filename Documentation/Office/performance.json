@@ -1,0 +1,1020 @@
+{
+  "context": "UE 5.9 Slate editor ticks with live viewport, capped at 60 fps, not packaged",
+  "samples": 180,
+  "median_ms": 16.661,
+  "p95_ms": 16.987,
+  "mean_fps": 60.0,
+  "actors": 178,
+  "staticMeshComponents": 168,
+  "lod0": 283117,
+  "meshes": [
+    {
+      "label": "MS_SM_Vintage_Floor_Module_3x3",
+      "mesh": "/Game/VintageRoom/Meshes/SM_Vintage_Floor_Module_3x3.SM_Vintage_Floor_Module_3x3",
+      "triangles": 12,
+      "location": "<Struct 'Vector' (0x00000248A0040C98) {x: -300.000000, y: 0.000000, z: -0.000049}>"
+    },
+    {
+      "label": "MS_SM_Vintage_Celing_Module_3x3",
+      "mesh": "/Game/VintageRoom/Meshes/SM_Vintage_Celing_Module_3x3.SM_Vintage_Celing_Module_3x3",
+      "triangles": 344,
+      "location": "<Struct 'Vector' (0x00000248A0040B08) {x: -299.999985, y: -0.000076, z: 340.237929}>"
+    },
+    {
+      "label": "MS_SM_Vintage_Floor_Module_3x3",
+      "mesh": "/Game/VintageRoom/Meshes/SM_Vintage_Floor_Module_3x3.SM_Vintage_Floor_Module_3x3",
+      "triangles": 12,
+      "location": "<Struct 'Vector' (0x00000248A0040E28) {x: -300.000000, y: 250.000000, z: -0.000049}>"
+    },
+    {
+      "label": "MS_SM_Vintage_Celing_Module_3x3",
+      "mesh": "/Game/VintageRoom/Meshes/SM_Vintage_Celing_Module_3x3.SM_Vintage_Celing_Module_3x3",
+      "triangles": 344,
+      "location": "<Struct 'Vector' (0x00000248A0040E78) {x: -299.999985, y: 249.999924, z: 340.237929}>"
+    },
+    {
+      "label": "MS_SM_Vintage_Floor_Module_3x3",
+      "mesh": "/Game/VintageRoom/Meshes/SM_Vintage_Floor_Module_3x3.SM_Vintage_Floor_Module_3x3",
+      "triangles": 12,
+      "location": "<Struct 'Vector' (0x00000248A0040AB8) {x: 0.000000, y: 0.000000, z: -0.000049}>"
+    },
+    {
+      "label": "MS_SM_Vintage_Celing_Module_3x3",
+      "mesh": "/Game/VintageRoom/Meshes/SM_Vintage_Celing_Module_3x3.SM_Vintage_Celing_Module_3x3",
+      "triangles": 344,
+      "location": "<Struct 'Vector' (0x00000248A0040BA8) {x: 0.000015, y: -0.000076, z: 340.237929}>"
+    },
+    {
+      "label": "MS_SM_Vintage_Floor_Module_3x3",
+      "mesh": "/Game/VintageRoom/Meshes/SM_Vintage_Floor_Module_3x3.SM_Vintage_Floor_Module_3x3",
+      "triangles": 12,
+      "location": "<Struct 'Vector' (0x00000248A0040748) {x: 0.000000, y: 250.000000, z: -0.000049}>"
+    },
+    {
+      "label": "MS_SM_Vintage_Celing_Module_3x3",
+      "mesh": "/Game/VintageRoom/Meshes/SM_Vintage_Celing_Module_3x3.SM_Vintage_Celing_Module_3x3",
+      "triangles": 344,
+      "location": "<Struct 'Vector' (0x00000248A0040928) {x: 0.000015, y: 249.999924, z: 340.237929}>"
+    },
+    {
+      "label": "MS_SM_Vintage_Wall_Module_3x3",
+      "mesh": "/Game/VintageRoom/Meshes/SM_Vintage_Wall_Module_3x3.SM_Vintage_Wall_Module_3x3",
+      "triangles": 662,
+      "location": "<Struct 'Vector' (0x00000248A0040978) {x: 300.003100, y: -249.999924, z: 0.000000}>"
+    },
+    {
+      "label": "MS_SM_Vintage_Wall_Module_3x3",
+      "mesh": "/Game/VintageRoom/Meshes/SM_Vintage_Wall_Module_3x3.SM_Vintage_Wall_Module_3x3",
+      "triangles": 662,
+      "location": "<Struct 'Vector' (0x00000248A0040A18) {x: 300.003100, y: 0.000076, z: 0.000000}>"
+    },
+    {
+      "label": "MS_SM_Vintage_Wall_Module_3x3",
+      "mesh": "/Game/VintageRoom/Meshes/SM_Vintage_Wall_Module_3x3.SM_Vintage_Wall_Module_3x3",
+      "triangles": 662,
+      "location": "<Struct 'Vector' (0x00000248A0041148) {x: -0.000092, y: 250.003100, z: 0.000000}>"
+    },
+    {
+      "label": "MS_SM_Vintage_Wall_Module_3x3",
+      "mesh": "/Game/VintageRoom/Meshes/SM_Vintage_Wall_Module_3x3.SM_Vintage_Wall_Module_3x3",
+      "triangles": 662,
+      "location": "<Struct 'Vector' (0x00000248A00409C8) {x: 299.999908, y: 250.003100, z: 0.000000}>"
+    },
+    {
+      "label": "MS_SM_Vintage_Wall_Module_1_5x3",
+      "mesh": "/Game/VintageRoom/Meshes/SM_Vintage_Wall_Module_1_5x3.SM_Vintage_Wall_Module_1_5x3",
+      "triangles": 446,
+      "location": "<Struct 'Vector' (0x00000248A0040A68) {x: -299.999954, y: -250.013100, z: 0.000000}>"
+    },
+    {
+      "label": "MS_SM_Vintage_Wall_Module_Window01_1_5x3",
+      "mesh": "/Game/VintageRoom/Meshes/SM_Vintage_Wall_Module_Window01_1_5x3.SM_Vintage_Wall_Module_Window01_1_5x3",
+      "triangles": 3052,
+      "location": "<Struct 'Vector' (0x00000248A0040A68) {x: -149.999969, y: -250.691232, z: 0.000000}>"
+    },
+    {
+      "label": "MS_SM_Vintage_Wall_Module_Window01_1_5x3",
+      "mesh": "/Game/VintageRoom/Meshes/SM_Vintage_Wall_Module_Window01_1_5x3.SM_Vintage_Wall_Module_Window01_1_5x3",
+      "triangles": 3052,
+      "location": "<Struct 'Vector' (0x00000248A0040A68) {x: 0.000031, y: -250.691232, z: 0.000000}>"
+    },
+    {
+      "label": "MS_SM_Vintage_Wall_Module_1_5x3",
+      "mesh": "/Game/VintageRoom/Meshes/SM_Vintage_Wall_Module_1_5x3.SM_Vintage_Wall_Module_1_5x3",
+      "triangles": 446,
+      "location": "<Struct 'Vector' (0x00000248A0040B58) {x: 150.000046, y: -250.013100, z: 0.000000}>"
+    },
+    {
+      "label": "MS_SM_Vintage_Wall_Module_1_5x3",
+      "mesh": "/Game/VintageRoom/Meshes/SM_Vintage_Wall_Module_1_5x3.SM_Vintage_Wall_Module_1_5x3",
+      "triangles": 446,
+      "location": "<Struct 'Vector' (0x00000248A0040BF8) {x: -300.013100, y: -83.335051, z: 0.000000}>"
+    },
+    {
+      "label": "MS_SM_Vintage_Wall_Module_Door01_1_5x3",
+      "mesh": "/Game/VintageRoom/Meshes/SM_Vintage_Wall_Module_Door01_1_5x3.SM_Vintage_Wall_Module_Door01_1_5x3",
+      "triangles": 2782,
+      "location": "<Struct 'Vector' (0x00000248A0040C48) {x: -300.013100, y: 83.334966, z: 0.000017}>"
+    },
+    {
+      "label": "MS_SM_Vintage_Wall_Module_1_5x3",
+      "mesh": "/Game/VintageRoom/Meshes/SM_Vintage_Wall_Module_1_5x3.SM_Vintage_Wall_Module_1_5x3",
+      "triangles": 446,
+      "location": "<Struct 'Vector' (0x00000248A0040CE8) {x: -300.013100, y: 250.004949, z: 0.000000}>"
+    },
+    {
+      "label": "MS_SM_Vintage_Door01",
+      "mesh": "/Game/VintageRoom/Meshes/SM_Vintage_Door01.SM_Vintage_Door01",
+      "triangles": 6606,
+      "location": "<Struct 'Vector' (0x00000248A0040CE8) {x: -302.323860, y: 50.263025, z: 0.000000}>"
+    },
+    {
+      "label": "MS_Surface",
+      "mesh": "/Engine/BasicShapes/Plane.Plane",
+      "triangles": 2,
+      "location": "<Struct 'Vector' (0x00000248A0040EC8) {x: -75.000000, y: -288.000000, z: 174.000000}>"
+    },
+    {
+      "label": "MS_Surface",
+      "mesh": "/Engine/BasicShapes/Plane.Plane",
+      "triangles": 2,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 75.000000, y: -288.000000, z: 174.000000}>"
+    },
+    {
+      "label": "MS_Mesh_Curtain_05",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Curtain_05.Mesh_Curtain_05",
+      "triangles": 2064,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: -132.123656, y: -233.054612, z: 311.330393}>"
+    },
+    {
+      "label": "MS_Mesh_Curtain_06",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Curtain_06.Mesh_Curtain_06",
+      "triangles": 2064,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 135.126769, y: -231.903706, z: 311.119334}>"
+    },
+    {
+      "label": "MS_SM_PersianCarpet_Big",
+      "mesh": "/Game/SICKA_mansion/StaticMeshes/SM_PersianCarpet_Big.SM_PersianCarpet_Big",
+      "triangles": 2112,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 12.449148, y: 16.567581, z: -0.562016}>"
+    },
+    {
+      "label": "MS_SM_Bookshelf_Double",
+      "mesh": "/Game/SICKA_mansion/StaticMeshes/SM_Bookshelf_Double.SM_Bookshelf_Double",
+      "triangles": 4668,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 245.893221, y: 10.059700, z: 0.000000}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 257.250493, y: -203.010881, z: 77.491522}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 257.303922, y: -197.810881, z: 77.498043}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 257.304627, y: -192.610881, z: 77.495071}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 255.887466, y: -187.410881, z: 77.490519}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 256.304698, y: -182.210881, z: 77.494348}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 256.698845, y: -177.010881, z: 77.495501}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 257.063486, y: -171.810881, z: 77.497703}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 256.446569, y: -166.610881, z: 77.493233}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 257.135043, y: -161.410881, z: 77.492912}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 255.777698, y: -156.210881, z: 77.488746}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 255.799967, y: -151.010881, z: 77.488435}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 256.267702, y: -145.810881, z: 77.496498}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 256.991051, y: -140.610881, z: 77.492143}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 257.128985, y: -135.410881, z: 77.492271}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 257.088369, y: -130.210881, z: 77.492990}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 256.877861, y: -125.010881, z: 77.488842}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 256.310013, y: -119.810881, z: 77.492873}>"
+    },
+    {
+      "label": "MS_SM_BookPile6",
+      "mesh": "/Game/SICKA_mansion/StaticMeshes/SM_BookPile6.SM_BookPile6",
+      "triangles": 820,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 262.000000, y: -168.000000, z: 120.840000}>"
+    },
+    {
+      "label": "MS_SM_BookPile8",
+      "mesh": "/Game/SICKA_mansion/StaticMeshes/SM_BookPile8.SM_BookPile8",
+      "triangles": 246,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 261.000000, y: -122.000000, z: 120.840000}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 256.890977, y: -203.010881, z: 162.608712}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 256.408958, y: -197.810881, z: 162.616456}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 256.823998, y: -192.610881, z: 162.616774}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 257.612124, y: -187.410881, z: 162.611930}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 256.335454, y: -182.210881, z: 162.614068}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 256.361444, y: -177.010881, z: 162.610053}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 256.674966, y: -171.810881, z: 162.613161}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 257.287208, y: -166.610881, z: 162.612735}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 256.592076, y: -161.410881, z: 162.610740}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 256.076169, y: -156.210881, z: 162.611118}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 256.099358, y: -151.010881, z: 162.609025}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 255.903101, y: -145.810881, z: 162.614398}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 256.997470, y: -140.610881, z: 162.608913}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 257.644867, y: -135.410881, z: 162.613467}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 256.318628, y: -130.210881, z: 162.610754}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 256.122252, y: -125.010881, z: 162.615703}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 256.251211, y: -119.810881, z: 162.608262}>"
+    },
+    {
+      "label": "MS_SM_BookPile1",
+      "mesh": "/Game/SICKA_mansion/StaticMeshes/SM_BookPile1.SM_BookPile1",
+      "triangles": 1394,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 262.000000, y: -168.000000, z: 203.680000}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 254.686493, y: -202.989119, z: 244.692029}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 255.206512, y: -197.789119, z: 244.691274}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 255.684773, y: -192.589119, z: 244.698419}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 255.729919, y: -187.389119, z: 244.689924}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 254.368454, y: -182.189119, z: 244.690059}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 255.375419, y: -176.989119, z: 244.696979}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 254.683636, y: -171.789119, z: 244.694973}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 255.478383, y: -166.589119, z: 244.694837}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 255.793001, y: -161.389119, z: 244.693065}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 255.106534, y: -156.189119, z: 244.688378}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 256.246494, y: -150.989119, z: 244.695310}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 255.208866, y: -145.789119, z: 244.695534}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 254.878930, y: -140.589119, z: 244.695289}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 254.920574, y: -135.389119, z: 244.697938}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 255.572207, y: -130.189119, z: 244.694118}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 255.390213, y: -124.989119, z: 244.694034}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 255.995134, y: -119.789119, z: 244.697773}>"
+    },
+    {
+      "label": "MS_SM_BookPile6",
+      "mesh": "/Game/SICKA_mansion/StaticMeshes/SM_BookPile6.SM_BookPile6",
+      "triangles": 820,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 262.000000, y: -54.000000, z: 77.520000}>"
+    },
+    {
+      "label": "MS_SM_BookPile8",
+      "mesh": "/Game/SICKA_mansion/StaticMeshes/SM_BookPile8.SM_BookPile8",
+      "triangles": 246,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 261.000000, y: -8.000000, z: 77.520000}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 255.790697, y: -89.010881, z: 120.812914}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 257.439770, y: -83.810881, z: 120.811876}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 256.858495, y: -78.610881, z: 120.815393}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 256.787899, y: -73.410881, z: 120.814301}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 257.270803, y: -68.210881, z: 120.808366}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 256.732870, y: -63.010881, z: 120.815352}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 255.772538, y: -57.810881, z: 120.817938}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 256.362945, y: -52.610881, z: 120.814914}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 257.423543, y: -47.410881, z: 120.814237}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 256.901844, y: -42.210881, z: 120.808244}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 257.451634, y: -37.010881, z: 120.817076}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 255.720044, y: -31.810881, z: 120.809543}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 257.117890, y: -26.610881, z: 120.814226}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 257.032172, y: -21.410881, z: 120.812731}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 257.145086, y: -16.210881, z: 120.817312}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 255.702595, y: -11.010881, z: 120.811389}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 256.806006, y: -5.810881, z: 120.811325}>"
+    },
+    {
+      "label": "MS_SM_BookPile4",
+      "mesh": "/Game/SICKA_mansion/StaticMeshes/SM_BookPile4.SM_BookPile4",
+      "triangles": 1230,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 262.000000, y: -54.000000, z: 162.640000}>"
+    },
+    {
+      "label": "MS_SM_BookPile8",
+      "mesh": "/Game/SICKA_mansion/StaticMeshes/SM_BookPile8.SM_BookPile8",
+      "triangles": 246,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 261.000000, y: -8.000000, z: 162.640000}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 256.065040, y: -89.010881, z: 203.654542}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 256.373108, y: -83.810881, z: 203.652475}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 256.841769, y: -78.610881, z: 203.657835}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 256.930237, y: -73.410881, z: 203.649233}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 257.524212, y: -68.210881, z: 203.657857}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 257.086591, y: -63.010881, z: 203.648407}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 256.562022, y: -57.810881, z: 203.651426}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 257.296857, y: -52.610881, z: 203.654260}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 256.094354, y: -47.410881, z: 203.649589}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 257.554567, y: -42.210881, z: 203.652169}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 256.794649, y: -37.010881, z: 203.653594}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 255.817882, y: -31.810881, z: 203.657473}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 257.328425, y: -26.610881, z: 203.657292}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 257.611503, y: -21.410881, z: 203.653200}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 256.754612, y: -16.210881, z: 203.653728}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 255.788567, y: -11.010881, z: 203.652988}>"
+    },
+    {
+      "label": "MS_Mesh_Book",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Book.Mesh_Book",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 256.412522, y: -5.810881, z: 203.655154}>"
+    },
+    {
+      "label": "MS_SM_BookPile6",
+      "mesh": "/Game/SICKA_mansion/StaticMeshes/SM_BookPile6.SM_BookPile6",
+      "triangles": 820,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 262.000000, y: -54.000000, z: 244.720000}>"
+    },
+    {
+      "label": "MS_SM_BookPile8",
+      "mesh": "/Game/SICKA_mansion/StaticMeshes/SM_BookPile8.SM_BookPile8",
+      "triangles": 246,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 261.000000, y: -8.000000, z: 244.720000}>"
+    },
+    {
+      "label": "MS_Mesh_Fireplace_03",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Fireplace_03.Mesh_Fireplace_03",
+      "triangles": 2196,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 294.499998, y: 119.000000, z: -0.000028}>"
+    },
+    {
+      "label": "MS_Mesh_Fireplace_02",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Fireplace_02.Mesh_Fireplace_02",
+      "triangles": 2242,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 281.562798, y: 119.001325, z: 0.002800}>"
+    },
+    {
+      "label": "MS_Mesh_Coals",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Coals.Mesh_Coals",
+      "triangles": 1839,
+      "location": "<Struct 'Vector' (0x00000248A0040F68) {x: 295.213497, y: 119.039104, z: 3.667477}>"
+    },
+    {
+      "label": "MS_Mesh_FireplaceItems_01",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_FireplaceItems_01.Mesh_FireplaceItems_01",
+      "triangles": 992,
+      "location": "<Struct 'Vector' (0x00000248A0040FB8) {x: 237.999998, y: 203.000001, z: -0.048269}>"
+    },
+    {
+      "label": "MS_Mesh_FireplaceItems_02",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_FireplaceItems_02.Mesh_FireplaceItems_02",
+      "triangles": 2176,
+      "location": "<Struct 'Vector' (0x00000248A0041058) {x: 233.232143, y: 31.479480, z: -0.047245}>"
+    },
+    {
+      "label": "MS_Mesh_Logs",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Logs.Mesh_Logs",
+      "triangles": 364,
+      "location": "<Struct 'Vector' (0x00000248A0041058) {x: 269.950184, y: 114.758271, z: 5.441208}>"
+    },
+    {
+      "label": "MS_SM_GrandpaClock",
+      "mesh": "/Game/SICKA_mansion/StaticMeshes/SM_GrandpaClock.SM_GrandpaClock",
+      "triangles": 23917,
+      "location": "<Struct 'Vector' (0x00000248A0041058) {x: -208.000000, y: -215.200443, z: 0.000000}>"
+    },
+    {
+      "label": "MS_SM_PaintingLong",
+      "mesh": "/Game/SICKA_mansion/StaticMeshes/SM_PaintingLong.SM_PaintingLong",
+      "triangles": 706,
+      "location": "<Struct 'Vector' (0x00000248A0041058) {x: 149.000000, y: 243.060442, z: 204.994987}>"
+    },
+    {
+      "label": "MS_SM_PaintingMedium",
+      "mesh": "/Game/SICKA_mansion/StaticMeshes/SM_PaintingMedium.SM_PaintingMedium",
+      "triangles": 706,
+      "location": "<Struct 'Vector' (0x00000248A0041058) {x: -14.000000, y: 242.677989, z: 198.495028}>"
+    },
+    {
+      "label": "MS_SM_PaintingSquare",
+      "mesh": "/Game/SICKA_mansion/StaticMeshes/SM_PaintingSquare.SM_PaintingSquare",
+      "triangles": 706,
+      "location": "<Struct 'Vector' (0x00000248A0041058) {x: -111.999997, y: 242.967655, z: 158.771728}>"
+    },
+    {
+      "label": "MS_SM_BrooklynSofa_Small",
+      "mesh": "/Game/SICKA_mansion/StaticMeshes/SM_BrooklynSofa_Small.SM_BrooklynSofa_Small",
+      "triangles": 3183,
+      "location": "<Struct 'Vector' (0x00000248A00410A8) {x: -49.000000, y: 163.000000, z: 3.000000}>"
+    },
+    {
+      "label": "MS_SM_Side_Table_01",
+      "mesh": "/Game/VintageRoom/Meshes/SM_Side_Table_01.SM_Side_Table_01",
+      "triangles": 11550,
+      "location": "<Struct 'Vector' (0x00000248A00410A8) {x: -153.864622, y: 183.241341, z: 0.000003}>"
+    },
+    {
+      "label": "MS_Mesh_Flower_04",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Flower_04.Mesh_Flower_04",
+      "triangles": 5477,
+      "location": "<Struct 'Vector' (0x00000248A00410A8) {x: -153.536755, y: 183.423132, z: 77.275059}>"
+    },
+    {
+      "label": "MS_Mesh_Chandelier",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Chandelier.Mesh_Chandelier",
+      "triangles": 12364,
+      "location": "<Struct 'Vector' (0x00000248A00410A8) {x: -14.000000, y: 0.000000, z: 335.930885}>"
+    },
+    {
+      "label": "MS_SM_Desk_01a",
+      "mesh": "/Game/VintageRoom/Meshes/SM_Desk_01a.SM_Desk_01a",
+      "triangles": 20908,
+      "location": "<Struct 'Vector' (0x00000248A00410A8) {x: 44.000000, y: -60.000000, z: 2.818307}>"
+    },
+    {
+      "label": "MS_Mesh_Armchair_02",
+      "mesh": "/Game/Victorian_House/Meshes/Furniture/Mesh_Armchair_02.Mesh_Armchair_02",
+      "triangles": 12808,
+      "location": "<Struct 'Vector' (0x00000248A00410A8) {x: 137.064353, y: -34.995480, z: 2.843258}>"
+    },
+    {
+      "label": "MS_Mesh_Table_Lamp",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Table_Lamp.Mesh_Table_Lamp",
+      "triangles": 2540,
+      "location": "<Struct 'Vector' (0x00000248A00410A8) {x: 41.000000, y: 5.000000, z: 80.800000}>"
+    },
+    {
+      "label": "MS_Mesh_Notebook",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Notebook.Mesh_Notebook",
+      "triangles": 250,
+      "location": "<Struct 'Vector' (0x00000248A00410A8) {x: 52.000000, y: -54.000000, z: 81.000000}>"
+    },
+    {
+      "label": "MS_Mesh_Inkwell",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Inkwell.Mesh_Inkwell",
+      "triangles": 736,
+      "location": "<Struct 'Vector' (0x00000248A00410A8) {x: 53.657176, y: -84.451367, z: 81.000000}>"
+    },
+    {
+      "label": "MS_Mesh_Pen",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Pen.Mesh_Pen",
+      "triangles": 242,
+      "location": "<Struct 'Vector' (0x00000248A00410A8) {x: 66.899378, y: -69.963851, z: 82.466030}>"
+    },
+    {
+      "label": "MS_Mesh_Manuscript_05",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Manuscript_05.Mesh_Manuscript_05",
+      "triangles": 48,
+      "location": "<Struct 'Vector' (0x00000248A00410A8) {x: 40.071636, y: -12.733230, z: 85.680398}>"
+    },
+    {
+      "label": "MS_Mesh_PaperFolder",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_PaperFolder.Mesh_PaperFolder",
+      "triangles": 302,
+      "location": "<Struct 'Vector' (0x00000248A00410A8) {x: 21.000000, y: -109.000000, z: 80.881508}>"
+    },
+    {
+      "label": "MS_SM_BookPile16",
+      "mesh": "/Game/SICKA_mansion/StaticMeshes/SM_BookPile16.SM_BookPile16",
+      "triangles": 328,
+      "location": "<Struct 'Vector' (0x00000248A00410A8) {x: 51.000000, y: -126.000000, z: 81.000000}>"
+    },
+    {
+      "label": "MS_SM_Camera",
+      "mesh": "/Game/VintageRoom/Meshes/SM_Camera.SM_Camera",
+      "triangles": 21719,
+      "location": "<Struct 'Vector' (0x00000248A00410A8) {x: 21.723682, y: -74.878708, z: 81.000000}>"
+    },
+    {
+      "label": "MS_SM_Pipe_01a",
+      "mesh": "/Game/VintageRoom/Meshes/SM_Pipe_01a.SM_Pipe_01a",
+      "triangles": 1410,
+      "location": "<Struct 'Vector' (0x00000248A00410A8) {x: 12.826353, y: -64.771608, z: 81.000000}>"
+    },
+    {
+      "label": "MS_Mesh_Manuscript_02",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Manuscript_02.Mesh_Manuscript_02",
+      "triangles": 7,
+      "location": "<Struct 'Vector' (0x00000248A00410A8) {x: 42.371125, y: -85.115215, z: 81.066000}>"
+    },
+    {
+      "label": "MS_SM_Side_Table_01",
+      "mesh": "/Game/VintageRoom/Meshes/SM_Side_Table_01.SM_Side_Table_01",
+      "triangles": 11550,
+      "location": "<Struct 'Vector' (0x00000248A00410A8) {x: 187.187251, y: -188.257053, z: 0.000004}>"
+    },
+    {
+      "label": "MS_SM_Gramophone",
+      "mesh": "/Game/SICKA_mansion/StaticMeshes/SM_Gramophone.SM_Gramophone",
+      "triangles": 30281,
+      "location": "<Struct 'Vector' (0x00000248A00410A8) {x: 188.487983, y: -183.249616, z: 86.199994}>"
+    },
+    {
+      "label": "MS_Mesh_Manuscript_01",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Manuscript_01.Mesh_Manuscript_01",
+      "triangles": 12,
+      "location": "<Struct 'Vector' (0x00000248A00410A8) {x: -7.887547, y: -103.427030, z: 3.200000}>"
+    },
+    {
+      "label": "MS_Mesh_Manuscript_03",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Manuscript_03.Mesh_Manuscript_03",
+      "triangles": 7,
+      "location": "<Struct 'Vector' (0x00000248A00410A8) {x: -13.671820, y: -83.290803, z: 3.400000}>"
+    },
+    {
+      "label": "MS_SM_Suitcase",
+      "mesh": "/Game/VintageRoom/Meshes/SM_Suitcase.SM_Suitcase",
+      "triangles": 13724,
+      "location": "<Struct 'Vector' (0x00000248A00410A8) {x: 190.159673, y: -127.750913, z: 2.995601}>"
+    },
+    {
+      "label": "MS_SM_PaintingMedium",
+      "mesh": "/Game/SICKA_mansion/StaticMeshes/SM_PaintingMedium.SM_PaintingMedium",
+      "triangles": 706,
+      "location": "<Struct 'Vector' (0x00000248A00410A8) {x: 239.616599, y: 119.000000, z: 221.537893}>"
+    },
+    {
+      "label": "MS_Mesh_Clock",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Clock.Mesh_Clock",
+      "triangles": 3291,
+      "location": "<Struct 'Vector' (0x00000248A00410A8) {x: 222.463947, y: 119.000000, z: 141.000000}>"
+    },
+    {
+      "label": "MS_Mesh_Candlestick_01",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Candlestick_01.Mesh_Candlestick_01",
+      "triangles": 1668,
+      "location": "<Struct 'Vector' (0x00000248A00410A8) {x: 226.000000, y: 56.000000, z: 140.980934}>"
+    },
+    {
+      "label": "MS_Mesh_Candlestick_01",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Candlestick_01.Mesh_Candlestick_01",
+      "triangles": 1668,
+      "location": "<Struct 'Vector' (0x00000248A00410A8) {x: 226.000000, y: 182.000000, z: 140.980934}>"
+    },
+    {
+      "label": "MS_SM_MagnifyingGlass_01a",
+      "mesh": "/Game/VintageRoom/Meshes/SM_MagnifyingGlass_01a.SM_MagnifyingGlass_01a",
+      "triangles": 2320,
+      "location": "<Struct 'Vector' (0x00000248A0041198) {x: 49.247452, y: -41.759950, z: 84.000001}>"
+    },
+    {
+      "label": "MS_Mesh_Newspaper",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Newspaper.Mesh_Newspaper",
+      "triangles": 196,
+      "location": "<Struct 'Vector' (0x00000248A0041198) {x: 188.000000, y: 8.000000, z: 34.400000}>"
+    },
+    {
+      "label": "MS_Mesh_Manuscript_04",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Manuscript_04.Mesh_Manuscript_04",
+      "triangles": 192,
+      "location": "<Struct 'Vector' (0x00000248A0041198) {x: 15.629592, y: 13.854643, z: 81.013653}>"
+    },
+    {
+      "label": "MS_Mesh_Picture_07",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Picture_07.Mesh_Picture_07",
+      "triangles": 162,
+      "location": "<Struct 'Vector' (0x00000248A0041198) {x: 73.466249, y: -18.922203, z: 81.000075}>"
+    },
+    {
+      "label": "MS_SM_BookPile",
+      "mesh": "/Game/SICKA_mansion/StaticMeshes/SM_BookPile.SM_BookPile",
+      "triangles": 82,
+      "location": "<Struct 'Vector' (0x00000248A0041198) {x: 62.000000, y: 16.000000, z: 81.000000}>"
+    },
+    {
+      "label": "MS_Cube",
+      "mesh": "/Engine/BasicShapes/Cube.Cube",
+      "triangles": 48,
+      "location": "<Struct 'Vector' (0x00000248A00411E8) {x: 289.000000, y: 119.000000, z: 62.500000}>"
+    },
+    {
+      "label": "MS_Mesh_Picture_06",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Picture_06.Mesh_Picture_06",
+      "triangles": 162,
+      "location": "<Struct 'Vector' (0x00000248A00411E8) {x: 24.069986, y: -40.552328, z: 81.001104}>"
+    },
+    {
+      "label": "MS_SM_BookPile18",
+      "mesh": "/Game/SICKA_mansion/StaticMeshes/SM_BookPile18.SM_BookPile18",
+      "triangles": 246,
+      "location": "<Struct 'Vector' (0x00000248A00411E8) {x: 192.000000, y: 8.000000, z: 0.000000}>"
+    },
+    {
+      "label": "MS_Mesh_Newspapers",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Newspapers.Mesh_Newspapers",
+      "triangles": 396,
+      "location": "<Struct 'Vector' (0x00000248A00411E8) {x: 192.000002, y: 7.999999, z: 21.017516}>"
+    },
+    {
+      "label": "MS_Mesh_Wall_Lamp_01",
+      "mesh": "/Game/Victorian_House/Meshes/DecorativeElements/Mesh_Wall_Lamp_01.Mesh_Wall_Lamp_01",
+      "triangles": 2086,
+      "location": "<Struct 'Vector' (0x00000248A00411E8) {x: 71.999995, y: 242.452227, z: 181.674230}>"
+    },
+    {
+      "label": "MS_SM_TravelCase_Basic",
+      "mesh": "/Game/SICKA_mansion/StaticMeshes/SM_TravelCase_Basic.SM_TravelCase_Basic",
+      "triangles": 19452,
+      "location": "<Struct 'Vector' (0x00000248A00411E8) {x: -207.000000, y: 210.000000, z: 0.000000}>"
+    },
+    {
+      "label": "MS_View",
+      "mesh": "/Engine/EditorMeshes/Camera/SM_CineCam.SM_CineCam",
+      "triangles": 6252,
+      "location": "<Struct 'Vector' (0x00000248A00411E8) {x: -264.000000, y: 107.000000, z: 139.000000}>"
+    },
+    {
+      "label": "MS_Memorandum",
+      "mesh": "/Engine/BasicShapes/Plane.Plane",
+      "triangles": 2,
+      "location": "<Struct 'Vector' (0x00000248A0041238) {x: 21.000000, y: -109.000000, z: 88.850000}>"
+    }
+  ]
+}

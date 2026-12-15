@@ -1,0 +1,3971 @@
+[
+ {
+  "actor": "EXT_Attic",
+  "asset": "Cube",
+  "count": 18,
+  "triangles": 48,
+  "lods": 1,
+  "resolutions": "No maps reported",
+  "geometry": "Facade modules",
+  "surface": "Repetitive courses and paint",
+  "period": "Loose period fit",
+  "camera": "Through glass only. Replace with surveyed facade kit.",
+  "materials": [
+   "/Game/Meridian/Review03/M_Recess.M_Recess"
+  ],
+  "textures": {}
+ },
+ {
+  "actor": "EXT_Attic",
+  "asset": "Cube",
+  "count": 36,
+  "triangles": 48,
+  "lods": 1,
+  "resolutions": "No maps reported",
+  "geometry": "Facade modules",
+  "surface": "Repetitive courses and paint",
+  "period": "Loose period fit",
+  "camera": "Through glass only. Replace with surveyed facade kit.",
+  "materials": [
+   "/Game/Meridian/Review03/M_Sash.M_Sash"
+  ],
+  "textures": {}
+ },
+ {
+  "actor": "EXT_Attic",
+  "asset": "Cube",
+  "count": 36,
+  "triangles": 48,
+  "lods": 1,
+  "resolutions": "No maps reported",
+  "geometry": "Facade modules",
+  "surface": "Repetitive courses and paint",
+  "period": "Loose period fit",
+  "camera": "Through glass only. Replace with surveyed facade kit.",
+  "materials": [
+   "/Game/Meridian/Review03/M_WetSlate.M_WetSlate"
+  ],
+  "textures": {}
+ },
+ {
+  "actor": "EXT_Blind",
+  "asset": "Plane",
+  "count": 18,
+  "triangles": 2,
+  "lods": 1,
+  "resolutions": "No maps reported",
+  "geometry": "Scenic layer",
+  "surface": "Weather, haze or furnishing",
+  "period": "Scenic",
+  "camera": "View through windows only.",
+  "materials": [
+   "/Game/Meridian/Review03/M_Recess.M_Recess"
+  ],
+  "textures": {}
+ },
+ {
+  "actor": "EXT_Blind",
+  "asset": "Plane",
+  "count": 2,
+  "triangles": 2,
+  "lods": 1,
+  "resolutions": "No maps reported",
+  "geometry": "Scenic layer",
+  "surface": "Weather, haze or furnishing",
+  "period": "Scenic",
+  "camera": "View through windows only.",
+  "materials": [
+   "/Game/Meridian/Review04/M_Interior0.M_Interior0"
+  ],
+  "textures": {}
+ },
+ {
+  "actor": "EXT_Blind",
+  "asset": "Plane",
+  "count": 4,
+  "triangles": 2,
+  "lods": 1,
+  "resolutions": "No maps reported",
+  "geometry": "Scenic layer",
+  "surface": "Weather, haze or furnishing",
+  "period": "Scenic",
+  "camera": "View through windows only.",
+  "materials": [
+   "/Game/Meridian/Review04/M_Interior1.M_Interior1"
+  ],
+  "textures": {}
+ },
+ {
+  "actor": "EXT_Blind",
+  "asset": "Plane",
+  "count": 3,
+  "triangles": 2,
+  "lods": 1,
+  "resolutions": "No maps reported",
+  "geometry": "Scenic layer",
+  "surface": "Weather, haze or furnishing",
+  "period": "Scenic",
+  "camera": "View through windows only.",
+  "materials": [
+   "/Game/Meridian/Review04/M_Interior2.M_Interior2"
+  ],
+  "textures": {}
+ },
+ {
+  "actor": "EXT_Blind",
+  "asset": "Plane",
+  "count": 10,
+  "triangles": 2,
+  "lods": 1,
+  "resolutions": "No maps reported",
+  "geometry": "Scenic layer",
+  "surface": "Weather, haze or furnishing",
+  "period": "Scenic",
+  "camera": "View through windows only.",
+  "materials": [
+   "/Game/Meridian/Review04/M_Interior3.M_Interior3"
+  ],
+  "textures": {}
+ },
+ {
+  "actor": "EXT_Blind",
+  "asset": "Plane",
+  "count": 3,
+  "triangles": 2,
+  "lods": 1,
+  "resolutions": "No maps reported",
+  "geometry": "Scenic layer",
+  "surface": "Weather, haze or furnishing",
+  "period": "Scenic",
+  "camera": "View through windows only.",
+  "materials": [
+   "/Game/Meridian/Review04/M_Interior4.M_Interior4"
+  ],
+  "textures": {}
+ },
+ {
+  "actor": "EXT_Collar",
+  "asset": "Cylinder",
+  "count": 36,
+  "triangles": 512,
+  "lods": 1,
+  "resolutions": "No maps reported",
+  "geometry": "Facade modules",
+  "surface": "Repetitive courses and paint",
+  "period": "Loose period fit",
+  "camera": "Through glass only. Replace with surveyed facade kit.",
+  "materials": [
+   "/Game/Meridian/Review03/M_WetSlate.M_WetSlate"
+  ],
+  "textures": {}
+ },
+ {
+  "actor": "EXT_Cube",
+  "asset": "Cube",
+  "count": 1,
+  "triangles": 48,
+  "lods": 1,
+  "resolutions": "No maps reported",
+  "geometry": "Facade modules",
+  "surface": "Repetitive courses and paint",
+  "period": "Loose period fit",
+  "camera": "Through glass only. Replace with surveyed facade kit.",
+  "materials": [
+   "/Game/Meridian/Review03/M_Pearl.M_Pearl"
+  ],
+  "textures": {}
+ },
+ {
+  "actor": "EXT_Cube",
+  "asset": "Cube",
+  "count": 189,
+  "triangles": 48,
+  "lods": 1,
+  "resolutions": "No maps reported",
+  "geometry": "Facade modules",
+  "surface": "Repetitive courses and paint",
+  "period": "Loose period fit",
+  "camera": "Through glass only. Replace with surveyed facade kit.",
+  "materials": [
+   "/Game/Meridian/Review03/M_Portland.M_Portland"
+  ],
+  "textures": {}
+ },
+ {
+  "actor": "EXT_Cube",
+  "asset": "Cube",
+  "count": 81,
+  "triangles": 48,
+  "lods": 1,
+  "resolutions": "No maps reported",
+  "geometry": "Facade modules",
+  "surface": "Repetitive courses and paint",
+  "period": "Loose period fit",
+  "camera": "Through glass only. Replace with surveyed facade kit.",
+  "materials": [
+   "/Game/Meridian/Review03/M_Recess.M_Recess"
+  ],
+  "textures": {}
+ },
+ {
+  "actor": "EXT_Cube",
+  "asset": "Cube",
+  "count": 648,
+  "triangles": 48,
+  "lods": 1,
+  "resolutions": "No maps reported",
+  "geometry": "Facade modules",
+  "surface": "Repetitive courses and paint",
+  "period": "Loose period fit",
+  "camera": "Through glass only. Replace with surveyed facade kit.",
+  "materials": [
+   "/Game/Meridian/Review03/M_Sash.M_Sash"
+  ],
+  "textures": {}
+ },
+ {
+  "actor": "EXT_Cube",
+  "asset": "Cube",
+  "count": 9,
+  "triangles": 48,
+  "lods": 1,
+  "resolutions": "2048x2048",
+  "geometry": "Facade modules",
+  "surface": "Repetitive courses and paint",
+  "period": "Loose period fit",
+  "camera": "Through glass only. Replace with surveyed facade kit.",
+  "materials": [
+   "/Game/Meridian/Review03/M_StockBrick.M_StockBrick"
+  ],
+  "textures": {
+   "T_Brick_N_01": [
+    2048,
+    2048
+   ],
+   "T_Brick_D_01": [
+    2048,
+    2048
+   ]
+  }
+ },
+ {
+  "actor": "EXT_Cube",
+  "asset": "Cube",
+  "count": 1,
+  "triangles": 48,
+  "lods": 1,
+  "resolutions": "No maps reported",
+  "geometry": "Facade modules",
+  "surface": "Repetitive courses and paint",
+  "period": "Loose period fit",
+  "camera": "Through glass only. Replace with surveyed facade kit.",
+  "materials": [
+   "/Game/Meridian/Review03/M_WetRoad.M_WetRoad"
+  ],
+  "textures": {}
+ },
+ {
+  "actor": "EXT_Cube",
+  "asset": "Cube",
+  "count": 18,
+  "triangles": 48,
+  "lods": 1,
+  "resolutions": "No maps reported",
+  "geometry": "Facade modules",
+  "surface": "Repetitive courses and paint",
+  "period": "Loose period fit",
+  "camera": "Through glass only. Replace with surveyed facade kit.",
+  "materials": [
+   "/Game/Meridian/Review03/M_WetSlate.M_WetSlate"
+  ],
+  "textures": {}
+ },
+ {
+  "actor": "EXT_Cube",
+  "asset": "Cube",
+  "count": 2,
+  "triangles": 48,
+  "lods": 1,
+  "resolutions": "512x512, 1024x1024, 2048x2048",
+  "geometry": "Facade modules",
+  "surface": "Repetitive courses and paint",
+  "period": "Loose period fit",
+  "camera": "Through glass only. Replace with surveyed facade kit.",
+  "materials": [
+   "/Game/Victorian_House/Materials/Instance/Tiling/Inst_Tile_Stone.Inst_Tile_Stone"
+  ],
+  "textures": {
+   "T_Default_Textured": [
+    1024,
+    1024
+   ],
+   "T_Rust_D": [
+    512,
+    512
+   ],
+   "T_Tile_Stone_D": [
+    2048,
+    2048
+   ],
+   "T_Tile_Stone_R": [
+    2048,
+    2048
+   ],
+   "T_Tile_Stone_N": [
+    2048,
+    2048
+   ],
+   "T_Rust_N": [
+    512,
+    512
+   ],
+   "T_Tile_Stone_Damage_D": [
+    2048,
+    2048
+   ],
+   "T_Tile_Stone_Damage_N": [
+    2048,
+    2048
+   ],
+   "T_Tile_Stone_Damage_R": [
+    2048,
+    2048
+   ],
+   "T_Tile_Stone_Damage_H": [
+    2048,
+    2048
+   ],
+   "T_Dirt_M_01": [
+    2048,
+    2048
+   ]
+  }
+ },
+ {
+  "actor": "EXT_Cylinder",
+  "asset": "Cylinder",
+  "count": 36,
+  "triangles": 512,
+  "lods": 1,
+  "resolutions": "2048x2048",
+  "geometry": "Facade modules",
+  "surface": "Repetitive courses and paint",
+  "period": "Loose period fit",
+  "camera": "Through glass only. Replace with surveyed facade kit.",
+  "materials": [
+   "/Game/Meridian/Review03/M_StockBrick.M_StockBrick"
+  ],
+  "textures": {
+   "T_Brick_N_01": [
+    2048,
+    2048
+   ],
+   "T_Brick_D_01": [
+    2048,
+    2048
+   ]
+  }
+ },
+ {
+  "actor": "EXT_Downpipe",
+  "asset": "Cylinder",
+  "count": 63,
+  "triangles": 512,
+  "lods": 1,
+  "resolutions": "No maps reported",
+  "geometry": "Facade modules",
+  "surface": "Repetitive courses and paint",
+  "period": "Loose period fit",
+  "camera": "Through glass only. Replace with surveyed facade kit.",
+  "materials": [
+   "/Game/Meridian/Review03/M_WetSlate.M_WetSlate"
+  ],
+  "textures": {}
+ },
+ {
+  "actor": "EXT_Jamb",
+  "asset": "Cube",
+  "count": 44,
+  "triangles": 48,
+  "lods": 1,
+  "resolutions": "No maps reported",
+  "geometry": "Facade modules",
+  "surface": "Repetitive courses and paint",
+  "period": "Loose period fit",
+  "camera": "Through glass only. Replace with surveyed facade kit.",
+  "materials": [
+   "/Game/Meridian/Review03/M_Portland.M_Portland"
+  ],
+  "textures": {}
+ },
+ {
+  "actor": "EXT_Mesh_Chimney_01",
+  "asset": "Mesh_Chimney_01",
+  "count": 18,
+  "triangles": 122,
+  "lods": 1,
+  "resolutions": "1024x1024, 2048x2048",
+  "geometry": "Facade modules",
+  "surface": "Repetitive courses and paint",
+  "period": "Loose period fit",
+  "camera": "Through glass only. Replace with surveyed facade kit.",
+  "materials": [
+   "/Game/Victorian_House/Materials/Instance/Tiling/Inst_Roof_02.Inst_Roof_02",
+   "/Game/Victorian_House/Materials/Instance/Tiling/Inst_Brick_01.Inst_Brick_01",
+   "/Game/Victorian_House/Materials/Instance/Tiling/Inst_Concrete_01.Inst_Concrete_01"
+  ],
+  "textures": {
+   "T_Default_Textured": [
+    1024,
+    1024
+   ],
+   "T_Roofing_D_02": [
+    2048,
+    2048
+   ],
+   "T_Roofing_R_02": [
+    2048,
+    2048
+   ],
+   "T_Roofing_N_02": [
+    2048,
+    2048
+   ],
+   "T_Default_Normal": [
+    1024,
+    1024
+   ],
+   "T_Dirt_M_01": [
+    2048,
+    2048
+   ],
+   "T_Stone_D": [
+    2048,
+    2048
+   ],
+   "T_Brick_D_01": [
+    2048,
+    2048
+   ],
+   "T_Brick_N_01": [
+    2048,
+    2048
+   ],
+   "T_Dirt_M_03": [
+    2048,
+    2048
+   ],
+   "T_Concrete_D_02": [
+    2048,
+    2048
+   ],
+   "T_Concrete_D_01": [
+    1024,
+    1024
+   ],
+   "T_Concrete_N_01": [
+    1024,
+    1024
+   ],
+   "T_Concrete_N_02": [
+    2048,
+    2048
+   ]
+  }
+ },
+ {
+  "actor": "EXT_Mesh_Chimney_Cup",
+  "asset": "Mesh_Chimney_Cup",
+  "count": 18,
+  "triangles": 100,
+  "lods": 1,
+  "resolutions": "1024x1024, 2048x2048",
+  "geometry": "Facade modules",
+  "surface": "Repetitive courses and paint",
+  "period": "Loose period fit",
+  "camera": "Through glass only. Replace with surveyed facade kit.",
+  "materials": [
+   "/Game/Victorian_House/Materials/Instance/Tiling/Inst_Roof_02.Inst_Roof_02"
+  ],
+  "textures": {
+   "T_Default_Textured": [
+    1024,
+    1024
+   ],
+   "T_Roofing_D_02": [
+    2048,
+    2048
+   ],
+   "T_Roofing_R_02": [
+    2048,
+    2048
+   ],
+   "T_Roofing_N_02": [
+    2048,
+    2048
+   ],
+   "T_Default_Normal": [
+    1024,
+    1024
+   ]
+  }
+ },
+ {
+  "actor": "EXT_Mesh_Fence_01",
+  "asset": "Mesh_Fence_01",
+  "count": 13,
+  "triangles": 428,
+  "lods": 1,
+  "resolutions": "1024x1024, 2048x2048",
+  "geometry": "Scenic layer",
+  "surface": "Weather, haze or furnishing",
+  "period": "Scenic",
+  "camera": "View through windows only.",
+  "materials": [
+   "/Game/Victorian_House/Materials/Instance/Tiling/Inst_Brick_01.Inst_Brick_01",
+   "/Game/Victorian_House/Materials/Instance/Tiling/Inst_StainedMetal_02.Inst_StainedMetal_02",
+   "/Game/Victorian_House/Materials/Instance/Tiling/Inst_Concrete_01.Inst_Concrete_01"
+  ],
+  "textures": {
+   "T_Dirt_M_01": [
+    2048,
+    2048
+   ],
+   "T_Stone_D": [
+    2048,
+    2048
+   ],
+   "T_Brick_D_01": [
+    2048,
+    2048
+   ],
+   "T_Default_Textured": [
+    1024,
+    1024
+   ],
+   "T_Brick_N_01": [
+    2048,
+    2048
+   ],
+   "T_Default_Normal": [
+    1024,
+    1024
+   ],
+   "T_StainedMetal_D": [
+    1024,
+    1024
+   ],
+   "T_StainedMetal_N": [
+    1024,
+    1024
+   ],
+   "T_StainedMetal_R": [
+    1024,
+    1024
+   ],
+   "T_Dirt_M_03": [
+    2048,
+    2048
+   ],
+   "T_Concrete_D_02": [
+    2048,
+    2048
+   ],
+   "T_Concrete_D_01": [
+    1024,
+    1024
+   ],
+   "T_Concrete_N_01": [
+    1024,
+    1024
+   ],
+   "T_Concrete_N_02": [
+    2048,
+    2048
+   ]
+  }
+ },
+ {
+  "actor": "EXT_Mesh_Roof_01",
+  "asset": "Mesh_Roof_01",
+  "count": 9,
+  "triangles": 10,
+  "lods": 1,
+  "resolutions": "1024x1024, 2048x2048",
+  "geometry": "Facade modules",
+  "surface": "Repetitive courses and paint",
+  "period": "Loose period fit",
+  "camera": "Through glass only. Replace with surveyed facade kit.",
+  "materials": [
+   "/Game/Victorian_House/Materials/Instance/Tiling/Inst_Roof_01.Inst_Roof_01"
+  ],
+  "textures": {
+   "T_Default_Textured": [
+    1024,
+    1024
+   ],
+   "T_Roofing_D_01": [
+    2048,
+    2048
+   ],
+   "T_Roofing_R_01": [
+    2048,
+    2048
+   ],
+   "T_Roofing_N_01": [
+    2048,
+    2048
+   ],
+   "T_Default_Normal": [
+    1024,
+    1024
+   ]
+  }
+ },
+ {
+  "actor": "EXT_Mesh_Street_light_01",
+  "asset": "Mesh_Street_light_01",
+  "count": 4,
+  "triangles": 1688,
+  "lods": 1,
+  "resolutions": "1024x1024",
+  "geometry": "Scenic layer",
+  "surface": "Weather, haze or furnishing",
+  "period": "Scenic",
+  "camera": "View through windows only.",
+  "materials": [
+   "/Game/Victorian_House/Materials/Instance/Inst_Street_light_01.Inst_Street_light_01",
+   "/Game/Victorian_House/Materials/Instance/Tiling/Inst_Plastic_Glossy_03.Inst_Plastic_Glossy_03"
+  ],
+  "textures": {
+   "T_Street_light_ARM_01": [
+    1024,
+    1024
+   ],
+   "T_Street_light_D_01": [
+    1024,
+    1024
+   ],
+   "T_Default_Textured": [
+    1024,
+    1024
+   ],
+   "T_Default_Normal": [
+    1024,
+    1024
+   ],
+   "T_Street_light_N_01": [
+    1024,
+    1024
+   ],
+   "T_Dirt_M_04": [
+    1024,
+    1024
+   ]
+  }
+ },
+ {
+  "actor": "EXT_Mesh_Window_Frame_01",
+  "asset": "Mesh_Window_Frame_01",
+  "count": 9,
+  "triangles": 378,
+  "lods": 1,
+  "resolutions": "1024x1024, 2048x2048",
+  "geometry": "Facade modules",
+  "surface": "Repetitive courses and paint",
+  "period": "Loose period fit",
+  "camera": "Through glass only. Replace with surveyed facade kit.",
+  "materials": [
+   "/Game/Meridian/Review03/M_Occupied.M_Occupied",
+   "/Game/Victorian_House/Materials/Instance/Inst_Window_01.Inst_Window_01"
+  ],
+  "textures": {
+   "T_Window_ARM_01": [
+    2048,
+    2048
+   ],
+   "T_Window_D_01": [
+    2048,
+    2048
+   ],
+   "T_Default_Textured": [
+    1024,
+    1024
+   ],
+   "T_Default_Normal": [
+    1024,
+    1024
+   ],
+   "T_Window_N_01": [
+    2048,
+    2048
+   ]
+  }
+ },
+ {
+  "actor": "EXT_Mesh_Window_Frame_01",
+  "asset": "Mesh_Window_Frame_01",
+  "count": 72,
+  "triangles": 378,
+  "lods": 1,
+  "resolutions": "1024x1024, 2048x2048",
+  "geometry": "Facade modules",
+  "surface": "Repetitive courses and paint",
+  "period": "Loose period fit",
+  "camera": "Through glass only. Replace with surveyed facade kit.",
+  "materials": [
+   "/Game/Meridian/Review03/M_Recess.M_Recess",
+   "/Game/Victorian_House/Materials/Instance/Inst_Window_01.Inst_Window_01"
+  ],
+  "textures": {
+   "T_Window_ARM_01": [
+    2048,
+    2048
+   ],
+   "T_Window_D_01": [
+    2048,
+    2048
+   ],
+   "T_Default_Textured": [
+    1024,
+    1024
+   ],
+   "T_Default_Normal": [
+    1024,
+    1024
+   ],
+   "T_Window_N_01": [
+    2048,
+    2048
+   ]
+  }
+ },
+ {
+  "actor": "EXT_Shower",
+  "asset": "Plane",
+  "count": 3,
+  "triangles": 2,
+  "lods": 1,
+  "resolutions": "No maps reported",
+  "geometry": "Scenic layer",
+  "surface": "Weather, haze or furnishing",
+  "period": "Scenic",
+  "camera": "View through windows only.",
+  "materials": [
+   "/Game/Meridian/Review04/M_Squall.M_Squall"
+  ],
+  "textures": {}
+ },
+ {
+  "actor": "EXT_Slate",
+  "asset": "Cube",
+  "count": 25,
+  "triangles": 48,
+  "lods": 1,
+  "resolutions": "No maps reported",
+  "geometry": "Facade modules",
+  "surface": "Repetitive courses and paint",
+  "period": "Loose period fit",
+  "camera": "Through glass only. Replace with surveyed facade kit.",
+  "materials": [
+   "/Game/Meridian/Review03/M_WetSlate.M_WetSlate"
+  ],
+  "textures": {}
+ },
+ {
+  "actor": "MS_Ash",
+  "asset": "Sphere",
+  "count": 34,
+  "triangles": 960,
+  "lods": 1,
+  "resolutions": "No maps reported",
+  "geometry": "Small FX proxy",
+  "surface": "Animated or ash response",
+  "period": "Neutral",
+  "camera": "Effect only. No macro.",
+  "materials": [
+   "/Game/Meridian/Review04/M_Ash.M_Ash"
+  ],
+  "textures": {}
+ },
+ {
+  "actor": "MS_Blotter",
+  "asset": "Plane",
+  "count": 1,
+  "triangles": 2,
+  "lods": 1,
+  "resolutions": "1024x1024, 4096x4096",
+  "geometry": "Planar textile",
+  "surface": "Felt or dyed pile",
+  "period": "Plausible",
+  "camera": "Supporting. Silhouette needs edge stitching.",
+  "materials": [
+   "/Game/Meridian/Review03/M_DeskFelt.M_DeskFelt"
+  ],
+  "textures": {
+   "T_Fabric_FeltFine_N": [
+    4096,
+    4096
+   ],
+   "T_Fabric_Felt_BC": [
+    4096,
+    4096
+   ],
+   "T_Grunge": [
+    1024,
+    1024
+   ],
+   "T_Fabric_FeltFine_ORG": [
+    4096,
+    4096
+   ]
+  }
+ },
+ {
+  "actor": "MS_Cinder",
+  "asset": "Sphere",
+  "count": 24,
+  "triangles": 960,
+  "lods": 1,
+  "resolutions": "No maps reported",
+  "geometry": "Small FX proxy",
+  "surface": "Animated or ash response",
+  "period": "Neutral",
+  "camera": "Effect only. No macro.",
+  "materials": [
+   "/Game/Meridian/Review04/M_EmberBed.M_EmberBed"
+  ],
+  "textures": {}
+ },
+ {
+  "actor": "MS_Cube",
+  "asset": "Cube",
+  "count": 1,
+  "triangles": 48,
+  "lods": 1,
+  "resolutions": "No maps reported",
+  "geometry": "Prop silhouette",
+  "surface": "Mapped detail, limited edge wear",
+  "period": "Unverified",
+  "camera": "Supporting. Review individually if reframed.",
+  "materials": [
+   "/Game/Meridian/Art/M_Soot.M_Soot"
+  ],
+  "textures": {}
+ },
+ {
+  "actor": "MS_FloorSupport",
+  "asset": "Cube",
+  "count": 1,
+  "triangles": 48,
+  "lods": 1,
+  "resolutions": "256x256, 512x512",
+  "geometry": "Collision proxy",
+  "surface": "Hidden",
+  "period": "N/A",
+  "camera": "Never photographed.",
+  "materials": [
+   "/Engine/EngineMaterials/WorldGridMaterial.WorldGridMaterial"
+  ],
+  "textures": {
+   "T_Default_Material_Grid_N": [
+    256,
+    256
+   ],
+   "T_Default_Material_Grid_M": [
+    512,
+    512
+   ]
+  }
+ },
+ {
+  "actor": "MS_Lumbar",
+  "asset": "Mesh_Pillow_04",
+  "count": 1,
+  "triangles": 1300,
+  "lods": 1,
+  "resolutions": "256x64, 4096x4096",
+  "geometry": "Draped form",
+  "surface": "Approved fabric preserved",
+  "period": "Plausible",
+  "camera": "Detail. No individual nap or loose threads.",
+  "materials": [
+   "/Game/Meridian/Art/MI_Meridian_Trim.MI_Meridian_Trim"
+  ],
+  "textures": {
+   "T_Fabric_Velvet_ORG": [
+    4096,
+    4096
+   ],
+   "T_Fabric_Velvet_N": [
+    4096,
+    4096
+   ],
+   "T_Fabric_Felt_BC": [
+    4096,
+    4096
+   ],
+   "T_Fabric_Velvet_GC": [
+    256,
+    64
+   ],
+   "T_Fabric_Velvet_E": [
+    4096,
+    4096
+   ],
+   "T_Fabric_Velvet_BCH": [
+    4096,
+    4096
+   ],
+   "T_Fabric_Velvet_AO": [
+    4096,
+    4096
+   ]
+  }
+ },
+ {
+  "actor": "MS_Memorandum",
+  "asset": "SM_CaseSheet",
+  "count": 1,
+  "triangles": 12632,
+  "lods": 1,
+  "resolutions": "900x1250, 4096x4096",
+  "geometry": "Curved, edged paper",
+  "surface": "Original ink and fibre study",
+  "period": "1905 fiction",
+  "camera": "Hero. Check pen clearance and print focus.",
+  "materials": [
+   "/Game/Meridian/Review04/M_Laid.M_Laid"
+  ],
+  "textures": {
+   "T_Fabric_FeltFine_N": [
+    4096,
+    4096
+   ],
+   "T_Memorandum": [
+    900,
+    1250
+   ]
+  }
+ },
+ {
+  "actor": "MS_Mesh_Armchair_02",
+  "asset": "Mesh_Armchair_02",
+  "count": 1,
+  "triangles": 12808,
+  "lods": 2,
+  "resolutions": "512x512, 1024x1024, 2048x2048",
+  "geometry": "Tufted form",
+  "surface": "Leather grain and highlights",
+  "period": "Plausible",
+  "camera": "Detail. Armrests need stronger compression folds.",
+  "materials": [
+   "/Game/Meridian/Review04/MI_DeskHide.MI_DeskHide"
+  ],
+  "textures": {
+   "T_Armchair_ARM_02": [
+    2048,
+    2048
+   ],
+   "T_Armchair_D_02": [
+    2048,
+    2048
+   ],
+   "T_Armchair_ID_02": [
+    512,
+    512
+   ],
+   "T_Default_Textured": [
+    1024,
+    1024
+   ],
+   "T_Wood_N": [
+    2048,
+    2048
+   ],
+   "T_Armchair_N_02": [
+    2048,
+    2048
+   ]
+  }
+ },
+ {
+  "actor": "MS_Mesh_Book",
+  "asset": "Mesh_Book",
+  "count": 14,
+  "triangles": 242,
+  "lods": 1,
+  "resolutions": "512x512, 1024x1024",
+  "geometry": "Compressed volumes",
+  "surface": "Spine atlas repeats",
+  "period": "Titles unverified",
+  "camera": "Background. Separate high-detail bindings needed.",
+  "materials": [
+   "/Game/Victorian_House/Materials/Instance/Inst_Book_01.Inst_Book_01"
+  ],
+  "textures": {
+   "T_Book_ARM": [
+    512,
+    512
+   ],
+   "T_Book_D_01": [
+    512,
+    512
+   ],
+   "T_Default_Textured": [
+    1024,
+    1024
+   ],
+   "T_Default_Normal": [
+    1024,
+    1024
+   ],
+   "T_Book_N_01": [
+    512,
+    512
+   ]
+  }
+ },
+ {
+  "actor": "MS_Mesh_Book",
+  "asset": "Mesh_Book",
+  "count": 16,
+  "triangles": 242,
+  "lods": 1,
+  "resolutions": "512x512, 1024x1024",
+  "geometry": "Compressed volumes",
+  "surface": "Spine atlas repeats",
+  "period": "Titles unverified",
+  "camera": "Background. Separate high-detail bindings needed.",
+  "materials": [
+   "/Game/Victorian_House/Materials/Instance/Inst_Book_02.Inst_Book_02"
+  ],
+  "textures": {
+   "T_Book_ARM": [
+    512,
+    512
+   ],
+   "T_Book_D_02": [
+    512,
+    512
+   ],
+   "T_Default_Textured": [
+    1024,
+    1024
+   ],
+   "T_Default_Normal": [
+    1024,
+    1024
+   ],
+   "T_Book_N_02": [
+    512,
+    512
+   ]
+  }
+ },
+ {
+  "actor": "MS_Mesh_Book",
+  "asset": "Mesh_Book",
+  "count": 13,
+  "triangles": 242,
+  "lods": 1,
+  "resolutions": "512x512, 1024x1024",
+  "geometry": "Compressed volumes",
+  "surface": "Spine atlas repeats",
+  "period": "Titles unverified",
+  "camera": "Background. Separate high-detail bindings needed.",
+  "materials": [
+   "/Game/Victorian_House/Materials/Instance/Inst_Book_03.Inst_Book_03"
+  ],
+  "textures": {
+   "T_Book_ARM": [
+    512,
+    512
+   ],
+   "T_Book_D_03": [
+    512,
+    512
+   ],
+   "T_Default_Textured": [
+    1024,
+    1024
+   ],
+   "T_Default_Normal": [
+    1024,
+    1024
+   ],
+   "T_Book_N_03": [
+    512,
+    512
+   ]
+  }
+ },
+ {
+  "actor": "MS_Mesh_Book",
+  "asset": "Mesh_Book",
+  "count": 8,
+  "triangles": 242,
+  "lods": 1,
+  "resolutions": "512x512, 1024x1024",
+  "geometry": "Compressed volumes",
+  "surface": "Spine atlas repeats",
+  "period": "Titles unverified",
+  "camera": "Background. Separate high-detail bindings needed.",
+  "materials": [
+   "/Game/Victorian_House/Materials/Instance/Inst_Book_05.Inst_Book_05"
+  ],
+  "textures": {
+   "T_Book_ARM": [
+    512,
+    512
+   ],
+   "T_Book_D_05": [
+    512,
+    512
+   ],
+   "T_Default_Textured": [
+    1024,
+    1024
+   ],
+   "T_Default_Normal": [
+    1024,
+    1024
+   ],
+   "T_Book_N_05": [
+    512,
+    512
+   ]
+  }
+ },
+ {
+  "actor": "MS_Mesh_Book",
+  "asset": "Mesh_Book",
+  "count": 6,
+  "triangles": 242,
+  "lods": 1,
+  "resolutions": "512x512, 1024x1024",
+  "geometry": "Compressed volumes",
+  "surface": "Spine atlas repeats",
+  "period": "Titles unverified",
+  "camera": "Background. Separate high-detail bindings needed.",
+  "materials": [
+   "/Game/Victorian_House/Materials/Instance/Inst_Book_06.Inst_Book_06"
+  ],
+  "textures": {
+   "T_Book_ARM": [
+    512,
+    512
+   ],
+   "T_Book_D_06": [
+    512,
+    512
+   ],
+   "T_Default_Textured": [
+    1024,
+    1024
+   ],
+   "T_Default_Normal": [
+    1024,
+    1024
+   ],
+   "T_Book_N_06": [
+    512,
+    512
+   ]
+  }
+ },
+ {
+  "actor": "MS_Mesh_Book",
+  "asset": "Mesh_Book",
+  "count": 11,
+  "triangles": 242,
+  "lods": 1,
+  "resolutions": "512x512, 1024x1024",
+  "geometry": "Compressed volumes",
+  "surface": "Spine atlas repeats",
+  "period": "Titles unverified",
+  "camera": "Background. Separate high-detail bindings needed.",
+  "materials": [
+   "/Game/Victorian_House/Materials/Instance/Inst_Book_08.Inst_Book_08"
+  ],
+  "textures": {
+   "T_Book_ARM": [
+    512,
+    512
+   ],
+   "T_Book_D_08": [
+    512,
+    512
+   ],
+   "T_Default_Textured": [
+    1024,
+    1024
+   ],
+   "T_Default_Normal": [
+    1024,
+    1024
+   ],
+   "T_Book_N_08": [
+    512,
+    512
+   ]
+  }
+ },
+ {
+  "actor": "MS_Mesh_Book",
+  "asset": "Mesh_Book",
+  "count": 9,
+  "triangles": 242,
+  "lods": 1,
+  "resolutions": "512x512, 1024x1024",
+  "geometry": "Compressed volumes",
+  "surface": "Spine atlas repeats",
+  "period": "Titles unverified",
+  "camera": "Background. Separate high-detail bindings needed.",
+  "materials": [
+   "/Game/Victorian_House/Materials/Instance/Inst_Book_09.Inst_Book_09"
+  ],
+  "textures": {
+   "T_Book_ARM": [
+    512,
+    512
+   ],
+   "T_Book_D_09": [
+    512,
+    512
+   ],
+   "T_Default_Textured": [
+    1024,
+    1024
+   ],
+   "T_Default_Normal": [
+    1024,
+    1024
+   ],
+   "T_Book_N_09": [
+    512,
+    512
+   ]
+  }
+ },
+ {
+  "actor": "MS_Mesh_Book",
+  "asset": "Mesh_Book",
+  "count": 8,
+  "triangles": 242,
+  "lods": 1,
+  "resolutions": "512x512, 1024x1024",
+  "geometry": "Compressed volumes",
+  "surface": "Spine atlas repeats",
+  "period": "Titles unverified",
+  "camera": "Background. Separate high-detail bindings needed.",
+  "materials": [
+   "/Game/Victorian_House/Materials/Instance/Inst_Book_10.Inst_Book_10"
+  ],
+  "textures": {
+   "T_Book_ARM": [
+    512,
+    512
+   ],
+   "T_Book_D_10": [
+    512,
+    512
+   ],
+   "T_Default_Textured": [
+    1024,
+    1024
+   ],
+   "T_Default_Normal": [
+    1024,
+    1024
+   ],
+   "T_Book_N_10": [
+    512,
+    512
+   ]
+  }
+ },
+ {
+  "actor": "MS_Mesh_Candlestick_01",
+  "asset": "Mesh_Candlestick_01",
+  "count": 1,
+  "triangles": 1668,
+  "lods": 1,
+  "resolutions": "512x512, 1024x1024",
+  "geometry": "Ornamental detail",
+  "surface": "Brass, patina or glass",
+  "period": "Date uncertain",
+  "camera": "Detail. Limit bright highlights.",
+  "materials": [
+   "/Game/Meridian/Review03/M_Brass.M_Brass"
+  ],
+  "textures": {
+   "T_Candlestick_N_01": [
+    512,
+    512
+   ],
+   "T_Candlestick_D_01": [
+    512,
+    512
+   ],
+   "T_Grunge": [
+    1024,
+    1024
+   ],
+   "T_Candlestick_ARM_01": [
+    512,
+    512
+   ]
+  }
+ },
+ {
+  "actor": "MS_Mesh_Candlestick_01",
+  "asset": "Mesh_Candlestick_01",
+  "count": 1,
+  "triangles": 1668,
+  "lods": 1,
+  "resolutions": "512x512, 1024x1024, 4096x4096",
+  "geometry": "Ornamental detail",
+  "surface": "Brass, patina or glass",
+  "period": "Date uncertain",
+  "camera": "Detail. Limit bright highlights.",
+  "materials": [
+   "/Game/Meridian/Review04/M_BrassWear.M_BrassWear"
+  ],
+  "textures": {
+   "T_Candlestick_N_01": [
+    512,
+    512
+   ],
+   "T_Fabric_FeltFine_N": [
+    4096,
+    4096
+   ],
+   "T_Candlestick_D_01": [
+    512,
+    512
+   ],
+   "T_Candlestick_ARM_01": [
+    512,
+    512
+   ],
+   "T_Grunge": [
+    1024,
+    1024
+   ]
+  }
+ },
+ {
+  "actor": "MS_Mesh_Chandelier",
+  "asset": "Mesh_Chandelier",
+  "count": 1,
+  "triangles": 12364,
+  "lods": 1,
+  "resolutions": "256x256, 1024x1024, 2048x2048",
+  "geometry": "Ornamental detail",
+  "surface": "Brass, patina or glass",
+  "period": "Date uncertain",
+  "camera": "Detail. Limit bright highlights.",
+  "materials": [
+   "/Game/Victorian_House/Materials/Instance/Inst_Chandelier.Inst_Chandelier",
+   "/Game/Victorian_House/Materials/Instance/Tiling/Inst_Plastic_Glossy_02.Inst_Plastic_Glossy_02"
+  ],
+  "textures": {
+   "T_Chandelier_ARM": [
+    1024,
+    1024
+   ],
+   "T_Chandelier_D": [
+    1024,
+    1024
+   ],
+   "T_Chandelier_ID": [
+    256,
+    256
+   ],
+   "T_Default_Textured": [
+    1024,
+    1024
+   ],
+   "T_Wood_N": [
+    2048,
+    2048
+   ],
+   "T_Chandelier_N": [
+    2048,
+    2048
+   ],
+   "T_Dirt_M_03": [
+    2048,
+    2048
+   ],
+   "T_Dirt_M_04": [
+    1024,
+    1024
+   ],
+   "T_Default_Normal": [
+    1024,
+    1024
+   ]
+  }
+ },
+ {
+  "actor": "MS_Mesh_Clock",
+  "asset": "Mesh_Clock",
+  "count": 1,
+  "triangles": 3291,
+  "lods": 1,
+  "resolutions": "256x256, 1024x1024, 2048x2048",
+  "geometry": "Ornamental detail",
+  "surface": "Brass, patina or glass",
+  "period": "Date uncertain",
+  "camera": "Detail. Limit bright highlights.",
+  "materials": [
+   "/Game/Victorian_House/Materials/Instance/Inst_Clock.Inst_Clock",
+   "/Game/Victorian_House/Materials/Instance/Tiling/Inst_GlassClock.Inst_GlassClock",
+   "/Game/Victorian_House/Materials/Instance/Inst_ClockFace.Inst_ClockFace"
+  ],
+  "textures": {
+   "T_Clock_ARM_01": [
+    1024,
+    1024
+   ],
+   "T_Clock_D_01": [
+    1024,
+    1024
+   ],
+   "T_Clock_ID_01": [
+    256,
+    256
+   ],
+   "T_Default_Textured": [
+    1024,
+    1024
+   ],
+   "T_Wood_N": [
+    2048,
+    2048
+   ],
+   "T_Clock_N_01": [
+    1024,
+    1024
+   ],
+   "T_Dirt_M_04": [
+    1024,
+    1024
+   ],
+   "T_ClockFace_D_01": [
+    256,
+    256
+   ],
+   "T_Concrete_N_01": [
+    1024,
+    1024
+   ],
+   "T_ClockFace_N_01": [
+    256,
+    256
+   ]
+  }
+ },
+ {
+  "actor": "MS_Mesh_Coals",
+  "asset": "Mesh_Coals",
+  "count": 1,
+  "triangles": 1839,
+  "lods": 1,
+  "resolutions": "1024x1024, 2048x2048",
+  "geometry": "Carved surround or low-poly fuel",
+  "surface": "Baked relief and glow",
+  "period": "Plausible",
+  "camera": "Detail. Scan split wood for extreme close-ups.",
+  "materials": [
+   "/Game/Meridian/Review04/MI_Bank.MI_Bank",
+   "/Game/Victorian_House/Materials/Instance/Tiling/Inst_Firewood_02.Inst_Firewood_02"
+  ],
+  "textures": {
+   "T_Firewood_N": [
+    1024,
+    1024
+   ],
+   "T_Firewood_M": [
+    2048,
+    2048
+   ],
+   "T_Firewood_D": [
+    1024,
+    1024
+   ]
+  }
+ },
+ {
+  "actor": "MS_Mesh_Curtain_05",
+  "asset": "Mesh_Curtain_05",
+  "count": 1,
+  "triangles": 2064,
+  "lods": 1,
+  "resolutions": "256x64, 512x512, 1024x1024, 4096x4096",
+  "geometry": "Draped form",
+  "surface": "Approved fabric preserved",
+  "period": "Plausible",
+  "camera": "Detail. No individual nap or loose threads.",
+  "materials": [
+   "/Game/Meridian/Art/MI_Meridian_Claret.MI_Meridian_Claret",
+   "/Game/Victorian_House/Materials/Instance/Tiling/Inst_Curtain_02.Inst_Curtain_02"
+  ],
+  "textures": {
+   "T_Fabric_Velvet_ORG": [
+    4096,
+    4096
+   ],
+   "T_Fabric_Velvet_N": [
+    4096,
+    4096
+   ],
+   "T_Fabric_Felt_BC": [
+    4096,
+    4096
+   ],
+   "T_Fabric_Velvet_GC": [
+    256,
+    64
+   ],
+   "T_Fabric_Velvet_E": [
+    4096,
+    4096
+   ],
+   "T_Fabric_Velvet_BCH": [
+    4096,
+    4096
+   ],
+   "T_Fabric_Velvet_AO": [
+    4096,
+    4096
+   ],
+   "T_Default_Textured": [
+    1024,
+    1024
+   ],
+   "T_Curtain_D_01": [
+    512,
+    512
+   ],
+   "T_ClothTile_N_01": [
+    1024,
+    1024
+   ],
+   "T_Default_Normal": [
+    1024,
+    1024
+   ]
+  }
+ },
+ {
+  "actor": "MS_Mesh_Curtain_06",
+  "asset": "Mesh_Curtain_06",
+  "count": 1,
+  "triangles": 2064,
+  "lods": 1,
+  "resolutions": "256x64, 512x512, 1024x1024, 4096x4096",
+  "geometry": "Draped form",
+  "surface": "Approved fabric preserved",
+  "period": "Plausible",
+  "camera": "Detail. No individual nap or loose threads.",
+  "materials": [
+   "/Game/Meridian/Art/MI_Meridian_Claret.MI_Meridian_Claret",
+   "/Game/Victorian_House/Materials/Instance/Tiling/Inst_Curtain_02.Inst_Curtain_02"
+  ],
+  "textures": {
+   "T_Fabric_Velvet_ORG": [
+    4096,
+    4096
+   ],
+   "T_Fabric_Velvet_N": [
+    4096,
+    4096
+   ],
+   "T_Fabric_Felt_BC": [
+    4096,
+    4096
+   ],
+   "T_Fabric_Velvet_GC": [
+    256,
+    64
+   ],
+   "T_Fabric_Velvet_E": [
+    4096,
+    4096
+   ],
+   "T_Fabric_Velvet_BCH": [
+    4096,
+    4096
+   ],
+   "T_Fabric_Velvet_AO": [
+    4096,
+    4096
+   ],
+   "T_Default_Textured": [
+    1024,
+    1024
+   ],
+   "T_Curtain_D_01": [
+    512,
+    512
+   ],
+   "T_ClothTile_N_01": [
+    1024,
+    1024
+   ],
+   "T_Default_Normal": [
+    1024,
+    1024
+   ]
+  }
+ },
+ {
+  "actor": "MS_Mesh_FireplaceItems_01",
+  "asset": "Mesh_FireplaceItems_01",
+  "count": 1,
+  "triangles": 992,
+  "lods": 1,
+  "resolutions": "256x256, 1024x1024",
+  "geometry": "Carved surround or low-poly fuel",
+  "surface": "Baked relief and glow",
+  "period": "Plausible",
+  "camera": "Detail. Scan split wood for extreme close-ups.",
+  "materials": [
+   "/Game/Victorian_House/Materials/Instance/Inst_FireplaceItems.Inst_FireplaceItems"
+  ],
+  "textures": {
+   "T_FireplaceItems_ARM": [
+    1024,
+    1024
+   ],
+   "T_FireplaceItems_D": [
+    1024,
+    1024
+   ],
+   "T_FireplaceItems_ID": [
+    256,
+    256
+   ],
+   "T_Default_Textured": [
+    1024,
+    1024
+   ],
+   "T_Default_Normal": [
+    1024,
+    1024
+   ],
+   "T_FireplaceItems_N": [
+    1024,
+    1024
+   ]
+  }
+ },
+ {
+  "actor": "MS_Mesh_FireplaceItems_02",
+  "asset": "Mesh_FireplaceItems_02",
+  "count": 1,
+  "triangles": 2176,
+  "lods": 1,
+  "resolutions": "256x256, 1024x1024",
+  "geometry": "Carved surround or low-poly fuel",
+  "surface": "Baked relief and glow",
+  "period": "Plausible",
+  "camera": "Detail. Scan split wood for extreme close-ups.",
+  "materials": [
+   "/Game/Victorian_House/Materials/Instance/Inst_FireplaceItems.Inst_FireplaceItems"
+  ],
+  "textures": {
+   "T_FireplaceItems_ARM": [
+    1024,
+    1024
+   ],
+   "T_FireplaceItems_D": [
+    1024,
+    1024
+   ],
+   "T_FireplaceItems_ID": [
+    256,
+    256
+   ],
+   "T_Default_Textured": [
+    1024,
+    1024
+   ],
+   "T_Default_Normal": [
+    1024,
+    1024
+   ],
+   "T_FireplaceItems_N": [
+    1024,
+    1024
+   ]
+  }
+ },
+ {
+  "actor": "MS_Mesh_Fireplace_02",
+  "asset": "Mesh_Fireplace_02",
+  "count": 1,
+  "triangles": 2242,
+  "lods": 1,
+  "resolutions": "1024x1024, 2048x2048",
+  "geometry": "Carved surround or low-poly fuel",
+  "surface": "Baked relief and glow",
+  "period": "Plausible",
+  "camera": "Detail. Scan split wood for extreme close-ups.",
+  "materials": [
+   "/Game/Meridian/Review03/M_Hob.M_Hob"
+  ],
+  "textures": {
+   "T_Fireplace_N_02": [
+    2048,
+    2048
+   ],
+   "T_Fireplace_D_02": [
+    2048,
+    2048
+   ],
+   "T_Grunge": [
+    1024,
+    1024
+   ],
+   "T_Fireplace_ARM_02": [
+    2048,
+    2048
+   ]
+  }
+ },
+ {
+  "actor": "MS_Mesh_Fireplace_03",
+  "asset": "Mesh_Fireplace_03",
+  "count": 1,
+  "triangles": 2196,
+  "lods": 1,
+  "resolutions": "512x512, 1024x1024, 2048x2048",
+  "geometry": "Carved surround or low-poly fuel",
+  "surface": "Baked relief and glow",
+  "period": "Plausible",
+  "camera": "Detail. Scan split wood for extreme close-ups.",
+  "materials": [
+   "/Game/Victorian_House/Materials/Instance/Inst_Fireplace_03.Inst_Fireplace_03"
+  ],
+  "textures": {
+   "T_Fireplace_ARM_03": [
+    2048,
+    2048
+   ],
+   "T_Fireplace_D_03": [
+    2048,
+    2048
+   ],
+   "T_Fireplace_ID_03": [
+    512,
+    512
+   ],
+   "T_Default_Textured": [
+    1024,
+    1024
+   ],
+   "T_Wood_N": [
+    2048,
+    2048
+   ],
+   "T_Fireplace_N_03": [
+    2048,
+    2048
+   ]
+  }
+ },
+ {
+  "actor": "MS_Mesh_Flower_04",
+  "asset": "Mesh_Flower_04",
+  "count": 1,
+  "triangles": 5477,
+  "lods": 3,
+  "resolutions": "1024x184, 1024x1024, 2048x2048",
+  "geometry": "Prop silhouette",
+  "surface": "Mapped detail, limited edge wear",
+  "period": "Unverified",
+  "camera": "Supporting. Review individually if reframed.",
+  "materials": [
+   "/Game/Victorian_House/Materials/Instance/Inst_Flower_04.Inst_Flower_04",
+   "/Game/Victorian_House/Materials/Instance/Tiling/Inst_Wood.Inst_Wood"
+  ],
+  "textures": {
+   "T_Leaf_ARM_01": [
+    1024,
+    184
+   ],
+   "T_Leaf_D_01": [
+    1024,
+    184
+   ],
+   "T_Default_Textured": [
+    1024,
+    1024
+   ],
+   "T_Default_Normal": [
+    1024,
+    1024
+   ],
+   "T_Leaf_N_01": [
+    1024,
+    184
+   ],
+   "T_Dirt_M_01": [
+    2048,
+    2048
+   ],
+   "T_Concrete_D_02": [
+    2048,
+    2048
+   ],
+   "T_Wood_D": [
+    2048,
+    2048
+   ],
+   "T_Wood_N": [
+    2048,
+    2048
+   ],
+   "T_Concrete_N_02": [
+    2048,
+    2048
+   ]
+  }
+ },
+ {
+  "actor": "MS_Mesh_Inkwell",
+  "asset": "Mesh_Inkwell",
+  "count": 1,
+  "triangles": 736,
+  "lods": 1,
+  "resolutions": "128x128, 512x512, 1024x1024",
+  "geometry": "Distinct silhouette",
+  "surface": "Mixed polished parts",
+  "period": "Exact model date unverified",
+  "camera": "Supporting detail. Check 1905 design before hero use.",
+  "materials": [
+   "/Game/Victorian_House/Materials/Instance/Inst_Inkwell.Inst_Inkwell"
+  ],
+  "textures": {
+   "T_Inkwell_ARM": [
+    512,
+    512
+   ],
+   "T_Inkwell_D": [
+    512,
+    512
+   ],
+   "T_Inkwell_ID": [
+    128,
+    128
+   ],
+   "T_Default_Textured": [
+    1024,
+    1024
+   ],
+   "T_Default_Normal": [
+    1024,
+    1024
+   ],
+   "T_Inkwell_N": [
+    512,
+    512
+   ]
+  }
+ },
+ {
+  "actor": "MS_Mesh_Logs",
+  "asset": "Mesh_Logs",
+  "count": 1,
+  "triangles": 364,
+  "lods": 1,
+  "resolutions": "1024x1024, 2048x2048",
+  "geometry": "Carved surround or low-poly fuel",
+  "surface": "Baked relief and glow",
+  "period": "Plausible",
+  "camera": "Detail. Scan split wood for extreme close-ups.",
+  "materials": [
+   "/Game/Meridian/Review04/MI_Char.MI_Char"
+  ],
+  "textures": {
+   "T_Firewood_N": [
+    1024,
+    1024
+   ],
+   "T_Firewood_M": [
+    2048,
+    2048
+   ],
+   "T_Firewood_D": [
+    1024,
+    1024
+   ]
+  }
+ },
+ {
+  "actor": "MS_Mesh_Manuscript_01",
+  "asset": "Mesh_Manuscript_01",
+  "count": 1,
+  "triangles": 12,
+  "lods": 1,
+  "resolutions": "256x256, 512x512, 1024x1024",
+  "geometry": "Thin folded sheets",
+  "surface": "Soft print at close range",
+  "period": "Text unverified",
+  "camera": "Replace in macro shots.",
+  "materials": [
+   "/Game/Victorian_House/Materials/Instance/Inst_Manuscript_01.Inst_Manuscript_01"
+  ],
+  "textures": {
+   "T_Default_Textured": [
+    1024,
+    1024
+   ],
+   "T_Manuscript_D_01": [
+    512,
+    512
+   ],
+   "T_Manuscript_M_01": [
+    256,
+    256
+   ],
+   "T_Default_Normal": [
+    1024,
+    1024
+   ]
+  }
+ },
+ {
+  "actor": "MS_Mesh_Manuscript_02",
+  "asset": "Mesh_Manuscript_02",
+  "count": 1,
+  "triangles": 7,
+  "lods": 1,
+  "resolutions": "512x512, 1024x1024",
+  "geometry": "Thin folded sheets",
+  "surface": "Soft print at close range",
+  "period": "Text unverified",
+  "camera": "Replace in macro shots.",
+  "materials": [
+   "/Game/Victorian_House/Materials/Instance/Inst_Manuscript_03.Inst_Manuscript_03"
+  ],
+  "textures": {
+   "T_Default_Textured": [
+    1024,
+    1024
+   ],
+   "T_Manuscript_D_03": [
+    512,
+    512
+   ],
+   "T_Default_Normal": [
+    1024,
+    1024
+   ]
+  }
+ },
+ {
+  "actor": "MS_Mesh_Manuscript_03",
+  "asset": "Mesh_Manuscript_03",
+  "count": 1,
+  "triangles": 7,
+  "lods": 1,
+  "resolutions": "256x256, 512x512, 1024x1024",
+  "geometry": "Thin folded sheets",
+  "surface": "Soft print at close range",
+  "period": "Text unverified",
+  "camera": "Replace in macro shots.",
+  "materials": [
+   "/Game/Victorian_House/Materials/Instance/Inst_Manuscript_02.Inst_Manuscript_02"
+  ],
+  "textures": {
+   "T_Default_Textured": [
+    1024,
+    1024
+   ],
+   "T_Manuscript_D_02": [
+    512,
+    512
+   ],
+   "T_Manuscript_M_02": [
+    256,
+    256
+   ],
+   "T_Default_Normal": [
+    1024,
+    1024
+   ]
+  }
+ },
+ {
+  "actor": "MS_Mesh_Manuscript_04",
+  "asset": "Mesh_Manuscript_04",
+  "count": 1,
+  "triangles": 192,
+  "lods": 1,
+  "resolutions": "1024x512, 1024x1024",
+  "geometry": "Thin folded sheets",
+  "surface": "Soft print at close range",
+  "period": "Text unverified",
+  "camera": "Replace in macro shots.",
+  "materials": [
+   "/Game/Victorian_House/Materials/Instance/Inst_Manuscript_05.Inst_Manuscript_05"
+  ],
+  "textures": {
+   "T_Default_Textured": [
+    1024,
+    1024
+   ],
+   "T_Manuscript_D_05": [
+    1024,
+    512
+   ],
+   "T_Default_Normal": [
+    1024,
+    1024
+   ]
+  }
+ },
+ {
+  "actor": "MS_Mesh_Manuscript_05",
+  "asset": "Mesh_Manuscript_05",
+  "count": 1,
+  "triangles": 48,
+  "lods": 1,
+  "resolutions": "256x256, 512x512, 1024x1024",
+  "geometry": "Thin folded sheets",
+  "surface": "Soft print at close range",
+  "period": "Text unverified",
+  "camera": "Replace in macro shots.",
+  "materials": [
+   "/Game/Victorian_House/Materials/Instance/Inst_Manuscript_01.Inst_Manuscript_01",
+   "/Game/Victorian_House/Materials/Instance/Inst_Manuscript_02.Inst_Manuscript_02",
+   "/Game/Victorian_House/Materials/Instance/Inst_Manuscript_03.Inst_Manuscript_03"
+  ],
+  "textures": {
+   "T_Default_Textured": [
+    1024,
+    1024
+   ],
+   "T_Manuscript_D_01": [
+    512,
+    512
+   ],
+   "T_Manuscript_M_01": [
+    256,
+    256
+   ],
+   "T_Default_Normal": [
+    1024,
+    1024
+   ],
+   "T_Manuscript_D_02": [
+    512,
+    512
+   ],
+   "T_Manuscript_M_02": [
+    256,
+    256
+   ],
+   "T_Manuscript_D_03": [
+    512,
+    512
+   ]
+  }
+ },
+ {
+  "actor": "MS_Mesh_Newspaper",
+  "asset": "Mesh_Newspaper",
+  "count": 1,
+  "triangles": 196,
+  "lods": 1,
+  "resolutions": "512x512, 1024x1024",
+  "geometry": "Thin folded sheets",
+  "surface": "Soft print at close range",
+  "period": "Text unverified",
+  "camera": "Replace in macro shots.",
+  "materials": [
+   "/Game/Victorian_House/Materials/Instance/Inst_Newspaper_01.Inst_Newspaper_01"
+  ],
+  "textures": {
+   "T_Default_Textured": [
+    1024,
+    1024
+   ],
+   "T_Newspaper_D_01": [
+    512,
+    512
+   ],
+   "T_Default_Normal": [
+    1024,
+    1024
+   ]
+  }
+ },
+ {
+  "actor": "MS_Mesh_Newspapers",
+  "asset": "Mesh_Newspapers",
+  "count": 1,
+  "triangles": 396,
+  "lods": 1,
+  "resolutions": "256x256, 1024x1024",
+  "geometry": "Thin folded sheets",
+  "surface": "Soft print at close range",
+  "period": "Text unverified",
+  "camera": "Replace in macro shots.",
+  "materials": [
+   "/Game/Victorian_House/Materials/Instance/Inst_Newspapers.Inst_Newspapers",
+   "/Game/Victorian_House/Materials/Instance/Tiling/Inst_Rope_03.Inst_Rope_03"
+  ],
+  "textures": {
+   "T_Default_Textured": [
+    1024,
+    1024
+   ],
+   "T_Newspapers_D": [
+    1024,
+    1024
+   ],
+   "T_Newspapers_N": [
+    1024,
+    1024
+   ],
+   "T_Default_Normal": [
+    1024,
+    1024
+   ],
+   "T_Rope_D": [
+    256,
+    256
+   ],
+   "T_Rope_N": [
+    256,
+    256
+   ]
+  }
+ },
+ {
+  "actor": "MS_Mesh_Notebook",
+  "asset": "Mesh_Notebook",
+  "count": 1,
+  "triangles": 250,
+  "lods": 1,
+  "resolutions": "512x512, 1024x512, 1024x1024",
+  "geometry": "Shallow bound cover",
+  "surface": "Low-resolution stock pages below new insert",
+  "period": "Stock prose unsuitable",
+  "camera": "Cover only. New register leaf supplies readable surface.",
+  "materials": [
+   "/Game/Victorian_House/Materials/Instance/Inst_Notebook_01.Inst_Notebook_01",
+   "/Game/Victorian_House/Materials/Instance/Inst_Manuscript_05.Inst_Manuscript_05"
+  ],
+  "textures": {
+   "T_Notebook_ARM": [
+    1024,
+    1024
+   ],
+   "T_Notebook_D_01": [
+    1024,
+    1024
+   ],
+   "T_Default_Textured": [
+    1024,
+    1024
+   ],
+   "T_Default_Normal": [
+    1024,
+    1024
+   ],
+   "T_Notebook_N_01": [
+    512,
+    512
+   ],
+   "T_Manuscript_D_05": [
+    1024,
+    512
+   ]
+  }
+ },
+ {
+  "actor": "MS_Mesh_PaperFolder",
+  "asset": "Mesh_PaperFolder",
+  "count": 1,
+  "triangles": 302,
+  "lods": 1,
+  "resolutions": "256x256, 512x512, 1024x1024",
+  "geometry": "Thin folded sheets",
+  "surface": "Soft print at close range",
+  "period": "Text unverified",
+  "camera": "Replace in macro shots.",
+  "materials": [
+   "/Game/Victorian_House/Materials/Instance/Inst_PaperFolder.Inst_PaperFolder",
+   "/Game/Victorian_House/Materials/Instance/Tiling/Inst_Rope_01.Inst_Rope_01"
+  ],
+  "textures": {
+   "T_PaperFolder_ARM": [
+    512,
+    512
+   ],
+   "T_PaperFolder_D": [
+    1024,
+    1024
+   ],
+   "T_PaperFolder_ID": [
+    256,
+    256
+   ],
+   "T_Default_Textured": [
+    1024,
+    1024
+   ],
+   "T_Default_Normal": [
+    1024,
+    1024
+   ],
+   "T_PaperFolder_N": [
+    1024,
+    1024
+   ],
+   "T_Rope_D": [
+    256,
+    256
+   ],
+   "T_Rope_N": [
+    256,
+    256
+   ]
+  }
+ },
+ {
+  "actor": "MS_Mesh_Pen",
+  "asset": "Mesh_Pen",
+  "count": 1,
+  "triangles": 242,
+  "lods": 1,
+  "resolutions": "128x128, 512x512, 1024x1024",
+  "geometry": "Prop silhouette",
+  "surface": "Mapped detail, limited edge wear",
+  "period": "Unverified",
+  "camera": "Supporting. Review individually if reframed.",
+  "materials": [
+   "/Game/Victorian_House/Materials/Instance/Inst_Inkwell.Inst_Inkwell"
+  ],
+  "textures": {
+   "T_Inkwell_ARM": [
+    512,
+    512
+   ],
+   "T_Inkwell_D": [
+    512,
+    512
+   ],
+   "T_Inkwell_ID": [
+    128,
+    128
+   ],
+   "T_Default_Textured": [
+    1024,
+    1024
+   ],
+   "T_Default_Normal": [
+    1024,
+    1024
+   ],
+   "T_Inkwell_N": [
+    512,
+    512
+   ]
+  }
+ },
+ {
+  "actor": "MS_Mesh_Picture_06",
+  "asset": "Mesh_Picture_06",
+  "count": 1,
+  "triangles": 162,
+  "lods": 1,
+  "resolutions": "512x512, 680x400, 1024x1024, 2048x2048",
+  "geometry": "Flat image in a frame",
+  "surface": "Glazing is renderer dependent",
+  "period": "Image provenance from pack, date uncertain",
+  "camera": "Supporting. Replace low-res prints before macro.",
+  "materials": [
+   "/Game/Victorian_House/Materials/Instance/Inst_Picture_Gold_02.Inst_Picture_Gold_02",
+   "/Game/Victorian_House/Materials/Instance/Tiling/Inst_Glass_02.Inst_Glass_02",
+   "/Game/Victorian_House/Materials/Instance/Inst_Picture_12.Inst_Picture_12",
+   "/Game/Victorian_House/Materials/Instance/Tiling/Inst_Canvas.Inst_Canvas"
+  ],
+  "textures": {
+   "T_Picture_Gold_ARM_02": [
+    512,
+    512
+   ],
+   "T_Picture_Gold_D_02": [
+    512,
+    512
+   ],
+   "T_Default_Textured": [
+    1024,
+    1024
+   ],
+   "T_Wood_N": [
+    2048,
+    2048
+   ],
+   "T_Default_Normal": [
+    1024,
+    1024
+   ],
+   "T_Dirt_M_04": [
+    1024,
+    1024
+   ],
+   "T_Picture_12": [
+    680,
+    400
+   ],
+   "T_Dirt_M_01": [
+    2048,
+    2048
+   ],
+   "T_Canvas_D": [
+    512,
+    512
+   ],
+   "T_Canvas_N": [
+    512,
+    512
+   ]
+  }
+ },
+ {
+  "actor": "MS_Mesh_Picture_07",
+  "asset": "Mesh_Picture_07",
+  "count": 1,
+  "triangles": 162,
+  "lods": 1,
+  "resolutions": "512x512, 680x400, 1024x1024, 2048x2048",
+  "geometry": "Flat image in a frame",
+  "surface": "Glazing is renderer dependent",
+  "period": "Image provenance from pack, date uncertain",
+  "camera": "Supporting. Replace low-res prints before macro.",
+  "materials": [
+   "/Game/Victorian_House/Materials/Instance/Inst_Picture_Gold_02.Inst_Picture_Gold_02",
+   "/Game/Victorian_House/Materials/Instance/Tiling/Inst_Glass_01.Inst_Glass_01",
+   "/Game/Victorian_House/Materials/Instance/Inst_Picture_13.Inst_Picture_13",
+   "/Game/Victorian_House/Materials/Instance/Tiling/Inst_Canvas.Inst_Canvas"
+  ],
+  "textures": {
+   "T_Picture_Gold_ARM_02": [
+    512,
+    512
+   ],
+   "T_Picture_Gold_D_02": [
+    512,
+    512
+   ],
+   "T_Default_Textured": [
+    1024,
+    1024
+   ],
+   "T_Wood_N": [
+    2048,
+    2048
+   ],
+   "T_Default_Normal": [
+    1024,
+    1024
+   ],
+   "T_Dirt_M_04": [
+    1024,
+    1024
+   ],
+   "T_Picture_13": [
+    680,
+    400
+   ],
+   "T_Dirt_M_01": [
+    2048,
+    2048
+   ],
+   "T_Canvas_D": [
+    512,
+    512
+   ],
+   "T_Canvas_N": [
+    512,
+    512
+   ]
+  }
+ },
+ {
+  "actor": "MS_Mesh_Table_Lamp",
+  "asset": "Mesh_Table_Lamp",
+  "count": 1,
+  "triangles": 2540,
+  "lods": 1,
+  "resolutions": "1024x1024",
+  "geometry": "Distinct silhouette",
+  "surface": "Mixed polished parts",
+  "period": "Exact model date unverified",
+  "camera": "Supporting detail. Check 1905 design before hero use.",
+  "materials": [
+   "/Game/Meridian/Review04/MI_Burnished.MI_Burnished",
+   "/Game/Meridian/Review04/M_Emerald.M_Emerald"
+  ],
+  "textures": {
+   "T_Table_Lamp_ARM": [
+    1024,
+    1024
+   ],
+   "T_Table_Lamp_D": [
+    1024,
+    1024
+   ],
+   "T_Default_Textured": [
+    1024,
+    1024
+   ],
+   "T_Default_Normal": [
+    1024,
+    1024
+   ],
+   "T_Table_Lamp_N": [
+    1024,
+    1024
+   ],
+   "T_Grunge": [
+    1024,
+    1024
+   ]
+  }
+ },
+ {
+  "actor": "MS_Mesh_Wall_Lamp_01",
+  "asset": "Mesh_Wall_Lamp_01",
+  "count": 1,
+  "triangles": 2086,
+  "lods": 1,
+  "resolutions": "512x512, 1024x1024, 2048x2048",
+  "geometry": "Ornamental detail",
+  "surface": "Brass, patina or glass",
+  "period": "Date uncertain",
+  "camera": "Detail. Limit bright highlights.",
+  "materials": [
+   "/Game/Victorian_House/Materials/Instance/Inst_Wall_Lamp.Inst_Wall_Lamp",
+   "/Game/Victorian_House/Materials/Instance/Tiling/Inst_Plastic_Glossy_02.Inst_Plastic_Glossy_02",
+   "/Game/Victorian_House/Materials/Instance/Tiling/Inst_Glass_02.Inst_Glass_02"
+  ],
+  "textures": {
+   "T_Wall_Lamp_ARM": [
+    512,
+    512
+   ],
+   "T_Wall_Lamp_D": [
+    512,
+    512
+   ],
+   "T_Default_Textured": [
+    1024,
+    1024
+   ],
+   "T_Default_Normal": [
+    1024,
+    1024
+   ],
+   "T_Wall_Lamp_N": [
+    512,
+    512
+   ],
+   "T_Dirt_M_03": [
+    2048,
+    2048
+   ],
+   "T_Dirt_M_04": [
+    1024,
+    1024
+   ]
+  }
+ },
+ {
+  "actor": "MS_Register",
+  "asset": "SM_LedgerLeaf",
+  "count": 1,
+  "triangles": 12632,
+  "lods": 1,
+  "resolutions": "4096x3072, 4096x4096",
+  "geometry": "Curved, edged paper",
+  "surface": "Original ink and fibre study",
+  "period": "1905 fiction",
+  "camera": "Hero. Check pen clearance and print focus.",
+  "materials": [
+   "/Game/Meridian/Review04/M_Register.M_Register"
+  ],
+  "textures": {
+   "T_Fabric_FeltFine_N": [
+    4096,
+    4096
+   ],
+   "T_Registry": [
+    4096,
+    3072
+   ]
+  }
+ },
+ {
+  "actor": "MS_SM_BookPile",
+  "asset": "SM_BookPile",
+  "count": 1,
+  "triangles": 82,
+  "lods": 1,
+  "resolutions": "2048x2048, 4096x4096",
+  "geometry": "Compressed volumes",
+  "surface": "Spine atlas repeats",
+  "period": "Titles unverified",
+  "camera": "Background. Separate high-detail bindings needed.",
+  "materials": [
+   "/Game/SICKA_mansion/Materials/MI_Bookpiles.MI_Bookpiles"
+  ],
+  "textures": {
+   "T_BookPile_BaseColor": [
+    4096,
+    4096
+   ],
+   "T_BookPile_Normal": [
+    4096,
+    4096
+   ],
+   "T_BookPile_ORM": [
+    4096,
+    4096
+   ],
+   "T_Chandelier_Emissive": [
+    2048,
+    2048
+   ],
+   "T_Furr_Normal": [
+    4096,
+    4096
+   ]
+  }
+ },
+ {
+  "actor": "MS_SM_BookPile1",
+  "asset": "SM_BookPile1",
+  "count": 1,
+  "triangles": 1394,
+  "lods": 1,
+  "resolutions": "2048x2048, 4096x4096",
+  "geometry": "Compressed volumes",
+  "surface": "Spine atlas repeats",
+  "period": "Titles unverified",
+  "camera": "Background. Separate high-detail bindings needed.",
+  "materials": [
+   "/Game/SICKA_mansion/Materials/MI_Bookpiles.MI_Bookpiles"
+  ],
+  "textures": {
+   "T_BookPile_BaseColor": [
+    4096,
+    4096
+   ],
+   "T_BookPile_Normal": [
+    4096,
+    4096
+   ],
+   "T_BookPile_ORM": [
+    4096,
+    4096
+   ],
+   "T_Chandelier_Emissive": [
+    2048,
+    2048
+   ],
+   "T_Furr_Normal": [
+    4096,
+    4096
+   ]
+  }
+ },
+ {
+  "actor": "MS_SM_BookPile16",
+  "asset": "SM_BookPile16",
+  "count": 1,
+  "triangles": 328,
+  "lods": 1,
+  "resolutions": "2048x2048, 4096x4096",
+  "geometry": "Compressed volumes",
+  "surface": "Spine atlas repeats",
+  "period": "Titles unverified",
+  "camera": "Background. Separate high-detail bindings needed.",
+  "materials": [
+   "/Game/SICKA_mansion/Materials/MI_Bookpiles.MI_Bookpiles"
+  ],
+  "textures": {
+   "T_BookPile_BaseColor": [
+    4096,
+    4096
+   ],
+   "T_BookPile_Normal": [
+    4096,
+    4096
+   ],
+   "T_BookPile_ORM": [
+    4096,
+    4096
+   ],
+   "T_Chandelier_Emissive": [
+    2048,
+    2048
+   ],
+   "T_Furr_Normal": [
+    4096,
+    4096
+   ]
+  }
+ },
+ {
+  "actor": "MS_SM_BookPile18",
+  "asset": "SM_BookPile18",
+  "count": 1,
+  "triangles": 246,
+  "lods": 1,
+  "resolutions": "2048x2048, 4096x4096",
+  "geometry": "Compressed volumes",
+  "surface": "Spine atlas repeats",
+  "period": "Titles unverified",
+  "camera": "Background. Separate high-detail bindings needed.",
+  "materials": [
+   "/Game/SICKA_mansion/Materials/MI_Bookpiles.MI_Bookpiles"
+  ],
+  "textures": {
+   "T_BookPile_BaseColor": [
+    4096,
+    4096
+   ],
+   "T_BookPile_Normal": [
+    4096,
+    4096
+   ],
+   "T_BookPile_ORM": [
+    4096,
+    4096
+   ],
+   "T_Chandelier_Emissive": [
+    2048,
+    2048
+   ],
+   "T_Furr_Normal": [
+    4096,
+    4096
+   ]
+  }
+ },
+ {
+  "actor": "MS_SM_BookPile4",
+  "asset": "SM_BookPile4",
+  "count": 1,
+  "triangles": 1230,
+  "lods": 1,
+  "resolutions": "2048x2048, 4096x4096",
+  "geometry": "Compressed volumes",
+  "surface": "Spine atlas repeats",
+  "period": "Titles unverified",
+  "camera": "Background. Separate high-detail bindings needed.",
+  "materials": [
+   "/Game/SICKA_mansion/Materials/MI_Bookpiles.MI_Bookpiles"
+  ],
+  "textures": {
+   "T_BookPile_BaseColor": [
+    4096,
+    4096
+   ],
+   "T_BookPile_Normal": [
+    4096,
+    4096
+   ],
+   "T_BookPile_ORM": [
+    4096,
+    4096
+   ],
+   "T_Chandelier_Emissive": [
+    2048,
+    2048
+   ],
+   "T_Furr_Normal": [
+    4096,
+    4096
+   ]
+  }
+ },
+ {
+  "actor": "MS_SM_BookPile6",
+  "asset": "SM_BookPile6",
+  "count": 3,
+  "triangles": 820,
+  "lods": 1,
+  "resolutions": "2048x2048, 4096x4096",
+  "geometry": "Compressed volumes",
+  "surface": "Spine atlas repeats",
+  "period": "Titles unverified",
+  "camera": "Background. Separate high-detail bindings needed.",
+  "materials": [
+   "/Game/SICKA_mansion/Materials/MI_Bookpiles.MI_Bookpiles"
+  ],
+  "textures": {
+   "T_BookPile_BaseColor": [
+    4096,
+    4096
+   ],
+   "T_BookPile_Normal": [
+    4096,
+    4096
+   ],
+   "T_BookPile_ORM": [
+    4096,
+    4096
+   ],
+   "T_Chandelier_Emissive": [
+    2048,
+    2048
+   ],
+   "T_Furr_Normal": [
+    4096,
+    4096
+   ]
+  }
+ },
+ {
+  "actor": "MS_SM_BookPile8",
+  "asset": "SM_BookPile8",
+  "count": 4,
+  "triangles": 246,
+  "lods": 1,
+  "resolutions": "2048x2048, 4096x4096",
+  "geometry": "Compressed volumes",
+  "surface": "Spine atlas repeats",
+  "period": "Titles unverified",
+  "camera": "Background. Separate high-detail bindings needed.",
+  "materials": [
+   "/Game/SICKA_mansion/Materials/MI_Bookpiles.MI_Bookpiles"
+  ],
+  "textures": {
+   "T_BookPile_BaseColor": [
+    4096,
+    4096
+   ],
+   "T_BookPile_Normal": [
+    4096,
+    4096
+   ],
+   "T_BookPile_ORM": [
+    4096,
+    4096
+   ],
+   "T_Chandelier_Emissive": [
+    2048,
+    2048
+   ],
+   "T_Furr_Normal": [
+    4096,
+    4096
+   ]
+  }
+ },
+ {
+  "actor": "MS_SM_Bookshelf_Double",
+  "asset": "SM_Bookshelf_Double",
+  "count": 1,
+  "triangles": 4668,
+  "lods": 1,
+  "resolutions": "2048x2048, 4096x4096",
+  "geometry": "Compressed volumes",
+  "surface": "Spine atlas repeats",
+  "period": "Titles unverified",
+  "camera": "Background. Separate high-detail bindings needed.",
+  "materials": [
+   "/Game/SICKA_mansion/Materials/MI_Bookshelf.MI_Bookshelf"
+  ],
+  "textures": {
+   "T_Bookshelf_BaseColor": [
+    4096,
+    4096
+   ],
+   "T_Bookshelf_Normal": [
+    4096,
+    4096
+   ],
+   "T_Bookshelf_ORM": [
+    4096,
+    4096
+   ],
+   "T_Chandelier_Emissive": [
+    2048,
+    2048
+   ],
+   "T_Furr_Normal": [
+    4096,
+    4096
+   ]
+  }
+ },
+ {
+  "actor": "MS_SM_BrooklynSofa_Small",
+  "asset": "SM_BrooklynSofa_Small",
+  "count": 1,
+  "triangles": 3183,
+  "lods": 1,
+  "resolutions": "1024x1024, 4096x4096",
+  "geometry": "Tufted form",
+  "surface": "Leather grain and highlights",
+  "period": "Plausible",
+  "camera": "Detail. Armrests need stronger compression folds.",
+  "materials": [
+   "/Game/Meridian/Review04/M_Oxblood.M_Oxblood"
+  ],
+  "textures": {
+   "T_SofaCollection_Normal": [
+    4096,
+    4096
+   ],
+   "T_Fabric_FeltFine_N": [
+    4096,
+    4096
+   ],
+   "T_SofaCollection_BaseColor": [
+    4096,
+    4096
+   ],
+   "T_SofaCollection_ORM": [
+    4096,
+    4096
+   ],
+   "T_Grunge": [
+    1024,
+    1024
+   ]
+  }
+ },
+ {
+  "actor": "MS_SM_Camera",
+  "asset": "SM_Camera",
+  "count": 1,
+  "triangles": 21719,
+  "lods": 6,
+  "resolutions": "128x128, 4096x4096",
+  "geometry": "Distinct silhouette",
+  "surface": "Mixed polished parts",
+  "period": "Exact model date unverified",
+  "camera": "Supporting detail. Check 1905 design before hero use.",
+  "materials": [
+   "/Game/VintageRoom/Materials/MI_CameraUP.MI_CameraUP"
+  ],
+  "textures": {
+   "T_Camera_02a_4096_ORM": [
+    4096,
+    4096
+   ],
+   "T_Camera_02a_4096_N": [
+    4096,
+    4096
+   ],
+   "T_Camera_02a_4096_B": [
+    4096,
+    4096
+   ],
+   "T_Mask": [
+    128,
+    128
+   ],
+   "T_RGB_Mask": [
+    128,
+    128
+   ]
+  }
+ },
+ {
+  "actor": "MS_SM_Desk_01a",
+  "asset": "SM_Desk_01a",
+  "count": 1,
+  "triangles": 20908,
+  "lods": 6,
+  "resolutions": "1024x1024, 4096x4096",
+  "geometry": "Carved profile",
+  "surface": "Walnut pores and edge wear",
+  "period": "Plausible",
+  "camera": "Hero. Grooves still need hand work.",
+  "materials": [
+   "/Game/Meridian/Review04/M_QuarterSawn.M_QuarterSawn"
+  ],
+  "textures": {
+   "T_MAT_DESK01a_4096_N": [
+    4096,
+    4096
+   ],
+   "T_Fabric_FeltFine_N": [
+    4096,
+    4096
+   ],
+   "T_MAT_DESK01a_4096_B": [
+    4096,
+    4096
+   ],
+   "T_MAT_DESK01a_4096_ORM": [
+    4096,
+    4096
+   ],
+   "T_Grunge": [
+    1024,
+    1024
+   ]
+  }
+ },
+ {
+  "actor": "MS_SM_Gramophone",
+  "asset": "SM_Gramophone",
+  "count": 1,
+  "triangles": 30281,
+  "lods": 1,
+  "resolutions": "2048x2048, 4096x4096",
+  "geometry": "Distinct silhouette",
+  "surface": "Mixed polished parts",
+  "period": "Exact model date unverified",
+  "camera": "Supporting detail. Check 1905 design before hero use.",
+  "materials": [
+   "/Game/SICKA_mansion/Materials/MI_Gramophone.MI_Gramophone"
+  ],
+  "textures": {
+   "T_Gramophone_BaseColor": [
+    2048,
+    2048
+   ],
+   "T_Gramophone_Normal": [
+    2048,
+    2048
+   ],
+   "T_Gramophone_ORM": [
+    2048,
+    2048
+   ],
+   "T_Chandelier_Emissive": [
+    2048,
+    2048
+   ],
+   "T_Furr_Normal": [
+    4096,
+    4096
+   ]
+  }
+ },
+ {
+  "actor": "MS_SM_GrandpaClock",
+  "asset": "SM_GrandpaClock",
+  "count": 1,
+  "triangles": 23917,
+  "lods": 1,
+  "resolutions": "1024x1024, 2048x2048, 4096x4096",
+  "geometry": "Ornamental detail",
+  "surface": "Brass, patina or glass",
+  "period": "Date uncertain",
+  "camera": "Detail. Limit bright highlights.",
+  "materials": [
+   "/Game/SICKA_mansion/Materials/MI_GrandpaClock.MI_GrandpaClock",
+   "/Game/SICKA_mansion/Materials/MI_GlassProp.MI_GlassProp"
+  ],
+  "textures": {
+   "T_GrandpaClock_BaseColor": [
+    2048,
+    2048
+   ],
+   "T_GrandpaClock_Normal": [
+    2048,
+    2048
+   ],
+   "T_GrandpaClock_ORM": [
+    2048,
+    2048
+   ],
+   "T_Chandelier_Emissive": [
+    2048,
+    2048
+   ],
+   "T_Furr_Normal": [
+    4096,
+    4096
+   ],
+   "T_Grunge": [
+    1024,
+    1024
+   ]
+  }
+ },
+ {
+  "actor": "MS_SM_MagnifyingGlass_01a",
+  "asset": "SM_MagnifyingGlass_01a",
+  "count": 1,
+  "triangles": 2320,
+  "lods": 5,
+  "resolutions": "128x128, 256x256, 512x512, 2048x2048",
+  "geometry": "Small silhouette",
+  "surface": "Mixed atlas and unused default slots",
+  "period": "Date uncertain",
+  "camera": "Supporting prop. Inspect slot assignments before macro.",
+  "materials": [
+   "/Game/VintageRoom/Materials/MI_MagnifyingGlass_b.MI_MagnifyingGlass_b",
+   "/Game/VintageRoom/Materials/MI_MagnifyingGlass_a.MI_MagnifyingGlass_a",
+   "/Engine/EngineMaterials/WorldGridMaterial.WorldGridMaterial",
+   "/Engine/EngineMaterials/WorldGridMaterial.WorldGridMaterial"
+  ],
+  "textures": {
+   "T_MagnifyingGlass_01a_Glass_2048_ORM": [
+    2048,
+    2048
+   ],
+   "T_MagnifyingGlass_01a_Glass_2048_N": [
+    2048,
+    2048
+   ],
+   "T_MagnifyingGlass_01a_Glass_2048_B": [
+    2048,
+    2048
+   ],
+   "T_Mask": [
+    128,
+    128
+   ],
+   "T_RGB_Mask": [
+    128,
+    128
+   ],
+   "T_MagnifyingGlass_01a_Glass_2048_O": [
+    2048,
+    2048
+   ],
+   "T_MagnifyingGlass_01a_2048_ORM": [
+    2048,
+    2048
+   ],
+   "T_MagnifyingGlass_01a_2048_N": [
+    2048,
+    2048
+   ],
+   "T_MagnifyingGlass_01a_2048_B": [
+    2048,
+    2048
+   ],
+   "T_Default_Material_Grid_N": [
+    256,
+    256
+   ],
+   "T_Default_Material_Grid_M": [
+    512,
+    512
+   ]
+  }
+ },
+ {
+  "actor": "MS_SM_PaintingLong",
+  "asset": "SM_PaintingLong",
+  "count": 1,
+  "triangles": 706,
+  "lods": 1,
+  "resolutions": "1024x1024, 2048x2048, 4096x4096",
+  "geometry": "Flat image in a frame",
+  "surface": "Glazing is renderer dependent",
+  "period": "Image provenance from pack, date uncertain",
+  "camera": "Supporting. Replace low-res prints before macro.",
+  "materials": [
+   "/Game/SICKA_mansion/Materials/MI_Paintings.MI_Paintings",
+   "/Game/SICKA_mansion/Materials/MI_OilPaints_Set1.MI_OilPaints_Set1"
+  ],
+  "textures": {
+   "T_Paintings_BaseColor": [
+    2048,
+    2048
+   ],
+   "T_Paintings_Normal": [
+    2048,
+    2048
+   ],
+   "T_Paintings_ORM": [
+    2048,
+    2048
+   ],
+   "T_Chandelier_Emissive": [
+    2048,
+    2048
+   ],
+   "T_Furr_Normal": [
+    4096,
+    4096
+   ],
+   "T_OilpaintSet1": [
+    1024,
+    1024
+   ],
+   "T_SeamlessNormal": [
+    2048,
+    2048
+   ]
+  }
+ },
+ {
+  "actor": "MS_SM_PaintingMedium",
+  "asset": "SM_PaintingMedium",
+  "count": 2,
+  "triangles": 706,
+  "lods": 1,
+  "resolutions": "1024x1024, 2048x2048, 4096x4096",
+  "geometry": "Flat image in a frame",
+  "surface": "Glazing is renderer dependent",
+  "period": "Image provenance from pack, date uncertain",
+  "camera": "Supporting. Replace low-res prints before macro.",
+  "materials": [
+   "/Game/SICKA_mansion/Materials/MI_Paintings.MI_Paintings",
+   "/Game/SICKA_mansion/Materials/MI_OilPaints_Set1.MI_OilPaints_Set1"
+  ],
+  "textures": {
+   "T_Paintings_BaseColor": [
+    2048,
+    2048
+   ],
+   "T_Paintings_Normal": [
+    2048,
+    2048
+   ],
+   "T_Paintings_ORM": [
+    2048,
+    2048
+   ],
+   "T_Chandelier_Emissive": [
+    2048,
+    2048
+   ],
+   "T_Furr_Normal": [
+    4096,
+    4096
+   ],
+   "T_OilpaintSet1": [
+    1024,
+    1024
+   ],
+   "T_SeamlessNormal": [
+    2048,
+    2048
+   ]
+  }
+ },
+ {
+  "actor": "MS_SM_PaintingSquare",
+  "asset": "SM_PaintingSquare",
+  "count": 1,
+  "triangles": 706,
+  "lods": 1,
+  "resolutions": "1024x1024, 2048x2048, 4096x4096",
+  "geometry": "Flat image in a frame",
+  "surface": "Glazing is renderer dependent",
+  "period": "Image provenance from pack, date uncertain",
+  "camera": "Supporting. Replace low-res prints before macro.",
+  "materials": [
+   "/Game/SICKA_mansion/Materials/MI_Paintings.MI_Paintings",
+   "/Game/SICKA_mansion/Materials/MI_OilPaints_Set1.MI_OilPaints_Set1"
+  ],
+  "textures": {
+   "T_Paintings_BaseColor": [
+    2048,
+    2048
+   ],
+   "T_Paintings_Normal": [
+    2048,
+    2048
+   ],
+   "T_Paintings_ORM": [
+    2048,
+    2048
+   ],
+   "T_Chandelier_Emissive": [
+    2048,
+    2048
+   ],
+   "T_Furr_Normal": [
+    4096,
+    4096
+   ],
+   "T_OilpaintSet1": [
+    1024,
+    1024
+   ],
+   "T_SeamlessNormal": [
+    2048,
+    2048
+   ]
+  }
+ },
+ {
+  "actor": "MS_SM_PersianCarpet_Big",
+  "asset": "SM_PersianCarpet_Big",
+  "count": 1,
+  "triangles": 2112,
+  "lods": 1,
+  "resolutions": "1024x1024, 2048x2048",
+  "geometry": "Planar textile",
+  "surface": "Felt or dyed pile",
+  "period": "Plausible",
+  "camera": "Supporting. Silhouette needs edge stitching.",
+  "materials": [
+   "/Game/Meridian/Review03/M_Madder.M_Madder"
+  ],
+  "textures": {
+   "T_persianCarpetV2_Normal": [
+    2048,
+    2048
+   ],
+   "T_persianCarpetV2_BaseColor": [
+    2048,
+    2048
+   ],
+   "T_Grunge": [
+    1024,
+    1024
+   ],
+   "T_persianCarpetV2_ORM": [
+    2048,
+    2048
+   ]
+  }
+ },
+ {
+  "actor": "MS_SM_Pipe_01a",
+  "asset": "SM_Pipe_01a",
+  "count": 1,
+  "triangles": 1410,
+  "lods": 5,
+  "resolutions": "128x128, 256x256, 512x512, 2048x2048",
+  "geometry": "Small silhouette",
+  "surface": "Mixed atlas and unused default slots",
+  "period": "Date uncertain",
+  "camera": "Supporting prop. Inspect slot assignments before macro.",
+  "materials": [
+   "/Game/VintageRoom/Materials/MI_Pipe.MI_Pipe",
+   "/Engine/EngineMaterials/WorldGridMaterial.WorldGridMaterial",
+   "/Engine/EngineMaterials/WorldGridMaterial.WorldGridMaterial"
+  ],
+  "textures": {
+   "T_Pipe_01a_2048_ORM": [
+    2048,
+    2048
+   ],
+   "T_Pipe_01a_2048_N": [
+    2048,
+    2048
+   ],
+   "T_Pipe_01a_2048_B": [
+    2048,
+    2048
+   ],
+   "T_Mask": [
+    128,
+    128
+   ],
+   "T_RGB_Mask": [
+    128,
+    128
+   ],
+   "T_Default_Material_Grid_N": [
+    256,
+    256
+   ],
+   "T_Default_Material_Grid_M": [
+    512,
+    512
+   ]
+  }
+ },
+ {
+  "actor": "MS_SM_Side_Table_01",
+  "asset": "SM_Side_Table_01",
+  "count": 2,
+  "triangles": 11550,
+  "lods": 6,
+  "resolutions": "128x128, 4096x4096",
+  "geometry": "Prop silhouette",
+  "surface": "Mapped detail, limited edge wear",
+  "period": "Unverified",
+  "camera": "Supporting. Review individually if reframed.",
+  "materials": [
+   "/Game/VintageRoom/Materials/MI_SideTable.MI_SideTable"
+  ],
+  "textures": {
+   "T_Side_Table_01_4K_ORM": [
+    4096,
+    4096
+   ],
+   "T_Side_Table_01_4K_N": [
+    4096,
+    4096
+   ],
+   "T_Side_Table_01_4K_B": [
+    4096,
+    4096
+   ],
+   "T_Mask": [
+    128,
+    128
+   ],
+   "T_RGB_Mask": [
+    128,
+    128
+   ]
+  }
+ },
+ {
+  "actor": "MS_SM_Suitcase",
+  "asset": "SM_Suitcase",
+  "count": 1,
+  "triangles": 13724,
+  "lods": 6,
+  "resolutions": "128x128, 4096x4096",
+  "geometry": "Prop silhouette",
+  "surface": "Mapped detail, limited edge wear",
+  "period": "Unverified",
+  "camera": "Supporting. Review individually if reframed.",
+  "materials": [
+   "/Game/VintageRoom/Materials/MI_Suitcase.MI_Suitcase"
+  ],
+  "textures": {
+   "T_Suitcase_01a_4096_ORM": [
+    4096,
+    4096
+   ],
+   "T_Suitcase_01a_4096_N": [
+    4096,
+    4096
+   ],
+   "T_Suitcase_01a_4096_B": [
+    4096,
+    4096
+   ],
+   "T_Mask": [
+    128,
+    128
+   ],
+   "T_RGB_Mask": [
+    128,
+    128
+   ],
+   "T_Suitcase_01a_4096_O": [
+    4096,
+    4096
+   ]
+  }
+ },
+ {
+  "actor": "MS_SM_TravelCase_Basic",
+  "asset": "SM_TravelCase_Basic",
+  "count": 1,
+  "triangles": 19452,
+  "lods": 1,
+  "resolutions": "2048x2048, 4096x4096",
+  "geometry": "Prop silhouette",
+  "surface": "Mapped detail, limited edge wear",
+  "period": "Unverified",
+  "camera": "Supporting. Review individually if reframed.",
+  "materials": [
+   "/Game/SICKA_mansion/Materials/MI_TravelCase_V2.MI_TravelCase_V2"
+  ],
+  "textures": {
+   "T_TravelCase_BaseColor_V2": [
+    2048,
+    2048
+   ],
+   "T_TravelCase_Normal": [
+    2048,
+    2048
+   ],
+   "T_TravelCase_ORM": [
+    2048,
+    2048
+   ],
+   "T_Chandelier_Emissive": [
+    2048,
+    2048
+   ],
+   "T_Furr_Normal": [
+    4096,
+    4096
+   ]
+  }
+ },
+ {
+  "actor": "MS_SM_Vintage_Celing_Module_3x3",
+  "asset": "SM_Vintage_Celing_Module_3x3",
+  "count": 4,
+  "triangles": 344,
+  "lods": 5,
+  "resolutions": "128x128, 2048x2048",
+  "geometry": "Modular shell",
+  "surface": "Mapped wood, paper or plaster",
+  "period": "Plausible",
+  "camera": "Room scale. Repetition and flat relief visible.",
+  "materials": [
+   "/Game/VintageRoom/Materials/MI_Vintage_Ceiling_Plaster.MI_Vintage_Ceiling_Plaster",
+   "/Game/VintageRoom/Materials/MI_Vintage_Door_Wooden_Parts.MI_Vintage_Door_Wooden_Parts"
+  ],
+  "textures": {
+   "T_Ceiling_Plaster_2K_ORM": [
+    2048,
+    2048
+   ],
+   "T_Ceiling_Plaster_2K_N": [
+    2048,
+    2048
+   ],
+   "T_Ceiling_Plaster_2K_B": [
+    2048,
+    2048
+   ],
+   "T_Mask": [
+    128,
+    128
+   ],
+   "T_RGB_Mask": [
+    128,
+    128
+   ],
+   "T_Door_Parts_2K_ORM": [
+    2048,
+    2048
+   ],
+   "T_Door_Parts_2K_N": [
+    2048,
+    2048
+   ],
+   "T_Door_Parts_2K_B": [
+    2048,
+    2048
+   ]
+  }
+ },
+ {
+  "actor": "MS_SM_Vintage_Door01",
+  "asset": "SM_Vintage_Door01",
+  "count": 1,
+  "triangles": 6606,
+  "lods": 5,
+  "resolutions": "1024x1024, 2048x2048",
+  "geometry": "Modular shell",
+  "surface": "Mapped wood, paper or plaster",
+  "period": "Plausible",
+  "camera": "Room scale. Repetition and flat relief visible.",
+  "materials": [
+   "/Game/Meridian/Review03/M_Latch.M_Latch"
+  ],
+  "textures": {
+   "T_Door_Parts_2K_N": [
+    2048,
+    2048
+   ],
+   "T_Door_Parts_2K_B": [
+    2048,
+    2048
+   ],
+   "T_Grunge": [
+    1024,
+    1024
+   ],
+   "T_Door_Parts_2K_ORM": [
+    2048,
+    2048
+   ]
+  }
+ },
+ {
+  "actor": "MS_SM_Vintage_Floor_Module_3x3",
+  "asset": "SM_Vintage_Floor_Module_3x3",
+  "count": 4,
+  "triangles": 12,
+  "lods": 4,
+  "resolutions": "1024x1024, 2048x2048",
+  "geometry": "Modular shell",
+  "surface": "Mapped wood, paper or plaster",
+  "period": "Plausible",
+  "camera": "Room scale. Repetition and flat relief visible.",
+  "materials": [
+   "/Game/Meridian/Review03/M_Track.M_Track"
+  ],
+  "textures": {
+   "T_Plank_Floor_2K_N": [
+    2048,
+    2048
+   ],
+   "T_Plank_Floor_2K_B": [
+    2048,
+    2048
+   ],
+   "T_Grunge": [
+    1024,
+    1024
+   ],
+   "T_Plank_Floor_2K_ORM": [
+    2048,
+    2048
+   ]
+  }
+ },
+ {
+  "actor": "MS_SM_Vintage_Wall_Module_1_5x3",
+  "asset": "SM_Vintage_Wall_Module_1_5x3",
+  "count": 4,
+  "triangles": 446,
+  "lods": 5,
+  "resolutions": "128x128, 1024x1024, 2048x2048",
+  "geometry": "Modular shell",
+  "surface": "Mapped wood, paper or plaster",
+  "period": "Plausible",
+  "camera": "Room scale. Repetition and flat relief visible.",
+  "materials": [
+   "/Game/VintageRoom/Materials/MI_Vintage_Wall_Wooden_Parts.MI_Vintage_Wall_Wooden_Parts",
+   "/Game/Meridian/Review03/M_Paper.M_Paper",
+   "/Game/VintageRoom/Materials/MI_Vintage_OuterWall.MI_Vintage_OuterWall",
+   "/Game/VintageRoom/Materials/MI_Vintage_OuterWall_Skirting.MI_Vintage_OuterWall_Skirting",
+   "/Game/VintageRoom/Materials/MI_Vintage_Door_Wooden_Parts.MI_Vintage_Door_Wooden_Parts"
+  ],
+  "textures": {
+   "T_Wall_Wooden_Parts_2K_ORM": [
+    2048,
+    2048
+   ],
+   "T_Wall_Wooden_Parts_2K_N": [
+    2048,
+    2048
+   ],
+   "T_Wall_Wooden_Parts_2K_B": [
+    2048,
+    2048
+   ],
+   "T_Mask": [
+    128,
+    128
+   ],
+   "T_RGB_Mask": [
+    128,
+    128
+   ],
+   "T_WallPaper_2K_N": [
+    2048,
+    2048
+   ],
+   "T_WallPaper_2K_B": [
+    2048,
+    2048
+   ],
+   "T_Grunge": [
+    1024,
+    1024
+   ],
+   "T_WallPaper_2K_ORM": [
+    2048,
+    2048
+   ],
+   "T_Outer_Wall_2K_ORM": [
+    2048,
+    2048
+   ],
+   "T_Outer_Wall_2K_N": [
+    2048,
+    2048
+   ],
+   "T_Outer_Wall_2K_B": [
+    2048,
+    2048
+   ],
+   "T_Wall_CrossSections_2K_ORM": [
+    2048,
+    2048
+   ],
+   "T_Wall_CrossSections_2K_N": [
+    2048,
+    2048
+   ],
+   "T_Wall_CrossSections_2K_B": [
+    2048,
+    2048
+   ],
+   "T_Wall_CrossSections_2K_O": [
+    2048,
+    2048
+   ],
+   "T_Door_Parts_2K_ORM": [
+    2048,
+    2048
+   ],
+   "T_Door_Parts_2K_N": [
+    2048,
+    2048
+   ],
+   "T_Door_Parts_2K_B": [
+    2048,
+    2048
+   ]
+  }
+ },
+ {
+  "actor": "MS_SM_Vintage_Wall_Module_3x3",
+  "asset": "SM_Vintage_Wall_Module_3x3",
+  "count": 4,
+  "triangles": 662,
+  "lods": 5,
+  "resolutions": "128x128, 1024x1024, 2048x2048",
+  "geometry": "Modular shell",
+  "surface": "Mapped wood, paper or plaster",
+  "period": "Plausible",
+  "camera": "Room scale. Repetition and flat relief visible.",
+  "materials": [
+   "/Game/Meridian/Review03/M_Paper.M_Paper",
+   "/Game/VintageRoom/Materials/MI_Vintage_OuterWall.MI_Vintage_OuterWall",
+   "/Game/VintageRoom/Materials/MI_Vintage_OuterWall_Skirting.MI_Vintage_OuterWall_Skirting",
+   "/Game/VintageRoom/Materials/MI_Vintage_Wall_Wooden_Parts.MI_Vintage_Wall_Wooden_Parts",
+   "/Game/VintageRoom/Materials/MI_Vintage_Door_Wooden_Parts.MI_Vintage_Door_Wooden_Parts"
+  ],
+  "textures": {
+   "T_WallPaper_2K_N": [
+    2048,
+    2048
+   ],
+   "T_WallPaper_2K_B": [
+    2048,
+    2048
+   ],
+   "T_Grunge": [
+    1024,
+    1024
+   ],
+   "T_WallPaper_2K_ORM": [
+    2048,
+    2048
+   ],
+   "T_Outer_Wall_2K_ORM": [
+    2048,
+    2048
+   ],
+   "T_Outer_Wall_2K_N": [
+    2048,
+    2048
+   ],
+   "T_Outer_Wall_2K_B": [
+    2048,
+    2048
+   ],
+   "T_Mask": [
+    128,
+    128
+   ],
+   "T_RGB_Mask": [
+    128,
+    128
+   ],
+   "T_Wall_CrossSections_2K_ORM": [
+    2048,
+    2048
+   ],
+   "T_Wall_CrossSections_2K_N": [
+    2048,
+    2048
+   ],
+   "T_Wall_CrossSections_2K_B": [
+    2048,
+    2048
+   ],
+   "T_Wall_CrossSections_2K_O": [
+    2048,
+    2048
+   ],
+   "T_Wall_Wooden_Parts_2K_ORM": [
+    2048,
+    2048
+   ],
+   "T_Wall_Wooden_Parts_2K_N": [
+    2048,
+    2048
+   ],
+   "T_Wall_Wooden_Parts_2K_B": [
+    2048,
+    2048
+   ],
+   "T_Door_Parts_2K_ORM": [
+    2048,
+    2048
+   ],
+   "T_Door_Parts_2K_N": [
+    2048,
+    2048
+   ],
+   "T_Door_Parts_2K_B": [
+    2048,
+    2048
+   ]
+  }
+ },
+ {
+  "actor": "MS_SM_Vintage_Wall_Module_Door01_1_5x3",
+  "asset": "SM_Vintage_Wall_Module_Door01_1_5x3",
+  "count": 1,
+  "triangles": 2782,
+  "lods": 5,
+  "resolutions": "128x128, 1024x1024, 2048x2048",
+  "geometry": "Modular shell",
+  "surface": "Mapped wood, paper or plaster",
+  "period": "Plausible",
+  "camera": "Room scale. Repetition and flat relief visible.",
+  "materials": [
+   "/Game/VintageRoom/Materials/MI_Vintage_Wall_Wooden_Parts.MI_Vintage_Wall_Wooden_Parts",
+   "/Game/Meridian/Review03/M_Paper.M_Paper",
+   "/Game/VintageRoom/Materials/MI_Vintage_OuterWall.MI_Vintage_OuterWall",
+   "/Game/VintageRoom/Materials/MI_Vintage_OuterWall_Skirting.MI_Vintage_OuterWall_Skirting",
+   "/Game/Meridian/Review03/M_Latch.M_Latch"
+  ],
+  "textures": {
+   "T_Wall_Wooden_Parts_2K_ORM": [
+    2048,
+    2048
+   ],
+   "T_Wall_Wooden_Parts_2K_N": [
+    2048,
+    2048
+   ],
+   "T_Wall_Wooden_Parts_2K_B": [
+    2048,
+    2048
+   ],
+   "T_Mask": [
+    128,
+    128
+   ],
+   "T_RGB_Mask": [
+    128,
+    128
+   ],
+   "T_WallPaper_2K_N": [
+    2048,
+    2048
+   ],
+   "T_WallPaper_2K_B": [
+    2048,
+    2048
+   ],
+   "T_Grunge": [
+    1024,
+    1024
+   ],
+   "T_WallPaper_2K_ORM": [
+    2048,
+    2048
+   ],
+   "T_Outer_Wall_2K_ORM": [
+    2048,
+    2048
+   ],
+   "T_Outer_Wall_2K_N": [
+    2048,
+    2048
+   ],
+   "T_Outer_Wall_2K_B": [
+    2048,
+    2048
+   ],
+   "T_Wall_CrossSections_2K_ORM": [
+    2048,
+    2048
+   ],
+   "T_Wall_CrossSections_2K_N": [
+    2048,
+    2048
+   ],
+   "T_Wall_CrossSections_2K_B": [
+    2048,
+    2048
+   ],
+   "T_Wall_CrossSections_2K_O": [
+    2048,
+    2048
+   ],
+   "T_Door_Parts_2K_N": [
+    2048,
+    2048
+   ],
+   "T_Door_Parts_2K_B": [
+    2048,
+    2048
+   ],
+   "T_Door_Parts_2K_ORM": [
+    2048,
+    2048
+   ]
+  }
+ },
+ {
+  "actor": "MS_SM_Vintage_Wall_Module_Window01_1_5x3",
+  "asset": "SM_Vintage_Wall_Module_Window01_1_5x3",
+  "count": 2,
+  "triangles": 3052,
+  "lods": 5,
+  "resolutions": "128x128, 1024x1024, 2048x2048",
+  "geometry": "Modular shell",
+  "surface": "Mapped wood, paper or plaster",
+  "period": "Plausible",
+  "camera": "Room scale. Repetition and flat relief visible.",
+  "materials": [
+   "/Game/VintageRoom/Materials/MI_Vintage_Wall_Wooden_Parts.MI_Vintage_Wall_Wooden_Parts",
+   "/Game/VintageRoom/Materials/MI_Vintage_Door_Wooden_Parts.MI_Vintage_Door_Wooden_Parts",
+   "/Game/Meridian/Review03/M_Paper.M_Paper",
+   "/Game/VintageRoom/Materials/MI_Vintage_OuterWall.MI_Vintage_OuterWall",
+   "/Game/VintageRoom/Materials/MI_Vintage_OuterWall_Skirting.MI_Vintage_OuterWall_Skirting",
+   "/Game/Meridian/Review03/M_InnerPane.M_InnerPane"
+  ],
+  "textures": {
+   "T_Wall_Wooden_Parts_2K_ORM": [
+    2048,
+    2048
+   ],
+   "T_Wall_Wooden_Parts_2K_N": [
+    2048,
+    2048
+   ],
+   "T_Wall_Wooden_Parts_2K_B": [
+    2048,
+    2048
+   ],
+   "T_Mask": [
+    128,
+    128
+   ],
+   "T_RGB_Mask": [
+    128,
+    128
+   ],
+   "T_Door_Parts_2K_ORM": [
+    2048,
+    2048
+   ],
+   "T_Door_Parts_2K_N": [
+    2048,
+    2048
+   ],
+   "T_Door_Parts_2K_B": [
+    2048,
+    2048
+   ],
+   "T_WallPaper_2K_N": [
+    2048,
+    2048
+   ],
+   "T_WallPaper_2K_B": [
+    2048,
+    2048
+   ],
+   "T_Grunge": [
+    1024,
+    1024
+   ],
+   "T_WallPaper_2K_ORM": [
+    2048,
+    2048
+   ],
+   "T_Outer_Wall_2K_ORM": [
+    2048,
+    2048
+   ],
+   "T_Outer_Wall_2K_N": [
+    2048,
+    2048
+   ],
+   "T_Outer_Wall_2K_B": [
+    2048,
+    2048
+   ],
+   "T_Wall_CrossSections_2K_ORM": [
+    2048,
+    2048
+   ],
+   "T_Wall_CrossSections_2K_N": [
+    2048,
+    2048
+   ],
+   "T_Wall_CrossSections_2K_B": [
+    2048,
+    2048
+   ],
+   "T_Wall_CrossSections_2K_O": [
+    2048,
+    2048
+   ]
+  }
+ },
+ {
+  "actor": "MS_SeatPad",
+  "asset": "Mesh_Pillow_03",
+  "count": 1,
+  "triangles": 1298,
+  "lods": 1,
+  "resolutions": "1024x1024, 4096x4096",
+  "geometry": "Draped form",
+  "surface": "Approved fabric preserved",
+  "period": "Plausible",
+  "camera": "Detail. No individual nap or loose threads.",
+  "materials": [
+   "/Game/Meridian/Review03/M_Bottle.M_Bottle"
+  ],
+  "textures": {
+   "T_Fabric_Velvet_N": [
+    4096,
+    4096
+   ],
+   "T_Fabric_Felt_BC": [
+    4096,
+    4096
+   ],
+   "T_Grunge": [
+    1024,
+    1024
+   ],
+   "T_Fabric_Velvet_ORG": [
+    4096,
+    4096
+   ]
+  }
+ },
+ {
+  "actor": "MS_SmokeVeil",
+  "asset": "Plane",
+  "count": 1,
+  "triangles": 2,
+  "lods": 1,
+  "resolutions": "No maps reported",
+  "geometry": "Small FX proxy",
+  "surface": "Animated or ash response",
+  "period": "Neutral",
+  "camera": "Effect only. No macro.",
+  "materials": [
+   "/Game/Meridian/Review04/M_Whisper.M_Whisper"
+  ],
+  "textures": {}
+ },
+ {
+  "actor": "MS_Surface",
+  "asset": "Plane",
+  "count": 2,
+  "triangles": 2,
+  "lods": 1,
+  "resolutions": "No maps reported",
+  "geometry": "Scenic layer",
+  "surface": "Weather, haze or furnishing",
+  "period": "Scenic",
+  "camera": "View through windows only.",
+  "materials": [
+   "/Game/Meridian/Review04/M_Runoff.M_Runoff"
+  ],
+  "textures": {}
+ }
+]

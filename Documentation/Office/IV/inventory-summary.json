@@ -1,0 +1,44 @@
+{
+ "packages": 469,
+ "bytes": 1755364250,
+ "byFolder": {
+  "Meridian": 49,
+  "Victorian_House": 248,
+  "SICKA_mansion": 65,
+  "FabricCollection": 20,
+  "VintageRoom": 87
+ },
+ "added": [
+  "/Game/Meridian/Review04/LS_Plates",
+  "/Game/Meridian/Review04/MI_DeskHide",
+  "/Game/Meridian/Review04/MI_Burnished",
+  "/Game/Meridian/Review04/MI_Bank",
+  "/Game/Meridian/Review04/MI_Char",
+  "/Game/Meridian/Review04/M_EmberBed",
+  "/Game/Meridian/Review04/M_Ash",
+  "/Game/Meridian/Review04/M_Whisper",
+  "/Game/Meridian/Review04/M_Interior4",
+  "/Game/Meridian/Review04/M_Interior3",
+  "/Game/Meridian/Review04/M_Interior2",
+  "/Game/Meridian/Review04/M_Interior1",
+  "/Game/Meridian/Review04/M_Interior0",
+  "/Game/Meridian/Review04/M_Squall",
+  "/Game/Meridian/Review04/M_Runoff",
+  "/Game/Meridian/Review04/M_Emerald",
+  "/Game/Meridian/Review04/M_BrassWear",
+  "/Game/Meridian/Review04/M_Oxblood",
+  "/Game/Meridian/Review04/M_QuarterSawn",
+  "/Game/Meridian/Review04/SM_CaseSheet",
+  "/Game/Meridian/Review04/M_Laid",
+  "/Game/Meridian/Review04/SM_LedgerLeaf",
+  "/Game/Meridian/Review04/M_Register",
+  "/Game/Meridian/Review04/T_Registry"
+ ],
+ "modified": [
+  "/Game/Meridian/Maps/L_DetectiveOffice"
+ ],
+ "unlisted": [],
+ "unresolved": [
+  "/Game/ArchVis/Mesh/Test/Round_Table"
+ ]
+}

@@ -1,0 +1,6 @@
+{
+ "create_vertex": "x.create_vertex() -> VertexID\r\nAdds a new vertex to the mesh and returns its ID\r\n\r\nReturns:\r\n    VertexID:",
+ "create_triangle": "x.create_triangle(polygon_group_id, vertex_instance_i_ds) -> (TriangleID, new_edge_i_ds=Array[EdgeID])\r\nAdds a new triangle to the mesh and returns its ID. This will also make an encapsulating polygon, and any missing edges.\r\n\r\nArgs:\r\n    polygon_group_id (PolygonGroupID): \r\n    vertex_instance_i_ds (Array[VertexInstanceID]): \r\n\r\nReturns:\r\n    Array[EdgeID]: \r\n\r\n    new_edge_i_ds (Array[EdgeID]):",
+ "set_vertex_instance_uv": "x.set_vertex_instance_uv(vertex_instance_id, uv, uv_index=0) -> None\r\nSet Vertex Instance UV\r\n\r\nArgs:\r\n    vertex_instance_id (VertexInstanceID): \r\n    uv (Vector2D): \r\n    uv_index (int32):",
+ "create_polygon_group": "x.create_polygon_group() -> PolygonGroupID\r\nAdds a new polygon group to the mesh and returns its ID\r\n\r\nReturns:\r\n    PolygonGroupID:"
+}

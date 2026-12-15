@@ -1,0 +1,147 @@
+{
+ "Curtain_05": {
+  "instance": "MI_Meridian_Claret",
+  "bounds": [
+   [
+    -131.0,
+    -233.0,
+    162.0
+   ],
+   [
+    33.0,
+    9.5,
+    150.0
+   ]
+  ],
+  "area": 35478.559459353404,
+  "uv": 0.3568749688565731,
+  "cmPerRepeat": 32.173540940453265,
+  "params": {
+   "UVTile": 9.800000190734863,
+   "Normal_Multiply": 1.0800000429153442,
+   "RoughnessMultiply": 1.0199999809265137,
+   "BaseColor_Brightness": 1.0800000429153442
+  },
+  "maps": {
+   "Tex_Normal": 4096,
+   "Tex_RoughPack": 4096,
+   "Tex_BaseColor": 4096
+  }
+ },
+ "Curtain_06": {
+  "instance": "MI_Meridian_Claret",
+  "bounds": [
+   [
+    131.0,
+    -233.0,
+    162.0
+   ],
+   [
+    33.0,
+    9.5,
+    150.0
+   ]
+  ],
+  "area": 35768.48489284289,
+  "uv": 0.35615629953099415,
+  "cmPerRepeat": 32.33730872400625,
+  "params": {
+   "UVTile": 9.800000190734863,
+   "Normal_Multiply": 1.0800000429153442,
+   "RoughnessMultiply": 1.0199999809265137,
+   "BaseColor_Brightness": 1.0800000429153442
+  },
+  "maps": {
+   "Tex_Normal": 4096,
+   "Tex_RoughPack": 4096,
+   "Tex_BaseColor": 4096
+  }
+ },
+ "SeatPad": {
+  "instance": "MI_Meridian_Bottle",
+  "bounds": [
+   [
+    -43.0,
+    165.0,
+    40.8
+   ],
+   [
+    33.45,
+    32.07,
+    5.0
+   ]
+  ],
+  "area": 4024.8944501382,
+  "uv": 1.9266881623487617,
+  "cmPerRepeat": 31.521256198578733,
+  "params": {
+   "UVTile": 1.4500000476837158,
+   "Normal_Multiply": 1.0800000429153442,
+   "RoughnessMultiply": 1.0399999618530273,
+   "BaseColor_Brightness": 0.4000000059604645
+  },
+  "maps": {
+   "Tex_Normal": 4096,
+   "Tex_RoughPack": 4096,
+   "Tex_BaseColor": 4096
+  }
+ },
+ "Lumbar": {
+  "instance": "MI_Meridian_Trim",
+  "bounds": [
+   [
+    -58.0,
+    193.0,
+    51.12
+   ],
+   [
+    21.82,
+    17.26,
+    13.12
+   ]
+  ],
+  "area": 2534.729503658659,
+  "uv": 1.9224565864424563,
+  "cmPerRepeat": 31.85170563849133,
+  "params": {
+   "UVTile": 1.1399999856948853,
+   "Normal_Multiply": 1.059999942779541,
+   "RoughnessMultiply": 1.0299999713897705,
+   "BaseColor_Brightness": 1.159999966621399
+  },
+  "maps": {
+   "Tex_Normal": 4096,
+   "Tex_RoughPack": 4096,
+   "Tex_BaseColor": 4096
+  }
+ },
+ "Blotter": {
+  "instance": "MI_Meridian_Baize",
+  "bounds": [
+   [
+    47.0,
+    -57.0,
+    80.93
+   ],
+   [
+    24.18,
+    34.44,
+    0.0
+   ]
+  ],
+  "area": 3331.0368,
+  "uv": 1.0,
+  "cmPerRepeat": 37.23557206815063,
+  "params": {
+   "UVTile": 1.5499999523162842,
+   "Normal_Multiply": 0.8500000238418579,
+   "RoughnessMultiply": 1.159999966621399,
+   "BaseColor_Brightness": 0.09000000357627869
+  },
+  "maps": {
+   "Tex_Normal": 4096,
+   "Tex_RoughPack": 4096,
+   "Tex_BaseColor": 4096
+  }
+ }
+}

@@ -1,0 +1,6 @@
+[
+ "build_from_static_mesh_descriptions",
+ "create_static_mesh_description",
+ "get_static_mesh_description",
+ "GeometryScriptSpatialQueryOptions"
+]
