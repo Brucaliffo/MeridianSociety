@@ -1,0 +1,10 @@
+{
+ "blotter": "MI_VS_Blotter on MS_Blotter (actor override)",
+ "MS_Mesh_Picture_06": "slot 1 -> M_VS_ThinGlass",
+ "MS_Mesh_Picture_07": "slot 1 -> M_VS_ThinGlass",
+ "envelopes": "14 x 9 cm, two stacked, invented stamp design",
+ "MS_ClubBounce": "disabled (non-physical fill)",
+ "MS_Portrait": "disabled (non-physical fill)",
+ "MS_Desk": "16 cd (16 candlepower), 2300 K, 2.5 cm source, specular 1.0",
+ "specular": "specular_scale 1.0 on all remaining lights (energy-conserving reflections)"
+}

@@ -1,0 +1,853 @@
+[
+ {
+  "id": "2e874e30-de1d-4123-b6cf-c0a4a512c182",
+  "title": "Victorian Office Environment",
+  "seller": "DanStudios",
+  "url": "https://www.fab.com/listings/2e874e30-de1d-4123-b6cf-c0a4a512c182",
+  "thumbnail": "https://media.fab.com/image_previews/gallery_images/3dbcf383-7428-4729-bcab-f2693f656d61/4fb2f324-5d74-494f-81a7-15ea6dae925e.jpg",
+  "licences": [
+   [
+    "Personal",
+    45.4,
+    "EUR"
+   ],
+   [
+    "Professional",
+    113.54,
+    "EUR"
+   ]
+  ],
+  "free": false,
+  "formats": [
+   "unreal-engine"
+  ],
+  "engines": [
+   "UE_5.4",
+   "UE_5.5",
+   "UE_5.6",
+   "UE_5.7",
+   "UE_5.8"
+  ],
+  "priority": 3,
+  "area": "room",
+  "use": "Victorian office kit: modular and game-ready, not photogrammetry. A source of props, not of photorealism."
+ },
+ {
+  "id": "68832d37-602f-481d-8b04-a249361e46e3",
+  "title": "Victorian Apartment Environment",
+  "seller": "Nott Assets",
+  "url": "https://www.fab.com/listings/68832d37-602f-481d-8b04-a249361e46e3",
+  "thumbnail": "https://media.fab.com/image_previews/gallery_images/434ba89e-98ee-4672-b1bc-7b7b08e15a03/425870a4-1340-4bc8-be85-40ab96dd70a2.jpg",
+  "licences": [
+   [
+    "Personal",
+    80.6,
+    "EUR"
+   ],
+   [
+    "Professional",
+    113.54,
+    "EUR"
+   ]
+  ],
+  "free": false,
+  "formats": [
+   "unreal-engine"
+  ],
+  "engines": [
+   "UE_5.6",
+   "UE_5.7",
+   "UE_5.8"
+  ],
+  "priority": 3,
+  "area": "room",
+  "use": "Victorian apartment: complete kit, game-ready quality."
+ },
+ {
+  "id": "0a0c8009-ad66-440f-b342-6bda3d90b4da",
+  "title": "Victorian Interior Environment ( Victorian Steampunk Vintage Antique Interior )",
+  "seller": "Leartes Studios",
+  "url": "https://www.fab.com/listings/0a0c8009-ad66-440f-b342-6bda3d90b4da",
+  "thumbnail": "https://media.fab.com/image_previews/gallery_images/1796f68e-72de-47ff-8de3-939e7233fd93/6d3a3596-66e4-43db-a09b-804649c06e09.jpg",
+  "licences": [
+   [
+    "Personal",
+    79.47,
+    "EUR"
+   ],
+   [
+    "Professional",
+    158.96,
+    "EUR"
+   ]
+  ],
+  "free": false,
+  "formats": [
+   "unreal-engine"
+  ],
+  "engines": [
+   "UE_4.20",
+   "UE_4.21",
+   "UE_4.22",
+   "UE_4.23",
+   "UE_4.24",
+   "UE_4.25",
+   "UE_4.26",
+   "UE_4.27",
+   "UE_5.0",
+   "UE_5.1",
+   "UE_5.2",
+   "UE_5.3",
+   "UE_5.4",
+   "UE_5.5",
+   "UE_5.6",
+   "UE_5.7",
+   "UE_5.8"
+  ],
+  "priority": 3,
+  "area": "room",
+  "use": "Leartes interior kit: wide variety, game-ready quality."
+ },
+ {
+  "id": "829fd1ea-09ce-4795-8550-e64a0bb75a93",
+  "title": "Old Books - 16 Unique Antique Books",
+  "seller": "JonParrish3D Props",
+  "url": "https://www.fab.com/listings/829fd1ea-09ce-4795-8550-e64a0bb75a93",
+  "thumbnail": "https://media.fab.com/image_previews/gallery_images/8a1ab8df-c1b0-4737-ada7-847c6b5b0674/c4a5be18-1f3f-4824-af4d-884a34ce4b8a.jpg",
+  "licences": [
+   [
+    "Personal",
+    10.19,
+    "EUR"
+   ],
+   [
+    "Professional",
+    10.19,
+    "EUR"
+   ]
+  ],
+  "free": false,
+  "formats": [
+   "unreal-engine"
+  ],
+  "engines": [
+   "UE_4.27",
+   "UE_5.0",
+   "UE_5.1",
+   "UE_5.2",
+   "UE_5.3",
+   "UE_5.4",
+   "UE_5.5"
+  ],
+  "priority": 2,
+  "area": "bookcase",
+  "use": "16 modelled antique books: spine variety for the bookcase, complementary to the scans."
+ },
+ {
+  "id": "0013fe74-da4b-4be5-918c-a41b6ffce54d",
+  "title": "Antiques in the Attic VOL.2",
+  "seller": "Dekogon Studios",
+  "url": "https://www.fab.com/listings/0013fe74-da4b-4be5-918c-a41b6ffce54d",
+  "thumbnail": "https://media.fab.com/image_previews/gallery_images/6c9b191e-a1f6-4ef8-ace6-e843968a5991/84f71030-282c-42f3-9651-61875414e7aa.jpg",
+  "licences": [
+   [
+    "Personal",
+    34.05,
+    "EUR"
+   ],
+   [
+    "Professional",
+    45.4,
+    "EUR"
+   ]
+  ],
+  "free": false,
+  "formats": [
+   "unreal-engine",
+   "unity"
+  ],
+  "engines": [
+   "UE_4.17",
+   "UE_4.18",
+   "UE_4.19",
+   "UE_4.20",
+   "UE_4.21",
+   "UE_4.22",
+   "UE_4.23",
+   "UE_4.24",
+   "UE_4.25",
+   "UE_4.26",
+   "UE_4.27",
+   "UE_5.0",
+   "UE_5.1",
+   "UE_5.2",
+   "UE_5.3",
+   "UE_5.4",
+   "UE_5.5",
+   "UE_5.6",
+   "UE_5.7",
+   "UE_5.8"
+  ],
+  "priority": 3,
+  "area": "props",
+  "use": "Dekogon antiques: good game-ready quality, not photogrammetry."
+ },
+ {
+  "id": "f5a1342e-4345-4157-836d-ff7e2861b975",
+  "title": "AAA Realistic Vintage Antique Museum Prop Pack",
+  "seller": "Ultima Store",
+  "url": "https://www.fab.com/listings/f5a1342e-4345-4157-836d-ff7e2861b975",
+  "thumbnail": "https://media.fab.com/image_previews/gallery_images/a7109721-a021-4c03-adcd-b41205fd2ea5/4ef954b9-929a-4f74-8886-1855dbacd301.jpg",
+  "licences": [
+   [
+    "Personal",
+    11.33,
+    "EUR"
+   ],
+   [
+    "Professional",
+    56.76,
+    "EUR"
+   ]
+  ],
+  "free": false,
+  "formats": [
+   "unreal-engine"
+  ],
+  "engines": [
+   "UE_5.0",
+   "UE_5.1",
+   "UE_5.2",
+   "UE_5.3",
+   "UE_5.4",
+   "UE_5.5",
+   "UE_5.6",
+   "UE_5.7",
+   "UE_5.8"
+  ],
+  "priority": 2,
+  "area": "props",
+  "use": "Realistic antique props (inkwells, instruments, containers) to enrich the desk."
+ },
+ {
+  "id": "602d10f9-706b-44fa-9c11-f57f646612b4",
+  "title": "Scanned Antique Books",
+  "seller": "Santjaga1975",
+  "url": "https://www.fab.com/listings/602d10f9-706b-44fa-9c11-f57f646612b4",
+  "thumbnail": "https://media.fab.com/image_previews/gallery_images/c82280c7-1c85-4a0d-b926-5cb2a4b7da4e/20760856-b4ce-48a5-b90b-da77ae72dddc.jpg",
+  "licences": [
+   [
+    "Personal",
+    22.69,
+    "EUR"
+   ],
+   [
+    "Professional",
+    28.37,
+    "EUR"
+   ]
+  ],
+  "free": false,
+  "formats": [
+   "unreal-engine"
+  ],
+  "engines": [
+   "UE_4.18",
+   "UE_4.19",
+   "UE_4.20",
+   "UE_4.21",
+   "UE_4.22",
+   "UE_4.23",
+   "UE_4.24",
+   "UE_4.25",
+   "UE_4.26",
+   "UE_4.27",
+   "UE_5.0",
+   "UE_5.1",
+   "UE_5.2",
+   "UE_5.3",
+   "UE_5.4"
+  ],
+  "priority": 1,
+  "area": "bookcase",
+  "use": "Photogrammetry books. Fixes the repetition of Mesh_Book (one atlas on every shelf) in the bookcase and on the desk. Highest impact for the cost."
+ },
+ {
+  "id": "3289cd1f-85ee-42b2-bef8-7a034bb1b915",
+  "title": "1900s Vintage Books Pack Vol. 1 - 6 assets",
+  "seller": "BREAKUNT GAMES",
+  "url": "https://www.fab.com/listings/3289cd1f-85ee-42b2-bef8-7a034bb1b915",
+  "thumbnail": "https://media.fab.com/image_previews/gallery_images/9fe9d644-6dc9-44cf-b693-4a6185a62b85/dc44220b-224c-4fe9-992f-9172a85ed660.jpg",
+  "licences": [
+   [
+    "Personal",
+    4.52,
+    "EUR"
+   ],
+   [
+    "Professional",
+    6.79,
+    "EUR"
+   ]
+  ],
+  "free": false,
+  "formats": [
+   "fbx",
+   "converted-files",
+   "blender",
+   "obj",
+   "additional-files",
+   "unreal-engine",
+   "unity"
+  ],
+  "engines": [
+   "UE_5.0",
+   "UE_5.1",
+   "UE_5.2",
+   "UE_5.3",
+   "UE_5.4",
+   "UE_5.5",
+   "UE_5.6",
+   "UE_5.7",
+   "UE_5.8"
+  ],
+  "priority": 3,
+  "area": "bookcase",
+  "use": "Six 1900s books, inexpensive filler."
+ },
+ {
+  "id": "f4b1a3fa-7777-41da-a752-3262e5266345",
+  "title": "Vintage Cameras - 3 Detailed Game Ready Props",
+  "seller": "3DShapes",
+  "url": "https://www.fab.com/listings/f4b1a3fa-7777-41da-a752-3262e5266345",
+  "thumbnail": "https://media.fab.com/image_previews/gallery_images/2f18e9f2-93f6-4401-958d-21a2cd8d0547/da91c7fc-2638-43be-a80c-5ba1d5b700b3.jpg",
+  "licences": [
+   [
+    "Personal",
+    9.06,
+    "EUR"
+   ],
+   [
+    "Professional",
+    26.09,
+    "EUR"
+   ]
+  ],
+  "free": false,
+  "formats": [
+   "blender",
+   "fbx",
+   "unity",
+   "additional-files",
+   "unreal-engine"
+  ],
+  "engines": [
+   "UE_5.6",
+   "UE_5.7",
+   "UE_5.8"
+  ],
+  "priority": 3,
+  "area": "desk",
+  "use": "Period cameras: replacement for the folding camera on the desk."
+ },
+ {
+  "id": "b2a3ec76-d7d7-4e5d-9693-a121782af374",
+  "title": "Sash Window - Detailed Classic Double Hung 12 Pane",
+  "seller": "Virtual3D",
+  "url": "https://www.fab.com/listings/b2a3ec76-d7d7-4e5d-9693-a121782af374",
+  "thumbnail": "https://media.fab.com/image_previews/gallery_images/3ef754ca-7931-457a-8314-89ea09cac1c7/72d78db2-9cdf-408f-bc50-010e9f54dbf2.jpg",
+  "licences": [
+   [
+    "Personal",
+    22.69,
+    "EUR"
+   ],
+   [
+    "Professional",
+    27.24,
+    "EUR"
+   ]
+  ],
+  "free": false,
+  "formats": [
+   "fbx",
+   "obj",
+   "3ds-max",
+   "blender",
+   "converted-files"
+  ],
+  "engines": null,
+  "priority": 2,
+  "area": "window",
+  "use": "Detailed 12-pane sash window (FBX), alternative to the above."
+ },
+ {
+  "id": "47be3a08-2396-4428-9e87-17ab4cdbbba2",
+  "title": "Historic Sash Windows - Pulleys, Weights, Rails & Architraves",
+  "seller": "Security",
+  "url": "https://www.fab.com/listings/47be3a08-2396-4428-9e87-17ab4cdbbba2",
+  "thumbnail": "https://media.fab.com/image_previews/gallery_images/d5c3121c-66d6-4b03-a0b9-9097f4b674e5/c5437237-02dc-4200-b8f9-aa1ddf988990.jpg",
+  "licences": [
+   [
+    "Personal",
+    11.33,
+    "EUR"
+   ],
+   [
+    "Professional",
+    56.76,
+    "EUR"
+   ]
+  ],
+  "free": false,
+  "formats": [
+   "unreal-engine"
+  ],
+  "engines": [
+   "UE_5.0",
+   "UE_5.1",
+   "UE_5.2",
+   "UE_5.3",
+   "UE_5.4",
+   "UE_5.5",
+   "UE_5.6",
+   "UE_5.7",
+   "UE_5.8"
+  ],
+  "priority": 1,
+  "area": "window",
+  "use": "Historically constructed sash window (pulleys, weights, rails, architraves). The current window is the main limitation of the Window shot."
+ },
+ {
+  "id": "8ca033bd-dd2a-48bf-bbe3-e31be7842bbb",
+  "title": "Leather Materials",
+  "seller": "Magnesia Design",
+  "url": "https://www.fab.com/listings/8ca033bd-dd2a-48bf-bbe3-e31be7842bbb",
+  "thumbnail": "https://media.fab.com/image_previews/gallery_images/35264f93-45d6-4c86-9de8-b3cb6a31ee11/12431695-1c18-441f-b0bc-86eac0c82a07.jpg",
+  "licences": [
+   [
+    "Personal",
+    11.33,
+    "EUR"
+   ],
+   [
+    "Professional",
+    10.19,
+    "EUR"
+   ]
+  ],
+  "free": false,
+  "formats": [
+   "unreal-engine"
+  ],
+  "engines": [
+   "UE_5.1",
+   "UE_5.2",
+   "UE_5.3",
+   "UE_5.4",
+   "UE_5.5",
+   "UE_5.6",
+   "UE_5.7"
+  ],
+  "priority": 3,
+  "area": "materials",
+  "use": "Procedural leather materials, an alternative to scanned leather for the Chesterfield."
+ },
+ {
+  "id": "23db3419-0e66-4c7c-8681-6976fe827b6d",
+  "title": "Urban Office Equipment File Paper Stacked 01",
+  "seller": "Quixel Megascans",
+  "url": "https://www.fab.com/listings/23db3419-0e66-4c7c-8681-6976fe827b6d",
+  "thumbnail": "https://media.fab.com/image_previews/gallery_images/fd79ac83-8a29-4092-b264-ec379ccf5783/17cb3a23-1a24-4c9c-addf-51daf6b50849.jpg",
+  "licences": [
+   [
+    "Personal",
+    null,
+    null
+   ],
+   [
+    "Professional",
+    null,
+    null
+   ]
+  ],
+  "free": true,
+  "formats": [
+   "fbx",
+   "converted-files",
+   "additional-files",
+   "gltf"
+  ],
+  "engines": null,
+  "priority": 2,
+  "area": "desk",
+  "use": "Free photogrammetry paper stack: gives real thickness to loose sheets."
+ },
+ {
+  "id": "c1834cad-2d91-4237-a155-98d0fa094d1a",
+  "title": "Wallpaper Materials",
+  "seller": "Magnesia Design",
+  "url": "https://www.fab.com/listings/c1834cad-2d91-4237-a155-98d0fa094d1a",
+  "thumbnail": "https://media.fab.com/image_previews/gallery_images/4c64711d-6b83-41d5-be96-b476f902a536/d8a6c961-a47d-4185-baa9-0dec114de65e.jpg",
+  "licences": [
+   [
+    "Personal",
+    11.33,
+    "EUR"
+   ],
+   [
+    "Professional",
+    10.19,
+    "EUR"
+   ]
+  ],
+  "free": false,
+  "formats": [
+   "unreal-engine"
+  ],
+  "engines": [
+   "UE_5.1",
+   "UE_5.2",
+   "UE_5.3",
+   "UE_5.4",
+   "UE_5.5",
+   "UE_5.6",
+   "UE_5.7"
+  ],
+  "priority": 2,
+  "area": "walls",
+  "use": "Wallpapers to replace the repeating damask. This changes the approved look, so only on request."
+ },
+ {
+  "id": "43255ed9-ee1d-4d0e-989e-86eb2ce37fba",
+  "title": "Vintage Floral Wallpaper – 4K PBR Realistic",
+  "seller": "Stone Material",
+  "url": "https://www.fab.com/listings/43255ed9-ee1d-4d0e-989e-86eb2ce37fba",
+  "thumbnail": "https://media.fab.com/image_previews/gallery_images/5848be3b-b26b-4d38-968e-20cc8e8be602/a263d45c-bea9-44ce-a76f-9bd7fc1ff433.jpg",
+  "licences": [
+   [
+    "CC-BY",
+    null,
+    null
+   ]
+  ],
+  "free": true,
+  "formats": [
+   "unreal-engine"
+  ],
+  "engines": [
+   "UE_5.1",
+   "UE_5.2",
+   "UE_5.3",
+   "UE_5.4",
+   "UE_5.5",
+   "UE_5.6",
+   "UE_5.7"
+  ],
+  "priority": 3,
+  "area": "walls",
+  "use": "4K floral wallpaper, CC-BY: needs attribution."
+ },
+ {
+  "id": "abd6eaab-20cb-4ed7-a2e6-0ad79d8ed813",
+  "title": "Urban Office Equipment Cover Leather Old 01",
+  "seller": "Quixel Megascans",
+  "url": "https://www.fab.com/listings/abd6eaab-20cb-4ed7-a2e6-0ad79d8ed813",
+  "thumbnail": "https://media.fab.com/image_previews/gallery_images/6e5b8d7e-c9ab-43af-8afb-98339dd40c2b/fd5e85c8-b6ef-4aed-b41a-e2644ad32bd7.jpg",
+  "licences": [
+   [
+    "Personal",
+    null,
+    null
+   ],
+   [
+    "Professional",
+    null,
+    null
+   ]
+  ],
+  "free": true,
+  "formats": [
+   "fbx",
+   "converted-files",
+   "additional-files",
+   "gltf"
+  ],
+  "engines": null,
+  "priority": 3,
+  "area": "materials",
+  "use": "Free scanned leather cover: reference for registers and folders."
+ },
+ {
+  "id": "16df9a4e-b104-499a-8a24-46ec444a0c3f",
+  "title": "Historic Mansion Furniture Desk Wood Old 03",
+  "seller": "Quixel Megascans",
+  "url": "https://www.fab.com/listings/16df9a4e-b104-499a-8a24-46ec444a0c3f",
+  "thumbnail": "https://media.fab.com/image_previews/gallery_images/7540125b-35a6-42ec-bc23-ad1cab7a4dbf/d199edc7-3ae6-4bf5-bc07-617dc2843dfb.jpg",
+  "licences": [
+   [
+    "Personal",
+    null,
+    null
+   ],
+   [
+    "Professional",
+    null,
+    null
+   ]
+  ],
+  "free": true,
+  "formats": [
+   "fbx",
+   "converted-files",
+   "additional-files",
+   "gltf"
+  ],
+  "engines": null,
+  "state": "used",
+  "priority": 1,
+  "area": "desk",
+  "use": "Replaces SM_Desk_01a in the slice. Photogrammetry twin-pedestal desk with a leather top, upholstery nails and real wear. It loses the cabriole legs of the approved desk, which is an art-direction decision to confirm."
+ },
+ {
+  "id": "44ee63f5-a190-4ed9-9349-e89933180c3e",
+  "title": "Historic Mansion Furniture Chair Mixed Old 03",
+  "seller": "Quixel Megascans",
+  "url": "https://www.fab.com/listings/44ee63f5-a190-4ed9-9349-e89933180c3e",
+  "thumbnail": "https://media.fab.com/image_previews/gallery_images/ce249716-1bac-4ce7-b9f5-b6526efc18e9/94ae057b-7ce7-4038-ac77-ff56074c6a2e.jpg",
+  "licences": [
+   [
+    "Personal",
+    null,
+    null
+   ],
+   [
+    "Professional",
+    null,
+    null
+   ]
+  ],
+  "free": true,
+  "formats": [
+   "fbx",
+   "converted-files",
+   "additional-files",
+   "gltf"
+  ],
+  "engines": null,
+  "state": "used",
+  "priority": 1,
+  "area": "chair",
+  "use": "Photogrammetry nailed-leather desk chair. Replaces Mesh_Armchair_02 and stands 122 cm from the desk, at a working distance."
+ },
+ {
+  "id": "0a9f4e37-3785-4a69-9ef3-64f92f5b010b",
+  "title": "Historic Mansion Furniture Chair Mixed Old 07",
+  "seller": "Quixel Megascans",
+  "url": "https://www.fab.com/listings/0a9f4e37-3785-4a69-9ef3-64f92f5b010b",
+  "thumbnail": "https://media.fab.com/image_previews/gallery_images/9b2312f5-f4ad-4ddf-99ea-f65c3a688c02/101de0ee-5632-4462-b46c-9e4539da6879.jpg",
+  "licences": [
+   [
+    "Personal",
+    null,
+    null
+   ],
+   [
+    "Professional",
+    null,
+    null
+   ]
+  ],
+  "free": true,
+  "formats": [
+   "fbx",
+   "converted-files",
+   "additional-files",
+   "gltf"
+  ],
+  "engines": null,
+  "state": "installed",
+  "priority": 3,
+  "area": "chair",
+  "use": "Tried and rejected: it is a red velvet wing chair, not leather, and clashes with the approved palette."
+ },
+ {
+  "id": "a0e0a605-e901-4cd0-a6bc-274783360765",
+  "title": "Historic Mansion Furniture Cushion Leather Old 01",
+  "seller": "Quixel Megascans",
+  "url": "https://www.fab.com/listings/a0e0a605-e901-4cd0-a6bc-274783360765",
+  "thumbnail": "https://media.fab.com/image_previews/gallery_images/6cbece64-bc90-4035-bbbd-2da1d5b69e1b/fb4bda61-4d6e-4e2d-8bf6-c498da06a0af.jpg",
+  "licences": [
+   [
+    "Personal",
+    null,
+    null
+   ],
+   [
+    "Professional",
+    null,
+    null
+   ]
+  ],
+  "free": true,
+  "formats": [
+   "fbx",
+   "converted-files",
+   "additional-files",
+   "gltf"
+  ],
+  "engines": null,
+  "state": "idle",
+  "priority": 2,
+  "area": "Chesterfield",
+  "use": "Installed but not placed in the slice. Candidate for the Chesterfield cushions when the quality is extended to the room."
+ },
+ {
+  "id": "7b271b7d-0c03-4543-b77e-d02d221123cc",
+  "title": "Historic Mansion Furniture Desk Wood Old 01",
+  "seller": "Quixel Megascans",
+  "url": "https://www.fab.com/listings/7b271b7d-0c03-4543-b77e-d02d221123cc",
+  "thumbnail": "https://media.fab.com/image_previews/gallery_images/ef337118-4526-4f77-b1f7-ea6acde49ebf/5f7b2b1c-81ff-4e58-a04e-29731b16a7df.jpg",
+  "licences": [
+   [
+    "Personal",
+    null,
+    null
+   ],
+   [
+    "Professional",
+    null,
+    null
+   ]
+  ],
+  "free": true,
+  "formats": [
+   "fbx",
+   "converted-files",
+   "additional-files",
+   "gltf"
+  ],
+  "engines": null,
+  "priority": 3,
+  "area": "desk",
+  "use": "Free alternative (roll-top desk). Not installed."
+ },
+ {
+  "id": "b8e61e9a-8856-4045-9484-12c7b0da56aa",
+  "title": "Historic Mansion Furniture Desk Wood Old 02",
+  "seller": "Quixel Megascans",
+  "url": "https://www.fab.com/listings/b8e61e9a-8856-4045-9484-12c7b0da56aa",
+  "thumbnail": "https://media.fab.com/image_previews/gallery_images/4d3ab1e0-6462-43fa-ac20-e5a534236a6f/087bae5a-297a-478a-a689-5d9e4830da50.jpg",
+  "licences": [
+   [
+    "Personal",
+    null,
+    null
+   ],
+   [
+    "Professional",
+    null,
+    null
+   ]
+  ],
+  "free": true,
+  "formats": [
+   "fbx",
+   "converted-files",
+   "additional-files",
+   "gltf"
+  ],
+  "engines": null,
+  "priority": 3,
+  "area": "desk",
+  "use": "Free alternative desk. Not installed."
+ },
+ {
+  "id": "5732b3b5-d0bf-4685-b676-8ce19861653f",
+  "title": "Historic Mansion Furniture Chair Mixed Old 10",
+  "seller": "Quixel Megascans",
+  "url": "https://www.fab.com/listings/5732b3b5-d0bf-4685-b676-8ce19861653f",
+  "thumbnail": "https://media.fab.com/image_previews/gallery_images/e317d8d3-dada-4938-a4c4-7b5ac79c0726/a3f3d302-c231-4ee8-becb-68c8f1a3fe5f.jpg",
+  "licences": [
+   [
+    "Personal",
+    null,
+    null
+   ],
+   [
+    "Professional",
+    null,
+    null
+   ]
+  ],
+  "free": true,
+  "formats": [
+   "fbx",
+   "converted-files",
+   "additional-files",
+   "gltf"
+  ],
+  "engines": null,
+  "priority": 2,
+  "area": "room",
+  "use": "Free photogrammetry green Chesterfield: candidate for the club armchair when extending to the room."
+ },
+ {
+  "id": "9e3c20e3-ff5e-4904-945a-fec86c4c271f",
+  "title": "Historic Mansion Decorative Clock Mixed Old",
+  "seller": "Quixel Megascans",
+  "url": "https://www.fab.com/listings/9e3c20e3-ff5e-4904-945a-fec86c4c271f",
+  "thumbnail": "https://media.fab.com/image_previews/gallery_images/8e1bec7e-bf1c-4e44-a8b6-11861400723a/496b46b2-91b5-4e14-9b00-02fa14344f26.jpg",
+  "licences": [
+   [
+    "Personal",
+    null,
+    null
+   ],
+   [
+    "Professional",
+    null,
+    null
+   ]
+  ],
+  "free": true,
+  "formats": [
+   "fbx",
+   "converted-files",
+   "additional-files",
+   "gltf"
+  ],
+  "engines": null,
+  "priority": 2,
+  "area": "mantel",
+  "use": "Free photogrammetry period clock for the mantelpiece (room extension)."
+ },
+ {
+  "id": "98cd9139-150f-404c-856d-0d3d5717e727",
+  "title": "Victorian Desk And Chair",
+  "seller": "Rosbergen Designs",
+  "url": "https://www.fab.com/listings/98cd9139-150f-404c-856d-0d3d5717e727",
+  "thumbnail": "https://media.fab.com/image_previews/gallery_images/29388ed4-097e-473e-8df1-5b6fb3cefd54/e0f614cf-d43f-41f1-812f-13cdd4a40793.jpg",
+  "licences": [
+   [
+    "Personal",
+    9.06,
+    "EUR"
+   ],
+   [
+    "Professional",
+    9.06,
+    "EUR"
+   ]
+  ],
+  "free": false,
+  "formats": [
+   "fbx",
+   "converted-files"
+  ],
+  "engines": null,
+  "priority": 3,
+  "area": "desk",
+  "use": "Low-cost Victorian desk and chair: no gain over the free scans."
+ }
+]

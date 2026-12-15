@@ -1,0 +1,26 @@
+"""Minimal client for the editor's native MCP server: python Scripts/V/mcp.py TOOL '{json args}'"""
+import json,sys,urllib.request
+headers={'Content-Type':'application/json','Accept':'application/json, text/event-stream'}
+client=urllib.request.build_opener(urllib.request.ProxyHandler({}))
+def rpc(method,params,i=None,timeout=120):
+ msg=dict(jsonrpc='2.0',method=method,params=params)
+ if i is not None:msg['id']=i
+ req=urllib.request.Request('http://127.0.0.1:18759/mcp',json.dumps(msg).encode(),headers)
+ with client.open(req,timeout=timeout) as res:
+  if res.headers.get('Mcp-Session-Id'):headers['Mcp-Session-Id']=res.headers['Mcp-Session-Id']
+  if i is None:return
+  data=res.read().decode()
+  if data.startswith(('event:','data:')):data=next(s[5:] for s in data.splitlines() if s.startswith('data:'))
+  reply=json.loads(data)
+  if 'error' in reply:raise RuntimeError(reply['error'])
+  return reply['result']
+def session():
+ info=rpc('initialize',dict(protocolVersion='2025-06-18',capabilities={},clientInfo=dict(name='MeridianLab',version='1')),1)
+ headers['MCP-Protocol-Version']=info['protocolVersion']
+ rpc('notifications/initialized',{})
+def call(name,args):
+ r=rpc('tools/call',dict(name=name,arguments=args),3,timeout=600)
+ return '\n'.join(c.get('text','') for c in r['content'])
+if __name__=='__main__':
+ session()
+ print(call(sys.argv[1],json.loads(sys.argv[2]) if len(sys.argv)>2 else {}))

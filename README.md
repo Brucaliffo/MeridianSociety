@@ -1,6 +1,6 @@
 # The Meridian Society · UE 5.9 validation
 
-The editor now opens the [detective office](Documentation/Office/index.html). The latest review is [Art Review IV](Documentation/Office/IV/index.html) ([report](Documentation/Office/IV/Report.md)). See [production notes](Documentation/Office/Review.md) for private asset dependencies before using a new checkout. The validation room remains available at /Game/Validation/Room.
+The editor now opens the [detective office](Documentation/Office/index.html). The latest review is [Art Review IV](Documentation/Office/IV/index.html) ([report](Documentation/Office/IV/Report.md)); the experimental photorealistic desk study is [Vertical Slice V](Documentation/Office/V/index.html) ([report](Documentation/Office/V/Report.md)), awaiting approval. See [production notes](Documentation/Office/Review.md) for private asset dependencies before using a new checkout. The validation room remains available at /Game/Validation/Room.
 
 The root project uses an editor and game target, a Blueprintable native game mode and Enhanced Input defaults. The validation level contains a PlayerStart facing the desk. No gameplay, custom pawn or input bindings were added. ToolchainProbe remains a separate ignored directory. Git ignores generated builds and caches. Keep Content, Config, Source, Scripts and Validation in version control.
 

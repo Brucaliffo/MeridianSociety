@@ -1,0 +1,13 @@
+{
+ "summary": "The editor was restarted with -ini overrides (r.Substrate=1; r.Nanite.Tessellation=1), so the project configuration is unchanged. Substrate changes these single-layer materials by 1-5 levels on average (mostly a slightly warmer, darker response on paper and leather) with no visible gain in realism. Nanite displacement of the two scans (material copy M_VS_MSDisplaced, 1 cm magnitude) does change the raster image, but it distorts the scanned edges and nail heads, because the Megascans height maps describe detail that is already in the mesh. The Path Tracer ignores it completely (difference 0.00). Neither feature is recommended for this room at this stage.",
+ "config": {"r.Substrate": 1, "r.Nanite.Tessellation": 1, "note": "r.Nanite.AllowTessellation does not exist in UE 5.9 (the log reports a deferred dummy variable); tessellation is gated by the material flag and r.Nanite.Tessellation."},
+ "time": {"S_Lumen_first_job_s": 65, "A_Lumen_legacy_s": 29, "S_PT512_s": 239, "A_PT512_s": 201},
+ "metrics_mae_vs_legacy": {"Wide": {"Lumen": 2.16, "PT512": 2.15}, "Desk": {"Lumen": 3.97, "PT512": 5.41}, "Brass": {"Lumen": 2.9, "PT512": 3.51}, "Chair": {"Lumen": 1.1, "PT512": 1.29}, "Window": {"Lumen": 1.06, "PT512": 0.81}, "Grain macro PT512": 1.41, "Leather macro PT512": 2.94, "Blotting macro PT512": 11.36, "Post macro PT512": 2.15},
+ "metrics_mae_displacement_vs_substrate": {"Wide": {"Lumen": 0.91, "PT512": 0.0}, "Desk": {"Lumen": 0.85, "PT512": 0.0}, "Grain macro": {"Lumen": 9.66, "PT512": 0.0}, "Leather macro": {"Lumen": 3.77, "PT512": 0.0}},
+ "figures": [
+  {"src": "Substrate/grain-displacement.jpg", "caption": "Desk edge, 100 mm macro, 1:1 crops: legacy, Substrate, Substrate + displacement (Lumen) and the same in PT512, which ignores displacement"},
+  {"src": "Substrate/leather-displacement.jpg", "caption": "Chair leather, 1:1 crops, same four states"},
+  {"src": "Substrate/blotting-substrate.jpg", "caption": "Paper by the inkwell: legacy against Substrate, Lumen and PT512"},
+  {"src": "Substrate/desk-substrate.jpg", "caption": "Ledger: legacy against Substrate, Lumen and PT512"}
+ ]
+}

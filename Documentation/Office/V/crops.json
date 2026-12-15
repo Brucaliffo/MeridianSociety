@@ -1,0 +1,11 @@
+{
+ "desk-edge":["Wide",1500,1000],
+ "photographs":["Wide",2150,780],
+ "lamp-shade":["Wide",2620,480],
+ "curtain":["Wide",1150,500],
+ "blotter":["Desk",300,1450],
+ "ledger":["Desk",2400,600],
+ "brass":["Brass",1400,800],
+ "leather":["Chair",500,700],
+ "window":["Window",1250,300]
+}

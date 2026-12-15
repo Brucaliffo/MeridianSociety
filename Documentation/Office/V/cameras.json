@@ -1,0 +1,165 @@
+{
+ "order": [
+  "Wide",
+  "Desk",
+  "Brass",
+  "Chair",
+  "Window"
+ ],
+ "shots": {
+  "Wide": {
+   "loc": [
+    -150,
+    40,
+    150
+   ],
+   "target": [
+    60,
+    -90,
+    70
+   ],
+   "focal": 24,
+   "fstop": 4.0,
+   "iso": 6400,
+   "shutter": 30
+  },
+  "Desk": {
+   "loc": [
+    -5,
+    -25,
+    125
+   ],
+   "target": [
+    52,
+    -62,
+    82
+   ],
+   "focal": 50,
+   "fstop": 4.0,
+   "iso": 6400,
+   "shutter": 30
+  },
+  "Brass": {
+   "loc": [
+    -5,
+    -45,
+    102
+   ],
+   "target": [
+    41,
+    5,
+    92
+   ],
+   "focal": 85,
+   "fstop": 4.0,
+   "iso": 6400,
+   "shutter": 30
+  },
+  "Chair": {
+   "loc": [
+    70,
+    10,
+    120
+   ],
+   "target": [
+    201,
+    -56,
+    60
+   ],
+   "focal": 35,
+   "fstop": 4.0,
+   "iso": 6400,
+   "shutter": 30
+  },
+  "Window": {
+   "loc": [
+    -10,
+    -150,
+    150
+   ],
+   "target": [
+    55,
+    -240,
+    160
+   ],
+   "focal": 35,
+   "fstop": 5.6,
+   "iso": 6400,
+   "shutter": 30
+  }
+ },
+ "sensor": "36 x 20.25 mm",
+ "note": "EV100 = log2(N^2/t) - log2(ISO/100)",
+ "macro": {
+  "Grain": {
+   "loc": [
+    -22,
+    -168,
+    98
+   ],
+   "target": [
+    4,
+    -140,
+    80.5
+   ],
+   "focal": 100,
+   "fstop": 8.0,
+   "iso": 6400,
+   "shutter": 8
+  },
+  "Leather": {
+   "loc": [
+    104,
+    -82,
+    94
+   ],
+   "target": [
+    139,
+    -58,
+    72
+   ],
+   "focal": 100,
+   "fstop": 8.0,
+   "iso": 6400,
+   "shutter": 8
+  },
+  "Blotting": {
+   "loc": [
+    28,
+    -118,
+    108
+   ],
+   "target": [
+    56,
+    -90,
+    81
+   ],
+   "focal": 100,
+   "fstop": 8.0,
+   "iso": 6400,
+   "shutter": 8
+  },
+  "Post": {
+   "loc": [
+    100,
+    -140,
+    104
+   ],
+   "target": [
+    72,
+    -108,
+    81.3
+   ],
+   "focal": 100,
+   "fstop": 8.0,
+   "iso": 6400,
+   "shutter": 8
+  }
+ },
+ "macro_order": [
+  "Grain",
+  "Leather",
+  "Blotting",
+  "Post"
+ ]
+}

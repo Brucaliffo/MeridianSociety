@@ -1,0 +1,241 @@
+{
+ "shots": {
+  "Wide": {
+   "B": {
+    "Lumen": {
+     "mae": 4.72,
+     "over10": 7.61,
+     "lumRatio": 0.935
+    },
+    "LumenMax": {
+     "mae": 4.73,
+     "over10": 7.47,
+     "lumRatio": 0.937
+    },
+    "PT512": {
+     "mae": 0.37,
+     "over10": 0.0,
+     "lumRatio": 0.998
+    }
+   },
+   "A": {
+    "Lumen": {
+     "mae": 5.2,
+     "over10": 9.93,
+     "lumRatio": 0.976
+    },
+    "LumenMax": {
+     "mae": 4.97,
+     "over10": 9.44,
+     "lumRatio": 0.991
+    },
+    "PT512": {
+     "mae": 0.4,
+     "over10": 0.0,
+     "lumRatio": 0.998
+    }
+   }
+  },
+  "Desk": {
+   "B": {
+    "Lumen": {
+     "mae": 11.09,
+     "over10": 21.6,
+     "lumRatio": 0.924
+    },
+    "LumenMax": {
+     "mae": 10.87,
+     "over10": 19.51,
+     "lumRatio": 0.907
+    },
+    "PT512": {
+     "mae": 0.21,
+     "over10": 0.0,
+     "lumRatio": 0.998
+    }
+   },
+   "A": {
+    "Lumen": {
+     "mae": 5.98,
+     "over10": 18.02,
+     "lumRatio": 1.043
+    },
+    "LumenMax": {
+     "mae": 5.55,
+     "over10": 16.95,
+     "lumRatio": 1.035
+    },
+    "PT512": {
+     "mae": 0.21,
+     "over10": 0.0,
+     "lumRatio": 0.998
+    }
+   }
+  },
+  "Brass": {
+   "B": {
+    "Lumen": {
+     "mae": 4.9,
+     "over10": 10.72,
+     "lumRatio": 0.895
+    },
+    "LumenMax": {
+     "mae": 5.65,
+     "over10": 17.5,
+     "lumRatio": 0.894
+    },
+    "PT512": {
+     "mae": 0.09,
+     "over10": 0.0,
+     "lumRatio": 0.999
+    }
+   },
+   "A": {
+    "Lumen": {
+     "mae": 6.7,
+     "over10": 20.59,
+     "lumRatio": 0.897
+    },
+    "LumenMax": {
+     "mae": 6.53,
+     "over10": 22.05,
+     "lumRatio": 0.93
+    },
+    "PT512": {
+     "mae": 0.1,
+     "over10": 0.0,
+     "lumRatio": 1.0
+    }
+   }
+  },
+  "Chair": {
+   "B": {
+    "Lumen": {
+     "mae": 0.98,
+     "over10": 0.17,
+     "lumRatio": 1.06
+    },
+    "LumenMax": {
+     "mae": 0.95,
+     "over10": 0.16,
+     "lumRatio": 1.027
+    },
+    "PT512": {
+     "mae": 0.14,
+     "over10": 0.0,
+     "lumRatio": 0.997
+    }
+   },
+   "A": {
+    "Lumen": {
+     "mae": 1.95,
+     "over10": 1.79,
+     "lumRatio": 1.034
+    },
+    "LumenMax": {
+     "mae": 1.8,
+     "over10": 1.74,
+     "lumRatio": 1.035
+    },
+    "PT512": {
+     "mae": 0.15,
+     "over10": 0.0,
+     "lumRatio": 0.999
+    }
+   }
+  },
+  "Window": {
+   "B": {
+    "Lumen": {
+     "mae": 4.42,
+     "over10": 10.62,
+     "lumRatio": 0.896
+    },
+    "LumenMax": {
+     "mae": 4.61,
+     "over10": 10.94,
+     "lumRatio": 0.888
+    },
+    "PT512": {
+     "mae": 0.15,
+     "over10": 0.0,
+     "lumRatio": 0.998
+    }
+   },
+   "A": {
+    "Lumen": {
+     "mae": 4.5,
+     "over10": 10.73,
+     "lumRatio": 0.888
+    },
+    "LumenMax": {
+     "mae": 4.7,
+     "over10": 11.04,
+     "lumRatio": 0.891
+    },
+    "PT512": {
+     "mae": 0.16,
+     "over10": 0.0,
+     "lumRatio": 1.0
+    }
+   }
+  }
+ },
+ "macro": {
+  "Grain": {
+   "Lumen": {
+    "mae": 10.47,
+    "over10": 25.91,
+    "lumRatio": 0.877
+   },
+   "LumenMax": {
+    "mae": 9.53,
+    "over10": 23.63,
+    "lumRatio": 0.919
+   }
+  },
+  "Leather": {
+   "Lumen": {
+    "mae": 2.21,
+    "over10": 1.11,
+    "lumRatio": 1.06
+   },
+   "LumenMax": {
+    "mae": 2.14,
+    "over10": 1.05,
+    "lumRatio": 1.051
+   }
+  },
+  "Blotting": {
+   "Lumen": {
+    "mae": 5.27,
+    "over10": 11.05,
+    "lumRatio": 1.089
+   },
+   "LumenMax": {
+    "mae": 4.82,
+    "over10": 8.18,
+    "lumRatio": 1.082
+   }
+  },
+  "Post": {
+   "Lumen": {
+    "mae": 12.95,
+    "over10": 38.74,
+    "lumRatio": 0.892
+   },
+   "LumenMax": {
+    "mae": 13.07,
+    "over10": 39.8,
+    "lumRatio": 0.884
+   }
+  }
+ },
+ "ptNoise": {
+  "Wide": 0.4,
+  "Desk": 0.21,
+  "Brass": 0.1,
+  "Chair": 0.15,
+  "Window": 0.16
+ }
+}

@@ -23,3 +23,5 @@ Build/*/FileOpenOrder/
 *.zip
 *.rar
 *.7z
+
+/Content/Fab/
