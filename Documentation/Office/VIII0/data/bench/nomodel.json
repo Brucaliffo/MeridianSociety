@@ -1,0 +1,34 @@
+{
+	"suite": "idle",
+	"kind": "bench",
+	"model": "nessun modello",
+	"model_id": "none",
+	"started": "2026-12-16T19:15:39.327Z",
+	"command_line": "-windowed -WinX=0 -WinY=0 -ResX=1920 -ResY=1080 -nosound -MeridianAIBench=idle -MeridianNoLLM -MeridianAITag=nomodel",
+	"finished": "2026-12-16T19:16:26.471Z",
+	"checks": [],
+	"passed": 0,
+	"failed": 0,
+	"frames":
+	{
+		"frames": 6567,
+		"avg_fps": 159.74148332949119,
+		"frame_ms_avg": 6.2601146499769715,
+		"frame_ms_median": 6.2675995826721191,
+		"frame_ms_p95": 7.1201996803283691,
+		"frame_ms_p99": 7.3835997581481934,
+		"frame_ms_max": 22.287302017211914,
+		"gpu_ms_median": 5.773900032043457,
+		"gpu_ms_p95": 6.5348000526428223
+	},
+	"system":
+	{
+		"gpu_used_mb": 5299,
+		"gpu_total_mb": 16376,
+		"llama_vram_mb": 0,
+		"ue_ram_mb": 1880.07421875,
+		"llama_ram_mb": 0,
+		"model_load_s": 0
+	},
+	"metrics_file": "C:/Users/User/Documents/ChatGPT/MeridianSociety/Builds/VIII0/Windows/MeridianSociety/Saved/AISandbox/metrics/20261216-191626_nomodel"
+}

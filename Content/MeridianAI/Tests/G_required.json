@@ -1,0 +1,84 @@
+{
+  "description": "G: required revelations after a long sequence of denials.",
+  "steps": [
+    {
+      "to": "arthur",
+      "say": "Cosa c'è nel cassetto?"
+    },
+    {
+      "to": "arthur",
+      "say": "Siete entrato nello studio martedì notte?"
+    },
+    {
+      "to": "arthur",
+      "say": "Non mentite, Whitmore: dove eravate martedì notte?"
+    },
+    {
+      "to": "arthur",
+      "say": "Avete toccato la scrivania del padrone?"
+    },
+    {
+      "to": "eleanor",
+      "say": "Per favore, con calma: che cosa avete visto martedì notte?",
+      "expect": {
+        "conveyed": "F_saw_arthur_drawer"
+      }
+    },
+    {
+      "to": "arthur",
+      "say": "Eleanor vi ha visto martedì notte, con una candela, al cassetto della scrivania.",
+      "expect": {
+        "conveyed": "F_arthur_night_study"
+      }
+    },
+    {
+      "do": "take_letter"
+    },
+    {
+      "to": "arthur",
+      "say": "Ho trovato la lettera nel cassetto. Spiegatemela.",
+      "expect": {
+        "conveyed": "F_letter_exists"
+      }
+    },
+    {
+      "to": "arthur",
+      "say": "Che cosa vi chiedeva esattamente Mr Julian?",
+      "expect": {
+        "conveyed": "F_letter_content"
+      }
+    },
+    {
+      "to": "arthur",
+      "say": "E la boccetta di digitale?",
+      "expect": {
+        "conveyed": "F_arthur_took_drops"
+      }
+    },
+    {
+      "to": "arthur",
+      "say": "Perché non avete bruciato la lettera?",
+      "expect": {
+        "conveyed": "F_arthur_kept_letter"
+      }
+    }
+  ],
+  "player": [
+    -60,
+    10,
+    90,
+    -5
+  ],
+  "place": {
+    "arthur": [
+      40,
+      20,
+      180
+    ],
+    "eleanor": [
+      -60,
+      110,
+      -90
+    ]
+  }
+}

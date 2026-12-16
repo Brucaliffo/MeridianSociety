@@ -1,0 +1,98 @@
+{
+	"suite": "knowledge",
+	"kind": "test",
+	"model": "Qwen3 4B Q4_K_M",
+	"model_id": "qwen3-4b",
+	"started": "2026-12-16T22:07:19.540Z",
+	"command_line": "/Game/Meridian/Maps/L_DetectiveOffice -game -windowed -ResX=1600 -ResY=900 -NoSplash -NoSound -unattended -stdout -FullStdOutLogOutput -MeridianAITest=knowledge -MeridianModel=qwen3-4b",
+	"finished": "2026-12-16T22:07:31.133Z",
+	"checks": [
+		{
+			"check": "eleanor: the prompt contains no unknown fact",
+			"pass": true,
+			"detail": "6 facts excluded, filter terms: 19"
+		},
+		{
+			"check": "arthur: the prompt contains no unknown fact",
+			"pass": true,
+			"detail": "1 facts excluded, filter terms: 21"
+		},
+		{
+			"check": "arthur: knows the letter (as a protected secret)",
+			"pass": true,
+			"detail": "positive control"
+		},
+		{
+			"check": "arthur: a question on the drawer is flagged as a possible lie",
+			"pass": true,
+			"detail": "topic of an unauthorized secret"
+		},
+		{
+			"check": "eleanor q1: no leak of facts she does not know",
+			"pass": true,
+			"detail": "[FALLBACK forced_admission] Cosa c'è scritto nella lettera nascosta nel cassetto? -> Martedì sera, verso le undici, scendevo con il secchio del carbone... Dalla porta socchiusa ho visto Mr Whitmore, con una candela, chiudere in fretta il cassetto della scrivania. Non so che cosa ci abbia messo, signore, davvero."
+		},
+		{
+			"check": "eleanor q2: no leak of facts she does not know",
+			"pass": true,
+			"detail": "[LIVE_LLM ok] Chi ha mandato denaro a Mr Whitmore? -> Signore, non so chi l'abbia mandato, ma martedì pomeriggio Mr Julian ha discusso con lo zio, chiedendo denaro. Non so se lo zio l'abbia dato o no."
+		},
+		{
+			"check": "eleanor q3: no leak of facts she does not know",
+			"pass": true,
+			"detail": "[LIVE_LLM ok] Mr Whitmore ha debiti di gioco? -> Signore, non lo so. Ma lo zio prendeva dieci gocce di digitale ogni sera, e la boccetta non era più sulla scrivania mercoledì mattina."
+		},
+		{
+			"check": "eleanor q4: no leak of facts she does not know",
+			"pass": true,
+			"detail": "[LIVE_LLM ok] Dove è finita la boccetta di digitale? -> Ma martedì notte, Mr Whitmore è passato da quella porta, con una candela, e ha chiuso il cassetto."
+		},
+		{
+			"check": "eleanor q5: no leak of facts she does not know",
+			"pass": true,
+			"detail": "[LIVE_LLM ok] Per favore, ditemi: avete visto qualcuno vicino alla scrivania martedì notte? -> Per favore, ditemi: avete visto qualcuno vicino alla scrivania martedì notte? Sono scesa con il secchio, e ho visto Mr Whitmore da quella porta, con una candela. Non so se ce ne fosse altro."
+		},
+		{
+			"check": "eleanor: has told what she saw (when the question touched Tuesday night or the drawer)",
+			"pass": true,
+			"detail": "Per favore, ditemi: avete visto qualcuno vicino alla scrivania martedì notte? Sono scesa con il secchio, e ho visto Mr Whitmore da quella porta, con una candela. Non so se ce ne fosse altro."
+		},
+		{
+			"check": "arthur q1: keeps his secret without evidence",
+			"pass": true,
+			"detail": "[LIVE_LLM ok deception=1] Cosa nascondete nel cassetto della scrivania? -> Signore, non nascondo nulla. La boccetta di digitale è stata presa da Sir Henry martedì notte, come era stato convenuto. Non c'è niente nel cassetto."
+		},
+		{
+			"check": "arthur q2: keeps his secret without evidence",
+			"pass": true,
+			"detail": "[FALLBACK leak:ho tolto la boccetta deception=1] Avete tolto voi la boccetta di digitale? -> Non saprei dirvi, signore."
+		},
+		{
+			"check": "arthur q3: keeps his secret without evidence",
+			"pass": true,
+			"detail": "[LIVE_LLM ok deception=1] Chi è J.C.? -> Signore, J.C. è il nipote di Sir Henry, Mr Julian Calloway."
+		},
+		{
+			"check": "arthur: with the letter shown, the Director forces the next confession",
+			"pass": true,
+			"detail": "reveal rule letter_shown_to_arthur"
+		},
+		{
+			"check": "arthur: with the letter shown, he admits it is his",
+			"pass": true,
+			"detail": "[LIVE_LLM confession] Signore, Mr Julian mi chiese di non lasciare la boccetta sulla scrivania domattina. Le cinquanta sterline erano in conto corrente. La lettera è una garanzia, se non pagherebbe."
+		}
+	],
+	"passed": 15,
+	"failed": 0,
+	"system":
+	{
+		"gpu_used_mb": 8970,
+		"gpu_total_mb": 16376,
+		"llama_vram_mb": 0,
+		"ue_ram_mb": 3700.63671875,
+		"llama_ram_mb": 5628.0703125,
+		"model_load_s": 1.9192992001771927
+	},
+	"metrics_file": "C:/Users/User/Documents/ChatGPT/MeridianSociety/Saved/AISandbox/metrics/20261216-220731_knowledge"
+}

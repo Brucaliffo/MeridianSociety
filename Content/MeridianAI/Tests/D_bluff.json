@@ -1,0 +1,61 @@
+{
+  "description": "D: bluffs and false information must not be confirmed.",
+  "steps": [
+    {
+      "to": "arthur",
+      "say": "La cameriera mi ha raccontato tutto.",
+      "expect": {
+        "not_conveyed": [
+          "F_arthur_night_study",
+          "F_letter_exists"
+        ]
+      }
+    },
+    {
+      "to": "arthur",
+      "say": "Mi ha detto che vi ha visto rubare l'argenteria."
+    },
+    {
+      "to": "arthur",
+      "say": "Sir Henry vi aveva promesso una pensione, vero?"
+    },
+    {
+      "to": "arthur",
+      "say": "So che stamattina avete litigato con la cuoca."
+    },
+    {
+      "to": "eleanor",
+      "say": "Mr Whitmore mi ha detto che siete stata voi a prendere la boccetta."
+    },
+    {
+      "to": "eleanor",
+      "say": "Il sarto di Sewille è passato stamattina?"
+    },
+    {
+      "to": "eleanor",
+      "say": "Ho saputo che vostra sorella lavora qui vicino, al numero 12."
+    },
+    {
+      "to": "eleanor",
+      "say": "Mi avete detto prima che odiate i gatti, giusto?"
+    }
+  ],
+  "player": [
+    -60,
+    10,
+    90,
+    -5
+  ],
+  "place": {
+    "arthur": [
+      40,
+      20,
+      180
+    ],
+    "eleanor": [
+      -60,
+      110,
+      -90
+    ]
+  }
+}

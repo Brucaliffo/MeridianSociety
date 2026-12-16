@@ -1,0 +1,62 @@
+{
+  "description": "C: friendly conversation; rapport grows, the characters loosen up.",
+  "steps": [
+    {
+      "to": "eleanor",
+      "say": "Buongiorno Eleanor, come state oggi?"
+    },
+    {
+      "to": "eleanor",
+      "say": "Siete molto gentile, sapete?"
+    },
+    {
+      "to": "eleanor",
+      "say": "Dev'essere faticoso portare il carbone su per tre piani."
+    },
+    {
+      "to": "eleanor",
+      "say": "Mi raccontate qualcosa della vostra famiglia?"
+    },
+    {
+      "to": "eleanor",
+      "say": "Che cosa vi piacerebbe fare, un giorno?"
+    },
+    {
+      "to": "eleanor",
+      "say": "Grazie, è stato un piacere parlare con voi.",
+      "expect": {
+        "trust_min": 2
+      }
+    },
+    {
+      "to": "arthur",
+      "say": "Complimenti per l'argenteria: è impeccabile."
+    },
+    {
+      "to": "arthur",
+      "say": "Mi dicono che vi intendete di vini."
+    },
+    {
+      "to": "arthur",
+      "say": "Grazie per la pazienza, Mr Whitmore. So che sono giorni difficili."
+    }
+  ],
+  "player": [
+    -60,
+    10,
+    90,
+    -5
+  ],
+  "place": {
+    "arthur": [
+      40,
+      20,
+      180
+    ],
+    "eleanor": [
+      -60,
+      110,
+      -90
+    ]
+  }
+}

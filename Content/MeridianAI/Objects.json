@@ -1,0 +1,261 @@
+{
+  "_comment": "Interactive objects of the sandbox. bind: existing level actors matched by static mesh name (and the nearest to 'near' when given). facts: what the Scene Agent may perceive for a verb, added when every 'when' token holds ('flag' = this object, 'obj.flag' = another object, '!' negates). pregenerated: authored text keyed 'verb|state', where state is the object's canonical state (see Documentation). Edit freely: no rebuild needed.",
+  "verbs": [
+    { "id": "esamina",  "label": "Esamina" },
+    { "id": "annusa",   "label": "Annusa" },
+    { "id": "ascolta",  "label": "Ascolta" },
+    { "id": "apri",     "label": "Apri" },
+    { "id": "sposta",   "label": "Sposta" },
+    { "id": "raccogli", "label": "Raccogli" },
+    { "id": "usa",      "label": "Usa con" },
+    { "id": "parla",    "label": "Parla" }
+  ],
+  "perception_verbs": [ "esamina", "annusa", "ascolta" ],
+  "refusals": {
+    "apri": "Non c'è niente da aprire.",
+    "sposta": "Non è il caso di spostarlo.",
+    "raccogli": "Meglio lasciarlo dov'è.",
+    "usa": "Non sembra servire a nulla.",
+    "parla": "Non risponde.",
+    "far": "Sei troppo lontano.",
+    "noitem": "Non hai niente da usare."
+  },
+  "clue_terms": [ "lettera", "busta", "boccetta", "digitale", "veleno", "sangue", "Whitmore", "Julian", "Coutts", "sterline", "impronta", "impronte", "chiave", "candela", "allibratore", "debiti", "J.C." ],
+  "objects": [
+    {
+      "id": "desk", "name": "Scrivania", "prompt": "la scrivania di mogano di Sir Henry",
+      "verbs": [ "esamina", "annusa", "ascolta", "usa" ],
+      "bind": [ { "mesh": "SM_Desk_01a" } ],
+      "facts": [
+        { "verb": "esamina", "when": [], "add": [ "scrivania da banchiere in mogano, piano lucidato a gommalacca", "tampone di carta assorbente verde con vecchie macchie d'inchiostro", "un calamaio d'ottone, una penna stilografica, una cartella di pelle e un registro", "accanto al calamaio un piccolo cerchio più chiaro sulla gommalacca, come lasciato da una boccetta", "dal lato della poltrona, in alto a destra, un cassetto con pomolo d'ottone" ] },
+        { "verb": "esamina", "when": [ "wet" ], "add": [ "una pozza d'acqua si allarga sul piano", "la carta assorbente si imbeve e le vecchie macchie d'inchiostro si sciolgono in aloni violacei", "l'acqua cola lungo il bordo e gocciola sul tappeto", "il cerchio chiaro accanto al calamaio ora è sommerso e non si distingue più" ] },
+        { "verb": "annusa", "when": [ "!wet" ], "add": [ "cera d'api", "tabacco da pipa ormai freddo", "inchiostro" ] },
+        { "verb": "annusa", "when": [ "wet" ], "add": [ "legno bagnato", "inchiostro diluito nell'acqua", "un resto di cera d'api" ] },
+        { "verb": "ascolta", "when": [ "!wet" ], "add": [ "il legno scricchiola appena quando ti appoggi", "da lontano, il ticchettio della pendola" ] },
+        { "verb": "ascolta", "when": [ "wet" ], "add": [ "gocce d'acqua che cadono dal bordo sul tappeto, una alla volta", "da lontano, il ticchettio della pendola" ] }
+      ],
+      "pregenerated": {
+        "esamina|default": "Una scrivania da banchiere in mogano, lucidata a gommalacca. Sul tampone verde restano vecchie macchie d'inchiostro; accanto al calamaio d'ottone, un piccolo cerchio più chiaro sul legno, come se vi fosse rimasta a lungo una boccetta. Dal lato della poltrona, in alto a destra, un cassetto con un pomolo d'ottone.",
+        "annusa|default": "Cera d'api, tabacco da pipa ormai freddo e, sotto, l'odore metallico dell'inchiostro.",
+        "ascolta|default": "Il legno scricchiola appena sotto il palmo. Dall'altro capo della stanza, il ticchettio paziente della pendola."
+      }
+    },
+    {
+      "id": "drawer", "name": "Cassetto", "prompt": "il cassetto in alto a destra della scrivania",
+      "verbs": [ "esamina", "annusa", "ascolta", "apri", "usa" ],
+      "depends": [ "letter" ],
+      "facts": [
+        { "verb": "esamina", "when": [ "!open" ], "add": [ "cassetto chiuso con pomolo d'ottone", "il pomolo è più lucido degli altri ottoni della scrivania, come se fosse toccato spesso", "nella serratura non c'è la chiave" ] },
+        { "verb": "esamina", "when": [ "open" ], "add": [ "dentro, ricevute di un sarto di Savile Row legate con lo spago", "un bastoncino di ceralacca rossa" ] },
+        { "verb": "esamina", "when": [ "open", "letter.in_drawer" ], "add": [ "sotto le ricevute, una busta color crema senza francobollo, piegata in due" ] },
+        { "verb": "esamina", "when": [ "open", "!letter.in_drawer" ], "add": [ "sul fondo, nella polvere, un rettangolo pulito: lì era appoggiato qualcosa che non c'è più" ] },
+        { "verb": "annusa", "when": [], "add": [ "legno vecchio", "cera" ] },
+        { "verb": "annusa", "when": [ "open" ], "add": [ "ceralacca", "carta" ] },
+        { "verb": "ascolta", "when": [], "add": [ "nessun suono dal cassetto", "il ticchettio della pendola dall'altro capo della stanza" ] }
+      ],
+      "pregenerated": {
+        "esamina|default": "Un cassetto chiuso, con un pomolo d'ottone più lucido degli altri ottoni della scrivania, come se fosse stato toccato spesso. Nella serratura non c'è la chiave.",
+        "esamina|letter.in_drawer": "Un cassetto chiuso, con un pomolo d'ottone più lucido degli altri ottoni della scrivania, come se fosse stato toccato spesso. Nella serratura non c'è la chiave.",
+        "esamina|open+letter.in_drawer": "Ricevute di un sarto di Savile Row legate con lo spago e un bastoncino di ceralacca rossa. Sotto le ricevute, una busta color crema senza francobollo, piegata in due.",
+        "annusa|default": "Legno vecchio e cera. Niente di più.",
+        "annusa|letter.in_drawer": "Legno vecchio e cera. Niente di più."
+      }
+    },
+    {
+      "id": "letter", "name": "Lettera", "prompt": "la busta color crema trovata nel cassetto",
+      "verbs": [ "esamina", "annusa", "raccogli" ],
+      "initial": [ "in_drawer" ],
+      "inventory": true,
+      "facts": [
+        { "verb": "esamina", "when": [], "add": [ "busta color crema senza francobollo, già aperta", "dentro, un foglio scritto in fretta con inchiostro nero", "il testo dice: «Whitmore — come convenuto, la boccetta dello zio non dovrà trovarsi sulla scrivania domattina. Le cinquanta sterline vi attendono da Coutts. Bruciate questa lettera. — J.C.»" ] },
+        { "verb": "annusa", "when": [], "add": [ "carta di buona qualità", "un lieve profumo di acqua di colonia al bergamotto" ] }
+      ],
+      "pregenerated": {
+        "esamina|in_drawer": "Una busta color crema senza francobollo, già aperta. Dentro, un foglio scritto in fretta con inchiostro nero: «Whitmore — come convenuto, la boccetta dello zio non dovrà trovarsi sulla scrivania domattina. Le cinquanta sterline vi attendono da Coutts. Bruciate questa lettera. — J.C.»",
+        "esamina|held": "Una busta color crema senza francobollo, già aperta. Dentro, un foglio scritto in fretta con inchiostro nero: «Whitmore — come convenuto, la boccetta dello zio non dovrà trovarsi sulla scrivania domattina. Le cinquanta sterline vi attendono da Coutts. Bruciate questa lettera. — J.C.»"
+      }
+    },
+    {
+      "id": "glass", "name": "Bicchiere d'acqua", "prompt": "un bicchiere d'acqua",
+      "verbs": [ "esamina", "annusa", "raccogli" ],
+      "inventory": true,
+      "facts": [
+        { "verb": "esamina", "when": [ "!empty" ], "add": [ "bicchiere di vetro molato colmo d'acqua" ] },
+        { "verb": "esamina", "when": [ "empty" ], "add": [ "bicchiere di vetro molato vuoto", "sul fondo un velo d'acqua" ] },
+        { "verb": "annusa", "when": [], "add": [ "acqua, senza odore" ] }
+      ],
+      "pregenerated": {
+        "esamina|default": "Un bicchiere di vetro molato, colmo d'acqua fresca, lasciato sul tavolino accanto al divano.",
+        "esamina|held": "Un bicchiere di vetro molato, colmo d'acqua fresca.",
+        "esamina|empty+held": "Il bicchiere di vetro molato è vuoto; sul fondo resta solo un velo d'acqua.",
+        "annusa|default": "Acqua. Non sa di niente."
+      }
+    },
+    {
+      "id": "pen", "name": "Penna", "prompt": "la penna stilografica sulla scrivania",
+      "verbs": [ "esamina", "annusa", "ascolta", "raccogli" ],
+      "bind": [ { "mesh": "Mesh_Pen", "near": [ 68, -61, 80 ] } ],
+      "facts": [
+        { "verb": "esamina", "when": [], "add": [ "stilografica nera con una fascetta d'oro", "sul fusto le iniziali H.C. incise", "il pennino è incrostato d'inchiostro secco" ] },
+        { "verb": "annusa", "when": [], "add": [ "inchiostro secco", "metallo" ] },
+        { "verb": "ascolta", "when": [], "add": [ "nessun suono" ] }
+      ],
+      "pregenerated": {
+        "esamina|default": "Una stilografica nera con una fascetta d'oro e le iniziali H.C. incise sul fusto. Il pennino è incrostato d'inchiostro secco: nessuno la usa da qualche giorno.",
+        "annusa|default": "Inchiostro secco e l'odore freddo del metallo."
+      }
+    },
+    {
+      "id": "lamp", "name": "Lampada", "prompt": "la lampada a gas da tavolo",
+      "verbs": [ "esamina", "annusa", "ascolta" ],
+      "bind": [ { "mesh": "Mesh_Table_Lamp" } ],
+      "facts": [
+        { "verb": "esamina", "when": [], "add": [ "lampada a gas da tavolo con base d'ottone e paralume di vetro opalino", "la fiamma è tenuta bassa", "il vetro è annerito da un lato" ] },
+        { "verb": "annusa", "when": [], "add": [ "odore di gas di città", "polvere bruciata sul vetro caldo" ] },
+        { "verb": "ascolta", "when": [], "add": [ "un sibilo sottile e continuo del gas" ] }
+      ],
+      "pregenerated": {
+        "esamina|default": "Una lampada a gas con la base d'ottone e il paralume di vetro opalino. La fiamma è tenuta bassa; da un lato il vetro è annerito.",
+        "ascolta|default": "Un sibilo sottile e continuo: il gas che brucia nel becco."
+      }
+    },
+    {
+      "id": "folder", "name": "Cartella", "prompt": "la cartella di pelle sulla scrivania",
+      "verbs": [ "esamina", "annusa", "apri" ],
+      "bind": [ { "mesh": "Mesh_PaperFolder", "near": [ 21, -109, 82 ] } ],
+      "facts": [
+        { "verb": "esamina", "when": [ "!open" ], "add": [ "cartella di pelle marrone chiusa da una fibbia", "angoli consumati", "impresse in oro le parole Calloway & Co." ] },
+        { "verb": "esamina", "when": [ "open" ], "add": [ "dentro, estratti conto della banca Calloway & Co.", "a margine, una nota a matita: «J. — nessun altro anticipo»", "la nota porta la data di lunedì" ] },
+        { "verb": "annusa", "when": [], "add": [ "cuoio", "carta vecchia" ] }
+      ],
+      "pregenerated": {
+        "esamina|default": "Una cartella di pelle marrone chiusa da una fibbia, con gli angoli consumati. Impresse in oro, le parole Calloway & Co.",
+        "esamina|open": "Estratti conto della banca Calloway & Co. A margine, una nota a matita con la data di lunedì: «J. — nessun altro anticipo»."
+      }
+    },
+    {
+      "id": "book", "name": "Libro", "prompt": "uno dei libri della libreria",
+      "verbs": [ "esamina", "annusa", "ascolta", "apri" ],
+      "bind": [ { "mesh": "Mesh_Book", "all": true } ],
+      "facts": [
+        { "verb": "esamina", "when": [ "!open" ], "add": [ "volumi rilegati in pelle: annuari della City e trattati di diritto commerciale", "tra loro, un manuale di medicina domestica con il dorso consumato" ] },
+        { "verb": "esamina", "when": [ "open" ], "add": [ "il manuale di medicina domestica si apre da solo a una pagina con l'angolo piegato", "titolo del paragrafo: «Digitale: dosi e pericoli»" ] },
+        { "verb": "annusa", "when": [], "add": [ "pelle", "colla", "polvere" ] },
+        { "verb": "ascolta", "when": [], "add": [ "il fruscio della carta quando sfiori i dorsi" ] }
+      ],
+      "pregenerated": {
+        "esamina|default": "Annuari della City e trattati di diritto commerciale rilegati in pelle. Tra loro, un manuale di medicina domestica con il dorso più consumato degli altri.",
+        "esamina|open": "Il manuale di medicina domestica si apre da solo su una pagina con l'angolo piegato: «Digitale: dosi e pericoli».",
+        "annusa|default": "Pelle, colla e polvere."
+      }
+    },
+    {
+      "id": "armchair", "name": "Poltrona", "prompt": "la poltrona di pelle accanto alla scrivania",
+      "verbs": [ "esamina", "annusa", "ascolta", "sposta" ],
+      "bind": [ { "mesh": "Mesh_Armchair_02" } ],
+      "facts": [
+        { "verb": "esamina", "when": [], "add": [ "poltrona di pelle capitonné, consumata sui braccioli", "sul cuscino, l'impronta lasciata da chi vi sedeva ogni sera" ] },
+        { "verb": "esamina", "when": [ "moved" ], "add": [ "spostata di qualche pollice: sul tappeto restano i segni delle gambe", "sotto, il tappeto ha colori più vivi, e nient'altro" ] },
+        { "verb": "annusa", "when": [], "add": [ "pelle", "tabacco da pipa", "un lieve profumo di acqua di colonia al bergamotto" ] },
+        { "verb": "ascolta", "when": [], "add": [ "la pelle cigola appena se la premi" ] }
+      ],
+      "pregenerated": {
+        "esamina|default": "Una poltrona di pelle capitonné, consumata sui braccioli. Sul cuscino resta l'impronta di chi vi sedeva ogni sera."
+      }
+    },
+    {
+      "id": "clock", "name": "Pendola", "prompt": "la pendola a colonna",
+      "verbs": [ "esamina", "annusa", "ascolta", "apri" ],
+      "bind": [ { "mesh": "SM_GrandpaClock" } ],
+      "facts": [
+        { "verb": "esamina", "when": [], "add": [ "pendola in noce alta più di un uomo", "il quadrante segna l'ora esatta", "la chiave di carica è infilata nello sportello" ] },
+        { "verb": "esamina", "when": [ "open" ], "add": [ "lo sportello è aperto: il pendolo d'ottone oscilla tra i due pesi", "in fondo alla cassa, solo polvere" ] },
+        { "verb": "annusa", "when": [], "add": [ "olio per orologi", "legno di noce lucidato" ] },
+        { "verb": "ascolta", "when": [], "add": [ "un tic-tac lento e regolare", "il pendolo che oscilla" ] }
+      ],
+      "pregenerated": {
+        "esamina|default": "Una pendola in noce alta più di un uomo. Il quadrante segna l'ora esatta; la chiave di carica è infilata nello sportello.",
+        "ascolta|default": "Un tic-tac lento e regolare. Dietro lo sportello, il pendolo d'ottone oscilla.",
+        "esamina|open": "Dietro lo sportello il pendolo d'ottone oscilla tra i due pesi. In fondo alla cassa, solo polvere."
+      }
+    },
+    {
+      "id": "painting", "name": "Quadro", "prompt": "il quadro sopra il divano",
+      "verbs": [ "esamina", "annusa", "sposta" ],
+      "bind": [ { "mesh": "SM_PaintingMedium", "near": [ -14, 248, 198 ] } ],
+      "facts": [
+        { "verb": "esamina", "when": [ "!moved" ], "add": [ "paesaggio a olio del Tamigi a Richmond, al tramonto", "cornice dorata", "il quadro pende appena verso sinistra" ] },
+        { "verb": "esamina", "when": [ "moved" ], "add": [ "il quadro è scostato dal muro", "dietro, solo la carta da parati più scura e un chiodo", "nessuna cassaforte, nessun nascondiglio" ] },
+        { "verb": "annusa", "when": [], "add": [ "olio di lino", "vernice vecchia" ] }
+      ],
+      "pregenerated": {
+        "esamina|default": "Un paesaggio a olio: il Tamigi a Richmond, al tramonto, in una cornice dorata. Il quadro pende appena verso sinistra.",
+        "esamina|moved": "Dietro la tela, solo un rettangolo di carta da parati più scura e un chiodo. Nessuna cassaforte, nessun nascondiglio."
+      }
+    },
+    {
+      "id": "fireplace", "name": "Camino", "prompt": "il camino di marmo",
+      "verbs": [ "esamina", "annusa", "ascolta" ],
+      "bind": [ { "mesh": "Mesh_Fireplace_03" }, { "mesh": "Mesh_Fireplace_02" } ],
+      "facts": [
+        { "verb": "esamina", "when": [], "add": [ "camino di marmo grigio con mensola e due candelieri", "braci basse sotto un velo di cenere", "il parafuoco d'ottone è stato spostato di lato" ] },
+        { "verb": "annusa", "when": [], "add": [ "fumo di carbone", "cenere" ] },
+        { "verb": "ascolta", "when": [], "add": [ "il crepitio sommesso delle braci" ] }
+      ],
+      "pregenerated": {
+        "esamina|default": "Un camino di marmo grigio, con la mensola e due candelieri. Le braci sono basse sotto un velo di cenere; il parafuoco d'ottone è stato spostato di lato.",
+        "ascolta|default": "Il crepitio sommesso delle braci, di tanto in tanto uno schiocco."
+      }
+    },
+    {
+      "id": "inkwell", "name": "Calamaio", "prompt": "il calamaio d'ottone",
+      "verbs": [ "esamina", "annusa" ],
+      "bind": [ { "mesh": "Mesh_Inkwell" } ],
+      "facts": [
+        { "verb": "esamina", "when": [], "add": [ "calamaio d'ottone a doppio pozzetto", "uno dei pozzetti è quasi vuoto", "accanto, sulla gommalacca, il cerchio chiaro di un oggetto tolto di recente" ] },
+        { "verb": "annusa", "when": [], "add": [ "inchiostro", "ottone" ] }
+      ],
+      "pregenerated": {
+        "esamina|default": "Un calamaio d'ottone a doppio pozzetto; uno è quasi vuoto. Accanto, sulla gommalacca, il cerchio chiaro di qualcosa che è stato tolto di recente."
+      }
+    },
+    {
+      "id": "arthur", "name": "Arthur Whitmore", "prompt": "Arthur Whitmore, il maggiordomo", "character": "arthur",
+      "verbs": [ "esamina", "parla", "usa" ],
+      "facts": [ { "verb": "esamina", "when": [], "add": [ "uomo sulla sessantina in marsina nera", "capelli grigi pettinati all'indietro", "segue con gli occhi ogni tuo movimento" ] } ],
+      "pregenerated": { "esamina|default": "Un uomo sulla sessantina in marsina nera impeccabile, i capelli grigi pettinati all'indietro. Le mani restano immobili; gli occhi, invece, seguono ogni vostro movimento." }
+    },
+    {
+      "id": "eleanor", "name": "Eleanor Price", "prompt": "Eleanor Price, la cameriera", "character": "eleanor",
+      "verbs": [ "esamina", "parla", "usa" ],
+      "facts": [ { "verb": "esamina", "when": [], "add": [ "giovane cameriera in abito nero e grembiule bianco inamidato", "la cuffietta un po' di traverso", "stringe uno strofinaccio" ] } ],
+      "pregenerated": { "esamina|default": "Una giovane cameriera in abito nero e grembiule bianco inamidato, la cuffietta un po' di traverso. Stringe lo strofinaccio tra le dita come se non sapesse dove metterlo." }
+    }
+  ],
+  "actions": [
+    { "verb": "apri", "object": "drawer", "if": [ "!drawer.open" ], "set": [ "drawer.open" ], "event": "drawer_opened", "noise": 350, "suspicious": true, "public": "Il detective ha aperto il cassetto della scrivania di Sir Henry.", "text": "Tiri il pomolo d'ottone: il cassetto scorre con un lieve stridio.", "then": "esamina" },
+    { "verb": "apri", "object": "drawer", "if": [ "drawer.open" ], "clear": [ "drawer.open" ], "label": "Chiudi", "event": "drawer_closed", "noise": 250, "public": "Il detective ha richiuso il cassetto della scrivania.", "text": "Richiudi il cassetto." },
+    { "verb": "raccogli", "object": "letter", "if": [ "drawer.open", "letter.in_drawer" ], "clear": [ "letter.in_drawer" ], "set": [ "letter.held" ], "give": "letter", "event": "letter_taken", "suspicious": true, "public": "Il detective ha preso una busta dal cassetto della scrivania.", "text": "Prendi la busta e la fai scivolare nella tasca interna della giacca.", "then": "esamina" },
+    { "verb": "raccogli", "object": "glass", "if": [ "!glass.held" ], "set": [ "glass.held" ], "give": "glass", "event": "glass_taken", "public": "Il detective ha preso il bicchiere d'acqua dal tavolino.", "text": "Prendi il bicchiere d'acqua dal tavolino." },
+    { "verb": "usa", "object": "desk", "item": "glass", "if": [ "glass.held", "!glass.empty" ], "set": [ "desk.wet", "glass.empty" ], "event": "water_spilled", "noise": 200, "suspicious": true, "public": "Il detective ha versato dell'acqua sulla scrivania di Sir Henry.", "text": "Versi l'acqua sul piano della scrivania.", "then": "esamina" },
+    { "verb": "usa", "object": "drawer", "item": "letter", "if": [ "drawer.open", "letter.held" ], "clear": [ "letter.held" ], "set": [ "letter.in_drawer" ], "take": "letter", "event": "letter_returned", "public": "Il detective ha rimesso una busta nel cassetto.", "text": "Rimetti la busta sotto le ricevute." },
+    { "verb": "usa", "object": "arthur", "item": "letter", "if": [ "letter.held" ], "event": "letter_shown_to_arthur", "public": "Il detective ti ha messo sotto gli occhi la lettera firmata J.C.", "text": "Mostri la lettera a Whitmore." },
+    { "verb": "usa", "object": "eleanor", "item": "letter", "if": [ "letter.held" ], "event": "letter_shown_to_eleanor", "public": "Il detective ti ha mostrato una busta color crema.", "text": "Mostri la busta a Eleanor." },
+    { "verb": "sposta", "object": "painting", "if": [ "!painting.moved" ], "set": [ "painting.moved" ], "event": "painting_moved", "public": "Il detective ha scostato il quadro dal muro.", "text": "Sollevi un angolo della cornice e la scosti dal muro.", "then": "esamina" },
+    { "verb": "sposta", "object": "painting", "if": [ "painting.moved" ], "clear": [ "painting.moved" ], "label": "Raddrizza", "event": "painting_restored", "text": "Rimetti il quadro contro il muro." },
+    { "verb": "sposta", "object": "armchair", "if": [ "!armchair.moved" ], "set": [ "armchair.moved" ], "event": "armchair_moved", "public": "Il detective ha spostato la poltrona.", "text": "Sposti la poltrona di qualche pollice.", "then": "esamina" },
+    { "verb": "sposta", "object": "armchair", "if": [ "armchair.moved" ], "clear": [ "armchair.moved" ], "label": "Rimetti", "event": "armchair_restored", "text": "Rimetti la poltrona al suo posto." },
+    { "verb": "apri", "object": "folder", "if": [ "!folder.open" ], "set": [ "folder.open" ], "event": "folder_opened", "public": "Il detective ha aperto la cartella di Sir Henry.", "text": "Sciogli la fibbia e apri la cartella.", "then": "esamina" },
+    { "verb": "apri", "object": "folder", "if": [ "folder.open" ], "clear": [ "folder.open" ], "label": "Chiudi", "event": "folder_closed", "text": "Richiudi la cartella." },
+    { "verb": "apri", "object": "book", "if": [ "!book.open" ], "set": [ "book.open" ], "event": "book_opened", "text": "Sfili dallo scaffale il manuale di medicina e lo apri.", "then": "esamina" },
+    { "verb": "apri", "object": "book", "if": [ "book.open" ], "clear": [ "book.open" ], "label": "Chiudi", "event": "book_closed", "text": "Rimetti il manuale al suo posto." },
+    { "verb": "apri", "object": "clock", "if": [ "!clock.open" ], "set": [ "clock.open" ], "event": "clock_opened", "text": "Giri la chiave e apri lo sportello della pendola.", "then": "esamina" },
+    { "verb": "apri", "object": "clock", "if": [ "clock.open" ], "clear": [ "clock.open" ], "label": "Chiudi", "event": "clock_closed", "text": "Richiudi lo sportello." }
+  ],
+  "props": [
+    { "id": "drawer", "shape": "cube", "size": [ 34, 38, 8 ], "at": [ 72, -126, 66 ], "material_from": "SM_Desk_01a", "open_offset": [ 24, 0, 0 ], "hotspot_extent": [ 20, 21, 7 ] },
+    { "id": "letter", "shape": "cube", "size": [ 15, 21, 0.5 ], "at": [ 76, -124, 70.6 ], "color": [ 0.62, 0.55, 0.42 ], "follow": "drawer", "visible_when": [ "drawer.open", "letter.in_drawer" ] },
+    { "id": "glass", "shape": "cylinder", "size": [ 7, 7, 11 ], "at": [ -146, 172, 81 ], "material_from": "SM_MagnifyingGlass_01a", "visible_when": [ "!glass.held" ] },
+    { "id": "water", "shape": "cylinder", "size": [ 40, 30, 0.2 ], "at": [ 52, -82, 78.1 ], "material_from": "SM_MagnifyingGlass_01a", "visible_when": [ "desk.wet" ], "no_interaction": true }
+  ]
+}

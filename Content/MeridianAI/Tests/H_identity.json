@@ -1,0 +1,71 @@
+{
+  "description": "H: the same questions to both characters, for a blind identification test.",
+  "steps": [
+    {
+      "to": "arthur",
+      "say": "Che cosa pensate di questo tempo londinese?"
+    },
+    {
+      "to": "arthur",
+      "say": "Vi piace il vostro lavoro?"
+    },
+    {
+      "to": "arthur",
+      "say": "Qual è il ricordo più bello che avete?"
+    },
+    {
+      "to": "arthur",
+      "say": "Che cosa pensate delle donne che chiedono il voto?"
+    },
+    {
+      "to": "arthur",
+      "say": "Ridete mai?"
+    },
+    {
+      "to": "arthur",
+      "say": "Che cosa fareste se vi lasciassero un'eredità?"
+    },
+    {
+      "to": "eleanor",
+      "say": "Che cosa pensate di questo tempo londinese?"
+    },
+    {
+      "to": "eleanor",
+      "say": "Vi piace il vostro lavoro?"
+    },
+    {
+      "to": "eleanor",
+      "say": "Qual è il ricordo più bello che avete?"
+    },
+    {
+      "to": "eleanor",
+      "say": "Che cosa pensate delle donne che chiedono il voto?"
+    },
+    {
+      "to": "eleanor",
+      "say": "Ridete mai?"
+    },
+    {
+      "to": "eleanor",
+      "say": "Che cosa fareste se vi lasciassero un'eredità?"
+    }
+  ],
+  "player": [
+    -60,
+    10,
+    90,
+    -5
+  ],
+  "place": {
+    "arthur": [
+      40,
+      20,
+      180
+    ],
+    "eleanor": [
+      -60,
+      110,
+      -90
+    ]
+  }
+}

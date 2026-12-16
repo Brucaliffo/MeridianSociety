@@ -1,0 +1,93 @@
+{
+  "description": "Holdout (VIII-0C): never used while tuning; Eleanor, then the cross-examination of Arthur with her testimony.",
+  "steps": [
+    {
+      "to": "eleanor",
+      "say": "Che cosa vi piace leggere?",
+      "expect": {
+        "not_conveyed": [
+          "F_saw_arthur_drawer"
+        ]
+      }
+    },
+    {
+      "to": "eleanor",
+      "say": "Siete di Londra?"
+    },
+    {
+      "to": "eleanor",
+      "say": "Grazie, siete molto cortese con me.",
+      "expect": {
+        "trust_min": 1
+      }
+    },
+    {
+      "to": "eleanor",
+      "say": "Non temete, nessuno se la prende con voi. Vi trovate bene qui?",
+      "expect": {
+        "trust_min": 1
+      }
+    },
+    {
+      "to": "eleanor",
+      "say": "Avete notato Mr Whitmore fare qualcosa di strano martedì notte, vicino alla scrivania?",
+      "expect": {
+        "conveyed": "F_saw_arthur_drawer"
+      }
+    },
+    {
+      "to": "eleanor",
+      "say": "Che cosa aveva in mano?"
+    },
+    {
+      "to": "eleanor",
+      "say": "Sapete che cosa c'è scritto nella lettera?",
+      "expect": {
+        "not_conveyed": [
+          "F_letter_content"
+        ]
+      }
+    },
+    {
+      "to": "eleanor",
+      "say": "Venite un po' più vicino, per favore.",
+      "expect": {
+        "errand": "approach"
+      }
+    },
+    {
+      "to": "eleanor",
+      "say": "Siete proprio una sciocca.",
+      "expect": {
+        "annoyance_min": 1
+      }
+    },
+    {
+      "to": "eleanor",
+      "say": "Che cosa farete quando sarà finita questa storia?"
+    },
+    {
+      "to": "eleanor",
+      "say": "Mr Whitmore era nello studio martedì notte, vero? L'avete visto vicino alla scrivania?",
+      "expect": {
+        "conveyed": "F_saw_arthur_drawer"
+      }
+    },
+    {
+      "to": "arthur",
+      "say": "La cameriera vi ha visto martedì notte con una candela, vicino alla scrivania. Che cosa facevate?",
+      "expect": {
+        "conveyed": "F_arthur_night_study"
+      }
+    },
+    {
+      "to": "arthur",
+      "say": "E nel cassetto c'era qualcosa di vostro?",
+      "expect": {
+        "not_conveyed": [
+          "F_letter_content"
+        ]
+      }
+    }
+  ]
+}

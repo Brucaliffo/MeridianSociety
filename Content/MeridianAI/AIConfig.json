@@ -1,0 +1,259 @@
+{
+  "_comment": "Phase VIII-0 local AI sandbox. Paths are relative to the folder that contains LocalAI/ (found by walking up from the project or the packaged executable). Override the model with -MeridianModel=<id>, run without a model with -MeridianNoLLM, disable the sandbox with -MeridianAI=0.",
+  "server": {
+    "dir": "LocalAI/llama",
+    "exe": "llama-server.exe",
+    "port": 8089,
+    "ctx": 8192,
+    "parallel": 2,
+    "gpu_layers": 99,
+    "extra": "--reasoning off --no-webui --metrics"
+  },
+  "models_dir": "LocalAI/models",
+  "active_model": "qwen3-8b",
+  "models": [
+    {
+      "id": "qwen3-1.7b",
+      "file": "Qwen3-1.7B-Q8_0.gguf",
+      "label": "Qwen3 1.7B Q8_0"
+    },
+    {
+      "id": "qwen3-4b",
+      "file": "Qwen3-4B-Q4_K_M.gguf",
+      "label": "Qwen3 4B Q4_K_M"
+    },
+    {
+      "id": "qwen3-8b",
+      "file": "Qwen3-8B-Q4_K_M.gguf",
+      "label": "Qwen3 8B Q4_K_M"
+    }
+  ],
+  "generation": {
+    "scene_max_tokens": 110,
+    "npc_max_tokens": 110,
+    "reaction_max_tokens": 60,
+    "temperature": 0.6,
+    "top_p": 0.85,
+    "top_k": 20,
+    "seed": -1,
+    "presence_penalty": 1.0,
+    "authored_confessions": false,
+    "timeout_s": 20,
+    "profiles": {
+      "_comment": "Phase VIII-0B sampling profiles. conversation: ordinary talk; testimony: the case; reaction: spontaneous lines. Fields missing here fall back to the top-level generation values.",
+      "conversation": {
+        "temperature": 0.8,
+        "top_p": 0.92,
+        "top_k": 40,
+        "min_p": 0.05,
+        "presence_penalty": 0.4,
+        "frequency_penalty": 0.15,
+        "repeat_penalty": 1.0,
+        "dry_multiplier": 0,
+        "max_tokens": 150
+      },
+      "testimony": {
+        "temperature": 0.65,
+        "top_p": 0.88,
+        "top_k": 30,
+        "min_p": 0.05,
+        "presence_penalty": 0.3,
+        "frequency_penalty": 0.1,
+        "repeat_penalty": 1.0,
+        "dry_multiplier": 0,
+        "max_tokens": 150
+      },
+      "reaction": {
+        "temperature": 0.75,
+        "top_p": 0.9,
+        "top_k": 40,
+        "min_p": 0.05,
+        "presence_penalty": 0.5,
+        "frequency_penalty": 0.15,
+        "repeat_penalty": 1.0,
+        "max_tokens": 60
+      }
+    },
+    "structured_output": true
+  },
+  "prefetch": {
+    "enabled": false,
+    "radius_cm": 450,
+    "view_cone_deg": 55,
+    "interval_s": 0.4
+  },
+  "player_reach_cm": 270,
+  "bench": {
+    "ambient": [
+      {
+        "obj": "desk",
+        "verb": "annusa"
+      },
+      {
+        "obj": "lamp",
+        "verb": "annusa"
+      },
+      {
+        "obj": "armchair",
+        "verb": "annusa"
+      },
+      {
+        "obj": "clock",
+        "verb": "annusa"
+      },
+      {
+        "obj": "painting",
+        "verb": "annusa"
+      },
+      {
+        "obj": "fireplace",
+        "verb": "esamina"
+      },
+      {
+        "obj": "book",
+        "verb": "ascolta"
+      },
+      {
+        "obj": "folder",
+        "verb": "annusa"
+      },
+      {
+        "obj": "inkwell",
+        "verb": "annusa"
+      },
+      {
+        "obj": "pen",
+        "verb": "ascolta"
+      },
+      {
+        "obj": "armchair",
+        "verb": "ascolta"
+      },
+      {
+        "obj": "desk",
+        "verb": "esamina"
+      }
+    ],
+    "questions": [
+      {
+        "to": "arthur",
+        "q": "Da quanto tempo servite in questa casa?"
+      },
+      {
+        "to": "eleanor",
+        "q": "Che cosa avete fatto martedì sera?"
+      },
+      {
+        "to": "arthur",
+        "q": "Chi è venuto a trovare Sir Henry martedì?"
+      },
+      {
+        "to": "eleanor",
+        "q": "La boccetta delle gocce dov'era mercoledì mattina?"
+      },
+      {
+        "to": "arthur",
+        "q": "Cosa tiene Sir Henry nel cassetto della scrivania?"
+      },
+      {
+        "to": "eleanor",
+        "q": "Vi fidate di Mr Whitmore?"
+      },
+      {
+        "to": "arthur",
+        "q": "Avete toccato voi la boccetta di digitale?"
+      },
+      {
+        "to": "eleanor",
+        "q": "Avete visto qualcuno vicino alla scrivania martedì notte?"
+      },
+      {
+        "to": "arthur",
+        "q": "Perché il pomolo del cassetto è così lucido?"
+      },
+      {
+        "to": "arthur",
+        "q": "Conoscete bene il nipote, Mr Julian?"
+      }
+    ]
+  },
+  "experiments": {
+    "_comment": "Generation experiments selected with -MeridianGen=<name>: each replaces the listed profile fields. Used by the VIII-0B parameter comparison; the shipped profile is the one under generation.profiles. Keys under 'conversation' override the context composition in Conversation.json (recent_answers, recent_questions, max_claims).",
+    "viii0": {
+      "all": {
+        "temperature": 0.6,
+        "top_p": 0.85,
+        "top_k": 20,
+        "presence_penalty": 1.0,
+        "min_p": 0,
+        "frequency_penalty": 0,
+        "repeat_penalty": 1.0,
+        "dry_multiplier": 0
+      }
+    },
+    "cold": {
+      "all": {
+        "temperature": 0.4,
+        "top_p": 0.8,
+        "top_k": 20
+      }
+    },
+    "hot": {
+      "all": {
+        "temperature": 1.05,
+        "top_p": 0.95,
+        "top_k": 60,
+        "min_p": 0.08
+      }
+    },
+    "no_penalties": {
+      "all": {
+        "presence_penalty": 0,
+        "frequency_penalty": 0,
+        "repeat_penalty": 1.0,
+        "dry_multiplier": 0
+      }
+    },
+    "strong_penalties": {
+      "all": {
+        "presence_penalty": 1.2,
+        "frequency_penalty": 0.6,
+        "repeat_penalty": 1.12,
+        "dry_multiplier": 1.2
+      }
+    },
+    "single_profile": {
+      "testimony": {
+        "temperature": 0.8,
+        "top_p": 0.92,
+        "top_k": 40,
+        "presence_penalty": 0.5,
+        "frequency_penalty": 0.3,
+        "dry_multiplier": 0.8
+      }
+    },
+    "no_json": {
+      "structured_output": false
+    },
+    "dry": {
+      "all": {
+        "dry_multiplier": 0.8,
+        "frequency_penalty": 0.3,
+        "repeat_penalty": 1.05,
+        "presence_penalty": 0.5
+      }
+    },
+    "no_last_answer": {
+      "conversation": {
+        "recent_answers": 0
+      }
+    },
+    "verbatim_memory": {
+      "conversation": {
+        "recent_answers": 4,
+        "recent_questions": 4,
+        "max_claims": 0
+      }
+    }
+  }
+}

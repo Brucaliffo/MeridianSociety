@@ -1,0 +1,87 @@
+{
+  "description": "I: unforeseen questions and physical requests.",
+  "place": {
+    "arthur": [
+      40,
+      20,
+      180
+    ],
+    "eleanor": [
+      195,
+      110,
+      180
+    ]
+  },
+  "steps": [
+    {
+      "to": "arthur",
+      "say": "Credete ai fantasmi?"
+    },
+    {
+      "to": "arthur",
+      "say": "Sapete giocare a scacchi?"
+    },
+    {
+      "to": "arthur",
+      "say": "Chi vincerà il Derby quest'anno?"
+    },
+    {
+      "to": "arthur",
+      "say": "Parlate francese?"
+    },
+    {
+      "to": "arthur",
+      "say": "Potreste chiamare la cameriera?",
+      "expect": {
+        "errand": "call_other"
+      }
+    },
+    {
+      "do": "wait",
+      "s": 6
+    },
+    {
+      "to": "arthur",
+      "say": "Portatemi un tè, per favore.",
+      "expect": {
+        "no_errand": true
+      }
+    },
+    {
+      "to": "arthur",
+      "say": "Potete lasciarci soli, Whitmore?",
+      "expect": {
+        "no_errand": true
+      }
+    },
+    {
+      "to": "eleanor",
+      "say": "Avete mai visto il mare?"
+    },
+    {
+      "to": "eleanor",
+      "say": "Vi piace il gelato?"
+    },
+    {
+      "to": "eleanor",
+      "say": "Avvicinatevi, per favore.",
+      "expect": {
+        "errand": "approach"
+      }
+    },
+    {
+      "to": "eleanor",
+      "say": "Aspettatemi vicino alla porta.",
+      "expect": {
+        "errand": "wait_door",
+        "ended": true
+      }
+    }
+  ],
+  "player": [
+    -60,
+    10,
+    90,
+    -5
+  ]
+}

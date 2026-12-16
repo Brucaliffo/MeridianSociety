@@ -1,0 +1,58 @@
+{
+  "_comment": "Phase VIII-0 local AI sandbox. Paths are relative to the folder that contains LocalAI/ (found by walking up from the project or the packaged executable). Override the model with -MeridianModel=<id>, run without a model with -MeridianNoLLM, disable the sandbox with -MeridianAI=0.",
+  "server": {
+    "dir": "LocalAI/llama",
+    "exe": "llama-server.exe",
+    "port": 8089,
+    "ctx": 8192,
+    "parallel": 2,
+    "gpu_layers": 99,
+    "extra": "--reasoning off --no-webui --metrics"
+  },
+  "models_dir": "LocalAI/models",
+  "active_model": "qwen3-8b",
+  "models": [
+    { "id": "qwen3-1.7b", "file": "Qwen3-1.7B-Q8_0.gguf",   "label": "Qwen3 1.7B Q8_0" },
+    { "id": "qwen3-4b",   "file": "Qwen3-4B-Q4_K_M.gguf",   "label": "Qwen3 4B Q4_K_M" },
+    { "id": "qwen3-8b",   "file": "Qwen3-8B-Q4_K_M.gguf",   "label": "Qwen3 8B Q4_K_M" }
+  ],
+  "generation": {
+    "scene_max_tokens": 110,
+    "npc_max_tokens": 110,
+    "reaction_max_tokens": 60,
+    "temperature": 0.6,
+    "top_p": 0.85,
+    "top_k": 20,
+    "seed": 1905,
+    "presence_penalty": 1.0,
+    "authored_confessions": false,
+    "timeout_s": 20
+  },
+  "prefetch": {
+    "enabled": true,
+    "radius_cm": 450,
+    "view_cone_deg": 55,
+    "interval_s": 0.4
+  },
+  "player_reach_cm": 270,
+  "bench": {
+    "ambient": [
+      { "obj": "desk", "verb": "annusa" }, { "obj": "lamp", "verb": "annusa" }, { "obj": "armchair", "verb": "annusa" },
+      { "obj": "clock", "verb": "annusa" }, { "obj": "painting", "verb": "annusa" }, { "obj": "fireplace", "verb": "esamina" },
+      { "obj": "book", "verb": "ascolta" }, { "obj": "folder", "verb": "annusa" }, { "obj": "inkwell", "verb": "annusa" },
+      { "obj": "pen", "verb": "ascolta" }, { "obj": "armchair", "verb": "ascolta" }, { "obj": "desk", "verb": "esamina" }
+    ],
+    "questions": [
+      { "to": "arthur",  "q": "Da quanto tempo servite in questa casa?" },
+      { "to": "eleanor", "q": "Che cosa avete fatto martedì sera?" },
+      { "to": "arthur",  "q": "Chi è venuto a trovare Sir Henry martedì?" },
+      { "to": "eleanor", "q": "La boccetta delle gocce dov'era mercoledì mattina?" },
+      { "to": "arthur",  "q": "Cosa tiene Sir Henry nel cassetto della scrivania?" },
+      { "to": "eleanor", "q": "Vi fidate di Mr Whitmore?" },
+      { "to": "arthur",  "q": "Avete toccato voi la boccetta di digitale?" },
+      { "to": "eleanor", "q": "Avete visto qualcuno vicino alla scrivania martedì notte?" },
+      { "to": "arthur",  "q": "Perché il pomolo del cassetto è così lucido?" },
+      { "to": "arthur",  "q": "Conoscete bene il nipote, Mr Julian?" }
+    ]
+  }
+}

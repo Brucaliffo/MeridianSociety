@@ -1,0 +1,54 @@
+{
+	"model": "nessun modello",
+	"model_id": "none",
+	"slot": "bench_nomodel",
+	"llm_state": "DISABLED (no model)",
+	"model_load_s": 0,
+	"system":
+	{
+		"gpu_used_mb": 5299,
+		"gpu_total_mb": 16376,
+		"llama_vram_mb": 0,
+		"ue_ram_mb": 1880.07421875,
+		"llama_ram_mb": 0
+	},
+	"stats":
+	{
+		"pregenerated": 0,
+		"cache_hits": 0,
+		"cache_misses": 0,
+		"prefetch_hits": 0,
+		"live": 0,
+		"fallback": 0,
+		"prefetch_submitted": 0,
+		"prefetch_stored": 0,
+		"prefetch_preempted": 0,
+		"leaks_blocked": 0,
+		"invented_blocked": 0,
+		"cache_entries": 0,
+		"events": 1
+	},
+	"summary":
+	{
+	},
+	"requests": [],
+	"agents":
+	{
+		"arthur":
+		{
+			"mode": "Routine",
+			"goal": "Ravviva il fuoco",
+			"emotion": "composto",
+			"suspicion": 0,
+			"trust": 0
+		},
+		"eleanor":
+		{
+			"mode": "Routine",
+			"goal": "Spolvera il tavolino",
+			"emotion": "timida",
+			"suspicion": 0,
+			"trust": 0
+		}
+	}
+}

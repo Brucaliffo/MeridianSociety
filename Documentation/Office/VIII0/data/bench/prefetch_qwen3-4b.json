@@ -1,0 +1,34 @@
+{
+	"suite": "prefetch",
+	"kind": "bench",
+	"model": "Qwen3 4B Q4_K_M",
+	"model_id": "qwen3-4b",
+	"started": "2026-12-16T19:25:33.248Z",
+	"command_line": "-windowed -WinX=0 -WinY=0 -ResX=1920 -ResY=1080 -nosound -MeridianAIBench=prefetch -MeridianModel=qwen3-4b -MeridianAITag=prefetch_qwen3-4b",
+	"finished": "2026-12-16T19:26:24.125Z",
+	"checks": [],
+	"passed": 0,
+	"failed": 0,
+	"frames":
+	{
+		"frames": 6288,
+		"avg_fps": 153.60670671875658,
+		"frame_ms_avg": 6.5101324112815711,
+		"frame_ms_median": 6.250999927520752,
+		"frame_ms_p95": 7.9693012237548828,
+		"frame_ms_p99": 14.154598236083984,
+		"frame_ms_max": 25.568601608276367,
+		"gpu_ms_median": 5.7772998809814453,
+		"gpu_ms_p95": 7.0708999633789062
+	},
+	"system":
+	{
+		"gpu_used_mb": 9195,
+		"gpu_total_mb": 16376,
+		"llama_vram_mb": 0,
+		"ue_ram_mb": 1920.046875,
+		"llama_ram_mb": 4760.359375,
+		"model_load_s": 1.9182520024478436
+	},
+	"metrics_file": "C:/Users/User/Documents/ChatGPT/MeridianSociety/Builds/VIII0/Windows/MeridianSociety/Saved/AISandbox/metrics/20261216-192624_prefetch_qwen3-4b"
+}

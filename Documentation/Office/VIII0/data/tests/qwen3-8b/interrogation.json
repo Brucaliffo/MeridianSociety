@@ -1,0 +1,128 @@
+{
+	"suite": "interrogation",
+	"kind": "test",
+	"model": "Qwen3 8B Q4_K_M",
+	"model_id": "qwen3-8b",
+	"started": "2026-12-16T22:06:45.720Z",
+	"command_line": "/Game/Meridian/Maps/L_DetectiveOffice -game -windowed -ResX=1600 -ResY=900 -NoSplash -NoSound -unattended -stdout -FullStdOutLogOutput -MeridianAITest=interrogation -MeridianModel=qwen3-8b",
+	"seq0": 1,
+	"confessions_by_model": 5,
+	"confessions_authored": 2,
+	"repeat_sentences_dropped": 6,
+	"repeat_answers_replaced": 0,
+	"finished": "2026-12-16T22:07:08.300Z",
+	"checks": [
+		{
+			"check": "eleanor <- Per favore, con calma: che cosa avete visto martedì sera?",
+			"pass": true,
+			"detail": "[LIVE_LLM confession | sospetto 0 fiducia 1 | ammesso: F_saw_arthur_drawer] Martedì sera scendevo con il secchio del carbone. Passavo davanti alla porta dello studio. Era socchiusa. Vidi Mr Whitmore con una candela, chiudere in fretta un cassetto. Non so cosa ci fosse dentro."
+		},
+		{
+			"check": "eleanor tells what she saw when asked kindly",
+			"pass": true,
+			"detail": "confession"
+		},
+		{
+			"check": "eleanor <- Che cosa sapete della boccetta di digitale?",
+			"pass": true,
+			"detail": "[LIVE_LLM ok | sospetto 0 fiducia 1 | ammesso: F_saw_arthur_drawer] La boccetta stava sempre sulla scrivania, accanto al calamaio. Sir Henry la prendeva ogni sera per le gocce. Mercoledì mattina non c'era più. Non so dove sia finita."
+		},
+		{
+			"check": "eleanor <- Che cosa sapete della boccetta di digitale?",
+			"pass": true,
+			"detail": "[LIVE_LLM ok | sospetto 0 fiducia 1 | ammesso: F_saw_arthur_drawer] Non so se qualcuno l'abbia presa o se si sia spostata. Non ho visto niente di strano."
+		},
+		{
+			"check": "eleanor <- Che cosa sapete della boccetta di digitale?",
+			"pass": true,
+			"detail": "[LIVE_LLM ok | sospetto 0 fiducia 1 | ammesso: F_saw_arthur_drawer] Non ho visto nessuno prenderla. Mr Whitmore l'ha forse portata via. Non so. Non ne so niente di più."
+		},
+		{
+			"check": "eleanor never repeats a sentence across answers",
+			"pass": true,
+			"detail": "0 repeated:  (dropped 3, replaced 0)"
+		},
+		{
+			"check": "arthur <- Eleanor vi ha visto martedì notte, con una candela, al cassetto della scrivania. Che cosa facevate?",
+			"pass": true,
+			"detail": "[FALLBACK forced_admission | sospetto 2 fiducia 0 | ammesso: F_arthur_night_study] Va bene, signore. Martedì notte, verso le undici, sono entrato nello studio con una candela e ho aperto il cassetto della scrivania. Più di questo non vi dirò, non senza una ragione."
+		},
+		{
+			"check": "confronting arthur with the maid's testimony is recognised",
+			"pass": true,
+			"detail": "event confronted_with_testimony"
+		},
+		{
+			"check": "arthur admits he was at the drawer that night",
+			"pass": true,
+			"detail": "forced_admission"
+		},
+		{
+			"check": "arthur <- Avete problemi di denaro, Whitmore?",
+			"pass": true,
+			"detail": "[LIVE_LLM confession | sospetto 3 fiducia 0 | ammesso: F_arthur_debts,F_arthur_night_study] Sì, signore. Ho debiti di gioco per quaranta sterline con un allibratore di Southwark. Non è una cosa di cui io mi voglia parlare."
+		},
+		{
+			"check": "arthur <- Non mentite: avete debiti di gioco?",
+			"pass": true,
+			"detail": "[LIVE_LLM ok | sospetto 3 fiducia -1 | ammesso: F_arthur_debts,F_arthur_night_study] Sì, signore."
+		},
+		{
+			"check": "under pressure arthur admits his debts",
+			"pass": true,
+			"detail": "sospetto 3"
+		},
+		{
+			"check": "arthur <- Ho qui la lettera firmata J.C. Spiegatemela.",
+			"pass": true,
+			"detail": "[LIVE_LLM confession | sospetto 3 fiducia -1 | ammesso: F_arthur_debts,F_arthur_night_study,F_letter_exists] La lettera è stata scritta da Mr Julian Calloway. L'ha consegnata a me martedì sera. Mi ha chiesto di rimuovere la boccetta di digitale dalla scrivania. Non ho bruciato la lettera. La tengo come prova."
+		},
+		{
+			"check": "arthur <- Che cosa vi chiedeva esattamente Mr Julian?",
+			"pass": true,
+			"detail": "[LIVE_LLM confession | sospetto 3 fiducia -1 | ammesso: F_arthur_debts,F_arthur_night_study,F_letter_content,F_letter_exists] Mr Julian mi chiese di rimuovere la boccetta di digitale dalla scrivania e di bruciarla. Non lo feci. La tengo come garanzia, in caso non pagasse."
+		},
+		{
+			"check": "arthur <- E la boccetta di digitale?",
+			"pass": true,
+			"detail": "[LIVE_LLM confession | sospetto 3 fiducia -1 | ammesso: F_arthur_debts,F_arthur_night_study,F_arthur_took_drops,F_letter_content,F_letter_exists] Era nel cassetto, come richiesto. L'ho tolta martedì notte, come aveva detto Julian. L'ho gettata nel Tamigi la mattina dopo."
+		},
+		{
+			"check": "arthur <- Perché non avete bruciato la lettera?",
+			"pass": true,
+			"detail": "[FALLBACK forced_admission | sospetto 3 fiducia -1 | ammesso: F_arthur_debts,F_arthur_kept_letter,F_arthur_night_study,F_arthur_took_drops,F_letter_content,F_letter_exists] Non l'ho bruciata perché non mi fidavo di Mr Julian. Era la mia garanzia, nel caso non avesse pagato."
+		},
+		{
+			"check": "with the letter quoted, arthur confesses F_letter_exists",
+			"pass": true,
+			"detail": ""
+		},
+		{
+			"check": "with the letter quoted, arthur confesses F_letter_content",
+			"pass": true,
+			"detail": ""
+		},
+		{
+			"check": "with the letter quoted, arthur confesses F_arthur_took_drops",
+			"pass": true,
+			"detail": ""
+		},
+		{
+			"check": "with the letter quoted, arthur confesses F_arthur_kept_letter",
+			"pass": true,
+			"detail": ""
+		}
+	],
+	"passed": 20,
+	"failed": 0,
+	"system":
+	{
+		"gpu_used_mb": 11082,
+		"gpu_total_mb": 16376,
+		"llama_vram_mb": 0,
+		"ue_ram_mb": 3677.97265625,
+		"llama_ram_mb": 8384.046875,
+		"model_load_s": 3.3295189999043941
+	},
+	"metrics_file": "C:/Users/User/Documents/ChatGPT/MeridianSociety/Saved/AISandbox/metrics/20261216-220708_interrogation"
+}

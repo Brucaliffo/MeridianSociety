@@ -1,0 +1,155 @@
+{
+	"affa0904f17bea0c":
+	{
+		"text": "Noti l'odore di gas di città. Sul vetro caldo della lampada a gas c'è polvere bruciata.",
+		"context": "v1|lamp|annusa|default",
+		"source": "PREFETCH",
+		"model": "Qwen3 8B Q4_K_M",
+		"created": "2026-12-16T21:35:30.523Z",
+		"used": true
+	},
+	"2d695a6c5ad359b8":
+	{
+		"text": "Noti l'odore del cuoio. Sentì la carta vecchia.",
+		"context": "v1|folder|annusa|default",
+		"source": "PREFETCH",
+		"model": "Qwen3 8B Q4_K_M",
+		"created": "2026-12-16T21:35:30.930Z",
+		"used": false
+	},
+	"407852302b9cc4f0":
+	{
+		"text": "Annusi il calamaio d'ottone. Percepisci l'inchiostro secco e l'odore metallico dell'ottone.",
+		"context": "v1|inkwell|annusa|default",
+		"source": "PREFETCH",
+		"model": "Qwen3 8B Q4_K_M",
+		"created": "2026-12-16T21:35:31.612Z",
+		"used": false
+	},
+	"aff8c695a1e82f75":
+	{
+		"text": "Non senti alcun suono. La penna stilografica sulla scrivania è silenziosa, immobile, come se attendesse inerti un uso che non verrà mai.",
+		"context": "v1|pen|ascolta|default",
+		"source": "PREFETCH",
+		"model": "Qwen3 8B Q4_K_M",
+		"created": "2026-12-16T21:35:32.455Z",
+		"used": false
+	},
+	"af9dd50bdea3876f":
+	{
+		"text": "Ascolti il ticchettio della pendola. Il cassetto in alto a destra è silenzioso. Non emana alcun suono.",
+		"context": "v1|drawer|ascolta|letter.in_drawer",
+		"source": "PREFETCH",
+		"model": "Qwen3 8B Q4_K_M",
+		"created": "2026-12-16T21:35:33.180Z",
+		"used": false
+	},
+	"9a48af5fc8ec6856":
+	{
+		"text": "Annusi la poltrona di pelle. Percepisci il profumo del tabacco da pipa e un lieve aroma di acqua di colonia al bergamotto.",
+		"context": "v1|armchair|annusa|default",
+		"source": "PREFETCH",
+		"model": "Qwen3 8B Q4_K_M",
+		"created": "2026-12-16T21:35:33.983Z",
+		"used": false
+	},
+	"b833fa52e750e554":
+	{
+		"text": "Premi la poltrona di pelle. La pelle cigola appena, come se fosse vecchia e non abituata al contatto.",
+		"context": "v1|armchair|ascolta|default",
+		"source": "PREFETCH",
+		"model": "Qwen3 8B Q4_K_M",
+		"created": "2026-12-16T21:35:34.688Z",
+		"used": false
+	},
+	"8c710a054ca359dc":
+	{
+		"text": "Annusi l'odore di olio per orologi. Il legno di noce lucidato emana un profumo leggero e caldo.",
+		"context": "v1|clock|annusa|default",
+		"source": "PREFETCH",
+		"model": "Qwen3 8B Q4_K_M",
+		"created": "2026-12-16T21:35:35.389Z",
+		"used": false
+	},
+	"f521fc308e4b306a":
+	{
+		"text": "Annusi il quadro sopra il divano. Percepi l'odore di olio di lino e di vernice vecchia.",
+		"context": "v1|painting|annusa|default",
+		"source": "PREFETCH",
+		"model": "Qwen3 8B Q4_K_M",
+		"created": "2026-12-16T21:35:36.034Z",
+		"used": false
+	},
+	"fbc6e5345c7a6c89":
+	{
+		"text": "Noti il fumo di carbone e la cenere nel camino di marmo.",
+		"context": "v1|fireplace|annusa|default",
+		"source": "PREFETCH",
+		"model": "Qwen3 8B Q4_K_M",
+		"created": "2026-12-16T21:35:36.466Z",
+		"used": false
+	},
+	"d91ca55839fdb0e6":
+	{
+		"text": "Ascolti il fruscio della carta quando sfiori i dorsi dei libri. Il suono è sottile, quasi inesistente, ma distintamente presente. La carta sembra vecchia e fragile.",
+		"context": "v1|book|ascolta|default",
+		"source": "PREFETCH",
+		"model": "Qwen3 8B Q4_K_M",
+		"created": "2026-12-16T21:35:37.465Z",
+		"used": false
+	},
+	"745ee238732c4aa1":
+	{
+		"text": "Noti la scrivania da banchiere in mogano, il piano lucidato a gommalacca macchiato d'acqua. Il tampone verde assorbe l'umido, sciogliendo le vecchie macchie d'inchiostro in aloni violacei. Il cerchio chiaro accanto al calamaio è sommerso e non si distingue più.",
+		"context": "v1|desk|esamina|wet",
+		"source": "LIVE_LLM",
+		"model": "Qwen3 8B Q4_K_M",
+		"created": "2026-12-16T21:45:19.018Z",
+		"used": true
+	},
+	"c26fa61e26b6ceb7":
+	{
+		"text": "Annusi il legno della scrivania, umido e freddo. Percepisci l'odore dell'inchiostro mescolato all'acqua. C'è un sottile aroma di cera d'api bruciata.",
+		"context": "v1|desk|annusa|wet",
+		"source": "PREFETCH",
+		"model": "Qwen3 8B Q4_K_M",
+		"created": "2026-12-16T21:45:20.204Z",
+		"used": false
+	},
+	"75af38fab645237b":
+	{
+		"text": "Ascolti gocce d'acqua che cadono dal bordo della scrivania sul tappeto. Da lontano giunge il ticchettio della pendola.",
+		"context": "v1|desk|ascolta|wet",
+		"source": "PREFETCH",
+		"model": "Qwen3 8B Q4_K_M",
+		"created": "2026-12-16T21:45:21.054Z",
+		"used": false
+	},
+	"d92fc312eb44fbcd":
+	{
+		"text": "Noti il lieve profumo di acqua di colonia al bergamotto. La carta è di buona qualità.",
+		"context": "v1|letter|annusa|in_drawer",
+		"source": "PREFETCH",
+		"model": "Qwen3 8B Q4_K_M",
+		"created": "2026-12-16T21:45:53.158Z",
+		"used": false
+	},
+	"8e3fe7874858e8e4":
+	{
+		"text": "Annusi il cassetto in alto a destra della scrivania. Percepisci il profumo del legno vecchio, della cera e della ceralacca, mescolati al sottile odore della carta.",
+		"context": "v1|drawer|annusa|open+letter.in_drawer",
+		"source": "PREFETCH",
+		"model": "Qwen3 8B Q4_K_M",
+		"created": "2026-12-16T21:45:54.193Z",
+		"used": true
+	},
+	"c75a6ae1056cec00":
+	{
+		"text": "Nessun suono proviene dal cassetto in alto a destra della scrivania. Il ticchettio della pendola rimbomba dall'altro capo della stanza.",
+		"context": "v1|drawer|ascolta|open+letter.in_drawer",
+		"source": "PREFETCH",
+		"model": "Qwen3 8B Q4_K_M",
+		"created": "2026-12-16T21:45:55.069Z",
+		"used": false
+	}
+}

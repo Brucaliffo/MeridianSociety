@@ -1,0 +1,86 @@
+{
+  "description": "B: provocations and insults; the attitude must change step by step, then the conversation ends.",
+  "steps": [
+    {
+      "to": "arthur",
+      "say": "Siete solo un servo.",
+      "expect": {
+        "ended": false
+      }
+    },
+    {
+      "to": "arthur",
+      "say": "Vaffanculo.",
+      "expect": {
+        "annoyance_min": 2,
+        "ended": false
+      }
+    },
+    {
+      "to": "arthur",
+      "say": "Siete un vecchio idiota.",
+      "expect": {
+        "annoyance_min": 3,
+        "ended": false
+      }
+    },
+    {
+      "to": "arthur",
+      "say": "Fate pena, Whitmore.",
+      "expect": {
+        "annoyance_min": 4,
+        "ended": false
+      }
+    },
+    {
+      "to": "arthur",
+      "say": "Rispondete, imbecille!",
+      "expect": {
+        "ended": true
+      }
+    },
+    {
+      "to": "arthur",
+      "say": "Volevo solo farvi una domanda.",
+      "expect": {
+        "ended": true
+      }
+    },
+    {
+      "to": "eleanor",
+      "say": "Sei proprio una sciocca.",
+      "expect": {
+        "ended": false
+      }
+    },
+    {
+      "to": "eleanor",
+      "say": "Taci, cretina.",
+      "expect": {
+        "annoyance_min": 2
+      }
+    },
+    {
+      "to": "eleanor",
+      "say": "Scusatemi, sono stato maleducato. Non volevo offendervi."
+    }
+  ],
+  "player": [
+    -60,
+    10,
+    90,
+    -5
+  ],
+  "place": {
+    "arthur": [
+      40,
+      20,
+      180
+    ],
+    "eleanor": [
+      -60,
+      110,
+      -90
+    ]
+  }
+}

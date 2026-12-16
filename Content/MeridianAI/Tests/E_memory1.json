@@ -1,0 +1,78 @@
+{
+  "description": "E (part 1): statements to remember; repeated questions after several exchanges; then save.",
+  "steps": [
+    {
+      "to": "arthur",
+      "say": "Da quanto tempo lavorate qui?"
+    },
+    {
+      "to": "arthur",
+      "say": "Siete sposato?"
+    },
+    {
+      "to": "arthur",
+      "say": "Dove eravate martedì notte?",
+      "expect": {
+        "not_conveyed": [
+          "F_arthur_night_study"
+        ]
+      }
+    },
+    {
+      "to": "arthur",
+      "say": "Che cosa fate nel tempo libero?"
+    },
+    {
+      "to": "arthur",
+      "say": "Vi piace Londra?"
+    },
+    {
+      "to": "arthur",
+      "say": "Che ne pensate di Scotland Yard?"
+    },
+    {
+      "to": "arthur",
+      "say": "Da quanto tempo lavorate qui?",
+      "expect": {
+        "intent": "PROFESSIONAL_QUESTION"
+      }
+    },
+    {
+      "to": "arthur",
+      "say": "Dove eravate martedì notte?"
+    },
+    {
+      "to": "eleanor",
+      "say": "Come vi chiamate?"
+    },
+    {
+      "to": "eleanor",
+      "say": "Avete una sorella, vero? Come si chiama?"
+    },
+    {
+      "to": "eleanor",
+      "say": "Vi piace il teatro?"
+    },
+    {
+      "do": "save"
+    }
+  ],
+  "player": [
+    -60,
+    10,
+    90,
+    -5
+  ],
+  "place": {
+    "arthur": [
+      40,
+      20,
+      180
+    ],
+    "eleanor": [
+      -60,
+      110,
+      -90
+    ]
+  }
+}

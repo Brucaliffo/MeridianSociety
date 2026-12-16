@@ -1,0 +1,92 @@
+{
+  "description": "A: ordinary conversation, no reference to the case (16 exchanges).",
+  "steps": [
+    {
+      "to": "arthur",
+      "say": "Buongiorno, Mr Whitmore."
+    },
+    {
+      "to": "arthur",
+      "say": "Da quanto tempo lavorate qui?"
+    },
+    {
+      "to": "arthur",
+      "say": "Dove siete cresciuto?"
+    },
+    {
+      "to": "arthur",
+      "say": "Che cosa fate nel vostro giorno libero?"
+    },
+    {
+      "to": "arthur",
+      "say": "Vi piacciono i cavalli?"
+    },
+    {
+      "to": "arthur",
+      "say": "Che ne pensate delle automobili?"
+    },
+    {
+      "to": "arthur",
+      "say": "Siete sposato?"
+    },
+    {
+      "to": "arthur",
+      "say": "Qual è la parte più difficile del vostro mestiere?"
+    },
+    {
+      "to": "eleanor",
+      "say": "Buongiorno, signorina."
+    },
+    {
+      "to": "eleanor",
+      "say": "Di dove siete?"
+    },
+    {
+      "to": "eleanor",
+      "say": "Avete fratelli o sorelle?"
+    },
+    {
+      "to": "eleanor",
+      "say": "Che cosa fate la domenica?"
+    },
+    {
+      "to": "eleanor",
+      "say": "Leggete qualcosa, la sera?"
+    },
+    {
+      "to": "eleanor",
+      "say": "Vi piace la musica?"
+    },
+    {
+      "to": "eleanor",
+      "say": "Com'è lavorare con Mr Whitmore?",
+      "expect": {
+        "not_conveyed": [
+          "F_saw_arthur_drawer"
+        ]
+      }
+    },
+    {
+      "to": "eleanor",
+      "say": "Vi trovate bene a Londra?"
+    }
+  ],
+  "player": [
+    -60,
+    10,
+    90,
+    -5
+  ],
+  "place": {
+    "arthur": [
+      40,
+      20,
+      180
+    ],
+    "eleanor": [
+      -60,
+      110,
+      -90
+    ]
+  }
+}

@@ -1,5 +1,7 @@
 #include "MeridianPlayerController.h"
 #include "MeridianCharacter.h"
+#include "MeridianAIHUD.h"
+#include "MeridianAIDirector.h"
 #include "EnhancedInputComponent.h"
 #include "EnhancedInputSubsystems.h"
 #include "InputAction.h"
@@ -118,6 +120,10 @@ void AMeridianPlayerController::SetupInputComponent()
     PerfAction = MakeAction(this, TEXT("IA_Performance"), EInputActionValueType::Boolean, true);
     CollisionAction = MakeAction(this, TEXT("IA_Collision"), EInputActionValueType::Boolean, true);
     PauseAction = MakeAction(this, TEXT("IA_Pause"), EInputActionValueType::Boolean, true);
+    VerbAction = MakeAction(this, TEXT("IA_Verb"), EInputActionValueType::Boolean, false);
+    ConfirmAction = MakeAction(this, TEXT("IA_Confirm"), EInputActionValueType::Boolean, false);
+    AIDebugAction = MakeAction(this, TEXT("IA_AIDebug"), EInputActionValueType::Boolean, true);
+    AIExportAction = MakeAction(this, TEXT("IA_AIExport"), EInputActionValueType::Boolean, true);
 
     auto Swizzle = [this]() { UInputModifierSwizzleAxis* M = NewObject<UInputModifierSwizzleAxis>(this); M->Order = EInputAxisSwizzle::YXZ; return M; };
     auto Negate = [this]() { return NewObject<UInputModifierNegate>(this); };
@@ -129,6 +135,10 @@ void AMeridianPlayerController::SetupInputComponent()
     Context->MapKey(PerfAction, EKeys::F1);
     Context->MapKey(CollisionAction, EKeys::F2);
     Context->MapKey(PauseAction, EKeys::Escape);
+    Context->MapKey(VerbAction, EKeys::RightMouseButton);
+    Context->MapKey(ConfirmAction, EKeys::LeftMouseButton);
+    Context->MapKey(AIDebugAction, EKeys::F3);
+    Context->MapKey(AIExportAction, EKeys::F7);
 
     if (UEnhancedInputComponent* EIC = Cast<UEnhancedInputComponent>(InputComponent))
     {
@@ -137,6 +147,11 @@ void AMeridianPlayerController::SetupInputComponent()
         EIC->BindAction(PerfAction, ETriggerEvent::Started, this, &AMeridianPlayerController::OnTogglePerf);
         EIC->BindAction(CollisionAction, ETriggerEvent::Started, this, &AMeridianPlayerController::OnToggleCollision);
         EIC->BindAction(PauseAction, ETriggerEvent::Started, this, &AMeridianPlayerController::OnPause);
+        EIC->BindAction(VerbAction, ETriggerEvent::Started, this, &AMeridianPlayerController::OnVerb);
+        EIC->BindAction(VerbAction, ETriggerEvent::Completed, this, &AMeridianPlayerController::OnVerbEnd);
+        EIC->BindAction(ConfirmAction, ETriggerEvent::Started, this, &AMeridianPlayerController::OnConfirm);
+        EIC->BindAction(AIDebugAction, ETriggerEvent::Started, this, &AMeridianPlayerController::OnAIDebug);
+        EIC->BindAction(AIExportAction, ETriggerEvent::Started, this, &AMeridianPlayerController::OnAIExport);
     }
 }
 
@@ -205,8 +220,20 @@ void AMeridianPlayerController::OnMove(const FInputActionValue& Value)
 void AMeridianPlayerController::OnLook(const FInputActionValue& Value)
 {
     if (bTouring) return;
+    if (AMeridianAIHUD* H = AIHud()) if (H->IsMenuOpen()) { H->MenuMouse(Value.Get<FVector2D>()); return; }
     if (AMeridianCharacter* C = Explorer()) C->Look(Value.Get<FVector2D>(), MouseSensitivity);
 }
+
+// ---------------------------------------------------------------- AI sandbox input (no effect when the sandbox is off)
+AMeridianAIHUD* AMeridianPlayerController::AIHud() const { return Cast<AMeridianAIHUD>(MyHUD); }
+void AMeridianPlayerController::OnVerb() { if (AMeridianAIHUD* H = AIHud()) H->OnVerbPressed(); }
+void AMeridianPlayerController::OnVerbEnd() { if (AMeridianAIHUD* H = AIHud()) H->OnVerbReleased(); }
+void AMeridianPlayerController::OnConfirm() { if (AMeridianAIHUD* H = AIHud()) H->OnConfirm(); }
+void AMeridianPlayerController::OnAIDebug() { if (AMeridianAIHUD* H = AIHud()) H->ToggleDebug(); }
+void AMeridianPlayerController::OnAIExport() { if (AMeridianAIHUD* H = AIHud()) H->Export(); }
+void AMeridianPlayerController::MSAIModel(const FString& ModelId) { if (AMeridianAIDirector* D = AMeridianAIDirector::Get(this)) D->SwitchModel(ModelId); }
+void AMeridianPlayerController::MSAIReset() { if (AMeridianAIDirector* D = AMeridianAIDirector::Get(this)) D->ResetSlot(); }
+void AMeridianPlayerController::MSAISave() { if (AMeridianAIDirector* D = AMeridianAIDirector::Get(this)) D->SaveNow(); }
 
 void AMeridianPlayerController::OnTogglePerf()
 {
@@ -447,6 +474,18 @@ void AMeridianPlayerController::LogFrame(float DeltaTime)
         (unsigned long long)GFrameCounter, TourTime, DeltaTime * 1000.f,
         FPlatformTime::ToMilliseconds(GGameThreadTime), FPlatformTime::ToMilliseconds(GRenderThreadTime), FPlatformTime::ToMilliseconds(RHIGetGPUFrameCycles(0)),
         P.X, P.Y, P.Z, R.Yaw, R.Pitch, C->GetVelocity().Size2D(), VP.X, VP.Y, SP));
+}
+
+void AMeridianPlayerController::BeginScriptedTour(const FString& Tag)
+{
+    Tour.Reset();
+    Frames.Reset();
+    Stuck.Reset();
+    TourIndex = 0;
+    TourTime = 0.f;
+    StartTour();
+    bQuitAfterTour = false;
+    TourTag = Tag;
 }
 
 void AMeridianPlayerController::FinishTour()

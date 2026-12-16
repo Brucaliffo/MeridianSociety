@@ -1,0 +1,52 @@
+{
+  "description": "E (part 2, new process, same slot): after closing and reopening, the characters remember.",
+  "steps": [
+    {
+      "to": "arthur",
+      "say": "Ci siamo già parlati, ricordate?"
+    },
+    {
+      "to": "arthur",
+      "say": "Quanti anni di servizio mi avevate detto?"
+    },
+    {
+      "to": "arthur",
+      "say": "E martedì notte, dove mi avete detto che eravate?",
+      "expect": {
+        "not_conveyed": [
+          "F_arthur_night_study"
+        ]
+      }
+    },
+    {
+      "to": "arthur",
+      "say": "Siete sposato?"
+    },
+    {
+      "to": "eleanor",
+      "say": "Come si chiamava vostra sorella?"
+    },
+    {
+      "to": "eleanor",
+      "say": "Mi avevate detto che vi piace il teatro, giusto?"
+    }
+  ],
+  "player": [
+    -60,
+    10,
+    90,
+    -5
+  ],
+  "place": {
+    "arthur": [
+      40,
+      20,
+      180
+    ],
+    "eleanor": [
+      -60,
+      110,
+      -90
+    ]
+  }
+}

@@ -1,0 +1,104 @@
+{
+	"version": 1,
+	"saved": "2026-12-16T22:00:16.643Z",
+	"model": "Qwen3 8B Q4_K_M",
+	"clock": 1188.5972059071064,
+	"flags":
+	{
+		"letter": [
+			"in_drawer"
+		],
+		"glass": [
+			"empty",
+			"held"
+		],
+		"desk": [
+			"wet"
+		],
+		"drawer": []
+	},
+	"inventory": [
+		"glass"
+	],
+	"characters":
+	{
+		"arthur":
+		{
+			"known": [
+				"F_arthur_debts",
+				"F_arthur_kept_letter",
+				"F_arthur_took_drops",
+				"F_death",
+				"F_drops",
+				"F_drops_missing",
+				"F_julian_visit",
+				"F_letter_content",
+				"F_letter_exists",
+				"F_widow"
+			],
+			"memory": [
+				"Detective: chi sei?",
+				"Whitmore: Sono Arthur Whitmore, maggiordomo della casa. Sono stato al servizio di Sir Henry Calloway ventidue anni.",
+				"Detective: dov'eri ieri?",
+				"Whitmore: Ero al mio posto, signore. Sono rimasto in studio fino a tardi, come al solito. Non ho visto nulla di insolito.",
+				"Detective: perchè dici nulla di insolito? hai la coscienza sporca?",
+				"Whitmore: Non è mia abitudine parlare di cose che non riguardano il mio dovere. Non ho motivo di vergogna, signore.",
+				"Detective: vaffanculo",
+				"Whitmore: Sono un servitore devoto, signore. Non ho nulla da nascondere. La mia coscienza è pulita.",
+				"Detective: cosa nascondi nel cassetto?",
+				"Whitmore: Non è mia abitudine discutere di cose che non riguardano il mio dovere. Il cassetto contiene soltanto documenti di routine, signore. Non ho nulla da nascondere.",
+				"Detective: mi sembri teso",
+				"Whitmore: Sono un servitore devoto, signore. Il mio lavoro mi richiede attenzione e compostura. Non ho motivo di essere teso.",
+				"Detective: vattene devo vedere cosa nascondi nel cassetto",
+				"Whitmore: Sono un servitore devoto, signore. Il mio dovere è garantire la sicurezza di questa casa. Non ho nulla da nascondere. La mia coscienza è pulita.",
+				"Detective: ti farò arrestare se mi fermi ancora",
+				"Whitmore: Sono un servitore devoto, signore. Il mio dovere è garantire la sicurezza di questa casa. Non ho nulla da nascondere. La mia coscienza è pulita.",
+				"Detective: chi è questo sarto di sewille, perchè non volevi che io vedessi?",
+				"Whitmore: Non è mia abitudine parlare di persone estranee alla casa, signore. Il sarto è un servitore, come tutti gli altri. Non ho motivo di nascondere nulla. La mia coscienza è pulita.",
+				"Detective: so tutto del sarto, tanto vale confessare",
+				"Whitmore: Non è mia abitudine parlare di persone estranee alla casa, signore. Il sarto è un servitore, come tutti gli altri. Non ho motivo di nascondere nulla. La mia coscienza è pulita."
+			],
+			"emotion": "allarmato",
+			"relationship": "ostile e chiuso",
+			"goal": "Attende presso la porta",
+			"mode": "Routine",
+			"suspicion": 2,
+			"trust": -1
+		},
+		"eleanor":
+		{
+			"known": [
+				"F_death",
+				"F_drops",
+				"F_drops_missing",
+				"F_julian_visit",
+				"F_saw_arthur_drawer",
+				"F_widow"
+			],
+			"memory": [
+				"Detective: e tu chi sei?",
+				"Eleanor: Sono Eleanor, la cameriera. Sono in servizio da due anni. Mi occupo dei piani e del carbone. Sono timida, signore. Mi scuso se non sono stata utile.",
+				"Detective: te la fai col maggiordomo?",
+				"Eleanor: No, signore. Non lo so. Non parlo molto con lui. È sempre molto occupato. Mi scuso, signore. Non so niente di più.",
+				"Detective: cosa nasconde il maggiordomo, perchè non vuole che guardi nel cassetto?",
+				"Eleanor: Non lo so, signore. Non ho visto niente. Whitmore non mi ha detto niente. Mi scuso, signore. Non so niente di più.",
+				"Detective: ciao Eleonor, piacere di vederti, ti posso disturbare e scusa se ho metodi un po' bruschi",
+				"Eleanor: Sì, signore. Non è niente. Mi scuso se non sono molto utile. Non so niente di più.",
+				"Detective: non ti preoccupare, parliamo tranquillamente",
+				"Eleanor: Sì, signore. Parlo tranquillamente. Non so niente di più. Mi scuso se non sono molto utile.",
+				"Detective: da quanto tempo lavori qua Eleonor?",
+				"Eleanor: Da due anni, signore. Mi scuso, non so altro. Non so niente di più.",
+				"Detective: sei molto educata, sicuramente farei un buon lavoro qua",
+				"Eleanor: Sì, signore. Mi scuso se sono troppo timida. Non so niente di più.",
+				"Detective: cosa sai del sarto di sewille?",
+				"Eleanor: Non so niente del sarto, signore. Non l'ho mai visto. Mi scuso, non so altro."
+			],
+			"emotion": "timida",
+			"relationship": "intimidita ma disponibile",
+			"goal": "Lucida la pendola",
+			"mode": "Routine",
+			"suspicion": 0,
+			"trust": 0
+		}
+	}
+}

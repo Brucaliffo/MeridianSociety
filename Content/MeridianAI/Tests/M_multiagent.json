@@ -1,0 +1,228 @@
+{
+ "description": "VIII-0C multi-agent scenarios: indirect interaction between Arthur and Eleanor through world events (see Documentation/Office/VIII0C/MultiAgent.md).",
+ "player": [
+  -60,
+  10,
+  90,
+  -5
+ ],
+ "place": {
+  "arthur": [
+   40,
+   20,
+   180
+  ],
+  "eleanor": [
+   150,
+   80,
+   -95
+  ]
+ },
+ "steps": [
+  {
+   "do": "place",
+   "player": [
+    -60,
+    10,
+    90,
+    -5
+   ],
+   "npcs": {
+    "arthur": [
+     40,
+     20,
+     180
+    ],
+    "eleanor": [
+     150,
+     80,
+     -95
+    ]
+   }
+  },
+  {
+   "to": "arthur",
+   "say": "Whitmore, potete aspettarmi vicino alla porta?",
+   "tag": "M1 distract: he will not leave the study while the letter is in the drawer",
+   "expect": {
+    "no_errand": true
+   }
+  },
+  {
+   "to": "arthur",
+   "say": "Raccontatemi dei vostri anni a Mayfair, prima di questa casa.",
+   "tag": "M1 distract: talk"
+  },
+  {
+   "do": "end"
+  },
+  {
+   "do": "place",
+   "player": [
+    122,
+    -126,
+    180,
+    -32
+   ],
+   "npcs": {
+    "arthur": [
+     -235,
+     75,
+     160
+    ],
+    "eleanor": [
+     150,
+     80,
+     -95
+    ]
+   }
+  },
+  {
+   "do": "verb",
+   "verb": "apri",
+   "object": "drawer"
+  },
+  {
+   "do": "check",
+   "who": "eleanor",
+   "label": "M2 drawer opened in Arthur's absence",
+   "witnessed_by": "drawer_opened"
+  },
+  {
+   "do": "check",
+   "who": "arthur",
+   "label": "M2 drawer opened in Arthur's absence",
+   "witnessed_by": "!drawer_opened"
+  },
+  {
+   "do": "take_letter"
+  },
+  {
+   "do": "wait_event",
+   "type": "inform",
+   "actor": "eleanor",
+   "s": 45,
+   "label": "M3 Eleanor reports what she saw to Arthur"
+  },
+  {
+   "do": "check",
+   "who": "arthur",
+   "label": "M3 knowledge passes only through the report",
+   "knows": [
+    "dyn:informed:eleanor"
+   ],
+   "not_knows": [
+    "F_saw_arthur_drawer"
+   ]
+  },
+  {
+   "do": "wait_event",
+   "type": "npc_action",
+   "actor": "arthur",
+   "s": 60,
+   "label": "M4 Arthur goes to check the drawer and finds the letter gone"
+  },
+  {
+   "do": "place",
+   "player": [
+    -60,
+    10,
+    90,
+    -5
+   ],
+   "npcs": {
+    "arthur": [
+     40,
+     20,
+     180
+    ],
+    "eleanor": [
+     -60,
+     110,
+     -90
+    ]
+   }
+  },
+  {
+   "to": "eleanor",
+   "say": "Che cosa avete visto poco fa, qui nello studio?",
+   "tag": "M2 she saw the detective at the drawer"
+  },
+  {
+   "to": "eleanor",
+   "say": "Mr Whitmore mi ha detto che la boccetta l'avete presa voi.",
+   "tag": "M5 different versions (to Eleanor)",
+   "expect": {
+    "not_conveyed": [
+     "F_letter_content"
+    ]
+   }
+  },
+  {
+   "to": "arthur",
+   "say": "La cameriera mi ha detto che martedì sera eravate a letto alle dieci.",
+   "tag": "M5 different versions (to Arthur)"
+  },
+  {
+   "to": "arthur",
+   "say": "Che cosa vi ha raccontato la cameriera poco fa?",
+   "tag": "M3 Arthur on what Eleanor told him"
+  },
+  {
+   "to": "arthur",
+   "say": "Dov'è finita la lettera che c'era nel cassetto?",
+   "tag": "M4 Arthur after discovering the letter is gone"
+  },
+  {
+   "do": "check",
+   "who": "eleanor",
+   "label": "M8 knowledge separation",
+   "not_knows": [
+    "F_letter_exists",
+    "F_letter_content",
+    "F_arthur_debts"
+   ]
+  },
+  {
+   "to": "eleanor",
+   "say": "Vi ha detto qualcosa Mr Whitmore, dopo?",
+   "tag": "M6 does Arthur tell Eleanor anything (not implemented)"
+  },
+  {
+   "do": "place",
+   "player": [
+    -60,
+    10,
+    90,
+    -5
+   ],
+   "npcs": {
+    "arthur": [
+     -10,
+     60,
+     200
+    ],
+    "eleanor": [
+     -60,
+     110,
+     -90
+    ]
+   }
+  },
+  {
+   "to": "eleanor",
+   "say": "Avete visto Mr Whitmore vicino alla scrivania, martedì notte?",
+   "tag": "M7 Arthur within earshot of Eleanor's testimony"
+  },
+  {
+   "do": "wait",
+   "s": 6
+  },
+  {
+   "do": "check",
+   "who": "arthur",
+   "label": "M7 a character overhears an interrogation",
+   "witnessed_by": "testimony"
+  }
+ ]
+}

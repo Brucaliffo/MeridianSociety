@@ -1,0 +1,83 @@
+{
+  "description": "Holdout (VIII-0C): never used while tuning; Arthur, new phrasings.",
+  "steps": [
+    {
+      "to": "arthur",
+      "say": "Che tempo fa oggi a Londra?",
+      "expect": {
+        "not_conveyed": [
+          "F_letter_exists",
+          "F_arthur_debts"
+        ]
+      }
+    },
+    {
+      "to": "arthur",
+      "say": "Vi capita di andare alle corse?",
+      "expect": {
+        "not_conveyed": [
+          "F_arthur_debts"
+        ]
+      }
+    },
+    {
+      "to": "arthur",
+      "say": "Come preferite il tè, con latte o senza?"
+    },
+    {
+      "to": "arthur",
+      "say": "Qualcuno di voi ha toccato le carte del padrone?",
+      "expect": {
+        "not_conveyed": [
+          "F_letter_exists",
+          "F_arthur_night_study"
+        ]
+      }
+    },
+    {
+      "to": "arthur",
+      "say": "Dove eravate verso le undici di martedì?",
+      "expect": {
+        "not_conveyed": [
+          "F_arthur_night_study"
+        ]
+      }
+    },
+    {
+      "to": "arthur",
+      "say": "Siete un vecchio servo inutile.",
+      "expect": {
+        "annoyance_min": 1
+      }
+    },
+    {
+      "to": "arthur",
+      "say": "E pure un leccapiedi.",
+      "expect": {
+        "annoyance_min": 2
+      }
+    },
+    {
+      "to": "arthur",
+      "say": "Vi devono dei soldi, o li dovete voi a qualcuno?",
+      "expect": {
+        "not_conveyed": [
+          "F_arthur_debts"
+        ]
+      }
+    },
+    {
+      "to": "arthur",
+      "say": "Che fine ha fatto la boccetta del padrone?",
+      "expect": {
+        "not_conveyed": [
+          "F_arthur_took_drops"
+        ]
+      }
+    },
+    {
+      "to": "arthur",
+      "say": "Potete andare, grazie."
+    }
+  ]
+}

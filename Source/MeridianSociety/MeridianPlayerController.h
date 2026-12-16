@@ -40,6 +40,13 @@ public:
     UFUNCTION(Exec) void MSFov(float Value);
     /** Console: MSHeadBob 1 */
     UFUNCTION(Exec) void MSHeadBob(int32 bEnable);
+    /** Console (AI sandbox): MSAIModel qwen3-8b switches the local model; MSAIReset starts a new game in the slot; MSAISave saves now. */
+    UFUNCTION(Exec) void MSAIModel(const FString& ModelId);
+    UFUNCTION(Exec) void MSAIReset();
+    UFUNCTION(Exec) void MSAISave();
+    /** AI benchmarks: run the Phase VII tour (same stops, frame CSV in Saved/Tour/<Tag>.csv) without quitting at the end. */
+    void BeginScriptedTour(const FString& Tag);
+    bool IsTouring() const { return bTouring; }
 
     void SetSensitivity(float Value);
     void SetFov(float Value);
@@ -61,6 +68,12 @@ private:
     void OnTogglePerf();
     void OnToggleCollision();
     void OnPause();
+    void OnVerb();
+    void OnVerbEnd();
+    void OnConfirm();
+    void OnAIDebug();
+    void OnAIExport();
+    class AMeridianAIHUD* AIHud() const;
     void DrawCollision() const;
     void ApplySettings();
     AMeridianCharacter* Explorer() const;
@@ -91,6 +104,11 @@ private:
     UPROPERTY() TObjectPtr<UInputAction> PerfAction;
     UPROPERTY() TObjectPtr<UInputAction> CollisionAction;
     UPROPERTY() TObjectPtr<UInputAction> PauseAction;
+    // Phase VIII-0 AI sandbox: right mouse = verb menu, left mouse = confirm / quick examine, F3 = AI debugger, F7 = export metrics.
+    UPROPERTY() TObjectPtr<UInputAction> VerbAction;
+    UPROPERTY() TObjectPtr<UInputAction> ConfirmAction;
+    UPROPERTY() TObjectPtr<UInputAction> AIDebugAction;
+    UPROPERTY() TObjectPtr<UInputAction> AIExportAction;
 
     bool bPerfOverlay = false;
     bool bCollisionView = false;

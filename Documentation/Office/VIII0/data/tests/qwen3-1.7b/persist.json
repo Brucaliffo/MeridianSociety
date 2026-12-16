@@ -1,0 +1,55 @@
+{
+	"suite": "persist",
+	"kind": "test",
+	"model": "nessun modello",
+	"model_id": "none",
+	"started": "2026-12-16T19:06:20.064Z",
+	"command_line": "/Game/Meridian/Maps/L_DetectiveOffice -game -windowed -ResX=1600 -ResY=900 -NoSplash -NoSound -unattended -stdout -FullStdOutLogOutput -MeridianAITest=persist -MeridianModel=qwen3-1.7b -MeridianNoLLM",
+	"t3_before_restart": "L'agente sente la scrivania rigida, lucida, con un tocco di gommalacca. Il tampone di carta verde si imbeve, sciolgendo le macchie d'inchiostro in aloni violacei. L'acqua cola lungo il bordo, bagnando il tappeto. Il cerchio chiaro, accanto al calamaio, è sommerso, sparito.",
+	"t6": "L'agente sente la scrivania rigida, lucida, con un tocco di gommalacca. Il tampone di carta verde si imbeve, sciolgendo le macchie d'inchiostro in aloni violacei. L'acqua cola lungo il bordo, bagnando il tappeto. Il cerchio chiaro, accanto al calamaio, è sommerso, sparito.",
+	"finished": "2026-12-16T19:06:23.598Z",
+	"checks": [
+		{
+			"check": "object state restored after restart",
+			"pass": true,
+			"detail": "desk=wet glass=empty+held painting=moved book=open"
+		},
+		{
+			"check": "inventory restored",
+			"pass": true,
+			"detail": "glass"
+		},
+		{
+			"check": "conversation memory restored",
+			"pass": true,
+			"detail": "Detective: Da quanto tempo lavorate in questa casa? | Eleanor: Ho lavorato da due anni, signore. Lavoro per Mr Whitmore."
+		},
+		{
+			"check": "event log restored",
+			"pass": true,
+			"detail": "39 events"
+		},
+		{
+			"check": "after save, close and reopen the desk gives the same text",
+			"pass": true,
+			"detail": "CACHE: L'agente sente la scrivania rigida, lucida, con un tocco di gommalacca. Il tampone di carta verde si imbeve, sciolgendo le macchie d'inchiostro in aloni violacei. L'acqua cola lungo il bordo, bagnando il tappeto. Il cerchio chiaro, accanto al calamaio, è sommerso, sparito."
+		},
+		{
+			"check": "served from the persisted cache",
+			"pass": true,
+			"detail": "CACHE"
+		}
+	],
+	"passed": 6,
+	"failed": 0,
+	"system":
+	{
+		"gpu_used_mb": 4875,
+		"gpu_total_mb": 16376,
+		"llama_vram_mb": 0,
+		"ue_ram_mb": 3612.76953125,
+		"llama_ram_mb": 0,
+		"model_load_s": 0
+	},
+	"metrics_file": "C:/Users/User/Documents/ChatGPT/MeridianSociety/Saved/AISandbox/metrics/20261216-190623_persist"
+}

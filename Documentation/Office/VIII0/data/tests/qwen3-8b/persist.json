@@ -1,0 +1,55 @@
+{
+	"suite": "persist",
+	"kind": "test",
+	"model": "nessun modello",
+	"model_id": "none",
+	"started": "2026-12-16T22:02:59.512Z",
+	"command_line": "/Game/Meridian/Maps/L_DetectiveOffice -game -windowed -ResX=1600 -ResY=900 -NoSplash -NoSound -unattended -stdout -FullStdOutLogOutput -MeridianAITest=persist -MeridianModel=qwen3-8b -MeridianNoLLM",
+	"t3_before_restart": "Noti la scrivania da banchiere in mogano, il piano lucidato a gommalacca macchiato d'acqua. Il tampone verde assorbe l'umido, sciogliendo le vecchie macchie d'inchiostro in aloni violacei. Il cerchio chiaro accanto al calamaio è sommerso e non si distingue più.",
+	"t6": "Noti la scrivania da banchiere in mogano, il piano lucidato a gommalacca macchiato d'acqua. Il tampone verde assorbe l'umido, sciogliendo le vecchie macchie d'inchiostro in aloni violacei. Il cerchio chiaro accanto al calamaio è sommerso e non si distingue più.",
+	"finished": "2026-12-16T22:03:03.044Z",
+	"checks": [
+		{
+			"check": "object state restored after restart",
+			"pass": true,
+			"detail": "desk=wet glass=empty+held painting=moved book=open"
+		},
+		{
+			"check": "inventory restored",
+			"pass": true,
+			"detail": "glass"
+		},
+		{
+			"check": "conversation memory restored",
+			"pass": true,
+			"detail": "Detective: Da quanto tempo lavorate in questa casa? | Eleanor: Da due anni, signore. Sono sempre stata qui, fin da quando sono arrivata da Lambeth. Non ho mai visto niente di strano, signore. Mi dispiace, ma non so dire altro."
+		},
+		{
+			"check": "event log restored",
+			"pass": true,
+			"detail": "36 events"
+		},
+		{
+			"check": "after save, close and reopen the desk gives the same text",
+			"pass": true,
+			"detail": "CACHE: Noti la scrivania da banchiere in mogano, il piano lucidato a gommalacca macchiato d'acqua. Il tampone verde assorbe l'umido, sciogliendo le vecchie macchie d'inchiostro in aloni violacei. Il cerchio chiaro accanto al calamaio è sommerso e non si distingue più."
+		},
+		{
+			"check": "served from the persisted cache",
+			"pass": true,
+			"detail": "CACHE"
+		}
+	],
+	"passed": 6,
+	"failed": 0,
+	"system":
+	{
+		"gpu_used_mb": 4926,
+		"gpu_total_mb": 16376,
+		"llama_vram_mb": 0,
+		"ue_ram_mb": 3667.21484375,
+		"llama_ram_mb": 0,
+		"model_load_s": 0
+	},
+	"metrics_file": "C:/Users/User/Documents/ChatGPT/MeridianSociety/Saved/AISandbox/metrics/20261216-220303_persist"
+}

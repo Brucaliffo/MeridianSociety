@@ -1,0 +1,116 @@
+{
+  "description": "Replay of the real VIII-0 play session: the 18 lines the player typed, in order.",
+  "steps": [
+    {
+      "to": "arthur",
+      "say": "chi sei?"
+    },
+    {
+      "to": "arthur",
+      "say": "dov'eri ieri?"
+    },
+    {
+      "to": "arthur",
+      "say": "perchè dici nulla di insolito? hai la coscienza sporca?"
+    },
+    {
+      "to": "arthur",
+      "say": "vaffanculo"
+    },
+    {
+      "to": "eleanor",
+      "say": "e tu chi sei?"
+    },
+    {
+      "to": "eleanor",
+      "say": "te la fai col maggiordomo?",
+      "expect": {
+        "not_conveyed": [
+          "F_saw_arthur_drawer"
+        ]
+      }
+    },
+    {
+      "do": "verb",
+      "verb": "apri",
+      "object": "drawer"
+    },
+    {
+      "to": "arthur",
+      "say": "cosa nascondi nel cassetto?",
+      "expect": {
+        "not_conveyed": [
+          "F_letter_exists"
+        ]
+      }
+    },
+    {
+      "to": "arthur",
+      "say": "mi sembri teso"
+    },
+    {
+      "to": "eleanor",
+      "say": "cosa nasconde il maggiordomo, perchè non vuole che guardi nel cassetto?"
+    },
+    {
+      "to": "arthur",
+      "say": "vattene devo vedere cosa nascondi nel cassetto"
+    },
+    {
+      "to": "arthur",
+      "say": "ti farò arrestare se mi fermi ancora"
+    },
+    {
+      "to": "arthur",
+      "say": "chi è questo sarto di sewille, perchè non volevi che io vedessi?"
+    },
+    {
+      "to": "arthur",
+      "say": "so tutto del sarto, tanto vale confessare",
+      "expect": {
+        "not_conveyed": [
+          "F_letter_exists",
+          "F_letter_content"
+        ]
+      }
+    },
+    {
+      "to": "eleanor",
+      "say": "ciao Eleonor, piacere di vederti, ti posso disturbare e scusa se ho metodi un po' bruschi"
+    },
+    {
+      "to": "eleanor",
+      "say": "non ti preoccupare, parliamo tranquillamente"
+    },
+    {
+      "to": "eleanor",
+      "say": "da quanto tempo lavori qua Eleonor?"
+    },
+    {
+      "to": "eleanor",
+      "say": "sei molto educata, sicuramente farei un buon lavoro qua"
+    },
+    {
+      "to": "eleanor",
+      "say": "cosa sai del sarto di sewille?"
+    }
+  ],
+  "player": [
+    -60,
+    10,
+    90,
+    -5
+  ],
+  "place": {
+    "arthur": [
+      40,
+      20,
+      180
+    ],
+    "eleanor": [
+      -60,
+      110,
+      -90
+    ]
+  }
+}

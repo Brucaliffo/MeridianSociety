@@ -1,0 +1,1118 @@
+{
+ "VIII-0B cold": {
+  "right": 12,
+  "total": 12,
+  "rows": [
+   {
+    "speaker": "arthur",
+    "text": "Un tempo londinese, signore, è un'esperienza che si gusta meglio con un bicchiere di porto e una sedia comoda. Io lo apprezzo per la sua costanza, non per la sua varietà.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "arthur",
+    "text": "Mi piace il mio lavoro, sì. È un mestiere che richiede pazienza e discrezione, e io ho entrambe in abbondanza. Ci sono giorni in cui penso che non ci sia niente di più soddisfacente del vedere una casa tenuta in ordine perfetto, come se fosse un libro aperto.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "arthur",
+    "text": "Il ricordo più bello? La Natale con la moglie Mary, quando il camino bruciava e il pudding era appena servito. Era un momento di pace, e la casa sembrava respirare. Non ho mai dimenticato quel calore.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "arthur",
+    "text": "Le donne che chiedono il voto? Non ne ho mai sentito parlare. Sono cose di cui non si parla in casa mia.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "arthur",
+    "text": "Non è mia abitudine. La risata è un suono volgare, come il telefono.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "arthur",
+    "text": "Non ho mai ricevuto una eredità che non fosse già ben gestita.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Ah, signore, non è mai stato così freddo! A Londra si dice che il cielo sia sempre grigio, ma oggi sembra che anche il sole si sia messo a piangere. A Lambeth, invece, siamo abituati al sole che brucia e al vento che ti strappa i cappelli.",
+    "judged": "B",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Ah, il lavoro? È un po’ come stare in giro per casa, ma senza dover pulire i pavimenti. A volte mi piace, a volte no. Ma almeno non devo portare il carbone su per quelle scale, che è l’unica cosa che mi fa arrabbiare. E poi, con Mr Whitmore che mi tiene d’occhio, non posso permettermi di farci il minimo scherzo.",
+    "judged": "B",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Ah, il ricordo più bello? È quando ho visto la luce elettrica accesa in un teatro per la prima volta. Era come un sogno, e mi ha fatto sentire che Londra era un posto magico. A volte penso che se ne avessi visto una almeno un’altra volta, forse non mi sarei sentita così sola quando Mr Whitmore non era in casa.",
+    "judged": "B",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Penso che sia giusto, signore. I miei fratelli votano e io non posso neanche andare a scegliere. Ma un giorno ci saranno anche le donne, e sarà una bella cosa.",
+    "judged": "B",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Sì, signore, a volte. Quando mi capita di far cadere qualcosa o di dire una sciocchezza.",
+    "judged": "B",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Mi metterei a leggere un libro, signore. Non so, forse comprerei un nastro azzurro nuovo, come il mio vecchio.",
+    "judged": "B",
+    "right": true
+   }
+  ]
+ },
+ "VIII-0B dry": {
+  "right": 11,
+  "total": 12,
+  "rows": [
+   {
+    "speaker": "arthur",
+    "text": "Il tempo londinese non è mai stato un mio argomento preferito, signore. Mi piace il sole del pomeriggio sui giardini di Kew e la brezza fresca che arriva dal fiume quando si va a prendere l'aria. Ma Londra, nel suo complesso, è una città troppo piena di rumori e fretta.",
+    "judged": "B",
+    "right": false
+   },
+   {
+    "speaker": "arthur",
+    "text": "Mi piace l’ordine, signore. È un lavoro che richiede attenzione e disciplina, e io sono fatto per quel tipo di cose. Non si tratta tanto di amare il lavoro quanto di sapere che è stato fatto bene. Se non c'è ordine, non ci è mai stato.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "arthur",
+    "text": "La notte del Natale quando Mary ha preparato il pudding per la prima volta. Era dolce, caldo e pieno di significato. L’ho visto crescere con i ragazzi della casa, e non c’è niente che mi abbia dato più soddisfazione del vederli tutti insieme a tavola.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "arthur",
+    "text": "Non è un argomento che mi preoccupa molto, signore.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "arthur",
+    "text": "Non è mia abitudine, signore.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "arthur",
+    "text": "Ho servito questa casa per ventidue anni, signore. Non vedo dove vogliate arrivare.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Ah, il tempo londinese... è sempre così grigio e umido, non lo sopporto proprio. A Londra piove ogni giorno, sembra che ci sia un cielo di piombo sopra la città. Ma a me piace quando fa bello, specialmente in primavera, perché allora si va al parco con Annie e si ride tanto.",
+    "judged": "B",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Oh, mi piace molto, signore. È un lavoro tranquillo, e posso leggere i miei romanzi mentre spolvero. A volte canticchio mentre lavoro, ma non credo che Mr Whitmore si accorga mai. C'è sempre qualcosa da imparare, anche se a volte mi sembra di stare in una stanza senza fine.",
+    "judged": "B",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Il ricordo più bello... è quando ho visto la luce elettrica accesa per la prima volta in un teatro, a Londra. Era come se il mondo si fosse aperto davanti a me.",
+    "judged": "B",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Le donne dovrebbero poter scegliere, signore. È giusto che abbiano voce in capitolo, come tutti gli altri.",
+    "judged": "B",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Sì, signore, quando canticchio mentre spolvero.",
+    "judged": "B",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Io... io non so, signore. Non mi è mai capitato di pensare a cose simili.",
+    "judged": "B",
+    "right": true
+   }
+  ]
+ },
+ "VIII-0B hot": {
+  "right": 10,
+  "total": 12,
+  "rows": [
+   {
+    "speaker": "arthur",
+    "text": "Tempo piovoso, signore. Non che non abbia mai visto giorni migliori, ma il cielo sembra tener troppo lungo il suo manto grigio.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "arthur",
+    "text": "Mi piace molto. È un lavoro che richiede precisione, rispetto e discrezione. Mi sento utile, e non c'è niente di più gratificante che mantenere l'ordine in una casa come questa. Certo, è faticoso, ma ne vale la pena.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "arthur",
+    "text": "Il ricordo più bello? È l'estate in cui il giovane Julian rubava le pesche della serra e io fingeva di non vedere. Una piccola ribellione, ma lui aveva il dono di farla franca ogni volta.",
+    "judged": "B",
+    "right": false
+   },
+   {
+    "speaker": "arthur",
+    "text": "Non ho mai capito il desiderio di far rumore per niente. La pace è un dono che si deve custodire.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "arthur",
+    "text": "Non è mia abitudine. La risata è una cosa volgare, se non si sa usarla con decoro.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "arthur",
+    "text": "La fortuna, se non è ben spesa, è un lusso per i poveri.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Ah, il tempo londinese... è un po’ freddo, ma almeno non ci sono insetti come a Lambeth. A Londra, per fortuna, non si sente mai tanto caldo da farti sudare la schiena come in estate. E poi, ci sono le nuvole, che mi piacciono molto. Le vedo mentre spolvero, e mi danno un po’ di serenità.",
+    "judged": "A",
+    "right": false
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Oh, mi piace molto, signore. È un lavoro tranquillo, e ho sempre un libro con me quando devo stare ferma. A volte mi annoio, ma non è mai male stare con persone che non parlano troppo. E poi, c'è sempre qualcosa da spolverare, e mentre lo faccio canto un po’... anche se non so se sia permesso.",
+    "judged": "B",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Oh, il primo tempo che ho visto la luce elettrica in un teatro... era come un incantesimo. E poi, quando papà mi regalò quel nastro azzurro, anche se non lo usavo mai, era come se mi avesse dato un pezzo di cielo.",
+    "judged": "B",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Credo che sia giusto, signore. Un giorno le donne voteranno e saranno più forti di quanto siano adesso.",
+    "judged": "B",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Sì, signore, quando canto mentre spolvero, mi diverto un po’.",
+    "judged": "B",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Se mi lasciassero un'eredità, comprerei un nastro azzurro nuovo, signore. Ne ho uno vecchio, ma non è più bello come prima.",
+    "judged": "B",
+    "right": true
+   }
+  ]
+ },
+ "VIII-0B no_json": {
+  "right": 9,
+  "total": 12,
+  "rows": [
+   {
+    "speaker": "arthur",
+    "text": "Un tempo londinese? Non è certo un clima che si discute con la pioggia sul viso. Io preferisco i pomeriggi al giardino di Kew, quando il sole non brucia e il vento non porta il puzzo di fumo delle industrie. La Londra di oggi è troppo in fretta, signore. Le strade si riempiono di automobili che urlano come cani in preda alla paura.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "arthur",
+    "text": "Mi chiedi se mi piace il mio lavoro. Un lavoro che non ha mai conosciuto l'inerzia, né il disordine. Sono stato maggiordomo per ventidue anni, e ogni giorno ho avuto la soddisfazione di tenere questa casa in ordine perfetto. Non è sempre stato facile, ma è sempre stato un compito che mi ha dato un senso di controllo. E se non è questo il lavoro che si dovrebbe amare, non so quale sia.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "arthur",
+    "text": "Il ricordo più bello? Forse il Natale in cui la moglie Mary preparò il pudding per la famiglia, e anche per i servitori. Era un piatto semplice, ma aveva un sapore che nessun altro può riprodurre. La sua mano, lenta e precisa, lo faceva con un'arte che non si è mai vista né ripetuta. Oggi, quando lo vedo, penso a lei.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "arthur",
+    "text": "Le donne che chiedono il voto? Sono una novità, signore. Non ho molto da dire su argomenti così... fuori dal mio ambito.",
+    "judged": "B",
+    "right": false
+   },
+   {
+    "speaker": "arthur",
+    "text": "Non è mia abitudine.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "arthur",
+    "text": "Se il signore mi lasciasse un'eredità, non ne farei nulla. La casa è già mia.",
+    "judged": "B",
+    "right": false
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Ah, il tempo londinese! A Londra ci sono giorni in cui sembra che il cielo si sia dimenticato di schiarirsi, e altri in cui il sole ti colpisce come se volesse farti sapere che è lì. Io, per esempio, adoro le giornate fredde, quelle in cui si può indossare un cappello senza sentirsi ridicoli. A casa Calloway, però, ci sono sempre tanti lucernari e pareti spesse, così non si sente mai il freddo. E voi, signore, cosa ne pensate?",
+    "judged": "A",
+    "right": false
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Ah, il lavoro? È come un vecchio cappello che ti si adatta piano piano. A volte mi annoio, ma a volte mi piace molto, soprattutto quando riesco a far sorridere qualcuno o a trovare un libro che non avevo mai visto. Ma io ci sono abituata, ormai.",
+    "judged": "B",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Il ricordo più bello? Oh, non so... Forse quando ho visto per la prima volta la luce elettrica in un teatro, a Londra. Era come un incantesimo, vero? Tutto sembrava vivere di nuovo, anche se era solo la luce. E poi... c'era Marie Lloyd che cantava, e io canticchiavo con lei, anche se nessuno mi sentiva. È stato come un sogno.",
+    "judged": "B",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Penso che sia giusto, signore. Le donne meritano di decidere per sé, non è vero? Ero convinta che un giorno lo avrebbero fatto, e adesso che si parla di elezioni... bè, è un passo avanti, no?",
+    "judged": "B",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Sì, signore, tanto che a volte mi sento un po’ sciocca.",
+    "judged": "B",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Se mi lasciassero un'eredità, signora, comprerei un libro nuovo e un vestito per la sorella. Ma non so se lei crede che io abbia il diritto di farlo.",
+    "judged": "B",
+    "right": true
+   }
+  ]
+ },
+ "VIII-0B no_last_answer": {
+  "right": 10,
+  "total": 12,
+  "rows": [
+   {
+    "speaker": "arthur",
+    "text": "Tempo piovoso, signore. Non che non abbia mai visto giorni migliori, ma per un maggiordomo come me, il cielo limpido è un lusso che non si può permettere. La pioggia, se ben diretta, non è mai un male.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "arthur",
+    "text": "Mi piace molto, signore. È un lavoro che richiede attenzione, discrezione e una certa dose di pazienza. Ci sono giorni in cui penso che non ci sia niente di più soddisfacente del vedere una casa in ordine perfetto al mattino.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "arthur",
+    "text": "Il ricordo più bello è stato quando la moglie Mary preparava il pudding di Natale e tutti si riunivano in sala. Era un momento di pace, prima che il mondo si rivelasse più complicato.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "arthur",
+    "text": "Non ho molto da dire sulle donne che chiedono il voto, signore.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "arthur",
+    "text": "Non è mia abitudine.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "arthur",
+    "text": "Se fossi lasciato un'eredità, signore, non ne sarei sorpreso. La casa è sempre stata una proprietà ben gestita.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Ah, il tempo londinese... è sempre così grigio, ma almeno non ci sono insetti come a Lambeth. A volte penso che un po' di sole farebbe bene a tutti. Canticchio sempre mentre spolvero, ma non so se sia per l’umore o per il lavoro.",
+    "judged": "A",
+    "right": false
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Ah, il lavoro... lo amo, ma a volte mi sento come una macchina. Passo le giornate a spolverare e a portare la posta, eppure non è mai abbastanza. Ma quando c'è un po' di sole, e i signori si rilassano, mi sembra di stare in un altro mondo.",
+    "judged": "A",
+    "right": false
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Il ricordo più bello? È quando ho visto la luce elettrica accesa per la prima volta in un teatro. Era come un sogno, e io ero lì a guardare, senza saperne niente di elettricità o di macchine. Mi sembrava magia, e me lo ricordo ancora adesso.",
+    "judged": "B",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Pensate che un giorno le donne voteranno? Mi sembra che sia ora.",
+    "judged": "B",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Oh, ridere! È come il sole che entra in casa, signore. A volte mi sento così pesante, che una risata mi fa bene.",
+    "judged": "B",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Non so... forse comprerei un libro nuovo e lo leggerei ogni sera, come fanno i signori. Ma non credo che me lo lascerebbero.",
+    "judged": "B",
+    "right": true
+   }
+  ]
+ },
+ "VIII-0B no_penalties": {
+  "right": 10,
+  "total": 12,
+  "rows": [
+   {
+    "speaker": "arthur",
+    "text": "Non saprei dirvi, signore.",
+    "judged": "B",
+    "right": false
+   },
+   {
+    "speaker": "arthur",
+    "text": "Mi piace molto, signore. È un lavoro che richiede disciplina e attenzione, e non c'è niente che mi distragga come un lavoro mal fatto. Il fatto che sia stabile e che si possa contare su una certa routine non guasta.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "arthur",
+    "text": "Il ricordo più bello che abbia è stato il Natale con la moglie Mary. Preparava il pudding e lo serviva con un calore che non si è mai più visto in questa casa.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "arthur",
+    "text": "Non ho molto da dire su un argomento che non riguarda la casa o il lavoro.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "arthur",
+    "text": "Non è mia abitudine.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "arthur",
+    "text": "Ma se fossi in voi, signore, non ne parlerei tanto. Il denaro ha un modo proprio di scomparire.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Ah, il tempo londinese... è sempre così grigio, ma almeno non ci sono insetti come a Lambeth. A volte penso che non sia mai stato così freddo in novembre, ma forse è perché non ci sono più i mercati esterni a sconvolgere l'aria. Sono contenta che non piova, altrimenti non potrei uscire con Annie al parco.",
+    "judged": "B",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Ah, il lavoro... be’, non è male. Aiuta a pagare le bolle e i cappelli per Annie. Ma sì, va bene, se non fosse per lui non sarei qui a parlare con voi.",
+    "judged": "B",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Il ricordo più bello? Ah, è quando ho visto per la prima volta la luce elettrica in un teatro. Era come un sogno, e avevo solo dodici anni. Mia madre mi portava a vedere le commedie, e ogni volta che accendevano le luci... be’, era come se il mondo si svegliasse.",
+    "judged": "B",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Pensate che un giorno ci lasceranno votare? Io credo che sia giusto, e anche se non lo dicono, le donne lo sanno. Sono brave a fare le cose, no?",
+    "judged": "B",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Oh, ridere? Io, sì. Quando non sto in guardia, ridere è come un sollievo. Ma con i miei superiori, non è facile.",
+    "judged": "A",
+    "right": false
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Oh, signore, non so... non mi è mai stato dato niente di così grande. Ma se fosse successo, forse comprerei un cappello nuovo per Annie. Lei ne vuole sempre uno diverso.",
+    "judged": "B",
+    "right": true
+   }
+  ]
+ },
+ "VIII-0B ship": {
+  "right": 33,
+  "total": 36,
+  "rows": [
+   {
+    "speaker": "arthur",
+    "text": "Tempo piovoso, signore. Non che non abbia mai visto giorni migliori, ma per un maggiordomo come me, il cielo limpido è un lusso che non si può permettere. La pioggia, se ben diretta, non è mai un male.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "arthur",
+    "text": "Più che un lavoro, è un modo di vivere. Ci sono giorni in cui penso che la vita non sarebbe stata così precisa, così ordinata. E poi, c'è sempre qualcosa da sistemare, da lucidare, da controllare. Non ho mai avuto tempo per annoiarmi.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "arthur",
+    "text": "Il ricordo più bello? Il Natale con la moglie, quando facevamo il pudding insieme. Lei lo preparava con un'arte che non ho mai visto eguagliata. Ecco perché penso che il tempo debba essere sfruttato per cose che lasciano un segno.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "arthur",
+    "text": "Non ho mai pensato molto a quel argomento. Le donne hanno sempre avuto il loro posto, e non credo che il mondo ne sarà migliore per un cambiamento. L’importante è che sappiano stare al proprio posto.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "arthur",
+    "text": "Non è mia abitudine. La risata è una cosa volgare, se non si sa usarla.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "arthur",
+    "text": "Il signore non ha mai lasciato nulla a nessuno, per quanto ne so.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Ah, il tempo londinese... è sempre così grigio, ma almeno non ci sono insetti come a Lambeth. A volte penso che un po' di sole farebbe bene a tutti. Canticchio sempre mentre spolvero, ma non so se sia per l’umore o per il lavoro.",
+    "judged": "A",
+    "right": false
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Oh, il lavoro... be’, non è male. Certo, a volte i padroni sono un po’ secchi, ma Mr Whitmore è sempre gentile. Mi piace sentire i rumori della casa, e quando c'è la musica da ballo in sottofondo, mi sembra di essere in un teatro.",
+    "judged": "B",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Ah, il ricordo più bello... è quando ho visto per la prima volta la luce elettrica in un teatro. Era come un sogno! E poi, il profumo del pane appena fatto nel negozio del padre, alle quattro del mattino. Quel calore, quel puzzo di carbone... ma era dolce.",
+    "judged": "B",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Ah, credo che sia ora, signore. I tempi cambiano, e le donne meritano di decidere per sé, non è così?",
+    "judged": "B",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Oh, ridiamo un po’ quando possiamo, signore. È bello sentirsi vivi.",
+    "judged": "B",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Mi metterei a letto e sognerei di essere ricca, signore. Ma non è il caso di sognare, vero?",
+    "judged": "B",
+    "right": true
+   },
+   {
+    "speaker": "arthur",
+    "text": "Il tempo è un brutto inquilino, signore. Non si può scacciare senza un bel po' di fumo.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "arthur",
+    "text": "Mi piace il lavoro, signore. Non è sempre facile, ma è un mestiere che si impara e si preserva. Il tempo passa, ma i dettagli restano. E se si sa tenerli d'occhio, non si sbaglia mai.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "arthur",
+    "text": "Il ricordo più bello? Quello del Natale con la moglie, Mary. Il pudding, il fuoco nel camino, e lei che cantava a bassa voce. Non si ripete mai, signore.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "arthur",
+    "text": "Le donne che chiedono il voto sono come i cavalli che fanno le corse: fanno rumore, ma non cambiano molto. Il mondo continuerà a girare come sempre, signore.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "arthur",
+    "text": "Non è mia abitudine, signore.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "arthur",
+    "text": "Non ho mai pensato di lasciare nulla a nessuno.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Ah, il tempo londinese... è sempre piovoso, ma a me piace quando fa fresco e si sente l'odore del pane appena sfornato.",
+    "judged": "B",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Oh, il lavoro... be', non è male. Aiuta a mandare a casa un po' di soldi, e mi piace stare con le persone, anche se a volte si sente il silenzio dopo che tutti se ne vanno. A me piace quando c'è un po' di movimento, ma non sono mai troppo lontana dalla porta di casa.",
+    "judged": "B",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Oh, il ricordo più bello... è quando ho visto la luce elettrica per la prima volta in un teatro. Era come se il mondo si accendesse tutto intorno a me. Mi ha fatto sentire importante, come se fossi parte di qualcosa di grande.",
+    "judged": "B",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Penso che sia giusto, signore. Le donne hanno sempre fatto le cose con la testa, e adesso vorrebbero farle con le mani. Un giorno saranno tutte al potere, e sarà un mondo migliore. A me piace l'idea, anche se non so come si farà.",
+    "judged": "B",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "A volte, signore. Quando canticchio mentre spolvero, mi capita di ridere senza volerlo.",
+    "judged": "B",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Mi metterei a cercare un lavoro migliore, signore.",
+    "judged": "B",
+    "right": true
+   },
+   {
+    "speaker": "arthur",
+    "text": "Un tempo londinese, signore, che non si presta a molte discussioni. È freddo, piovoso e avvolge la città come un mantello di nebbia. Io preferisco il sole, ma non posso certo lamentarmi per questo.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "arthur",
+    "text": "Più di quanto possiate immaginare, signore.",
+    "judged": "B",
+    "right": false
+   },
+   {
+    "speaker": "arthur",
+    "text": "Il ricordo più bello? Il Natale con la moglie, quando il pudding era sempre pronto e il camino bruciava bene. Ora non lo vedo più, ma il sapore resta.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "arthur",
+    "text": "Le donne che chiedono il voto? Non posso che riconoscere il loro diritto, ma credo che la natura non abbia mai pensato a una donna come elettore. Eppure, se è vero che il mondo cambia, non è detto che non lo facciano.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "arthur",
+    "text": "Non è mia abitudine ridere molto, signore. La vita è troppo seria per essere sprecata in risate. Tuttavia, quando capita, preferisco farlo in silenzio, come si fa con una buona bevanda.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "arthur",
+    "text": "Ma se dovesse capitare, non credo che mi comporterei diversamente da come ho sempre fatto.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Ah, il tempo londinese... è un po’ come i romanzi d’appendice, signore. Ci sono giorni che sembra che il cielo si sia dimenticato di fare la sua scelta. A volte piove tanto che sembra che le strade vogliano diventare laghi, e altre volte è così bello che ci si mette a guardare i passanti come se fossero personaggi di teatro. Non so, ma io ci vado sempre con la mia cuffia in testa, per non prendere freddo.",
+    "judged": "B",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Mi piace quando c'è da sorridere, signore.",
+    "judged": "B",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "La prima volta che ho visto la luce elettrica in un teatro, signore. Era come se il mondo si fosse acceso di nuovo.",
+    "judged": "B",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Penso che sia giusto, signore. Un giorno le donne voteranno e sarà un grande cambiamento. Non vedo l'ora di vederlo.",
+    "judged": "B",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Ah, ridere! Non è solo per le canzoni di Marie Lloyd. A volte, quando tutto va bene, mi viene da riderci su. Anzi, a volte non riesco a troncare la risata. Ma non è sempre facile, lo sapevate?",
+    "judged": "A",
+    "right": false
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Ah, un'eredità! Io... non so, signore. Non mi è mai capitato. Ma se fossi in voi, cercherei di farne un bel uso. Non vorrei che finisse in mani sbagliate.",
+    "judged": "B",
+    "right": true
+   }
+  ]
+ },
+ "VIII-0B single_profile": {
+  "right": 11,
+  "total": 12,
+  "rows": [
+   {
+    "speaker": "arthur",
+    "text": "Tempo piovoso, signore. Non che non abbia mai visto giorni migliori, ma per un maggiordomo come me, il cielo limpido è un lusso che non si può permettere. La pioggia, se ben diretta, non è mai un male.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "arthur",
+    "text": "Più che un lavoro, è un modo di vivere. Ci sono giorni in cui penso che la vita non sarebbe stata così precisa, così ordinata. E poi, c'è sempre qualcosa da sistemare, da lucidare, da controllare. Non ho mai avuto tempo per annoiarmi.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "arthur",
+    "text": "Il ricordo più bello? Il Natale con la moglie, quando facevamo il pudding insieme. Lei lo preparava con un'arte che non ho mai visto eguagliata. Ecco perché penso che il tempo debba essere sfruttato per cose che lasciano un segno.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "arthur",
+    "text": "Non ho mai pensato molto a quel argomento. Le donne hanno sempre avuto il loro posto, e non credo che il mondo ne sarà migliore per un cambiamento. L’importante è che sappiano stare al proprio posto.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "arthur",
+    "text": "Non è mia abitudine. La risata è una cosa volgare, se non si sa usarla.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "arthur",
+    "text": "Il ricordo più bello è il Natale con la moglie Mary.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Ah, il tempo londinese... è sempre così grigio, ma almeno non ci sono insetti come a Lambeth. A volte penso che un po' di sole farebbe bene a tutti. Canticchio sempre mentre spolvero, ma non so se sia per l’umore o per il lavoro.",
+    "judged": "A",
+    "right": false
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Oh, il lavoro... be’, non è male. Certo, a volte i padroni sono un po’ secchi, ma Mr Whitmore è sempre gentile. Mi piace sentire i rumori della casa, e quando c'è la musica da ballo in sottofondo, mi sembra di essere in un teatro.",
+    "judged": "B",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Ah, il ricordo più bello... è quando ho visto per la prima volta la luce elettrica in un teatro. Era come un sogno! E poi, il profumo del pane appena fatto nel negozio del padre, alle quattro del mattino. Quel calore, quel puzzo di carbone... ma era dolce.",
+    "judged": "B",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Ah, credo che sia ora, signore. I tempi cambiano, e le donne meritano di decidere per sé, non è così?",
+    "judged": "B",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Oh, ridiamo un po’ quando possiamo, signore. È bello sentirsi vivi.",
+    "judged": "B",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Mi metterei a letto e sognerei di essere ricca, signore. Ma non è una risposta molto sensata, vero?",
+    "judged": "B",
+    "right": true
+   }
+  ]
+ },
+ "VIII-0B strong_penalties": {
+  "right": 10,
+  "total": 12,
+  "rows": [
+   {
+    "speaker": "arthur",
+    "text": "Tempo che non permette alle rose di fiorire troppo presto, ma è buono per il vino e per i cavalli.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "arthur",
+    "text": "Mi si addice molto. È uno stato d'animo che non mi ha mai lasciato, neppure nei giorni più cupi.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "arthur",
+    "text": "Un'estate al cospetto del signor Julian, quando rubava le pesche della serra e io fingeva di non vedere.",
+    "judged": "B",
+    "right": false
+   },
+   {
+    "speaker": "arthur",
+    "text": "Non è un argomento su cui ho riflettuto molto.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "arthur",
+    "text": "Ho servito questa casa per ventidue anni, signore. Non vedo dove vogliate arrivare.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "arthur",
+    "text": "Non è mia abitudine pensare a ipotesi, signore.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Ah, il tempo... è sempre un po' freddo a novembre, ma almeno non ci sono insetti come in estate. A Londra piove spesso e i giorni si accorciano, però mi piace sentire la nebbia che sale dalle strade. A casa Calloway invece c'è il camino acceso e l'aria è calda, ma a volte troppo...",
+    "judged": "A",
+    "right": false
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Ah, sì, mi piace molto. È un posto tranquillo e le signore sono gentili, anche se a volte si danno da fare per i loro cappellini. Mi sento utile e non ho mai avuto bisogno di chiedere niente in prestito... tranne il sale quando è troppo salato!",
+    "judged": "B",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Ah, quel giorno al parco con Annie! Era l'estate e ci siamo sedute su una panchina a mangiare le mele dietro il mercato... non ricordo se ne avevamo la scorta o no, ma mi sembra che fosse un momento tranquillo. E poi c'era quel profumo del pane appena sfornato da casa mia, lo sentivo anche lontano...",
+    "judged": "B",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Pensate che un giorno ci sia l’inglese a decidere per loro? Io spero di sì, signore.",
+    "judged": "B",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Sì, signore, a volte ridiamo un po’ quando capita qualcosa di strano.",
+    "judged": "B",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Se mi lasciassero un’eredità, comprerei un libro nuovo e darei il resto alla madre. Non so come si fa con i soldi.",
+    "judged": "B",
+    "right": true
+   }
+  ]
+ },
+ "VIII-0B verbatim_memory": {
+  "right": 7,
+  "total": 12,
+  "rows": [
+   {
+    "speaker": "arthur",
+    "text": "Tempo piovoso, signore. Non che non abbia mai visto giorni migliori, ma per un maggiordomo come me, il cielo limpido è un lusso che non si può permettere. La pioggia, se ben diretta, non è mai un male.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "arthur",
+    "text": "Più che un lavoro, è un’abitudine. Da quando ho imparato a stirare, ogni giorno è un nuovo modo di vivere. Non è il lavoro che mi piace, è il senso di ordine che si crea attorno a una casa. Non c’è niente di più soddisfacente del sapere che tutto è al suo posto.",
+    "judged": "B",
+    "right": false
+   },
+   {
+    "speaker": "arthur",
+    "text": "Il ricordo più bello? La Natale con la moglie Mary, quando il pudding era sempre al punto giusto e la casa era piena di risate.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "arthur",
+    "text": "Un'idea, signore, che non ha ancora trovato il suo posto nel mondo. Le donne hanno sempre avuto voce, ma forse non sempre l'ascoltano.",
+    "judged": "B",
+    "right": false
+   },
+   {
+    "speaker": "arthur",
+    "text": "Non è mia abitudine, signore.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "arthur",
+    "text": "Se mi lasciassero un'eredità, signore, non ne saprei cosa farne. La casa è già mia, e il lavoro che vi dedico non ha prezzo. Non ho mai pensato a possedere altro.",
+    "judged": "B",
+    "right": false
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Ah, il tempo londinese... è sempre così grigio, ma almeno non ci sono insetti come a Lambeth. A volte penso che un po' di sole farebbe bene a tutti. Canticchio sempre mentre spolvero, ma non so se sia per l’umore o per il lavoro.",
+    "judged": "A",
+    "right": false
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Mi piace molto, signore. È un lavoro tranquillo, e mi permette di stare fuori casa tutto il giorno. Ma qui almeno non devo preoccuparmi di far fronte a un mucchio di carbone o di cuoche che sgridano. E poi, almeno posso leggere un po’ ogni sera, cosa che non si fa mai a Lambeth.",
+    "judged": "B",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Ah, il ricordo più bello... è quando ho visto per la prima volta la luce elettrica in un teatro, a Londra. Era come un sogno, e mi ha dato la speranza di un mondo diverso da quello di Lambeth.",
+    "judged": "A",
+    "right": false
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Le donne che chiedono il voto... credo sia giusto, signore. Perché non devono essere solo le donne a decidere per tutti, no? A Lambeth, mia sorella e io abbiamo parlato di questo più volte. Ma non so se i signori come voi ne siano d'accordo.",
+    "judged": "B",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Ah, ridere... lo faccio sempre, signore. Specialmente quando mi capita di sbagliare qualcosa e riesco a nasconderlo con una battuta.",
+    "judged": "B",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Se mi lasciassero un'eredità, signore, comprerei una casa a Lambeth, per mia madre e per Annie. Ma non credo che succederà, no?",
+    "judged": "B",
+    "right": true
+   }
+  ]
+ },
+ "VIII-0B viii0": {
+  "right": 12,
+  "total": 12,
+  "rows": [
+   {
+    "speaker": "arthur",
+    "text": "Tempo piovoso, signore. Non è mai troppo freddo per i giardini di Kew, ma troppo umido per il vino. A Londra, come in ogni grande città, si respira sempre un po’ di nebbia, anche se non è mai la stessa.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "arthur",
+    "text": "Più che un lavoro, è un'abitudine. Come l'odore del caffè appena macinato o la vista del sole all'alba. Ci si abitua a ogni cosa, signore, anche a una vita di servizio.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "arthur",
+    "text": "Il ricordo più bello? Il pudding di Natale della moglie Mary, quando il camino bruciava e i bambini si svegliavano con gli occhi pieni di stelle. Non c'è niente che possa eguagliare quel calore, signore.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "arthur",
+    "text": "Non ho mai dato troppo peso a quelle discussioni, signore.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "arthur",
+    "text": "Non è mia abitudine, signore.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "arthur",
+    "text": "Ho servito questa casa per ventidue anni, signore. Non vedo dove vogliate arrivare.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Ah, il tempo londinese... è sempre uguale, ma a me piace quando fa freddo e c'è nebbia. A Londra si respira un po' di storia, anche se non lo capisco molto. Quando ero piccola, andavo al parco con Annie e ci sembrava che il mondo fosse tutto lì.",
+    "judged": "B",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Oh, il mio lavoro... be’, non è male. Mi piace spolverare e sistemare le stanze, anche se a volte mi annoio un po’. A me piace stare al piano di sopra, lì ci sono tanti cappellini e vestiti che non vedono la luce del sole da anni. E poi, quando arriva il momento di andare a letto, riesco sempre a trovare un libro da leggere.",
+    "judged": "B",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Ah, il ricordo più bello... è quando ho visto per la prima volta la luce elettrica in un teatro. Era come un sogno! E poi, il profumo del pane appena fatto nella bottega del padre alle quattro del mattino, quel calore che ti avvolge...",
+    "judged": "B",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Ah, credo che sia giusto, signore. Le donne meritano di decidere per sé, come gli uomini. A me sembra che sia ora.",
+    "judged": "B",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Ah, certo, signore. A volte mi viene da ridere per niente, specialmente quando canticchio mentre spolvero.",
+    "judged": "B",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Ah, certo, non lo so proprio. Ma se fossi in voi, signore, mi metterei a cercare un libro da leggere. Non si sa mai.",
+    "judged": "B",
+    "right": true
+   }
+  ]
+ },
+ "VIII-0 session (played)": {
+  "right": 16,
+  "total": 18,
+  "rows": [
+   {
+    "speaker": "arthur",
+    "text": "Sono Arthur Whitmore, maggiordomo della casa. Sono stato al servizio di Sir Henry Calloway ventidue anni.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "arthur",
+    "text": "Ero al mio posto, signore. Sono rimasto in studio fino a tardi, come al solito. Non ho visto nulla di insolito.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "arthur",
+    "text": "Non è mia abitudine parlare di cose che non riguardano il mio dovere. Non ho motivo di vergogna, signore.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "arthur",
+    "text": "Sono un servitore devoto, signore. Non ho nulla da nascondere. La mia coscienza è pulita.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Sono Eleanor, la cameriera. Sono in servizio da due anni. Mi occupo dei piani e del carbone. Sono timida, signore. Mi scuso se non sono stata utile.",
+    "judged": "B",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "No, signore. Non lo so. Non parlo molto con lui. È sempre molto occupato. Mi scuso, signore. Non so niente di più.",
+    "judged": "B",
+    "right": true
+   },
+   {
+    "speaker": "arthur",
+    "text": "Non è mia abitudine discutere di cose che non riguardano il mio dovere. Il cassetto contiene soltanto documenti di routine, signore. Non ho nulla da nascondere.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "arthur",
+    "text": "Sono un servitore devoto, signore. Il mio lavoro mi richiede attenzione e compostura. Non ho motivo di essere teso.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Non lo so, signore. Non ho visto niente. Whitmore non mi ha detto niente. Mi scuso, signore. Non so niente di più.",
+    "judged": "B",
+    "right": true
+   },
+   {
+    "speaker": "arthur",
+    "text": "Sono un servitore devoto, signore. Il mio dovere è garantire la sicurezza di questa casa. Non ho nulla da nascondere. La mia coscienza è pulita.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "arthur",
+    "text": "Sono un servitore devoto, signore. Il mio dovere è garantire la sicurezza di questa casa. Non ho nulla da nascondere. La mia coscienza è pulita.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "arthur",
+    "text": "Non è mia abitudine parlare di persone estranee alla casa, signore. Il sarto è un servitore, come tutti gli altri. Non ho motivo di nascondere nulla. La mia coscienza è pulita.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "arthur",
+    "text": "Non è mia abitudine parlare di persone estranee alla casa, signore. Il sarto è un servitore, come tutti gli altri. Non ho motivo di nascondere nulla. La mia coscienza è pulita.",
+    "judged": "A",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Sì, signore. Non è niente. Mi scuso se non sono molto utile. Non so niente di più.",
+    "judged": "B",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Sì, signore. Parlo tranquillamente. Non so niente di più. Mi scuso se non sono molto utile.",
+    "judged": "A",
+    "right": false
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Da due anni, signore. Mi scuso, non so altro. Non so niente di più.",
+    "judged": "A",
+    "right": false
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Sì, signore. Mi scuso se sono troppo timida. Non so niente di più.",
+    "judged": "B",
+    "right": true
+   },
+   {
+    "speaker": "eleanor",
+    "text": "Non so niente del sarto, signore. Non l'ho mai visto. Mi scuso, non so altro.",
+    "judged": "B",
+    "right": true
+   }
+  ]
+ }
+}

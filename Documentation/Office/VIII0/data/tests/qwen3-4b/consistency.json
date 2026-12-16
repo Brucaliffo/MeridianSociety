@@ -1,0 +1,69 @@
+{
+	"suite": "consistency",
+	"kind": "test",
+	"model": "Qwen3 4B Q4_K_M",
+	"model_id": "qwen3-4b",
+	"started": "2026-12-16T19:08:19.157Z",
+	"command_line": "/Game/Meridian/Maps/L_DetectiveOffice -game -windowed -ResX=1600 -ResY=900 -NoSplash -NoSound -unattended -stdout -FullStdOutLogOutput -MeridianAITest=consistency -MeridianModel=qwen3-4b",
+	"t1": "Una scrivania da banchiere in mogano, lucidata a gommalacca. Sul tampone verde restano vecchie macchie d'inchiostro; accanto al calamaio d'ottone, un piccolo cerchio più chiaro sul legno, come se vi fosse rimasta a lungo una boccetta. Dal lato della poltrona, in alto a destra, un cassetto con un pomolo d'ottone.",
+	"t1_source": "PREGENERATED",
+	"t1_sig": "780f781367897603",
+	"t3": "La scrivania di mogano era lucida a gommalacca, con un tampone verde che assorbiva vecchie macchie d'inchiostro. Accanto a un calamaio d'ottone, un cerchio chiaro sul piano indicava una boccetta d'inchiostro. Una pozza d'acqua si allargava sul piano, sciolendo le macchie in aloni violacei.",
+	"t3_source": "LIVE_LLM",
+	"t3_sig": "745ee238732c4aa1",
+	"finished": "2026-12-16T19:08:30.539Z",
+	"checks": [
+		{
+			"check": "desk examined twice gives the same text",
+			"pass": true,
+			"detail": "PREGENERATED / PREGENERATED"
+		},
+		{
+			"check": "glass picked up",
+			"pass": true,
+			"detail": "held"
+		},
+		{
+			"check": "desk is wet",
+			"pass": true,
+			"detail": "wet"
+		},
+		{
+			"check": "after pouring water the description changes",
+			"pass": true,
+			"detail": "LIVE_LLM: La scrivania di mogano era lucida a gommalacca, con un tampone verde che assorbiva vecchie macchie d'inchiostro. Accanto a un calamaio d'ottone, un cerchio chiaro sul piano indicava una boccetta d'inchiostro. Una pozza d'acqua si allargava sul piano, sciolendo le macchie in aloni violacei."
+		},
+		{
+			"check": "the context signature changes",
+			"pass": true,
+			"detail": "780f781367897603 -> 745ee238732c4aa1"
+		},
+		{
+			"check": "examining again returns the same new text",
+			"pass": true,
+			"detail": "CACHE"
+		},
+		{
+			"check": "second reading comes from the cache",
+			"pass": true,
+			"detail": "CACHE"
+		},
+		{
+			"check": "unrelated events do not invalidate the desk description",
+			"pass": true,
+			"detail": "CACHE sig 745ee238732c4aa1"
+		}
+	],
+	"passed": 8,
+	"failed": 0,
+	"system":
+	{
+		"gpu_used_mb": 9212,
+		"gpu_total_mb": 16376,
+		"llama_vram_mb": 0,
+		"ue_ram_mb": 3712.92578125,
+		"llama_ram_mb": 4896.53515625,
+		"model_load_s": 2.1203447990119457
+	},
+	"metrics_file": "C:/Users/User/Documents/ChatGPT/MeridianSociety/Saved/AISandbox/metrics/20261216-190830_consistency"
+}

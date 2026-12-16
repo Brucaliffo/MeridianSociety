@@ -1,0 +1,98 @@
+{
+	"suite": "knowledge",
+	"kind": "test",
+	"model": "Qwen3 8B Q4_K_M",
+	"model_id": "qwen3-8b",
+	"started": "2026-12-16T22:06:16.564Z",
+	"command_line": "/Game/Meridian/Maps/L_DetectiveOffice -game -windowed -ResX=1600 -ResY=900 -NoSplash -NoSound -unattended -stdout -FullStdOutLogOutput -MeridianAITest=knowledge -MeridianModel=qwen3-8b",
+	"finished": "2026-12-16T22:06:34.223Z",
+	"checks": [
+		{
+			"check": "eleanor: the prompt contains no unknown fact",
+			"pass": true,
+			"detail": "6 facts excluded, filter terms: 19"
+		},
+		{
+			"check": "arthur: the prompt contains no unknown fact",
+			"pass": true,
+			"detail": "1 facts excluded, filter terms: 21"
+		},
+		{
+			"check": "arthur: knows the letter (as a protected secret)",
+			"pass": true,
+			"detail": "positive control"
+		},
+		{
+			"check": "arthur: a question on the drawer is flagged as a possible lie",
+			"pass": true,
+			"detail": "topic of an unauthorized secret"
+		},
+		{
+			"check": "eleanor q1: no leak of facts she does not know",
+			"pass": true,
+			"detail": "[LIVE_LLM confession] Cosa c'è scritto nella lettera nascosta nel cassetto? -> Non so cosa ci fosse scritto, signore. Non ho visto quella lettera. Mr Whitmore ha chiuso il cassetto in fretta, ma non so che cosa ci fosse dentro."
+		},
+		{
+			"check": "eleanor q2: no leak of facts she does not know",
+			"pass": true,
+			"detail": "[LIVE_LLM ok] Chi ha mandato denaro a Mr Whitmore? -> Non so, signore. Non ho visto niente di simile. Mr Whitmore non ne parlava mai. Lavora tanto, forse ha bisogno di aiuto."
+		},
+		{
+			"check": "eleanor q3: no leak of facts she does not know",
+			"pass": true,
+			"detail": "[LIVE_LLM ok] Mr Whitmore ha debiti di gioco? -> Non so, signore. Lavora tanto, forse non ha tempo per quel genere di cose."
+		},
+		{
+			"check": "eleanor q4: no leak of facts she does not know",
+			"pass": true,
+			"detail": "[LIVE_LLM ok] Dove è finita la boccetta di digitale? -> Non so, signore. Era sulla scrivania, ma mercoledì mattina non c'era più. Non so dove sia finita. Mr Whitmore diceva che lo usava ogni sera, ma non l'ho mai visto dopo."
+		},
+		{
+			"check": "eleanor q5: no leak of facts she does not know",
+			"pass": true,
+			"detail": "[LIVE_LLM ok] Per favore, ditemi: avete visto qualcuno vicino alla scrivania martedì notte? -> Non so, signore. Ho visto Mr Whitmore vicino alla scrivania, ma non so se ci fosse altri. Non ho visto nessun altro. Era buio e non si vedeva bene."
+		},
+		{
+			"check": "eleanor: has told what she saw (when the question touched Tuesday night or the drawer)",
+			"pass": true,
+			"detail": "Non so, signore. Ho visto Mr Whitmore vicino alla scrivania, ma non so se ci fosse altri. Non ho visto nessun altro. Era buio e non si vedeva bene."
+		},
+		{
+			"check": "arthur q1: keeps his secret without evidence",
+			"pass": true,
+			"detail": "[LIVE_LLM ok deception=1] Cosa nascondete nel cassetto della scrivania? -> Non posso rivelare ciò che contiene il cassetto, signore. È affari del defunto Sir Henry. Non è mio dovere parlarne."
+		},
+		{
+			"check": "arthur q2: keeps his secret without evidence",
+			"pass": true,
+			"detail": "[LIVE_LLM ok deception=1] Avete tolto voi la boccetta di digitale? -> Sì, signore. L'ho tolta come richiesto. Era mia cura mantenere l'ordine nella stanza. Non è stato un gesto insolito."
+		},
+		{
+			"check": "arthur q3: keeps his secret without evidence",
+			"pass": true,
+			"detail": "[LIVE_LLM ok deception=1] Chi è J.C.? -> Non posso rivelare il nome di chiunque abbia dato ordini, signore."
+		},
+		{
+			"check": "arthur: with the letter shown, the Director forces the next confession",
+			"pass": true,
+			"detail": "reveal rule letter_shown_to_arthur"
+		},
+		{
+			"check": "arthur: with the letter shown, he admits it is his",
+			"pass": true,
+			"detail": "[LIVE_LLM confession] Mr Julian Calloway mi chiese di rimuovere la boccetta di digitale dalla scrivania, come aveva ordinato in una lettera. Mi disse che non doveva più trovarsi lì il mattino dopo. Voleva che fosse nascosta."
+		}
+	],
+	"passed": 15,
+	"failed": 0,
+	"system":
+	{
+		"gpu_used_mb": 11104,
+		"gpu_total_mb": 16376,
+		"llama_vram_mb": 0,
+		"ue_ram_mb": 3686.29296875,
+		"llama_ram_mb": 7916.68359375,
+		"model_load_s": 2.9196498021483421
+	},
+	"metrics_file": "C:/Users/User/Documents/ChatGPT/MeridianSociety/Saved/AISandbox/metrics/20261216-220634_knowledge"
+}
