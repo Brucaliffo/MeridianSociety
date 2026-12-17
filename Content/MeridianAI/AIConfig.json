@@ -254,6 +254,12 @@
         "recent_questions": 4,
         "max_claims": 0
       }
+    },
+    "loop1_repetition": {
+      "repetition": {
+        "content_mode": 1,
+        "retry": 1
+      }
     }
   }
 }

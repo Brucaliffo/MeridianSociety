@@ -1,0 +1,17 @@
+{
+  "label": "Interrogatorio Whitmore - prova 3",
+  "seed": 1905,
+  "experiment": "",
+  "model": "qwen3-8b",
+  "stage": {
+    "player": [-60, 10, 90, -5],
+    "place": {
+      "arthur": [40, 20, 180],
+      "eleanor": [-60, 110, -90]
+    }
+  },
+  "options": {
+    "prefetch": false,
+    "no_llm": false
+  }
+}

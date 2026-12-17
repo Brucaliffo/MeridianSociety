@@ -61,6 +61,8 @@ public:
     ENpcAction NpcAction(const FString& CharId, const FString& Action);
     void NpcInform(const FString& From, const FString& To, const FString& What);
     void NpcDecision(const FString& CharId, const FString& Mode, const FString& Reason, const FString& Goal);
+    /** Something a character noticed by itself (not the act as it happened): enters only its own context. */
+    void NpcNotice(const FString& CharId, const FString& What, const FString& Extra);
     bool IsRequestPending(int32 Id) const { return Pending.Contains(Id); }
     bool IsSpeaking(const FString& CharId) const;
     /** Phase VIII-0B: what the detective's line is, decided by rules (no extra model call). */
@@ -100,7 +102,7 @@ public:
     {
         int32 Pregen = 0, CacheHits = 0, CacheMisses = 0, PrefetchHits = 0, Live = 0, Fallback = 0;
         int32 PrefetchSubmitted = 0, PrefetchStored = 0, PrefetchPreempted = 0, LeaksBlocked = 0, InventedBlocked = 0;
-        int32 RepeatsDropped = 0, RepeatAnswers = 0, Confessions = 0, ForcedAdmissions = 0, RequiredRetries = 0;
+        int32 RepeatsDropped = 0, RepeatAnswers = 0, Confessions = 0, ForcedAdmissions = 0, RequiredRetries = 0, RepeatRetries = 0;
     } Stats;
     TArray<FAIMetric> Metrics;
     FAIMetric Last;
@@ -215,6 +217,9 @@ private:
     TArray<FString> SpokenSentences(const FString& CharId) const;
     static FString NormalizeSentence(const FString& In);
     static bool IsRepeat(const FString& Sentence, const TArray<FString>& Previous);
+    /** VIII-0C character-line repetition: content words, recent window; see Conversation.json "repetition". */
+    bool IsRepeatLine(const FString& Sentence, const TArray<FString>& Previous) const;
+    double RepetitionNum(const TCHAR* Key, double Def) const;
     static TArray<FString> SplitSentences(const FString& Text);
     int32 SeedCounter = 0;
 
@@ -285,6 +290,8 @@ private:
     // Phase VIII-0C: simulated players and long sessions (MeridianAISimulation.cpp)
     void BuildSimulation();
     TSharedRef<FJsonObject> TurnRecord(const FString& To, const FString& Say, int32 ReqId, int32 Seq0) const;
+    TMap<int32, int32> RetryChain;    // request id -> the hidden retry that replaced it
+    int32 FinalRequest(int32 Id) const { int32 Guard = 0; while (const int32* N = RetryChain.Find(Id)) { Id = *N; if (++Guard > 4) break; } return Id; }
     TMap<int32, FString> SideAccum;   // requests that are not character lines (the simulated detective)
     TSet<int32> SideDone;
     double ClockOffset = 0.0;         // tests: simulated passing of time between encounters

@@ -1,0 +1,59 @@
+{
+	"suite": "persist",
+	"kind": "test",
+	"model": "nessun modello",
+	"model_id": "none",
+	"started": "2026-12-17T02:28:31.006Z",
+	"command_line": "/Game/Meridian/Maps/L_DetectiveOffice -game -windowed -ResX=1600 -ResY=900 -NoSplash -NoSound -unattended -stdout -FullStdOutLogOutput -MeridianAITest=persist -MeridianModel=qwen3-8b -MeridianNoLLM",
+	"t3_before_restart": "Noti la scrivania da banchiere in mogano, lucidata a gommalacca. Sul piano c'è una pozza d'acqua che si allarga, immersa una carta assorbente verde con macchie d'inchiostro che si sciolgono in aloni violacei. Accanto al calamaio, un cerchio chiaro è scomparso nel liquido.",
+	"t6": "Noti la scrivania da banchiere in mogano, lucidata a gommalacca. Sul piano c'è una pozza d'acqua che si allarga, immersa una carta assorbente verde con macchie d'inchiostro che si sciolgono in aloni violacei. Accanto al calamaio, un cerchio chiaro è scomparso nel liquido.",
+	"finished": "2026-12-17T02:28:34.572Z",
+	"checks": [
+		{
+			"check": "object state restored after restart",
+			"pass": true,
+			"detail": "desk=wet glass=empty+held painting=moved book=open"
+		},
+		{
+			"check": "inventory restored",
+			"pass": true,
+			"detail": "glass"
+		},
+		{
+			"check": "conversation memory restored",
+			"pass": true,
+			"detail": "Detective: Da quanto tempo lavorate in questa casa? | Eleanor: Io... non saprei, signore. Davvero."
+		},
+		{
+			"check": "event log restored",
+			"pass": true,
+			"detail": "32 events"
+		},
+		{
+			"check": "after save, close and reopen the desk gives the same text",
+			"pass": true,
+			"detail": "CACHE: Noti la scrivania da banchiere in mogano, lucidata a gommalacca. Sul piano c'è una pozza d'acqua che si allarga, immersa una carta assorbente verde con macchie d'inchiostro che si sciolgono in aloni violacei. Accanto al calamaio, un cerchio chiaro è scomparso nel liquido."
+		},
+		{
+			"check": "served from the persisted cache",
+			"pass": true,
+			"detail": "CACHE"
+		}
+	],
+	"passed": 6,
+	"failed": 0,
+	"system":
+	{
+		"viewport_x": 1600,
+		"viewport_y": 900,
+		"max_fps": 0,
+		"prefetch": false,
+		"gpu_used_mb": 10383,
+		"gpu_total_mb": 16376,
+		"llama_vram_mb": 0,
+		"ue_ram_mb": 3808.828125,
+		"llama_ram_mb": 0,
+		"model_load_s": 0
+	},
+	"metrics_file": "C:/Users/User/Documents/ChatGPT/MeridianSociety/Saved/AISandbox/metrics/20261217-022834_persist"
+}

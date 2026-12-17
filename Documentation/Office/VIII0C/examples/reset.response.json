@@ -1,0 +1,14 @@
+{
+  "_note": "AMeridianAIDirector::ResetSlot: authored initial flags, initial character state, empty cache and event log, NPC behaviour reset; one session event is recorded and state.json is written synchronously.",
+  "flags": {
+    "letter": ["in_drawer"]
+  },
+  "inventory": [],
+  "talking": "",
+  "clock": 0,
+  "events": 1,
+  "npcs": {
+    "arthur": { "mode": "Routine" },
+    "eleanor": { "mode": "Routine" }
+  }
+}

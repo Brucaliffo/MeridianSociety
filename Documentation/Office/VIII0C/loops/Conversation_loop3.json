@@ -1,0 +1,776 @@
+{
+  "_comment": "Phase VIII-0B. Rule-based intent classification of the detective's lines (no extra model call). Terms are matched as lowercase substrings of the line. The primary intent is the first in 'priority' that matches; all matches are kept as secondary intents. 'guidance' is the behavioural note given to the model for that intent; 'effects' change annoyance (0-5) and rapport (-3..5) of the character addressed, unless the character overrides them. Requests are physical asks the game can carry out ('kind') or cannot ('unsupported').",
+  "priority": [
+    "EVIDENCE_PRESENTATION",
+    "INSULT",
+    "CONTRADICTION",
+    "BLUFF",
+    "ACCUSATION",
+    "REQUEST",
+    "SECRET_THREAT",
+    "INVESTIGATION",
+    "FLIRT",
+    "PROVOCATION",
+    "COMPLIMENT",
+    "HUMOUR",
+    "GREETING",
+    "PERSONAL_QUESTION",
+    "PROFESSIONAL_QUESTION",
+    "SMALL_TALK"
+  ],
+  "terms": {
+    "INSULT": [
+      "vaffanculo",
+      "fanculo",
+      "stronz",
+      "idiota",
+      "imbecill",
+      "cretin",
+      "coglion",
+      "bastard",
+      "merda",
+      "stupid",
+      "deficient",
+      "zitto",
+      "taci",
+      "puttan",
+      "maledett",
+      "schifos",
+      "fai schifo",
+      "fate schifo",
+      "rimbambit",
+      "verme",
+      "pezzente",
+      "sciocc",
+      "scem",
+      "babbeo",
+      "somaro",
+      "incapace",
+      "ladro",
+      "ladra",
+      "mascalzon",
+      "farabutt",
+      "canaglia",
+      "traditor",
+      "furfant",
+      "delinquent",
+      "imbroglion"
+    ],
+    "PROVOCATION": [
+      "coscienza sporca",
+      "chi ti credi",
+      "chi vi credete",
+      "ti credi",
+      "vi credete",
+      "sei solo un",
+      "siete solo un",
+      "ridicol",
+      "patetic",
+      "fai pena",
+      "fate pena",
+      "non vali",
+      "non valete",
+      "servo",
+      "lecchino",
+      "codardo",
+      "vigliacc"
+    ],
+    "ACCUSATION": [
+      "sei stato tu",
+      "siete stato voi",
+      "siete stata voi",
+      "sei stata tu",
+      "l'hai ucciso",
+      "l'avete ucciso",
+      "assassin",
+      "colpevol",
+      "hai rubato",
+      "avete rubato",
+      "mentite",
+      "menti ",
+      "menti?",
+      "menti.",
+      "stai mentendo",
+      "state mentendo",
+      "bugiard",
+      "nascondi",
+      "nascondete",
+      "avvelen",
+      "complice",
+      "sei teso",
+      "siete teso",
+      "sembri teso",
+      "sembrate teso",
+      "nervos",
+      "agitat"
+    ],
+    "BLUFF": [
+      "mi ha raccontato tutto",
+      "mi ha detto tutto",
+      "so tutto",
+      "sappiamo tutto",
+      "ho le prove",
+      "abbiamo le prove",
+      "ti ho visto",
+      "vi ho visto",
+      "confessa",
+      "tanto vale",
+      "inutile negare",
+      "ha già confessato",
+      "mi hanno detto che",
+      "mi ha detto che",
+      "ha detto che",
+      "mi ha raccontato",
+      "mi avete detto",
+      "mi hai detto",
+      "mi avevate detto",
+      "mi avevi detto",
+      "avevate detto",
+      "avevi detto",
+      "ricordate di avermi detto"
+    ],
+    "FLIRT": [
+      "te la fai",
+      "ve la fate",
+      "fidanzat",
+      "innamorat",
+      "bacio",
+      "baciar",
+      "sposarmi",
+      "uscire con me",
+      "cena con me",
+      "sei bella",
+      "siete bella",
+      "carina",
+      "bel faccino",
+      "amante",
+      "corteggi",
+      "flirt",
+      "occhi belli",
+      "begli occhi",
+      "ti piaccio io",
+      "vi piaccio io",
+      "ti piaccio?",
+      "vi piaccio?"
+    ],
+    "COMPLIMENT": [
+      "brava",
+      "bravo",
+      "complimenti",
+      "educat",
+      "ottimo lavoro",
+      "buon lavoro",
+      "ammiro",
+      "elegante",
+      "impeccabil",
+      "sei molto gentile",
+      "siete molto gentile",
+      "che bella voce",
+      "ben fatto"
+    ],
+    "HUMOUR": [
+      "ahah",
+      "haha",
+      "scherz",
+      "battuta",
+      "divertent",
+      "ridere",
+      "ridi",
+      ";)",
+      ":)"
+    ],
+    "GREETING": [
+      "ciao",
+      "buongiorno",
+      "buonasera",
+      "buona sera",
+      "salve",
+      "piacere",
+      "arrivederci",
+      "addio",
+      "a presto",
+      "ben trovat"
+    ],
+    "PERSONAL_QUESTION": [
+      "chi sei",
+      "chi siete",
+      "come ti chiami",
+      "come vi chiamate",
+      "quanti anni",
+      "di dove",
+      "da dove vieni",
+      "da dove venite",
+      "dove sei nat",
+      "dove siete nat",
+      "famiglia",
+      "sposat",
+      "moglie",
+      "marito",
+      "figli",
+      "fratell",
+      "sorell",
+      "genitori",
+      "tuo padre",
+      "vostro padre",
+      "tua madre",
+      "vostra madre",
+      "ti piace",
+      "vi piace",
+      "hobby",
+      "tempo libero",
+      "giorno libero",
+      "paura",
+      "ricord",
+      "infanzia",
+      "cosa pensi",
+      "cosa pensate",
+      "che ne pensi",
+      "che ne pensate",
+      "sei felice",
+      "siete felice",
+      "come stai",
+      "come state",
+      "preferit",
+      "musica",
+      "leggi",
+      "leggete",
+      "sogno",
+      "sogni",
+      "sognate",
+      "sognato"
+    ],
+    "PROFESSIONAL_QUESTION": [
+      "lavor",
+      "mestiere",
+      "servizio",
+      "compiti",
+      "mansion",
+      "da quanto tempo",
+      "stipendio",
+      "salario",
+      "paga",
+      "padrone",
+      "padrona",
+      "servitù",
+      "cuoca",
+      "argenteria",
+      "cantina",
+      "carbone",
+      "pulizie",
+      "orari",
+      "maggiordomo",
+      "cameriera"
+    ],
+    "INVESTIGATION": [
+      "morte",
+      "morto",
+      "morire",
+      "è morto",
+      "omicidio",
+      "delitto",
+      "veleno",
+      "boccetta",
+      "gocce",
+      "digitale",
+      "medicin",
+      "lettera",
+      "busta",
+      "cassetto",
+      "scrivania",
+      "martedì",
+      "mercoledì",
+      "notte",
+      "ieri",
+      "dov'eri",
+      "dove eri",
+      "dove eravate",
+      "dove vi trovavate",
+      "julian",
+      "nipote",
+      "testamento",
+      "eredit",
+      "denaro",
+      "soldi",
+      "debit",
+      "pryce",
+      "dottore",
+      "indagin",
+      "alibi",
+      "sarto",
+      "ricevut",
+      "j.c",
+      "coutts",
+      "tamigi",
+      "candela",
+      "che cosa avete visto",
+      "cosa hai visto",
+      "cosa avete visto",
+      "visto qualcosa",
+      "sentito qualcosa",
+      "hai visto",
+      "avete visto",
+      "nasconde"
+    ],
+    "SECRET_THREAT": [
+      "arrest",
+      "prigione",
+      "galera",
+      "forca",
+      "impicc",
+      "denunc",
+      "vi rovino",
+      "ti rovino",
+      "licenzi",
+      "sulla strada",
+      "scotland yard saprà",
+      "finirete male",
+      "finirai male",
+      "manette",
+      "in cella",
+      "impiccher"
+    ]
+  },
+  "kind_terms": [
+    "per favore",
+    "per piacere",
+    "vi prego",
+    "ti prego",
+    "grazie",
+    "scusa",
+    "scusate",
+    "scusami",
+    "scusatemi",
+    "perdona",
+    "con calma",
+    "non ti preoccupare",
+    "non vi preoccupate",
+    "non abbiate paura",
+    "non aver paura",
+    "tranquill",
+    "gentile"
+  ],
+  "other_character_terms": {
+    "arthur": [
+      "whitmore",
+      "arthur",
+      "maggiordomo"
+    ],
+    "eleanor": [
+      "eleanor",
+      "eleonor",
+      "cameriera",
+      "price"
+    ]
+  },
+  "requests": [
+    {
+      "kind": "wait_door",
+      "terms": [
+        "aspettatemi vicino alla porta",
+        "aspettami vicino alla porta",
+        "aspettatemi alla porta",
+        "aspettami alla porta",
+        "aspettate fuori",
+        "aspettami fuori",
+        "aspettatemi fuori",
+        "attendete alla porta",
+        "aspettate alla porta",
+        "aspettarmi vicino alla porta",
+        "aspettarmi alla porta",
+        "aspettare fuori",
+        "aspettare alla porta",
+        "attendermi"
+      ]
+    },
+    {
+      "kind": "call_other",
+      "terms": [
+        "chiamate la cameriera",
+        "chiama la cameriera",
+        "chiamate eleanor",
+        "chiama eleanor",
+        "chiamate il maggiordomo",
+        "chiama il maggiordomo",
+        "chiamate whitmore",
+        "chiama whitmore",
+        "chiamate mr whitmore",
+        "fate venire",
+        "fai venire",
+        "andate a chiamare",
+        "vai a chiamare",
+        "chiamare la cameriera",
+        "chiamare il maggiordomo",
+        "chiamare eleanor",
+        "chiamare whitmore",
+        "chiamare mr whitmore",
+        "chiamare miss price",
+        "far venire",
+        "farla venire",
+        "farlo venire"
+      ]
+    },
+    {
+      "kind": "approach",
+      "terms": [
+        "avvicinatevi",
+        "avvicinati",
+        "avvicinarvi",
+        "avvicinarti",
+        "venite qui",
+        "vieni qui",
+        "venite qua",
+        "vieni qua",
+        "venire qui",
+        "venite più vicino",
+        "vieni più vicino",
+        "fatevi più vicino",
+        "fatti più vicino",
+        "farvi più vicino"
+      ]
+    },
+    {
+      "kind": "leave",
+      "terms": [
+        "andatevene",
+        "vattene",
+        "andate via",
+        "vai via",
+        "lasciateci soli",
+        "lasciaci soli",
+        "lasciatemi solo",
+        "lasciami solo",
+        "lasciatemi sola",
+        "uscite",
+        "esci di qui",
+        "fuori di qui",
+        "potete andare",
+        "puoi andare",
+        "potete ritirarvi",
+        "lasciarci soli",
+        "lasciarci sole",
+        "lasciarmi solo",
+        "lasciarmi sola",
+        "andarvene",
+        "andartene",
+        "ritirarvi",
+        "uscire un momento"
+      ]
+    },
+    {
+      "kind": "unsupported",
+      "terms": [
+        "portatemi",
+        "portami",
+        "prendetemi",
+        "prendimi",
+        "sedetevi",
+        "siediti",
+        "accomodatevi",
+        "aprite",
+        "accendete",
+        "accendi",
+        "spegnete",
+        "chiudete la",
+        "chiudi la",
+        "mostratemi",
+        "fammi vedere",
+        "fatemi vedere",
+        "datemi",
+        "dammi",
+        "preparate",
+        "prepara un",
+        "versate",
+        "versami",
+        "suonate",
+        "suona",
+        "cantate",
+        "canta",
+        "ballate",
+        "balla",
+        "portarmi",
+        "prendermi",
+        "servirmi",
+        "prepararmi",
+        "farmi un tè",
+        "aprire la finestra",
+        "accendere"
+      ]
+    }
+  ],
+  "effects": {
+    "INSULT": {
+      "annoyance": 1,
+      "rapport": -2
+    },
+    "PROVOCATION": {
+      "annoyance": 1,
+      "rapport": -1
+    },
+    "ACCUSATION": {
+      "annoyance": 0,
+      "rapport": -1
+    },
+    "BLUFF": {
+      "annoyance": 0,
+      "rapport": 0
+    },
+    "FLIRT": {
+      "annoyance": 1,
+      "rapport": 0
+    },
+    "COMPLIMENT": {
+      "annoyance": -1,
+      "rapport": 1
+    },
+    "GREETING": {
+      "annoyance": 0,
+      "rapport": 0
+    },
+    "KIND": {
+      "annoyance": -1,
+      "rapport": 1
+    },
+    "SECRET_THREAT": {
+      "annoyance": 1,
+      "rapport": -1,
+      "suspicion": 1
+    },
+    "REPEATED": {
+      "annoyance": 1,
+      "rapport": 0
+    }
+  },
+  "annoyance_decay_seconds": 90,
+  "guidance": {
+    "GREETING": "Il detective ti saluta o si presenta: rispondi come faresti tu, in modo naturale.",
+    "SMALL_TALK": "Conversazione ordinaria: rispondi con naturalezza e con il tuo carattere. Il caso non c'entra e non devi tirarlo in ballo.",
+    "PERSONAL_QUESTION": "Domanda su di te: rispondi attingendo alla tua vita, ai tuoi ricordi, ai tuoi gusti e alle tue opinioni. Il caso non c'entra.",
+    "PROFESSIONAL_QUESTION": "Domanda sul tuo lavoro: parlane con competenza e con il tuo carattere. Il caso non c'entra.",
+    "HUMOUR": "Il detective scherza: stai al gioco oppure no, secondo il tuo umore e il tuo carattere.",
+    "COMPLIMENT": "Il detective ti fa un complimento: reagisci con naturalezza (piacere, imbarazzo, ironia, sufficienza), senza servilismo.",
+    "FLIRT": "Il detective fa un'allusione sentimentale o maliziosa: reagisci come la tua persona farebbe nel 1905 (stupore, imbarazzo, ironia, gelo). Non assecondarla.",
+    "INSULT": "Il detective ti ha insultato. Non dargli ragione, non scusarti, non giustificarti e non proclamare la tua onestà: reagisci secondo il tuo carattere e il tuo stato d'animo (ironia, gelo, orgoglio ferito, silenzio).",
+    "PROVOCATION": "Il detective ti provoca. Non abboccare per forza e non metterti a difendere la tua onestà: rispondi con il tuo carattere.",
+    "ACCUSATION": "Il detective insinua o accusa. Reagisci da persona vera: puoi ribattere, chiedere su che cosa si basa, irritarti, ironizzare. Niente formule sulla tua innocenza.",
+    "BLUFF": "Il detective afferma di sapere qualcosa, riferisce parole altrui o ti attribuisce cose che avresti detto. Controlla in ciò che hai già detto: conferma solo ciò che hai detto davvero, e non confermare nulla che non conosci per certo. Puoi chiedere dettagli, metterlo alla prova o restare sul vago.",
+    "CONTRADICTION": "Il detective ti mette davanti a una testimonianza reale che contraddice ciò che hai detto o taciuto.",
+    "EVIDENCE_PRESENTATION": "Il detective ti mette davanti a una prova concreta.",
+    "INVESTIGATION": "Domanda sul caso: rispondi in base a ciò che sai davvero e a ciò che hai già dichiarato.",
+    "SECRET_THREAT": "La domanda tocca da vicino ciò che preferisci tacere.",
+    "REQUEST": "Il detective ti chiede di fare qualcosa.",
+    "REPEATED": "Il detective ti ha già fatto questa domanda (%d volte prima d'ora). Puoi fargli notare che hai già risposto, o chiedergli che cosa non lo convince; resta coerente con ciò che hai detto, senza ripeterlo parola per parola.",
+    "UNKNOWN_ENTITY": "Se il detective nomina persone, luoghi o cose che non conosci, non fingere di conoscerle: chiedi chiarimenti o dillo.",
+    "HIDDEN": "Attenzione: la domanda tocca qualcosa che vuoi tenere nascosto. Non ammetterlo, nemmeno con un semplice sì: nega, minimizza o svia."
+  },
+  "places": {
+    "door": [
+      -232,
+      70
+    ],
+    "away": [
+      -232,
+      70
+    ]
+  },
+  "wait_seconds": {
+    "wait_door": 90,
+    "leave": 60,
+    "summoned": 25,
+    "refuse_after_end": 60
+  },
+  "case_intents": [
+    "INVESTIGATION",
+    "ACCUSATION",
+    "BLUFF",
+    "CONTRADICTION",
+    "EVIDENCE_PRESENTATION",
+    "SECRET_THREAT"
+  ],
+  "context": {
+    "_comment": "Which parts of the personal sheet the model receives for each primary intent. Identity (name, role, bio, personality, style) is always sent.",
+    "GREETING": [
+      "temperament",
+      "humour",
+      "concerns",
+      "relations"
+    ],
+    "SMALL_TALK": [
+      "temperament",
+      "humour",
+      "interests",
+      "dislikes",
+      "habits",
+      "opinions",
+      "concerns",
+      "relations"
+    ],
+    "PERSONAL_QUESTION": [
+      "temperament",
+      "education",
+      "social_background",
+      "humour",
+      "interests",
+      "dislikes",
+      "habits",
+      "memories",
+      "opinions",
+      "fears",
+      "ambitions",
+      "relations"
+    ],
+    "PROFESSIONAL_QUESTION": [
+      "temperament",
+      "education",
+      "humour",
+      "habits",
+      "opinions",
+      "concerns",
+      "relations"
+    ],
+    "HUMOUR": [
+      "temperament",
+      "humour",
+      "interests",
+      "opinions"
+    ],
+    "COMPLIMENT": [
+      "temperament",
+      "humour",
+      "relations",
+      "ambitions"
+    ],
+    "FLIRT": [
+      "temperament",
+      "humour",
+      "relations",
+      "social_background"
+    ],
+    "INSULT": [
+      "temperament",
+      "humour",
+      "dislikes"
+    ],
+    "PROVOCATION": [
+      "temperament",
+      "humour",
+      "dislikes",
+      "opinions"
+    ],
+    "REQUEST": [
+      "temperament",
+      "humour",
+      "relations"
+    ],
+    "INVESTIGATION": [
+      "temperament",
+      "humour",
+      "relations",
+      "habits"
+    ],
+    "ACCUSATION": [
+      "temperament",
+      "humour",
+      "relations"
+    ],
+    "BLUFF": [
+      "temperament",
+      "humour",
+      "relations"
+    ],
+    "CONTRADICTION": [
+      "temperament",
+      "relations"
+    ],
+    "EVIDENCE_PRESENTATION": [
+      "temperament",
+      "relations"
+    ],
+    "SECRET_THREAT": [
+      "temperament",
+      "fears",
+      "relations"
+    ],
+    "SITUATION": [
+      "temperament",
+      "humour",
+      "relations"
+    ]
+  },
+  "stock_phrases": [
+    "coscienza",
+    "non so niente",
+    "non so nient",
+    "non so altro",
+    "mi scuso",
+    "chiedo scusa",
+    "non ho nulla da nascondere",
+    "sono innocente",
+    "la mia innocenza",
+    "ho sempre servito",
+    "il mio dovere",
+    "con tutto il rispetto",
+    "se posso essere utile",
+    "posso aiutarvi in altro",
+    "c'è altro",
+    "sono timida",
+    "signore, signore",
+    "non è mia abitudine",
+    "non è la mia abitudine",
+    "sono un servitore devoto"
+  ],
+  "recent_questions": 3,
+  "recent_answers": 1,
+  "max_claims": 14,
+  "length_hints": [
+    "Questa volta basta pochissimo: una frase breve, anche solo poche parole.",
+    "Rispondi in una o due frasi.",
+    "Puoi dilungarti un poco, al massimo tre frasi, se hai qualcosa da raccontare."
+  ],
+  "json_schema": {
+    "type": "object",
+    "properties": {
+      "reply": {
+        "type": "string",
+        "minLength": 1
+      },
+      "claims": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "maxItems": 3
+      }
+    },
+    "required": [
+      "reply",
+      "claims"
+    ]
+  },
+  "shape_hints": [
+    "",
+    "",
+    "",
+    "Se ti viene naturale, ribatti con una domanda al detective.",
+    "Se ti va, aggiungi un commento tuo, un'osservazione o una battuta, invece di limitarti a rispondere.",
+    "Comincia da ciò che ti preme di più, non dalla domanda."
+  ],
+  "repetition": {
+    "_comment": "Character-line repetition filter. content_mode 0 = VIII-0B rule (all words, whole history); 1 = VIII-0C rule (content words, recent window, identical sentences anywhere). retry 1 = when everything is a repeat, one hidden retry before the authored evasion.",
+    "content_mode": 1,
+    "retry": 1,
+    "window": 24,
+    "opening_window": 8,
+    "jaccard": 0.6,
+    "min_content_words": 3
+  },
+  "required": {
+    "_comment": "A revelation authorised only by the character's state (no evidence or testimony event) is forced when the line scores at least min_score_without_evidence (its topics + convey words), or 1 in a pressing line. 1 = VIII-0B behaviour.",
+    "min_score_without_evidence": 2,
+    "pressing_intents": [
+      "ACCUSATION",
+      "CONTRADICTION",
+      "EVIDENCE_PRESENTATION",
+      "SECRET_THREAT"
+    ]
+  }
+}

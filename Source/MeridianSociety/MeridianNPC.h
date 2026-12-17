@@ -103,4 +103,8 @@ private:
     FString ReportWhat;
     float ReportDelay = -1.f;
     ENpcMode BeforeListen = ENpcMode::Routine;
+    /** One warning per opening of the drawer; one request to step aside. Reset when the drawer is closed. */
+    bool bDrawerWarned = false, bAskedAside = false;
+    int32 CloseTries = 0;
+    bool PlayerBlocksDrawer(const FVector& DrawerFront) const;
 };

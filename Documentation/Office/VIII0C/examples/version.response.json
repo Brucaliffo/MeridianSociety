@@ -1,0 +1,14 @@
+{
+  "api_version": "0.1.0-preliminary",
+  "data_version": "c3a91f07e25b4d18",
+  "data_files": {
+    "Characters.json": "5e0b7a2c91d4f336",
+    "Conversation.json": "0f4c2a9d7e81b5a2",
+    "Objects.json": "a17d03be4c9f2e60",
+    "AIConfig.json": "4b8e61f2d0c37a95"
+  },
+  "state_version": 1,
+  "build": "b0c6215+dirty",
+  "engine": "5.9",
+  "phase": 1
+}

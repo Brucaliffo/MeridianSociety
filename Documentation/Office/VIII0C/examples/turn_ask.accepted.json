@@ -1,0 +1,30 @@
+{
+  "turn_id": "t0001",
+  "session_id": "s01",
+  "request_id": 1,
+  "to": "arthur",
+  "say": "Da quanto tempo servite in questa casa?",
+  "status": "streaming",
+  "intent": {
+    "primary": "PROFESSIONAL_QUESTION",
+    "all": ["PROFESSIONAL_QUESTION"],
+    "describe": "PROFESSIONAL_QUESTION",
+    "kind": false,
+    "case": false,
+    "request_kind": null,
+    "other": "",
+    "repeats": 0,
+    "secret_topics": []
+  },
+  "mood_before": { "annoyance": 0, "trust": 0, "suspicion": 0, "mood_text": "cortese e padrone di sé", "rapport_text": "cortese con riserbo" },
+  "mood_after_intent": { "annoyance": 0, "trust": 0, "suspicion": 0, "mood_text": "cortese e padrone di sé", "rapport_text": "cortese con riserbo" },
+  "request": null,
+  "ends_conversation": false,
+  "profile": "conversation",
+  "required_fact": null,
+  "revealable": [],
+  "deception": false,
+  "stream_url": "/v1/sessions/s01/turns/t0001/stream",
+  "events_url": "/v1/sessions/s01/turns/t0001/events",
+  "data_version": "c3a91f07e25b4d18"
+}

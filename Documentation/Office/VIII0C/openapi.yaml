@@ -1,0 +1,1636 @@
+openapi: 3.1.0
+info:
+  title: Meridian AI Director - Agent Studio API
+  version: 0.1.0-preliminary
+  summary: Loopback API that exposes the game's own AI Director to Meridian Agent Studio.
+  description: |
+    Preliminary contract (Phase VIII-0C). The server is the game's AMeridianAIDirector running headless
+    (phase 1: one Unreal -nullrhi process per session) or the extracted MeridianAICore host (phase 2).
+    The Studio never builds prompts or validates model output itself: every decision comes from the game code.
+
+    Field names follow the game's own serialisation (state.json, events.jsonl, metrics export).
+    `x-cpp` gives the C++ source of a field. `x-phase` marks endpoints that are not available in phase 1.
+
+    Transport rules: bind 127.0.0.1 only; requests whose Host header is not 127.0.0.1:<port> or
+    localhost:<port> are rejected with 403; optional bearer token; JSON bodies up to 256 KiB.
+    Errors use application/problem+json.
+  license:
+    name: Internal - The Meridian Society
+servers:
+  - url: http://127.0.0.1:18101/v1
+    description: Phase 1 headless session process (port chosen by the session broker)
+security:
+  - {}
+  - bearerToken: []
+tags:
+  - name: system
+  - name: definitions
+  - name: sessions
+  - name: turns
+  - name: state
+  - name: world
+  - name: inspection
+  - name: metrics
+paths:
+  /health:
+    get:
+      tags: [system]
+      operationId: getHealth
+      summary: Process, LLM server and session capacity.
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Health' }
+  /version:
+    get:
+      tags: [system]
+      operationId: getVersion
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Version' }
+  /models:
+    get:
+      tags: [system]
+      operationId: listModels
+      summary: Models declared in AIConfig.json and the one the attached llama-server serves.
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [active, models]
+                properties:
+                  active: { type: string, examples: [qwen3-8b] }
+                  models:
+                    type: array
+                    items: { $ref: '#/components/schemas/ModelInfo' }
+  /experiments:
+    get:
+      tags: [system]
+      operationId: listExperiments
+      summary: Generation experiments (AIConfig.experiments), selectable per session.
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                additionalProperties:
+                  type: object
+                  description: The experiment block as in AIConfig.json (all / conversation / testimony / reaction / structured_output).
+  /admin/model:
+    post:
+      tags: [system]
+      operationId: switchModel
+      summary: Restart the shared llama-server with another model (AMeridianAIDirector::SwitchModel). Affects every session.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [model]
+              properties:
+                model: { type: string, examples: [qwen3-8b] }
+      responses:
+        '202': { description: Restart started; poll /health until llm_state is READY. }
+        '409': { $ref: '#/components/responses/Problem' }
+  /characters:
+    get:
+      tags: [definitions]
+      operationId: listCharacters
+      summary: Character definitions as loaded by the Director (FAICharacterDef).
+      parameters:
+        - $ref: '#/components/parameters/Overlay'
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [data_version, setting, characters]
+                properties:
+                  data_version: { type: string }
+                  setting: { type: string }
+                  characters:
+                    type: array
+                    items: { $ref: '#/components/schemas/CharacterDef' }
+  /characters/{characterId}:
+    get:
+      tags: [definitions]
+      operationId: getCharacter
+      parameters:
+        - $ref: '#/components/parameters/CharacterId'
+        - $ref: '#/components/parameters/Overlay'
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/CharacterDef' }
+        '404': { $ref: '#/components/responses/Problem' }
+  /facts:
+    get:
+      tags: [definitions]
+      operationId: listFacts
+      parameters:
+        - $ref: '#/components/parameters/Overlay'
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: array
+                items: { $ref: '#/components/schemas/Fact' }
+  /objects:
+    get:
+      tags: [definitions]
+      operationId: listObjects
+      summary: Objects, verbs and action rules (Objects.json) - the vocabulary of /actions and /evidence.
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  verbs:
+                    type: array
+                    items:
+                      type: object
+                      properties:
+                        id: { type: string, examples: [usa] }
+                        label: { type: string, examples: [Usa con] }
+                  perception_verbs:
+                    type: array
+                    items: { type: string }
+                  objects:
+                    type: array
+                    items: { $ref: '#/components/schemas/ObjectDef' }
+                  actions:
+                    type: array
+                    items: { $ref: '#/components/schemas/ActionRule' }
+  /intents:
+    get:
+      tags: [definitions]
+      operationId: listIntents
+      summary: Intent catalogue from Conversation.json (priority, case intents, request kinds, mood effects).
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/IntentCatalog' }
+  /data/overlays:
+    post:
+      tags: [definitions]
+      operationId: createOverlay
+      summary: Store an edited copy of the four data files under Saved/AgentStudio/overlays/<id>/ (never writes Content/).
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/OverlayCreate' }
+      responses:
+        '201':
+          description: Created
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Overlay' }
+        '413': { $ref: '#/components/responses/Problem' }
+  /data/overlays/{overlayId}/validate:
+    post:
+      tags: [definitions]
+      operationId: validateOverlay
+      summary: Load the overlay with the real LoadData and report reference errors.
+      parameters:
+        - name: overlayId
+          in: path
+          required: true
+          schema: { type: string }
+      responses:
+        '200':
+          description: Validation report
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [ok, data_version, errors, warnings]
+                properties:
+                  ok: { type: boolean }
+                  data_version: { type: string }
+                  errors:
+                    type: array
+                    items: { type: string }
+                  warnings:
+                    type: array
+                    items: { type: string }
+  /sessions:
+    get:
+      tags: [sessions]
+      operationId: listSessions
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: array
+                items: { $ref: '#/components/schemas/Session' }
+    post:
+      tags: [sessions]
+      operationId: createSession
+      summary: Create an isolated session (phase 1 - one headless process and one slot directory per session).
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/SessionCreate' }
+      responses:
+        '201':
+          description: Created
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Session' }
+        '409': { $ref: '#/components/responses/Problem' }
+        '404': { $ref: '#/components/responses/Problem' }
+  /sessions/{sessionId}:
+    parameters:
+      - $ref: '#/components/parameters/SessionId'
+    get:
+      tags: [sessions]
+      operationId: getSession
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Session' }
+        '404': { $ref: '#/components/responses/Problem' }
+    delete:
+      tags: [sessions]
+      operationId: deleteSession
+      summary: Flush and close the session (EndPlay writes state and events). The slot directory is kept.
+      responses:
+        '204': { description: Closed }
+  /sessions/{sessionId}/reset:
+    post:
+      tags: [sessions]
+      operationId: resetSession
+      summary: AMeridianAIDirector::ResetSlot - authored initial state, empty cache and event log.
+      parameters:
+        - $ref: '#/components/parameters/SessionId'
+      responses:
+        '200':
+          description: Reset done
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/WorldState' }
+        '409': { $ref: '#/components/responses/Problem' }
+  /sessions/{sessionId}/save:
+    post:
+      tags: [sessions]
+      operationId: saveSession
+      summary: AMeridianAIDirector::SaveNow - state.json, cache.json, events.jsonl in the slot directory.
+      parameters:
+        - $ref: '#/components/parameters/SessionId'
+      responses:
+        '200':
+          description: Saved
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [slot, slot_dir, saved]
+                properties:
+                  slot: { type: string }
+                  slot_dir: { type: string }
+                  saved: { type: string, format: date-time }
+  /sessions/{sessionId}/clock:
+    post:
+      tags: [sessions]
+      operationId: advanceClock
+      summary: Advance the session clock (annoyance decay, refusal window). Requires the injectable clock.
+      x-phase: 2
+      parameters:
+        - $ref: '#/components/parameters/SessionId'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [advance_s]
+              properties:
+                advance_s: { type: number, minimum: 0 }
+      responses:
+        '200': { description: Advanced }
+        '501': { $ref: '#/components/responses/Problem' }
+  /sessions/{sessionId}/stage:
+    put:
+      tags: [world]
+      operationId: setStage
+      summary: Place the detective and the characters (TeleportPlayer, AMeridianNPCController::Place). Same arrays as Tests/*.json.
+      parameters:
+        - $ref: '#/components/parameters/SessionId'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/Stage' }
+      responses:
+        '200': { description: Placed }
+  /sessions/{sessionId}/conversation:
+    parameters:
+      - $ref: '#/components/parameters/SessionId'
+    post:
+      tags: [turns]
+      operationId: beginConversation
+      summary: BeginConversation(to). Optional - POST /turns begins it automatically.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [to]
+              properties:
+                to: { $ref: '#/components/schemas/CharacterId' }
+      responses:
+        '200': { description: Talking }
+        '404': { $ref: '#/components/responses/Problem' }
+    delete:
+      tags: [turns]
+      operationId: endConversation
+      summary: EndConversation().
+      responses:
+        '204': { description: Ended }
+  /sessions/{sessionId}/turns:
+    parameters:
+      - $ref: '#/components/parameters/SessionId'
+    get:
+      tags: [turns]
+      operationId: listTurns
+      responses:
+        '200':
+          description: Turns of this session, oldest first.
+          content:
+            application/json:
+              schema:
+                type: array
+                items: { $ref: '#/components/schemas/TurnResult' }
+    post:
+      tags: [turns]
+      operationId: ask
+      summary: The detective speaks (AMeridianAIDirector::Ask), or a character reacts to a situation (NpcSpeak).
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/TurnRequest' }
+      responses:
+        '202':
+          description: Accepted. Decisions taken before the model speaks are already known.
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/TurnAccepted' }
+        '400': { $ref: '#/components/responses/Problem' }
+        '404': { $ref: '#/components/responses/Problem' }
+        '409': { $ref: '#/components/responses/Problem' }
+  /sessions/{sessionId}/turns/{turnId}:
+    get:
+      tags: [turns]
+      operationId: getTurn
+      summary: The turn record (complete when status is done).
+      parameters:
+        - $ref: '#/components/parameters/SessionId'
+        - $ref: '#/components/parameters/TurnId'
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/TurnResult' }
+        '404': { $ref: '#/components/responses/Problem' }
+  /sessions/{sessionId}/turns/{turnId}/stream:
+    get:
+      tags: [turns]
+      operationId: streamTurn
+      summary: Server-sent events with validated sentences only. Each SSE `event:` name equals TurnEvent.type, `data:` is the TurnEvent JSON, `id:` is TurnEvent.n.
+      parameters:
+        - $ref: '#/components/parameters/SessionId'
+        - $ref: '#/components/parameters/TurnId'
+        - name: Last-Event-ID
+          in: header
+          required: false
+          schema: { type: integer }
+      responses:
+        '200':
+          description: SSE stream
+          content:
+            text/event-stream:
+              schema:
+                type: string
+                description: 'Each event: "event: <type>\nid: <n>\ndata: <TurnEvent JSON>\n\n".'
+              x-event-schema: { $ref: '#/components/schemas/TurnEvent' }
+  /sessions/{sessionId}/turns/{turnId}/events:
+    get:
+      tags: [turns]
+      operationId: pollTurnEvents
+      summary: Long-poll equivalent of /stream (same TurnEvent objects). Waits up to wait_ms for events with n > after.
+      parameters:
+        - $ref: '#/components/parameters/SessionId'
+        - $ref: '#/components/parameters/TurnId'
+        - name: after
+          in: query
+          schema: { type: integer, default: 0 }
+        - name: wait_ms
+          in: query
+          schema: { type: integer, default: 15000, maximum: 30000 }
+      responses:
+        '200':
+          description: Events (possibly empty on timeout)
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [events, done]
+                properties:
+                  events:
+                    type: array
+                    items: { $ref: '#/components/schemas/TurnEvent' }
+                  done: { type: boolean }
+  /sessions/{sessionId}/turns/{turnId}/raw:
+    get:
+      tags: [inspection]
+      operationId: streamTurnRaw
+      summary: Debug only - raw model deltas (FLLMEvent Delta), unvalidated, as SSE events named raw_delta. Never show to a playtester as the character.
+      parameters:
+        - $ref: '#/components/parameters/SessionId'
+        - $ref: '#/components/parameters/TurnId'
+      responses:
+        '200':
+          description: SSE stream of raw deltas
+          content:
+            text/event-stream:
+              schema: { type: string }
+              x-event-schema: { $ref: '#/components/schemas/RawDelta' }
+  /sessions/{sessionId}/turns/{turnId}/prompt:
+    get:
+      tags: [inspection]
+      operationId: getTurnPrompt
+      summary: Trace of what was actually sent for this turn (captured at submission; no prompt is rebuilt).
+      parameters:
+        - $ref: '#/components/parameters/SessionId'
+        - $ref: '#/components/parameters/TurnId'
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/PromptTrace' }
+  /sessions/{sessionId}/prompts/preview:
+    post:
+      tags: [inspection]
+      operationId: previewPrompt
+      summary: Dry run of Ask - ClassifyIntent, ApplyIntent, DecideRequest, BuildCharacterPrompt, MakeRequest on the live state, then the state is restored. Nothing is sent to the model.
+      parameters:
+        - $ref: '#/components/parameters/SessionId'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [to, say]
+              properties:
+                to: { $ref: '#/components/schemas/CharacterId' }
+                say: { type: string, minLength: 1 }
+      responses:
+        '200':
+          description: The prompt that would be sent now
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/PromptTrace' }
+  /sessions/{sessionId}/intent:
+    post:
+      tags: [inspection]
+      operationId: classifyIntent
+      summary: ClassifyIntent only (const, no side effects).
+      parameters:
+        - $ref: '#/components/parameters/SessionId'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [to, say]
+              properties:
+                to: { $ref: '#/components/schemas/CharacterId' }
+                say: { type: string }
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Intent' }
+  /sessions/{sessionId}/validate:
+    post:
+      tags: [inspection]
+      operationId: validateSentence
+      summary: Run the output filter of the current context on a sentence (Violates, IsRepeat, stock phrases).
+      parameters:
+        - $ref: '#/components/parameters/SessionId'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [to, sentence]
+              properties:
+                to: { $ref: '#/components/schemas/CharacterId' }
+                sentence: { type: string }
+                question:
+                  type: string
+                  description: Question the forbidden list is computed for (default - the last question asked).
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/ValidateResult' }
+  /sessions/{sessionId}/characters/{characterId}/state:
+    get:
+      tags: [state]
+      operationId: getCharacterState
+      parameters:
+        - $ref: '#/components/parameters/SessionId'
+        - $ref: '#/components/parameters/CharacterId'
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/CharacterState' }
+        '404': { $ref: '#/components/responses/Problem' }
+  /sessions/{sessionId}/characters/{characterId}/memory:
+    get:
+      tags: [state]
+      operationId: getCharacterMemory
+      parameters:
+        - $ref: '#/components/parameters/SessionId'
+        - $ref: '#/components/parameters/CharacterId'
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Memory' }
+        '404': { $ref: '#/components/responses/Problem' }
+  /sessions/{sessionId}/world:
+    get:
+      tags: [world]
+      operationId: getWorld
+      parameters:
+        - $ref: '#/components/parameters/SessionId'
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/WorldState' }
+  /sessions/{sessionId}/actions:
+    post:
+      tags: [world]
+      operationId: playerAction
+      summary: A detective action from the finite catalogue (AMeridianAIDirector::PlayerVerb).
+      parameters:
+        - $ref: '#/components/parameters/SessionId'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/ActionRequest' }
+      responses:
+        '200':
+          description: Applied or refused (refusal is not an error)
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/ActionResult' }
+  /sessions/{sessionId}/evidence:
+    post:
+      tags: [world]
+      operationId: presentEvidence
+      summary: Show an item to a character - the action "usa <character> <item>" (e.g. letter_shown_to_arthur).
+      parameters:
+        - $ref: '#/components/parameters/SessionId'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [item, to]
+              properties:
+                item: { type: string, examples: [letter] }
+                to: { $ref: '#/components/schemas/CharacterId' }
+      responses:
+        '200':
+          description: Applied or refused
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/ActionResult' }
+  /sessions/{sessionId}/inventory:
+    post:
+      tags: [world]
+      operationId: inventoryPreset
+      summary: Test presets that exist in the dialogue suite (take_letter = MeridianAIScenarios.cpp take_letter step).
+      parameters:
+        - $ref: '#/components/parameters/SessionId'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [preset]
+              properties:
+                preset:
+                  type: string
+                  enum: [take_letter]
+      responses:
+        '200':
+          description: Applied
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/WorldState' }
+  /sessions/{sessionId}/events:
+    parameters:
+      - $ref: '#/components/parameters/SessionId'
+    get:
+      tags: [world]
+      operationId: listEvents
+      summary: The chronological log (FAIEvent), same objects as events.jsonl.
+      parameters:
+        - name: after_seq
+          in: query
+          schema: { type: integer, default: 0 }
+        - name: type
+          in: query
+          schema: { $ref: '#/components/schemas/EventType' }
+        - name: actor
+          in: query
+          schema: { type: string }
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: array
+                items: { $ref: '#/components/schemas/Event' }
+    post:
+      tags: [world]
+      operationId: simulateEvent
+      summary: Simulate an event through the real code path (action, npc, inform, speak) or inject a raw one (marked STUDIO_INJECT).
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/EventSimulation' }
+      responses:
+        '200':
+          description: Events recorded as a consequence
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [recorded]
+                properties:
+                  result:
+                    type: string
+                    description: For kind=npc, the ENpcAction result.
+                    enum: [Done, Refused, LetterPresent, LetterMissing, DrawerWasOpen]
+                  turn_id:
+                    type: string
+                    description: For kind=speak, the reaction turn (stream it like a question turn).
+                  recorded:
+                    type: array
+                    items: { $ref: '#/components/schemas/Event' }
+                  state_diff: { $ref: '#/components/schemas/StateDiff' }
+  /sessions/{sessionId}/metrics:
+    get:
+      tags: [metrics]
+      operationId: getMetrics
+      parameters:
+        - $ref: '#/components/parameters/SessionId'
+      responses:
+        '200':
+          description: Same structure as Saved/AISandbox/metrics/*.json (ExportMetrics), without writing a file.
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/MetricsReport' }
+  /sessions/{sessionId}/metrics/export:
+    post:
+      tags: [metrics]
+      operationId: exportMetrics
+      summary: AMeridianAIDirector::ExportMetrics(tag) - writes .json and .csv under Saved/AISandbox/metrics.
+      parameters:
+        - $ref: '#/components/parameters/SessionId'
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                tag: { type: string }
+      responses:
+        '200':
+          description: Written
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [base]
+                properties:
+                  base: { type: string, description: 'Path without extension.' }
+  /sessions/{sessionId}/transcript:
+    get:
+      tags: [metrics]
+      operationId: exportTranscript
+      parameters:
+        - $ref: '#/components/parameters/SessionId'
+        - name: format
+          in: query
+          schema:
+            type: string
+            enum: [json, jsonl, markdown, dialogue-test]
+            default: json
+        - name: character
+          in: query
+          schema: { $ref: '#/components/schemas/CharacterId' }
+      responses:
+        '200':
+          description: Conversation export. dialogue-test produces a file in the Content/MeridianAI/Tests format (to, say, expect).
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Transcript' }
+            application/x-ndjson:
+              schema: { type: string }
+            text/markdown:
+              schema: { type: string }
+components:
+  securitySchemes:
+    bearerToken:
+      type: http
+      scheme: bearer
+      description: Optional. Enabled with -MeridianStudioToken; the token is read from Saved/AgentStudio/token.
+  parameters:
+    SessionId:
+      name: sessionId
+      in: path
+      required: true
+      schema: { type: string, examples: [s01] }
+    TurnId:
+      name: turnId
+      in: path
+      required: true
+      schema: { type: string, examples: [t0007] }
+    CharacterId:
+      name: characterId
+      in: path
+      required: true
+      schema: { $ref: '#/components/schemas/CharacterId' }
+    Overlay:
+      name: overlay
+      in: query
+      required: false
+      description: Data overlay id; default is Content/MeridianAI.
+      schema: { type: string }
+  responses:
+    Problem:
+      description: Error
+      content:
+        application/problem+json:
+          schema: { $ref: '#/components/schemas/Problem' }
+  schemas:
+    CharacterId:
+      type: string
+      description: Character id from Characters.json.
+      examples: [arthur, eleanor]
+    FactId:
+      type: string
+      description: Fact id from Characters.json facts, or a dynamic fact (dyn:letter_missing, dyn:informed:<from>).
+      examples: [F_letter_exists, F_saw_arthur_drawer, dyn:letter_missing]
+    Source:
+      type: string
+      description: EAISource names (AISourceName). STUDIO_INJECT only on injected events.
+      enum: [PREGENERATED, CACHE, PREFETCH, LIVE_LLM, FALLBACK, STUDIO_INJECT]
+    IntentName:
+      type: string
+      enum: [EVIDENCE_PRESENTATION, INSULT, CONTRADICTION, BLUFF, ACCUSATION, REQUEST, SECRET_THREAT, INVESTIGATION, FLIRT, PROVOCATION, COMPLIMENT, HUMOUR, GREETING, PERSONAL_QUESTION, PROFESSIONAL_QUESTION, SMALL_TALK, SITUATION, REPEATED]
+    RequestKind:
+      type: string
+      description: Conversation.json requests[].kind.
+      enum: [approach, wait_door, call_other, leave, unsupported]
+    EventType:
+      type: string
+      enum: [session, decision, action, action_refused, object_change, description, prefetch, dialogue_start, dialogue_end, dialogue_q, dialogue_a, testimony, confession, pressure, confrontation, npc_speech, npc_action, npc_action_refused, knowledge, inform, request_done, conversation_ended]
+    Problem:
+      type: object
+      required: [type, title, status, code]
+      properties:
+        type: { type: string, format: uri-reference }
+        title: { type: string }
+        status: { type: integer }
+        detail: { type: string }
+        instance: { type: string }
+        code:
+          type: string
+          enum: [session_not_found, character_not_found, turn_not_found, turn_in_progress, empty_question, invalid_action, model_mismatch, llm_unavailable, data_invalid, slot_not_found, session_limit, not_implemented_in_phase, unauthorized, forbidden_host, payload_too_large]
+    Health:
+      type: object
+      required: [status, llm_state, headless, sessions, max_sessions]
+      properties:
+        status: { type: string, enum: [ok, degraded] }
+        llm_state:
+          type: string
+          enum: [DISABLED, LOADING, READY, ERROR]
+          x-cpp: FMeridianLLM::GetState
+        llm_message: { type: string, x-cpp: FMeridianLLM::StateText }
+        model_id: { type: string, x-cpp: AMeridianAIDirector::ModelId }
+        model_label: { type: string, x-cpp: AMeridianAIDirector::ModelLabel }
+        llm_attached: { type: boolean, description: 'True when the process uses an existing llama-server (attach mode).' }
+        llm_port: { type: integer }
+        llm_slot: { type: integer, description: "id_slot used for this session's urgent requests." }
+        server_pid: { type: integer, x-cpp: FMeridianLLM::ServerPid }
+        model_load_s: { type: number, x-cpp: FMeridianLLM::LoadSeconds }
+        queued_urgent: { type: integer }
+        queued_prefetch: { type: integer }
+        pending_urgent: { type: integer, x-cpp: AMeridianAIDirector::PendingUrgent }
+        headless: { type: boolean }
+        renderer: { type: string, examples: [null-rhi] }
+        sessions: { type: integer }
+        max_sessions: { type: integer, description: '1 in phase 1.' }
+        uptime_s: { type: number }
+        ue_ram_mb: { type: number, x-cpp: FSys::UeRamMB }
+    Version:
+      type: object
+      required: [api_version, data_version, state_version]
+      properties:
+        api_version: { type: string, examples: [0.1.0-preliminary] }
+        data_version: { type: string, description: 'CityHash64 of the four data files as loaded.' }
+        data_files:
+          type: object
+          additionalProperties: { type: string }
+        state_version: { type: integer, description: 'state.json "version".' }
+        build: { type: string, description: 'git commit and dirty flag of the binary.' }
+        engine: { type: string, examples: ['5.9'] }
+        phase: { type: integer, enum: [1, 2] }
+    ModelInfo:
+      type: object
+      required: [id, file, label]
+      properties:
+        id: { type: string }
+        file: { type: string }
+        label: { type: string }
+        served: { type: boolean }
+    Reveal:
+      type: object
+      x-cpp: FAIReveal
+      required: [fact]
+      properties:
+        fact: { $ref: '#/components/schemas/FactId' }
+        event: { type: string }
+        topics:
+          type: array
+          items: { type: string }
+        trust_min: { type: integer }
+        suspicion_min: { type: integer }
+    Pressure:
+      type: object
+      x-cpp: FAIPressure
+      properties:
+        terms:
+          type: array
+          items: { type: string }
+        requires_conveyed: { $ref: '#/components/schemas/FactId' }
+        requires_item: { type: string }
+        event: { type: string }
+        suspicion: { type: integer }
+    CharacterDef:
+      type: object
+      x-cpp: FAICharacterDef
+      description: Keys as in Characters.json. Routine/spawn are included for completeness; they only matter with a world.
+      required: [id, name, short, role, knows, secrets]
+      properties:
+        id: { $ref: '#/components/schemas/CharacterId' }
+        name: { type: string }
+        short: { type: string }
+        role: { type: string }
+        bio: { type: string }
+        personality: { type: string }
+        style: { type: string }
+        relationship: { type: string }
+        emotion: { type: string }
+        temperament: { type: string }
+        education: { type: string }
+        social_background: { type: string }
+        humour: { type: string }
+        goals: { type: array, items: { type: string } }
+        knows: { type: array, items: { $ref: '#/components/schemas/FactId' } }
+        secrets: { type: array, items: { $ref: '#/components/schemas/FactId' } }
+        beliefs: { type: array, items: { type: string } }
+        interests: { type: array, items: { type: string } }
+        dislikes: { type: array, items: { type: string } }
+        habits: { type: array, items: { type: string } }
+        memories: { type: array, items: { type: string } }
+        opinions: { type: array, items: { type: string } }
+        fears: { type: array, items: { type: string } }
+        ambitions: { type: array, items: { type: string } }
+        concerns: { type: array, items: { type: string } }
+        case_concerns: { type: array, items: { type: string } }
+        case_goals: { type: array, items: { type: string } }
+        relations:
+          type: object
+          additionalProperties: { type: string }
+        annoyance_stages:
+          type: array
+          items: { type: string }
+          description: Index = annoyance 0..5.
+        rapport_stages:
+          type: array
+          items: { type: string }
+          description: Index = trust + 1.
+        stays_while_secret: { type: string }
+        reveal:
+          type: array
+          items: { $ref: '#/components/schemas/Reveal' }
+        pressure:
+          type: array
+          items: { $ref: '#/components/schemas/Pressure' }
+        situations:
+          type: object
+          additionalProperties: { type: string }
+        lines:
+          type: object
+          additionalProperties: { type: string }
+        routine:
+          type: array
+          items:
+            type: object
+            properties:
+              pos: { type: array, items: { type: number } }
+              yaw: { type: number }
+              dwell: { type: number }
+              activity: { type: string }
+              action: { type: string }
+        spawn: { type: array, items: { type: number } }
+        spawn_yaw: { type: number }
+        height: { type: number }
+        speed: { type: number }
+    Fact:
+      type: object
+      x-cpp: FAIFact
+      required: [id, text]
+      properties:
+        id: { $ref: '#/components/schemas/FactId' }
+        text: { type: string }
+        leak_terms: { type: array, items: { type: string } }
+        topics: { type: array, items: { type: string } }
+        convey: { type: array, items: { type: string } }
+        contradicts: { type: array, items: { type: string } }
+        admission: { type: string }
+    ObjectDef:
+      type: object
+      x-cpp: FAIObjectDef
+      properties:
+        id: { type: string, examples: [drawer, letter, arthur] }
+        name: { type: string }
+        prompt: { type: string }
+        character: { type: string }
+        verbs: { type: array, items: { type: string } }
+        depends: { type: array, items: { type: string } }
+        initial: { type: array, items: { type: string } }
+        inventory: { type: boolean }
+    ActionRule:
+      type: object
+      x-cpp: FAIActionRule
+      properties:
+        verb: { type: string }
+        object: { type: string }
+        item: { type: string }
+        label: { type: string }
+        event: { type: string, examples: [letter_shown_to_arthur] }
+        text: { type: string }
+        then: { type: string }
+        give: { type: string }
+        take: { type: string }
+        public: { type: string }
+        if: { type: array, items: { type: string } }
+        set: { type: array, items: { type: string } }
+        clear: { type: array, items: { type: string } }
+        noise: { type: number }
+        suspicious: { type: boolean }
+    IntentCatalog:
+      type: object
+      properties:
+        priority: { type: array, items: { $ref: '#/components/schemas/IntentName' } }
+        case_intents: { type: array, items: { $ref: '#/components/schemas/IntentName' } }
+        request_kinds: { type: array, items: { $ref: '#/components/schemas/RequestKind' } }
+        effects:
+          type: object
+          additionalProperties:
+            type: object
+            properties:
+              annoyance: { type: integer }
+              rapport: { type: integer }
+              suspicion: { type: integer }
+    OverlayCreate:
+      type: object
+      required: [files]
+      properties:
+        base_data_version: { type: string, description: 'data_version the edit started from.' }
+        note: { type: string }
+        files:
+          type: object
+          description: Complete JSON documents. Missing files are copied from Content/MeridianAI.
+          properties:
+            Characters: { type: object }
+            Conversation: { type: object }
+            Objects: { type: object }
+            AIConfig: { type: object }
+    Overlay:
+      type: object
+      required: [id, data_version, path]
+      properties:
+        id: { type: string }
+        data_version: { type: string }
+        path: { type: string }
+        created: { type: string, format: date-time }
+    SessionCreate:
+      type: object
+      properties:
+        label: { type: string }
+        seed:
+          type: integer
+          description: -MeridianSeed. Omit for AIConfig generation.seed (-1 = random per session).
+        experiment:
+          type: string
+          description: -MeridianGen; key of AIConfig.experiments; empty = shipped profiles.
+          default: ''
+        model:
+          type: string
+          description: Must equal the attached server's model in phase 1 (else 409 model_mismatch).
+        data_overlay: { type: string }
+        from_slot:
+          type: string
+          description: Start from a saved slot (state.json, cache.json, events.jsonl).
+        copy_slot:
+          type: boolean
+          default: true
+          description: Work on a copy of from_slot so baselines are never modified.
+        stage: { $ref: '#/components/schemas/Stage' }
+        options:
+          type: object
+          properties:
+            prefetch: { type: boolean, default: false }
+            structured_output:
+              type: boolean
+              description: Informational - structured output is controlled by the experiment (no_json disables it).
+            no_llm:
+              type: boolean
+              default: false
+              description: -MeridianNoLLM; every line comes from fallbacks and authored admissions.
+    Session:
+      type: object
+      required: [id, slot, status]
+      properties:
+        id: { type: string }
+        label: { type: string }
+        slot: { type: string, examples: [studio_s01] }
+        slot_dir: { type: string }
+        status: { type: string, enum: [starting, ready, busy, closing, failed] }
+        api_base: { type: string, examples: ['http://127.0.0.1:18101/v1'] }
+        pid: { type: integer }
+        seed: { type: integer, x-cpp: AMeridianAIDirector::BaseSeed }
+        experiment: { type: string, x-cpp: AMeridianAIDirector::GenExperiment }
+        model_id: { type: string }
+        data_version: { type: string }
+        data_overlay: { type: string }
+        talking: { type: string, x-cpp: AMeridianAIDirector::Talking }
+        startup_ms: { type: number }
+        created: { type: string, format: date-time }
+    Stage:
+      type: object
+      description: Same arrays as Content/MeridianAI/Tests/*.json - player [x, y, yaw, pitch], place {id - [x, y, yaw]} in cm/degrees.
+      properties:
+        player:
+          type: array
+          items: { type: number }
+          minItems: 4
+          maxItems: 4
+        place:
+          type: object
+          additionalProperties:
+            type: array
+            items: { type: number }
+            minItems: 3
+            maxItems: 3
+    TurnRequest:
+      type: object
+      required: [to]
+      properties:
+        to: { $ref: '#/components/schemas/CharacterId' }
+        say:
+          type: string
+          description: The detective's line. Omit and give situation for a spontaneous reaction (NpcSpeak).
+        situation:
+          type: string
+          description: Key of the character's situations (e.g. drawer_seen) for a reaction turn.
+        tag: { type: string, description: 'Free label copied to the transcript (as in Tests/*.json).' }
+    Intent:
+      type: object
+      x-cpp: AMeridianAIDirector::FAIIntent
+      required: [primary, all, describe]
+      properties:
+        primary: { $ref: '#/components/schemas/IntentName' }
+        all: { type: array, items: { $ref: '#/components/schemas/IntentName' } }
+        describe: { type: string, description: 'FAIIntent::Describe, e.g. EVIDENCE_PRESENTATION+INVESTIGATION.' }
+        kind: { type: boolean, x-cpp: bKind }
+        case: { type: boolean, x-cpp: bCase }
+        request_kind: { anyOf: [ { $ref: '#/components/schemas/RequestKind' }, { type: 'null' } ] }
+        other: { type: string, description: 'Other character named in the line.' }
+        repeats: { type: integer }
+        secret_topics: { type: array, items: { $ref: '#/components/schemas/FactId' } }
+    Mood:
+      type: object
+      properties:
+        annoyance: { type: integer, minimum: 0, maximum: 5 }
+        trust: { type: integer, minimum: -3, maximum: 5 }
+        suspicion: { type: integer, minimum: 0, maximum: 3 }
+        mood_text: { type: string }
+        rapport_text: { type: string }
+    RequestDecision:
+      type: object
+      properties:
+        kind: { $ref: '#/components/schemas/RequestKind' }
+        accepted: { type: boolean, x-cpp: DecideRequest return value }
+        note: { type: string, description: 'Guidance written into the prompt by DecideRequest.' }
+    TurnAccepted:
+      type: object
+      required: [turn_id, session_id, to, status]
+      properties:
+        turn_id: { type: string }
+        session_id: { type: string }
+        request_id:
+          type: integer
+          description: FMeridianLLM request id; 0 when the turn was answered without the model. Changes on a required-fact retry.
+        to: { $ref: '#/components/schemas/CharacterId' }
+        say: { type: string }
+        status: { type: string, enum: [streaming, done] }
+        intent: { $ref: '#/components/schemas/Intent' }
+        mood_before: { $ref: '#/components/schemas/Mood' }
+        mood_after_intent: { $ref: '#/components/schemas/Mood' }
+        request: { anyOf: [ { $ref: '#/components/schemas/RequestDecision' }, { type: 'null' } ] }
+        ends_conversation: { type: boolean }
+        profile: { type: string, enum: [conversation, testimony, reaction] }
+        required_fact: { anyOf: [ { $ref: '#/components/schemas/FactId' }, { type: 'null' } ] }
+        revealable: { type: array, items: { $ref: '#/components/schemas/FactId' } }
+        deception: { type: boolean, description: 'The line touches a secret it may not reveal yet.' }
+        stream_url: { type: string }
+        events_url: { type: string }
+        data_version: { type: string }
+    TurnEvent:
+      type: object
+      required: [n, type, turn_id]
+      properties:
+        n: { type: integer, description: 'Monotonic per turn; SSE id.' }
+        type:
+          type: string
+          enum: [accepted, sentence, held, retry, blocked, final, state, actions, done, error]
+        turn_id: { type: string }
+        t_ms: { type: number, description: 'Milliseconds since the turn started.' }
+        index: { type: integer, description: 'sentence - 0-based index of the validated sentence.' }
+        text: { type: string, description: 'sentence/final - validated text only.' }
+        held_count: { type: integer }
+        request_id: { type: integer }
+        source: { $ref: '#/components/schemas/Source' }
+        validation: { type: string }
+        replaces_stream:
+          type: boolean
+          description: final - the client must replace the streamed sentences with text (admission, evasion, fallback).
+        accepted: { $ref: '#/components/schemas/TurnAccepted' }
+        state_after: { $ref: '#/components/schemas/CharacterState' }
+        state_diff: { $ref: '#/components/schemas/StateDiff' }
+        conveyed_now: { type: array, items: { $ref: '#/components/schemas/FactId' } }
+        claims_added: { type: array, items: { $ref: '#/components/schemas/Claim' } }
+        actions: { type: array, items: { $ref: '#/components/schemas/PhysicalAction' } }
+        conversation_ended: { type: boolean }
+        metric: { $ref: '#/components/schemas/Metric' }
+        error: { $ref: '#/components/schemas/Problem' }
+    RawDelta:
+      type: object
+      required: [n, request_id, text]
+      properties:
+        n: { type: integer }
+        request_id: { type: integer }
+        text: { type: string }
+        t_ms: { type: number }
+    PhysicalAction:
+      type: object
+      required: [kind, actor, decided, executed]
+      properties:
+        kind: { type: string, description: 'RequestKind, or summoned for the character called by call_other.' }
+        actor: { $ref: '#/components/schemas/CharacterId' }
+        decided: { type: string, enum: [accepted, refused] }
+        note: { type: string }
+        executed:
+          type: string
+          enum: [world, simulated, none]
+          description: world = NPC errand run in the (invisible) Unreal world; simulated = would execute (stub world); none = refused.
+        target:
+          type: array
+          items: { type: number }
+          description: Conversation.json places (door [-232, 70]) when relevant.
+        hold_s: { type: number, description: 'Conversation.json wait_seconds.' }
+        event_seq: { type: integer, description: 'Seq of the request_done event.' }
+    TurnResult:
+      type: object
+      required: [turn_id, to, status]
+      properties:
+        turn_id: { type: string }
+        request_id: { type: integer }
+        to: { $ref: '#/components/schemas/CharacterId' }
+        say: { type: string }
+        tag: { type: string }
+        status: { type: string, enum: [streaming, done, failed] }
+        answer: { type: string, description: 'Final validated line (the subtitle).' }
+        source: { $ref: '#/components/schemas/Source' }
+        validation:
+          type: string
+          description: ok | leak:<term> | invented:<term> | confession | confession_retry | forced_admission[ after ...] | repeat:<n> | error:<msg> | empty | required_missing:retry, optionally followed by " stock:<n>".
+        raw: { type: string, description: 'Raw model output (debug).' }
+        intent: { $ref: '#/components/schemas/Intent' }
+        profile: { type: string }
+        mood: { type: string, description: 'FAIMetric::Mood as sent, e.g. "irritazione 0, rapporto 0, sospetto 1".' }
+        required_fact: { anyOf: [ { $ref: '#/components/schemas/FactId' }, { type: 'null' } ] }
+        retried: { type: boolean }
+        conveyed_now: { type: array, items: { $ref: '#/components/schemas/FactId' } }
+        claims_added: { type: array, items: { $ref: '#/components/schemas/Claim' } }
+        actions: { type: array, items: { $ref: '#/components/schemas/PhysicalAction' } }
+        conversation_ended: { type: boolean }
+        state_before: { $ref: '#/components/schemas/CharacterState' }
+        state_after: { $ref: '#/components/schemas/CharacterState' }
+        state_diff: { $ref: '#/components/schemas/StateDiff' }
+        events: { type: array, items: { $ref: '#/components/schemas/Event' } }
+        metric: { $ref: '#/components/schemas/Metric' }
+        prompt_url: { type: string }
+        seed: { type: integer }
+        data_version: { type: string }
+    Claim:
+      type: object
+      x-cpp: FAIClaim
+      required: [text]
+      properties:
+        text: { type: string }
+        question: { type: string }
+        lie: { type: boolean, x-cpp: bLie }
+        case: { type: boolean, x-cpp: bCase }
+        seq: { type: integer }
+    CharacterState:
+      type: object
+      x-cpp: FAICharacterState
+      required: [id, annoyance, trust, suspicion]
+      properties:
+        id: { $ref: '#/components/schemas/CharacterId' }
+        annoyance: { type: integer, minimum: 0, maximum: 5, x-cpp: Annoyance }
+        trust: { type: integer, minimum: -3, maximum: 5, x-cpp: Trust, description: 'Rapport.' }
+        suspicion: { type: integer, minimum: 0, maximum: 3, x-cpp: Suspicion }
+        emotion: { type: string, x-cpp: Emotion }
+        relationship: { type: string, x-cpp: Relationship }
+        mood_text: { type: string, x-cpp: AMeridianAIDirector::MoodText }
+        rapport_text: { type: string, x-cpp: AMeridianAIDirector::RapportText }
+        goal: { type: string, x-cpp: Goal }
+        mode: { type: string, x-cpp: Mode, description: 'NPC mode name (Routine, Ascolta, Commissione:leave...).' }
+        talking: { type: boolean }
+        refusing_for_s: { type: number, x-cpp: RefuseUntil - Now }
+        seconds_since_hostile: { type: number, x-cpp: Now - LastHostile }
+        known_count: { type: integer }
+        conveyed: { type: array, items: { $ref: '#/components/schemas/FactId' } }
+    StateDiff:
+      type: object
+      description: Changes caused by a turn or event, per character.
+      additionalProperties:
+        type: object
+        properties:
+          annoyance: { type: array, items: { type: integer }, minItems: 2, maxItems: 2 }
+          trust: { type: array, items: { type: integer }, minItems: 2, maxItems: 2 }
+          suspicion: { type: array, items: { type: integer }, minItems: 2, maxItems: 2 }
+          emotion: { type: array, items: { type: string }, minItems: 2, maxItems: 2 }
+          relationship: { type: array, items: { type: string }, minItems: 2, maxItems: 2 }
+          conveyed_added: { type: array, items: { $ref: '#/components/schemas/FactId' } }
+          known_added: { type: array, items: { $ref: '#/components/schemas/FactId' } }
+          claims_added: { type: integer }
+          intent_counts: { type: object, additionalProperties: { type: integer } }
+    Memory:
+      type: object
+      required: [id, claims, conveyed, known, asked, memory]
+      properties:
+        id: { $ref: '#/components/schemas/CharacterId' }
+        claims: { type: array, items: { $ref: '#/components/schemas/Claim' }, x-cpp: Claims }
+        conveyed: { type: array, items: { $ref: '#/components/schemas/FactId' }, x-cpp: Conveyed }
+        known: { type: array, items: { $ref: '#/components/schemas/FactId' }, x-cpp: Known }
+        asked: { type: array, items: { type: string }, x-cpp: Asked, description: 'Normalised questions (max 60).' }
+        memory: { type: array, items: { type: string }, x-cpp: Memory, description: 'Verbatim lines "Detective: ..." / "<short>: ...".' }
+        intent_counts: { type: object, additionalProperties: { type: integer }, x-cpp: IntentCounts }
+        spoken_sentences: { type: array, items: { type: string }, x-cpp: AMeridianAIDirector::SpokenSentences }
+    WorldState:
+      type: object
+      properties:
+        flags:
+          type: object
+          additionalProperties: { type: array, items: { type: string } }
+          x-cpp: AMeridianAIDirector::Flags
+        inventory: { type: array, items: { type: string }, x-cpp: AMeridianAIDirector::Inventory }
+        talking: { type: string }
+        clock: { type: number, x-cpp: GameClock }
+        events: { type: integer }
+        npcs:
+          type: object
+          additionalProperties:
+            type: object
+            properties:
+              mode: { type: string }
+              pos: { type: array, items: { type: number } }
+              yaw: { type: number }
+    ActionRequest:
+      type: object
+      required: [verb, object]
+      properties:
+        verb: { type: string, enum: [esamina, annusa, ascolta, apri, sposta, raccogli, usa, parla] }
+        object: { type: string, examples: [drawer] }
+        item: { type: string, examples: [glass] }
+    ActionResult:
+      type: object
+      required: [accepted]
+      properties:
+        accepted: { type: boolean, description: 'False when no rule matched; text is then the authored refusal.' }
+        text: { type: string }
+        event: { type: string, description: 'Semantic event name (FAIEvent.extra), e.g. letter_shown_to_arthur.' }
+        witnesses: { type: array, items: { $ref: '#/components/schemas/CharacterId' } }
+        description_turn_id: { type: string, description: 'When the rule has "then" or the verb is a perception verb (scene description).' }
+        recorded: { type: array, items: { $ref: '#/components/schemas/Event' } }
+        state_diff: { $ref: '#/components/schemas/StateDiff' }
+        world: { $ref: '#/components/schemas/WorldState' }
+    EventSimulation:
+      oneOf:
+        - type: object
+          title: action
+          required: [kind, verb, object]
+          properties:
+            kind: { const: action }
+            verb: { type: string }
+            object: { type: string }
+            item: { type: string }
+        - type: object
+          title: npc
+          required: [kind, actor, action]
+          properties:
+            kind: { const: npc }
+            actor: { $ref: '#/components/schemas/CharacterId' }
+            action: { type: string, enum: [close_drawer, check_drawer] }
+        - type: object
+          title: inform
+          required: [kind, from, to, what]
+          properties:
+            kind: { const: inform }
+            from: { $ref: '#/components/schemas/CharacterId' }
+            to: { $ref: '#/components/schemas/CharacterId' }
+            what: { type: string }
+        - type: object
+          title: speak
+          required: [kind, actor, situation]
+          properties:
+            kind: { const: speak }
+            actor: { $ref: '#/components/schemas/CharacterId' }
+            situation: { type: string }
+        - type: object
+          title: inject
+          required: [kind, type, actor]
+          properties:
+            kind: { const: inject }
+            type: { $ref: '#/components/schemas/EventType' }
+            actor: { type: string }
+            text: { type: string }
+            extra: { type: string, examples: [confronted_with_testimony] }
+            object: { type: string }
+            public: { type: string }
+            witnesses: { type: array, items: { type: string } }
+            facts: { type: array, items: { $ref: '#/components/schemas/FactId' } }
+            broadcast:
+              type: boolean
+              default: false
+              description: Also deliver to NPC controllers (OnWorldEvent), as a real action would.
+      discriminator:
+        propertyName: kind
+    Event:
+      type: object
+      x-cpp: FAIEvent
+      description: Same keys as events.jsonl (EventJson). Optional keys are omitted when empty.
+      required: [seq, t, wall, type, actor, text]
+      properties:
+        seq: { type: integer }
+        t: { type: number, description: 'Game clock seconds.' }
+        wall: { type: string, format: date-time }
+        type: { $ref: '#/components/schemas/EventType' }
+        actor: { type: string }
+        verb: { type: string }
+        object: { type: string }
+        item: { type: string }
+        text: { type: string }
+        public: { type: string }
+        source: { $ref: '#/components/schemas/Source' }
+        sig: { type: string }
+        extra: { type: string, description: 'Semantic event name, intent:<...>, conveyed:<fact>, request kind, NPC mode.' }
+        witnesses: { type: array, items: { type: string } }
+        facts: { type: array, items: { $ref: '#/components/schemas/FactId' } }
+        deception: { type: boolean }
+        suspicious: { type: boolean }
+    PromptTrace:
+      type: object
+      required: [kind, agent, system, user]
+      properties:
+        turn_id: { type: string }
+        request_id: { type: integer }
+        kind: { type: string, enum: [npc, reaction, scene, prefetch] }
+        agent: { type: string }
+        preview: { type: boolean, description: 'True for /prompts/preview (nothing was sent).' }
+        intent: { $ref: '#/components/schemas/Intent' }
+        profile: { type: string }
+        system: { type: string, description: 'FLLMRequest::System as built by BuildCharacterPrompt.' }
+        user: { type: string, description: 'FLLMRequest::User.' }
+        forbidden: { type: array, items: { type: string }, description: 'Output-filter terms (OutForbidden).' }
+        revealable: { type: array, items: { $ref: '#/components/schemas/FactId' } }
+        required_fact: { anyOf: [ { $ref: '#/components/schemas/FactId' }, { type: 'null' } ] }
+        deception: { type: boolean }
+        extra_guidance: { type: string, description: 'DecideRequest note or end-of-conversation instruction.' }
+        sampling:
+          type: object
+          properties:
+            max_tokens: { type: integer }
+            temperature: { type: number }
+            top_p: { type: number }
+            top_k: { type: integer }
+            presence_penalty: { type: number }
+            min_p: { type: number }
+            frequency_penalty: { type: number }
+            repeat_penalty: { type: number }
+            dry_multiplier: { type: number }
+            seed: { type: integer }
+        json_schema: { type: object }
+        llama_body: { type: string, description: 'Exact JSON body posted to /v1/chat/completions (FMeridianLLM::Execute). Usable for Replay.' }
+        retry_user: { type: string, description: 'User prompt of the hidden retry when a required fact was missing.' }
+    ValidateResult:
+      type: object
+      required: [ok]
+      properties:
+        ok: { type: boolean }
+        violation: { type: string, description: 'First forbidden term found (Violates).' }
+        repeat: { type: boolean }
+        stock: { type: boolean }
+        forbidden: { type: array, items: { type: string } }
+    Metric:
+      type: object
+      x-cpp: FAIMetric
+      description: Same keys as the requests[] rows of ExportMetrics. Times in ms, -1 when not applicable.
+      required: [id, kind, agent, source]
+      properties:
+        id: { type: integer }
+        wall: { type: number }
+        kind: { type: string, enum: [npc, reaction, scene, prefetch, action] }
+        agent: { type: string }
+        source: { $ref: '#/components/schemas/Source' }
+        model: { type: string }
+        queue_ms: { type: number }
+        ttft_ms: { type: number }
+        first_sentence_ms: { type: number }
+        total_ms: { type: number }
+        prompt_ms: { type: number }
+        tok_s: { type: number }
+        prompt_tokens: { type: integer }
+        cached_tokens: { type: integer }
+        tokens: { type: integer }
+        cancelled: { type: boolean }
+        validation: { type: string }
+        fps: { type: number, description: 'Meaningless in a headless session.' }
+        sig: { type: string }
+        note: { type: string }
+        text: { type: string }
+        intent: { type: string }
+        raw: { type: string }
+        claims: { type: string, description: 'Accepted claims joined with " | ".' }
+        profile: { type: string }
+        mood: { type: string }
+    Stats:
+      type: object
+      x-cpp: AMeridianAIDirector::FStats
+      properties:
+        pregenerated: { type: integer }
+        cache_hits: { type: integer }
+        cache_misses: { type: integer }
+        prefetch_hits: { type: integer }
+        live: { type: integer }
+        fallback: { type: integer }
+        prefetch_submitted: { type: integer }
+        prefetch_stored: { type: integer }
+        prefetch_preempted: { type: integer }
+        leaks_blocked: { type: integer }
+        repeat_sentences_dropped: { type: integer }
+        repeat_answers_replaced: { type: integer }
+        confessions_by_model: { type: integer }
+        confessions_authored: { type: integer }
+        required_retries: { type: integer }
+        invented_blocked: { type: integer }
+        cache_entries: { type: integer }
+        events: { type: integer }
+    MetricsReport:
+      type: object
+      required: [model, model_id, slot, stats, requests]
+      properties:
+        model: { type: string }
+        model_id: { type: string }
+        slot: { type: string }
+        llm_state: { type: string }
+        model_load_s: { type: number }
+        system:
+          type: object
+          properties:
+            gpu_used_mb: { type: number }
+            gpu_total_mb: { type: number }
+            llama_vram_mb: { type: number }
+            ue_ram_mb: { type: number }
+            llama_ram_mb: { type: number }
+        stats: { $ref: '#/components/schemas/Stats' }
+        summary:
+          type: object
+          description: Keyed by "<kind>/<source>".
+          additionalProperties:
+            type: object
+            properties:
+              count: { type: integer }
+              ttft_median_ms: { type: number }
+              ttft_p95_ms: { type: number }
+              first_sentence_median_ms: { type: number }
+              first_sentence_p95_ms: { type: number }
+              total_median_ms: { type: number }
+              total_p95_ms: { type: number }
+              tok_s_median: { type: number }
+        requests: { type: array, items: { $ref: '#/components/schemas/Metric' } }
+        agents:
+          type: object
+          additionalProperties:
+            type: object
+            properties:
+              mode: { type: string }
+              goal: { type: string }
+              emotion: { type: string }
+              suspicion: { type: integer }
+              trust: { type: integer }
+    Transcript:
+      type: object
+      required: [session_id, data_version, turns]
+      properties:
+        session_id: { type: string }
+        slot: { type: string }
+        model_id: { type: string }
+        seed: { type: integer }
+        experiment: { type: string }
+        data_version: { type: string }
+        api_version: { type: string }
+        exported: { type: string, format: date-time }
+        synthetic_events:
+          type: integer
+          description: Number of STUDIO_INJECT events; > 0 means the transcript is not a natural run.
+        turns: { type: array, items: { $ref: '#/components/schemas/TurnResult' } }
+        events: { type: array, items: { $ref: '#/components/schemas/Event' } }
+        final_state:
+          type: object
+          additionalProperties: { $ref: '#/components/schemas/CharacterState' }
+        claims:
+          type: object
+          additionalProperties: { type: array, items: { $ref: '#/components/schemas/Claim' } }
+        stats: { $ref: '#/components/schemas/Stats' }

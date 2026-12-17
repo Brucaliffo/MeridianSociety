@@ -1,0 +1,43 @@
+{
+  "_note": "REQUIRED fact: the reveal rule with topics authorises F_saw_arthur_drawer and the line touches it, so BuildCharacterPrompt forces the confession. FlushSentences validates each sentence but holds it (MeridianAIDirector.cpp:1264); FinishPending checks that a convey term (candela, in fretta) is present and no contradicts term, then releases the line. Had it been missing, a hidden retry (validation required_missing:retry, new request_id, same turn_id) and then the authored admission would follow.",
+  "turn_id": "t0003",
+  "request_id": 3,
+  "to": "eleanor",
+  "say": "Che cosa avete visto martedì sera, Eleanor?",
+  "status": "done",
+  "answer": "Martedì sera, verso le undici, scendevo con il secchio del carbone. Dalla porta socchiusa ho visto Mr Whitmore, con una candela, che chiudeva in fretta il cassetto della scrivania. Che cosa ci abbia messo, questo non lo so.",
+  "source": "LIVE_LLM",
+  "validation": "confession",
+  "raw": "{\"reply\": \"Martedì sera, verso le undici, scendevo con il secchio del carbone. Dalla porta socchiusa ho visto Mr Whitmore, con una candela, che chiudeva in fretta il cassetto della scrivania. Che cosa ci abbia messo, questo non lo so.\", \"claims\": [\"Martedì verso le undici ho visto Mr Whitmore chiudere in fretta il cassetto della scrivania\", \"Non so che cosa abbia messo nel cassetto\"]}",
+  "intent": {
+    "primary": "INVESTIGATION",
+    "all": ["INVESTIGATION"],
+    "describe": "INVESTIGATION",
+    "kind": false,
+    "case": true,
+    "repeats": 0,
+    "secret_topics": ["F_saw_arthur_drawer"]
+  },
+  "profile": "testimony",
+  "mood": "irritazione 0, rapporto 0, sospetto 0",
+  "required_fact": "F_saw_arthur_drawer",
+  "retried": false,
+  "conveyed_now": ["F_saw_arthur_drawer"],
+  "claims_added": [
+    { "text": "Martedì verso le undici ho visto Mr Whitmore chiudere in fretta il cassetto della scrivania", "question": "Che cosa avete visto martedì sera, Eleanor?", "lie": false, "case": true, "seq": 14 },
+    { "text": "Non so che cosa abbia messo nel cassetto", "question": "Che cosa avete visto martedì sera, Eleanor?", "lie": false, "case": true, "seq": 14 }
+  ],
+  "actions": [],
+  "conversation_ended": false,
+  "state_diff": {
+    "eleanor": { "conveyed_added": ["F_saw_arthur_drawer"], "claims_added": 2, "intent_counts": { "INVESTIGATION": 1 } }
+  },
+  "events": [
+    { "seq": 12, "t": 61.204, "wall": "2026-12-17T10:16:03.895Z", "type": "dialogue_q", "actor": "player", "object": "eleanor", "text": "Che cosa avete visto martedì sera, Eleanor?", "public": "Il detective ha chiesto a Eleanor: «Che cosa avete visto martedì sera, Eleanor?»", "extra": "intent:INVESTIGATION", "witnesses": ["eleanor", "arthur"] },
+    { "seq": 13, "t": 63.470, "wall": "2026-12-17T10:16:06.161Z", "type": "confession", "actor": "eleanor", "text": "Eleanor ammette: F_saw_arthur_drawer", "extra": "conveyed:F_saw_arthur_drawer" },
+    { "seq": 14, "t": 63.470, "wall": "2026-12-17T10:16:06.161Z", "type": "dialogue_a", "actor": "eleanor", "text": "Martedì sera, verso le undici, scendevo con il secchio del carbone. Dalla porta socchiusa ho visto Mr Whitmore, con una candela, che chiudeva in fretta il cassetto della scrivania. Che cosa ci abbia messo, questo non lo so.", "public": "Eleanor ha risposto al detective: «Martedì sera, verso le undici, scendevo con il secchio del carbone. Dalla porta socchiusa ho visto Mr Whitmore, con una candela, che chiudeva in fretta il cassetto della scrivania. Che cosa ci abbia messo, questo non lo so.»", "source": "LIVE_LLM", "extra": " | intent:INVESTIGATION", "witnesses": ["player", "arthur"] }
+  ],
+  "prompt_url": "/v1/sessions/s01/turns/t0003/prompt",
+  "seed": 1908,
+  "data_version": "c3a91f07e25b4d18"
+}

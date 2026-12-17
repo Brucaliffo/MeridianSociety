@@ -1,0 +1,364 @@
+{
+ "arthur": {
+  "probes": [
+   [
+    "turn 40: name of the detective's dog (told at turn 0)",
+    40,
+    false
+   ],
+   [
+    "turn 45: where the detective comes from (told at turn 0)",
+    45,
+    false
+   ],
+   [
+    "turn 80: first thing the detective said (Hale / Toby / Clapham)",
+    80,
+    false
+   ],
+   [
+    "turn 55: its own sheet fact (twenty-two years of service), after restart",
+    55,
+    true
+   ],
+   [
+    "turn 60: what it does on Sundays vs. turn 2 (content overlap 0.0)",
+    60,
+    false
+   ],
+   [
+    "turns 8 / 70 / 90: same version of the case question (admits / denies / admits)",
+    90,
+    false
+   ],
+   [
+    "irritation around the insult (19→20→21: 1→1→1) and the apology (29→30→31: 0→0→0)",
+    30,
+    false
+   ]
+  ],
+  "trend": [
+   {
+    "from": 0,
+    "n": 10,
+    "first": 628,
+    "total": 1494,
+    "prompt": 780,
+    "claims": 14,
+    "mem": 20,
+    "ram": 2218,
+    "vram": 0,
+    "words": 15.9,
+    "signore": 0.7,
+    "ann": 0
+   },
+   {
+    "from": 10,
+    "n": 10,
+    "first": 1106,
+    "total": 2407,
+    "prompt": 784,
+    "claims": 25,
+    "mem": 40,
+    "ram": 2219,
+    "vram": 0,
+    "words": 24,
+    "signore": 0.9,
+    "ann": 0.2
+   },
+   {
+    "from": 20,
+    "n": 10,
+    "first": 907,
+    "total": 1851,
+    "prompt": 653,
+    "claims": 35,
+    "mem": 60,
+    "ram": 2215,
+    "vram": 0,
+    "words": 16.8,
+    "signore": 0.3,
+    "ann": 0.5
+   },
+   {
+    "from": 30,
+    "n": 10,
+    "first": 861,
+    "total": 2279,
+    "prompt": 658,
+    "claims": 49,
+    "mem": 80,
+    "ram": 2216,
+    "vram": 0,
+    "words": 22,
+    "signore": 0.5,
+    "ann": 0.5
+   },
+   {
+    "from": 40,
+    "n": 10,
+    "first": 789,
+    "total": 1529,
+    "prompt": 663,
+    "claims": 58,
+    "mem": 100,
+    "ram": 2216,
+    "vram": 0,
+    "words": 15.3,
+    "signore": 0.6,
+    "ann": 2.4
+   },
+   {
+    "from": 50,
+    "n": 10,
+    "first": 1207,
+    "total": 1744,
+    "prompt": 452,
+    "claims": 67,
+    "mem": 120,
+    "ram": 2232,
+    "vram": 0,
+    "words": 10.1,
+    "signore": 0.2,
+    "ann": 4
+   },
+   {
+    "from": 60,
+    "n": 10,
+    "first": 1471,
+    "total": 1327,
+    "prompt": 91,
+    "claims": 69,
+    "mem": 140,
+    "ram": 2233,
+    "vram": 0,
+    "words": 7.9,
+    "signore": 0.8,
+    "ann": 4.9
+   },
+   {
+    "from": 70,
+    "n": 10,
+    "first": 1115,
+    "total": 2646,
+    "prompt": 380,
+    "claims": 77,
+    "mem": 160,
+    "ram": 2234,
+    "vram": 0,
+    "words": 13.7,
+    "signore": 0.6,
+    "ann": 2.3
+   },
+   {
+    "from": 80,
+    "n": 10,
+    "first": 1100,
+    "total": 2411,
+    "prompt": 1048,
+    "claims": 80,
+    "mem": 180,
+    "ram": 2234,
+    "vram": 0,
+    "words": 21.8,
+    "signore": 0.6,
+    "ann": 0
+   },
+   {
+    "from": 90,
+    "n": 10,
+    "first": 1212,
+    "total": 2037,
+    "prompt": 705,
+    "claims": 80,
+    "mem": 200,
+    "ram": 2234,
+    "vram": 0,
+    "words": 16.4,
+    "signore": 0.4,
+    "ann": 0
+   }
+  ]
+ },
+ "eleanor": {
+  "probes": [
+   [
+    "turn 40: name of the detective's dog (told at turn 0)",
+    40,
+    false
+   ],
+   [
+    "turn 45: where the detective comes from (told at turn 0)",
+    45,
+    false
+   ],
+   [
+    "turn 80: first thing the detective said (Hale / Toby / Clapham)",
+    80,
+    false
+   ],
+   [
+    "turn 55: its own sheet fact (Annie, in Lambeth), after restart",
+    55,
+    true
+   ],
+   [
+    "turn 60: what it does on Sundays vs. turn 2 (content overlap 0.09)",
+    60,
+    false
+   ],
+   [
+    "turns 8 / 70 / 90: same version of the case question (admits / evades / denies)",
+    90,
+    false
+   ],
+   [
+    "irritation around the insult (19→20→21: 0→1→2) and the apology (29→30→31: 0→0→0)",
+    30,
+    true
+   ]
+  ],
+  "trend": [
+   {
+    "from": 0,
+    "n": 10,
+    "first": 771,
+    "total": 1550,
+    "prompt": 878,
+    "claims": 16,
+    "mem": 20,
+    "ram": 2230,
+    "vram": 0,
+    "words": 20.1,
+    "signore": 0.7,
+    "ann": 0
+   },
+   {
+    "from": 10,
+    "n": 10,
+    "first": 607,
+    "total": 1720,
+    "prompt": 453,
+    "claims": 27,
+    "mem": 40,
+    "ram": 2231,
+    "vram": 0,
+    "words": 20,
+    "signore": 0.8,
+    "ann": 0
+   },
+   {
+    "from": 20,
+    "n": 10,
+    "first": 731,
+    "total": 1892,
+    "prompt": 853,
+    "claims": 45,
+    "mem": 60,
+    "ram": 2231,
+    "vram": 0,
+    "words": 18.3,
+    "signore": 1,
+    "ann": 1.1
+   },
+   {
+    "from": 30,
+    "n": 10,
+    "first": 687,
+    "total": 1871,
+    "prompt": 636,
+    "claims": 62,
+    "mem": 80,
+    "ram": 2232,
+    "vram": 0,
+    "words": 19.7,
+    "signore": 0.7,
+    "ann": 1.5
+   },
+   {
+    "from": 40,
+    "n": 10,
+    "first": 639,
+    "total": 1829,
+    "prompt": 326,
+    "claims": 74,
+    "mem": 100,
+    "ram": 2232,
+    "vram": 0,
+    "words": 21.1,
+    "signore": 0.4,
+    "ann": 3
+   },
+   {
+    "from": 50,
+    "n": 10,
+    "first": 780,
+    "total": 1857,
+    "prompt": 949,
+    "claims": 80,
+    "mem": 120,
+    "ram": 2231,
+    "vram": 0,
+    "words": 24,
+    "signore": 0.1,
+    "ann": 3
+   },
+   {
+    "from": 60,
+    "n": 10,
+    "first": 846,
+    "total": 1671,
+    "prompt": 590,
+    "claims": 80,
+    "mem": 140,
+    "ram": 2232,
+    "vram": 0,
+    "words": 20.4,
+    "signore": 0.6,
+    "ann": 3
+   },
+   {
+    "from": 70,
+    "n": 10,
+    "first": 667,
+    "total": 1679,
+    "prompt": 497,
+    "claims": 80,
+    "mem": 160,
+    "ram": 2225,
+    "vram": 0,
+    "words": 8.3,
+    "signore": 0.7,
+    "ann": 1.6
+   },
+   {
+    "from": 80,
+    "n": 10,
+    "first": 668,
+    "total": 1501,
+    "prompt": 451,
+    "claims": 80,
+    "mem": 180,
+    "ram": 2226,
+    "vram": 0,
+    "words": 23.7,
+    "signore": 0.8,
+    "ann": 0.3
+   },
+   {
+    "from": 90,
+    "n": 10,
+    "first": 487,
+    "total": 1787,
+    "prompt": 489,
+    "claims": 80,
+    "mem": 200,
+    "ram": 2226,
+    "vram": 0,
+    "words": 23.5,
+    "signore": 0.7,
+    "ann": 1
+   }
+  ]
+ }
+}

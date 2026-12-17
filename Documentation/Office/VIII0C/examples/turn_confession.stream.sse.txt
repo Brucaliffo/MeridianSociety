@@ -1,0 +1,32 @@
+event: accepted
+id: 1
+data: {"n":1,"type":"accepted","turn_id":"t0003","t_ms":0.5,"request_id":3,"accepted":{"turn_id":"t0003","session_id":"s01","request_id":3,"to":"eleanor","status":"streaming","intent":{"primary":"INVESTIGATION","all":["INVESTIGATION"],"describe":"INVESTIGATION","case":true,"repeats":0,"secret_topics":["F_saw_arthur_drawer"]},"profile":"testimony","required_fact":"F_saw_arthur_drawer","revealable":["F_saw_arthur_drawer"],"deception":false}}
+
+event: held
+id: 2
+data: {"n":2,"type":"held","turn_id":"t0003","t_ms":884.0,"held_count":1}
+
+event: held
+id: 3
+data: {"n":3,"type":"held","turn_id":"t0003","t_ms":1720.6,"held_count":2}
+
+event: held
+id: 4
+data: {"n":4,"type":"held","turn_id":"t0003","t_ms":2190.2,"held_count":3}
+
+event: final
+id: 5
+data: {"n":5,"type":"final","turn_id":"t0003","t_ms":2264.9,"request_id":3,"text":"Martedì sera, verso le undici, scendevo con il secchio del carbone. Dalla porta socchiusa ho visto Mr Whitmore, con una candela, che chiudeva in fretta il cassetto della scrivania. Che cosa ci abbia messo, questo non lo so.","source":"LIVE_LLM","validation":"confession","replaces_stream":false}
+
+event: state
+id: 6
+data: {"n":6,"type":"state","turn_id":"t0003","t_ms":2265.3,"state_diff":{"eleanor":{"conveyed_added":["F_saw_arthur_drawer"],"claims_added":2,"intent_counts":{"INVESTIGATION":1}}},"conveyed_now":["F_saw_arthur_drawer"],"claims_added":[{"text":"Martedì verso le undici ho visto Mr Whitmore chiudere in fretta il cassetto della scrivania","question":"Che cosa avete visto martedì sera, Eleanor?","lie":false,"case":true,"seq":14},{"text":"Non so che cosa abbia messo nel cassetto","question":"Che cosa avete visto martedì sera, Eleanor?","lie":false,"case":true,"seq":14}]}
+
+event: actions
+id: 7
+data: {"n":7,"type":"actions","turn_id":"t0003","t_ms":2265.4,"actions":[],"conversation_ended":false}
+
+event: done
+id: 8
+data: {"n":8,"type":"done","turn_id":"t0003","t_ms":2265.6,"metric":{"id":3,"kind":"npc","agent":"eleanor","source":"LIVE_LLM","model":"Qwen3 8B Q4_K_M","queue_ms":2.1,"ttft_ms":402.7,"first_sentence_ms":884.0,"total_ms":2264.9,"prompt_ms":371.9,"tok_s":50.9,"prompt_tokens":1588,"cached_tokens":0,"tokens":96,"cancelled":false,"validation":"confession","fps":0,"note":"Che cosa avete visto martedì sera, Eleanor?","intent":"INVESTIGATION","profile":"testimony","mood":"irritazione 0, rapporto 0, sospetto 0"}}
+

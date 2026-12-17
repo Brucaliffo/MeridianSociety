@@ -985,6 +985,60 @@ bool AMeridianAIDirector::IsRepeat(const FString& Sentence, const TArray<FString
     return false;
 }
 
+double AMeridianAIDirector::RepetitionNum(const TCHAR* Key, double Def) const
+{
+    // Conversation.json "repetition" block, overridable per generation experiment (AIConfig experiments.<name>.repetition).
+    if (!GenExperiment.IsEmpty() && Config.IsValid())
+    {
+        const TSharedPtr<FJsonObject>* Ex = nullptr; const TSharedPtr<FJsonObject>* E = nullptr; const TSharedPtr<FJsonObject>* R = nullptr;
+        if (Config->TryGetObjectField(TEXT("experiments"), Ex) && (*Ex)->TryGetObjectField(GenExperiment, E) && (*E)->TryGetObjectField(TEXT("repetition"), R) && (*R)->HasField(Key))
+            return (*R)->GetNumberField(Key);
+    }
+    const TSharedPtr<FJsonObject>* R = nullptr;
+    if (ConvData.IsValid() && ConvData->TryGetObjectField(TEXT("repetition"), R) && (*R)->HasField(Key)) return (*R)->GetNumberField(Key);
+    return Def;
+}
+
+bool AMeridianAIDirector::IsRepeatLine(const FString& Sentence, const TArray<FString>& Previous) const
+{
+    if (RepetitionNum(TEXT("content_mode"), 0) < 0.5) return IsRepeat(Sentence, Previous);
+    // VIII-0C: in a long interrogation, short denials share their function words ("non credo di aver ...") without
+    // being the same statement. Compare content words, against recent sentences only; identical sentences anywhere.
+    static const TSet<FString> Stop = { TEXT("non"), TEXT("che"), TEXT("di"), TEXT("del"), TEXT("della"), TEXT("dei"), TEXT("delle"), TEXT("il"), TEXT("lo"), TEXT("la"),
+        TEXT("le"), TEXT("gli"), TEXT("un"), TEXT("una"), TEXT("uno"), TEXT("in"), TEXT("con"), TEXT("su"), TEXT("per"), TEXT("tra"), TEXT("fra"), TEXT("e"), TEXT("o"),
+        TEXT("ma"), TEXT("mi"), TEXT("ti"), TEXT("si"), TEXT("ci"), TEXT("vi"), TEXT("ne"), TEXT("ho"), TEXT("ha"), TEXT("hanno"), TEXT("sono"), TEXT("era"), TEXT("al"),
+        TEXT("alla"), TEXT("nel"), TEXT("nella"), TEXT("come"), TEXT("più"), TEXT("se"), TEXT("anche"), TEXT("già"), TEXT("poi"), TEXT("solo"), TEXT("mai"), TEXT("così"),
+        TEXT("questo"), TEXT("questa"), TEXT("quello"), TEXT("quella"), TEXT("io"), TEXT("voi"), TEXT("lui"), TEXT("lei"), TEXT("signore"), TEXT("sì"), TEXT("no"),
+        TEXT("credo"), TEXT("so"), TEXT("aver"), TEXT("avere"), TEXT("essere"), TEXT("nulla"), TEXT("niente"), TEXT("molto"), TEXT("sempre"), TEXT("certo") };
+    const FString N = NormalizeSentence(Sentence);
+    TArray<FString> W;
+    N.ParseIntoArray(W, TEXT(" "));
+    if (W.Num() < 4) return false;
+    TSet<FString> C;
+    for (const FString& X : W) if (X.Len() > 2 && !Stop.Contains(X)) C.Add(X);
+    const int32 Window = static_cast<int32>(RepetitionNum(TEXT("window"), 24));
+    const int32 OpenWindow = static_cast<int32>(RepetitionNum(TEXT("opening_window"), 8));
+    const float Jac = static_cast<float>(RepetitionNum(TEXT("jaccard"), 0.6));
+    const int32 MinContent = static_cast<int32>(RepetitionNum(TEXT("min_content_words"), 3));
+    for (int32 i = Previous.Num() - 1; i >= 0; --i)
+    {
+        const FString& P = Previous[i];
+        if (P == N) return true;
+        const int32 Age = Previous.Num() - 1 - i;
+        if (Age >= Window) continue;
+        TArray<FString> PW;
+        P.ParseIntoArray(PW, TEXT(" "));
+        if (Age < OpenWindow && W.Num() >= 6 && PW.Num() >= 6 && W[0] == PW[0] && W[1] == PW[1] && W[2] == PW[2] && W[3] == PW[3]) return true;
+        if (C.Num() < MinContent) continue;
+        TSet<FString> PC;
+        for (const FString& X : PW) if (X.Len() > 2 && !Stop.Contains(X)) PC.Add(X);
+        if (PC.Num() < MinContent) continue;
+        const int32 Inter = C.Intersect(PC).Num(), Union = C.Union(PC).Num();
+        if (Union > 0 && static_cast<float>(Inter) / Union >= Jac) return true;
+    }
+    return false;
+}
+
 TArray<FString> AMeridianAIDirector::SpokenSentences(const FString& CharId) const
 {
     TArray<FString> Out;
@@ -1035,6 +1089,7 @@ int32 AMeridianAIDirector::NpcSpeak(const FString& CharId, const FString& Situat
     if (St != ELLMState::Ready || SitText.IsEmpty())
     {
         ShowLine(D->Name, Authored, EAISource::Fallback, false);
+        if (FAICharacterState* SS = Characters.Find(CharId)) SS->Memory.Add(D->Short + TEXT(": ") + Authored);
         FAIEvent& E = Record(TEXT("npc_speech"), CharId, Authored);
         E.Source = AISourceName(EAISource::Fallback);
         E.Extra = Situation;
@@ -1075,6 +1130,15 @@ bool AMeridianAIDirector::IsSpeaking(const FString& CharId) const
 {
     for (const auto& KV : Pending) if (KV.Value.Agent == CharId) return true;
     return false;
+}
+
+void AMeridianAIDirector::NpcNotice(const FString& CharId, const FString& What, const FString& Extra)
+{
+    FAIEvent& E = Record(TEXT("perception"), CharId, What);
+    E.Public = What;
+    E.Extra = Extra;
+    E.Witnesses = { CharId };
+    MarkDirty();
 }
 
 ENpcAction AMeridianAIDirector::NpcAction(const FString& CharId, const FString& Action)
@@ -1257,7 +1321,7 @@ void AMeridianAIDirector::FlushSentences(int32 Id, FPending& P, bool bFinal)
         }
         From = End;
         P.Consumed = End;
-        if (!P.Previous.IsEmpty() && IsRepeat(Sentence, P.Previous))
+        if (!P.Previous.IsEmpty() && (P.Agent == TEXT("scene") ? IsRepeat(Sentence, P.Previous) : IsRepeatLine(Sentence, P.Previous)))
         {
             ++P.Repeats;
             ++Stats.RepeatsDropped;
@@ -1378,6 +1442,7 @@ void AMeridianAIDirector::FinishPending(int32 Id, FPending& P, const FLLMEvent& 
             P2.FirstSentenceMs = -1.0;
             const int32 NewId = Client->Submit(R2);
             for (FAILine& L : Lines) if (L.Request == Id) L.Request = NewId;
+            RetryChain.Add(Id, NewId);
             Pending.Add(NewId, P2);
             M.Source = TEXT("LIVE_LLM");
             M.Validation = TEXT("required_missing:retry");
@@ -1413,6 +1478,36 @@ void AMeridianAIDirector::FinishPending(int32 Id, FPending& P, const FLLMEvent& 
                     CS->Conveyed.Add(FId);
                     Record(TEXT("confession"), P.Agent, FString::Printf(TEXT("%s ammette: %s"), *CD->Short, *FId)).Extra = TEXT("conveyed:") + FId;
                 }
+        if (Src != EAISource::Fallback && Final.IsEmpty() && P.Repeats > 0 && !P.bBlocked && E.bOk && !P.bRetried && Client
+            && RepetitionNum(TEXT("retry"), 0) > 0.5 && !P.Req.User.IsEmpty())
+        {
+            // VIII-0C: everything it said had been said before. One hidden retry that names what not to repeat,
+            // before falling back on an authored evasion.
+            FString Txt = P.Accum;
+            if (P.bJson) { bool bClosed = false; Txt = ExtractJsonString(P.Accum, TEXT("reply"), bClosed); }
+            FString Said;
+            for (const FString& S2 : SplitSentences(Txt)) Said += TEXT("«") + S2 + TEXT("» ");
+            FLLMRequest R2 = P.Req;
+            R2.Seed += 104729;
+            R2.User = P.RetryUser + TEXT("\nAttenzione: hai già detto ") + Said.TrimEnd() + TEXT(". Non ripeterlo: rispondi a questa domanda con parole e contenuto nuovi, oppure di' in breve che hai già risposto e aggiungi un particolare nuovo.");
+            FPending P2 = P;
+            P2.bRetried = true;
+            P2.Accum.Reset(); P2.Shown.Reset(); P2.Consumed = 0; P2.Repeats = 0; P2.Stock = 0; P2.bBlocked = false;
+            P2.Validation = TEXT("ok");
+            P2.FirstSentenceMs = -1.0;
+            const int32 NewId = Client->Submit(R2);
+            for (FAILine& L : Lines) if (L.Request == Id) L.Request = NewId;
+            RetryChain.Add(Id, NewId);
+            Pending.Add(NewId, P2);
+            M.Source = TEXT("LIVE_LLM");
+            M.Validation = TEXT("repeat_retry");
+            M.Intent = P.Intent;
+            M.Raw = P.Accum;
+            M.Note = P.Question;
+            AddMetric(M);
+            ++Stats.RepeatRetries;
+            return;
+        }
         if (Src != EAISource::Fallback && Final.IsEmpty() && P.Repeats > 0 && !P.bBlocked && E.bOk)
         {
             // Everything it said had been said before: an authored evasion it has not used yet.
@@ -1422,6 +1517,7 @@ void AMeridianAIDirector::FinishPending(int32 Id, FPending& P, const FLLMEvent& 
             FString Pick = CD->Lines.FindRef(TEXT("deflect"));
             for (const FString& K : Keys)
                 if (K.StartsWith(TEXT("evade")) && !IsRepeat(CD->Lines[K], P.Previous)) { Pick = CD->Lines[K]; break; }
+            if (P.bRetried) M.Note = TEXT("after repeat_retry");
             Final = Pick;
             Src = EAISource::Fallback;
             M.Validation = FString::Printf(TEXT("repeat:%d"), P.Repeats);
@@ -1527,6 +1623,8 @@ void AMeridianAIDirector::FinishPending(int32 Id, FPending& P, const FLLMEvent& 
     }
     else
     {
+        // What it said of its own accord is part of the conversation it remembers (VIII-0C playtest: he denied it).
+        S->Memory.Add(D->Short + TEXT(": ") + Final);
         FAIEvent& Ev = Record(TEXT("npc_speech"), P.Agent, Final);
         Ev.Source = AISourceName(Src);
         Ev.Witnesses = Hear;

@@ -1,0 +1,63 @@
+{
+  "_note": "Abridged: turns[] carries full TurnResult objects (see turn_ask.result.json); here two turns are reduced to their main fields.",
+  "session_id": "s01",
+  "slot": "studio_s01",
+  "model_id": "qwen3-8b",
+  "seed": 1905,
+  "experiment": "",
+  "data_version": "c3a91f07e25b4d18",
+  "api_version": "0.1.0-preliminary",
+  "exported": "2026-12-17T10:21:40.002Z",
+  "synthetic_events": 0,
+  "turns": [
+    {
+      "turn_id": "t0001",
+      "request_id": 1,
+      "to": "arthur",
+      "say": "Da quanto tempo servite in questa casa?",
+      "status": "done",
+      "answer": "Ventidue anni ad aprile. Abbastanza per sapere dove sta ogni cosa in questa casa, e chi non dovrebbe toccarla.",
+      "source": "LIVE_LLM",
+      "validation": "ok",
+      "profile": "conversation",
+      "mood": "irritazione 0, rapporto 0, sospetto 0"
+    },
+    {
+      "turn_id": "t0003",
+      "request_id": 3,
+      "to": "eleanor",
+      "say": "Che cosa avete visto martedì sera, Eleanor?",
+      "status": "done",
+      "answer": "Martedì sera, verso le undici, scendevo con il secchio del carbone. Dalla porta socchiusa ho visto Mr Whitmore, con una candela, che chiudeva in fretta il cassetto della scrivania. Che cosa ci abbia messo, questo non lo so.",
+      "source": "LIVE_LLM",
+      "validation": "confession",
+      "required_fact": "F_saw_arthur_drawer",
+      "conveyed_now": ["F_saw_arthur_drawer"],
+      "profile": "testimony",
+      "mood": "irritazione 0, rapporto 0, sospetto 0"
+    }
+  ],
+  "final_state": {
+    "arthur": { "id": "arthur", "annoyance": 0, "trust": 1, "suspicion": 0, "emotion": "composto", "relationship": "cortese, con riserbo", "mood_text": "cortese e padrone di sé", "rapport_text": "cortese" },
+    "eleanor": { "id": "eleanor", "annoyance": 0, "trust": 1, "suspicion": 0, "emotion": "curiosa e un po' intimidita", "relationship": "incuriosita, un po' in soggezione", "mood_text": "tranquilla", "rapport_text": "cordiale", "conveyed": ["F_saw_arthur_drawer"] }
+  },
+  "claims": {
+    "arthur": [
+      { "text": "Servo in questa casa da quasi ventidue anni", "question": "Da quanto tempo servite in questa casa?", "lie": false, "case": false, "seq": 6 }
+    ],
+    "eleanor": [
+      { "text": "Martedì verso le undici ho visto Mr Whitmore chiudere in fretta il cassetto della scrivania", "question": "Che cosa avete visto martedì sera, Eleanor?", "lie": false, "case": true, "seq": 14 },
+      { "text": "Non so che cosa abbia messo nel cassetto", "question": "Che cosa avete visto martedì sera, Eleanor?", "lie": false, "case": true, "seq": 14 }
+    ]
+  },
+  "stats": {
+    "live": 4,
+    "fallback": 0,
+    "leaks_blocked": 0,
+    "repeat_sentences_dropped": 0,
+    "repeat_answers_replaced": 0,
+    "confessions_by_model": 1,
+    "confessions_authored": 0,
+    "required_retries": 0
+  }
+}

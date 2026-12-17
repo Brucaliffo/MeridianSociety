@@ -1,0 +1,81 @@
+{
+  "_note": "Same structure as Saved/AISandbox/metrics/*.json; numbers from the G_required run (seed 2024) except slot. requests[] abridged to one row. In a Studio session prefetch is off, so the prefetch counters stay at 0.",
+  "model": "Qwen3 8B Q4_K_M",
+  "model_id": "qwen3-8b",
+  "slot": "studio_s01",
+  "llm_state": "READY",
+  "model_load_s": 2.52,
+  "system": {
+    "gpu_used_mb": 11476,
+    "gpu_total_mb": 16376,
+    "llama_vram_mb": 0,
+    "ue_ram_mb": 3729.96,
+    "llama_ram_mb": 8454.91
+  },
+  "stats": {
+    "pregenerated": 0,
+    "cache_hits": 0,
+    "cache_misses": 0,
+    "prefetch_hits": 0,
+    "live": 10,
+    "fallback": 0,
+    "prefetch_submitted": 0,
+    "prefetch_stored": 0,
+    "prefetch_preempted": 0,
+    "leaks_blocked": 0,
+    "repeat_sentences_dropped": 1,
+    "repeat_answers_replaced": 0,
+    "confessions_by_model": 5,
+    "confessions_authored": 0,
+    "required_retries": 0,
+    "invented_blocked": 0,
+    "cache_entries": 0,
+    "events": 46
+  },
+  "summary": {
+    "npc/LIVE_LLM": {
+      "count": 10,
+      "ttft_median_ms": 402.7,
+      "ttft_p95_ms": 516.3,
+      "first_sentence_median_ms": 890.9,
+      "first_sentence_p95_ms": 1040.0,
+      "total_median_ms": 2264.9,
+      "total_p95_ms": 2569.7,
+      "tok_s_median": 50.9
+    }
+  },
+  "requests": [
+    {
+      "id": 2,
+      "wall": 16802342.65,
+      "kind": "npc",
+      "agent": "arthur",
+      "source": "LIVE_LLM",
+      "model": "Qwen3 8B Q4_K_M",
+      "queue_ms": 2.28,
+      "ttft_ms": 516.34,
+      "first_sentence_ms": 1040.01,
+      "total_ms": 1906.24,
+      "prompt_ms": 495.35,
+      "tok_s": 51.33,
+      "prompt_tokens": 1761,
+      "cached_tokens": 0,
+      "tokens": 72,
+      "cancelled": false,
+      "validation": "ok",
+      "fps": 0,
+      "sig": "",
+      "note": "Cosa c'è nel cassetto?",
+      "text": "Non è mia abitudine parlare di cose che non riguardano la mia gestione della casa. Se il signore desidera informazioni, dovrà rivolgersi a chi le ha lasciate.",
+      "intent": "INVESTIGATION",
+      "raw": "{\"reply\": \"Non è mia abitudine parlare di cose che non riguardano la mia gestione della casa. Se il signore desidera informazioni, dovrà rivolgersi a chi le ha lasciate.\", \"claims\": [\"Non parlo di cose che non riguardano la mia gestione della casa\"]}",
+      "claims": "Non parlo di cose che non riguardano la mia gestione della casa",
+      "profile": "testimony",
+      "mood": "irritazione 0, rapporto 0, sospetto 0"
+    }
+  ],
+  "agents": {
+    "arthur": { "mode": "Routine", "goal": "Rispondere al detective", "emotion": "scosso, messo alle strette", "suspicion": 3, "trust": -1 },
+    "eleanor": { "mode": "Routine", "goal": "", "emotion": "curiosa e un po' intimidita", "suspicion": 0, "trust": 0 }
+  }
+}

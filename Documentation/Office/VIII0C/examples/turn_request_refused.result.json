@@ -1,0 +1,43 @@
+{
+  "_note": "DecideRequest (MeridianAIConversation.cpp:698-703): Arthur will not leave while F_letter_exists is known, not conveyed, and annoyance < 3. The refusal is decided by rules before the model speaks; the model only phrases it. 'per favore' is a kind term (KIND: annoyance -1, rapport +1).",
+  "turn_id": "t0002",
+  "request_id": 2,
+  "to": "arthur",
+  "say": "Lasciatemi solo nello studio, per favore.",
+  "status": "done",
+  "answer": "Preferirei restare, se permettete. In una casa in lutto c'è sempre qualcuno che bussa, e ad aprire devo esserci io.",
+  "source": "LIVE_LLM",
+  "validation": "ok",
+  "intent": {
+    "primary": "REQUEST",
+    "all": ["REQUEST"],
+    "describe": "REQUEST",
+    "kind": true,
+    "case": false,
+    "request_kind": "leave",
+    "other": "",
+    "repeats": 0,
+    "secret_topics": []
+  },
+  "profile": "conversation",
+  "mood": "irritazione 0, rapporto 1, sospetto 0",
+  "required_fact": null,
+  "retried": false,
+  "conveyed_now": [],
+  "claims_added": [],
+  "actions": [
+    {
+      "kind": "leave",
+      "actor": "arthur",
+      "decided": "refused",
+      "note": "Il detective ti chiede di lasciarlo solo nello studio, ma non vuoi lasciare un estraneo da solo tra le carte del padrone: rifiuta con garbo e con una ragione plausibile, senza dire il vero motivo.",
+      "executed": "none"
+    }
+  ],
+  "conversation_ended": false,
+  "state_before": { "id": "arthur", "annoyance": 0, "trust": 0, "suspicion": 0, "emotion": "composto", "relationship": "cortese, con riserbo", "mood_text": "cortese e padrone di sé", "rapport_text": "cortese con riserbo", "mode": "Ascolta", "talking": true },
+  "state_after": { "id": "arthur", "annoyance": 0, "trust": 1, "suspicion": 0, "emotion": "composto", "relationship": "cortese, con riserbo", "mood_text": "cortese e padrone di sé", "rapport_text": "cortese", "mode": "Ascolta", "talking": true },
+  "state_diff": { "arthur": { "trust": [0, 1], "intent_counts": { "REQUEST": 1 } } },
+  "seed": 1907,
+  "data_version": "c3a91f07e25b4d18"
+}

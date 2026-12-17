@@ -1,0 +1,52 @@
+{
+  "_note": "Accepted physical request. ExecuteRequest (MeridianAIConversation.cpp:762-773) ends the conversation and sends Eleanor's controller on an errand to Conversation.json places.door for wait_seconds.wait_door. In phase 1 the invisible NPC really walks (executed: world); a stub-world host would report executed: simulated.",
+  "turn_id": "t0004",
+  "request_id": 4,
+  "to": "eleanor",
+  "say": "Aspettatemi vicino alla porta, per favore.",
+  "status": "done",
+  "answer": "Subito, signore. Se avete bisogno, sono lì.",
+  "source": "LIVE_LLM",
+  "validation": "ok",
+  "intent": {
+    "primary": "REQUEST",
+    "all": ["REQUEST"],
+    "describe": "REQUEST",
+    "kind": true,
+    "case": false,
+    "request_kind": "wait_door",
+    "other": "",
+    "repeats": 0,
+    "secret_topics": []
+  },
+  "profile": "conversation",
+  "mood": "irritazione 0, rapporto 1, sospetto 0",
+  "required_fact": null,
+  "retried": false,
+  "conveyed_now": [],
+  "claims_added": [],
+  "actions": [
+    {
+      "kind": "wait_door",
+      "actor": "eleanor",
+      "decided": "accepted",
+      "note": "Accetti di andare ad aspettare vicino alla porta dello studio. Dillo in poche parole.",
+      "executed": "world",
+      "target": [-232, 70],
+      "hold_s": 90,
+      "event_seq": 21
+    }
+  ],
+  "conversation_ended": true,
+  "state_after": { "id": "eleanor", "annoyance": 0, "trust": 1, "suspicion": 0, "emotion": "curiosa e un po' intimidita", "relationship": "incuriosita, un po' in soggezione", "mood_text": "tranquilla", "rapport_text": "cordiale", "goal": "wait_door", "mode": "Commissione:wait_door", "talking": false },
+  "events": [
+    { "seq": 16, "t": 80.115, "wall": "2026-12-17T10:16:22.806Z", "type": "dialogue_q", "actor": "player", "object": "eleanor", "text": "Aspettatemi vicino alla porta, per favore.", "public": "Il detective ha chiesto a Eleanor: «Aspettatemi vicino alla porta, per favore.»", "extra": "intent:REQUEST", "witnesses": ["eleanor", "arthur"] },
+    { "seq": 17, "t": 81.032, "wall": "2026-12-17T10:16:23.723Z", "type": "dialogue_a", "actor": "eleanor", "text": "Subito, signore. Se avete bisogno, sono lì.", "public": "Eleanor ha risposto al detective: «Subito, signore. Se avete bisogno, sono lì.»", "source": "LIVE_LLM", "extra": " | intent:REQUEST", "witnesses": ["player", "arthur"] },
+    { "seq": 18, "t": 81.032, "wall": "2026-12-17T10:16:23.723Z", "type": "decision", "actor": "eleanor", "text": "Fine del colloquio", "extra": "Routine" },
+    { "seq": 19, "t": 81.032, "wall": "2026-12-17T10:16:23.723Z", "type": "dialogue_end", "actor": "player", "object": "eleanor", "text": "Fine del colloquio con Eleanor Price" },
+    { "seq": 20, "t": 81.032, "wall": "2026-12-17T10:16:23.723Z", "type": "decision", "actor": "eleanor", "text": "Il detective gli chiede di aspettare alla porta", "extra": "Commissione:wait_door" },
+    { "seq": 21, "t": 81.032, "wall": "2026-12-17T10:16:23.723Z", "type": "request_done", "actor": "eleanor", "text": "Eleanor si allontana verso la porta dello studio", "public": "Eleanor si allontana verso la porta dello studio", "extra": "wait_door", "witnesses": ["arthur", "eleanor"] }
+  ],
+  "seed": 1909,
+  "data_version": "c3a91f07e25b4d18"
+}

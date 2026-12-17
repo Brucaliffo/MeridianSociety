@@ -1,0 +1,8 @@
+{
+  "kind": "inject",
+  "type": "confrontation",
+  "actor": "arthur",
+  "text": "Il detective mette Whitmore davanti a una prova (confronted_with_testimony)",
+  "extra": "confronted_with_testimony",
+  "broadcast": false
+}

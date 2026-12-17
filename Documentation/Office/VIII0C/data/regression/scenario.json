@@ -1,0 +1,103 @@
+{
+	"suite": "scenario",
+	"kind": "test",
+	"model": "Qwen3 8B Q4_K_M",
+	"model_id": "qwen3-8b",
+	"started": "2026-12-17T02:28:44.899Z",
+	"command_line": "/Game/Meridian/Maps/L_DetectiveOffice -game -windowed -ResX=1600 -ResY=900 -NoSplash -NoSound -unattended -stdout -FullStdOutLogOutput -MeridianAITest=scenario -MeridianModel=qwen3-8b",
+	"a_t0": 16814721.037595902,
+	"a_reaction_first_sentence_ms": 2297.7095991373062,
+	"a_reaction_total_ms": 2982.8969985246658,
+	"b_t0": 16814741.442308702,
+	"c_seq": 25,
+	"c_t0": 16814758.073008001,
+	"finished": "2026-12-17T02:30:04.231Z",
+	"checks": [
+		{
+			"check": "A: the butler perceives the drawer being opened",
+			"pass": true,
+			"detail": "arthur"
+		},
+		{
+			"check": "A: he stops and intervenes",
+			"pass": true,
+			"detail": "Interviene"
+		},
+		{
+			"check": "A: he approaches the detective",
+			"pass": true,
+			"detail": "from 247 cm: 179 cm after 3.9 s"
+		},
+		{
+			"check": "A: he speaks to the detective",
+			"pass": true,
+			"detail": "LIVE_LLM: Se permette, signore, il cassetto è stato già ispezionato. Non vi sono documenti di interesse."
+		},
+		{
+			"check": "A: he closes the drawer (allowed action)",
+			"pass": true,
+			"detail": "Whitmore richiude il cassetto della scrivania."
+		},
+		{
+			"check": "B: nobody sees the letter being taken",
+			"pass": true,
+			"detail": ""
+		},
+		{
+			"check": "B: the butler does not know yet",
+			"pass": true,
+			"detail": "no knowledge without perception"
+		},
+		{
+			"check": "B: later the butler discovers the letter is missing",
+			"pass": true,
+			"detail": "after 9.9 s"
+		},
+		{
+			"check": "B: he looks for the detective and confronts him",
+			"pass": true,
+			"detail": "after 12.3 s"
+		},
+		{
+			"check": "B: what he says",
+			"pass": true,
+			"detail": "LIVE_LLM: Lei ha aperto il cassetto, signore. Non è cosa da meravigliarsi."
+		},
+		{
+			"check": "C: the maid sees, the butler does not",
+			"pass": true,
+			"detail": "eleanor"
+		},
+		{
+			"check": "C: she goes to the butler and reports only what she saw",
+			"pass": true,
+			"detail": "after 5.3 s: Il detective ha aperto il cassetto della scrivania di Sir Henry."
+		},
+		{
+			"check": "C: the butler now knows (from her, not by magic)",
+			"pass": true,
+			"detail": "ControllaCassetto"
+		},
+		{
+			"check": "C: he goes to check the drawer",
+			"pass": true,
+			"detail": "Whitmore controlla il cassetto della scrivania."
+		}
+	],
+	"passed": 14,
+	"failed": 0,
+	"system":
+	{
+		"viewport_x": 1600,
+		"viewport_y": 900,
+		"max_fps": 0,
+		"prefetch": false,
+		"gpu_used_mb": 15878,
+		"gpu_total_mb": 16376,
+		"llama_vram_mb": 0,
+		"ue_ram_mb": 5085.5234375,
+		"llama_ram_mb": 6817.53515625,
+		"model_load_s": 2.929184801876545
+	},
+	"metrics_file": "C:/Users/User/Documents/ChatGPT/MeridianSociety/Saved/AISandbox/metrics/20261217-023004_scenario"
+}

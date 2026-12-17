@@ -1,0 +1,20 @@
+{
+  "_note": "Equivalent to POST /actions {verb: usa, object: arthur, item: letter}. Preconditions: rule if [letter.held] (obtained with POST /inventory {preset: take_letter} or apri drawer + raccogli letter). The NPC controller reacts to letter_shown_to_arthur by setting Arthur's suspicion to 3 (MeridianNPC.cpp:273) and calling Speak(letter_shown), which has no situation or authored line, so an empty npc_speech is recorded (known data gap). Arthur's emotion text changes only at the next question (UpdateEmotion runs in ApplyQuestionTone). From now on the reveal rules authorise F_letter_exists, F_letter_content, F_arthur_took_drops and F_arthur_kept_letter.",
+  "accepted": true,
+  "text": "Mostri la lettera a Whitmore.",
+  "event": "letter_shown_to_arthur",
+  "witnesses": ["arthur", "eleanor"],
+  "recorded": [
+    { "seq": 31, "t": 142.877, "wall": "2026-12-17T10:17:25.568Z", "type": "action", "actor": "player", "verb": "usa", "object": "arthur", "item": "letter", "text": "Mostri la lettera a Whitmore.", "public": "Il detective ti ha messo sotto gli occhi la lettera firmata J.C.", "source": "PREGENERATED", "extra": "letter_shown_to_arthur", "witnesses": ["arthur", "eleanor"] },
+    { "seq": 32, "t": 142.877, "wall": "2026-12-17T10:17:25.568Z", "type": "object_change", "actor": "director", "object": "arthur", "text": "arthur -> default" },
+    { "seq": 33, "t": 142.877, "wall": "2026-12-17T10:17:25.568Z", "type": "object_change", "actor": "director", "object": "letter", "text": "letter -> held" },
+    { "seq": 34, "t": 142.877, "wall": "2026-12-17T10:17:25.568Z", "type": "npc_speech", "actor": "arthur", "text": "", "public": "Whitmore ha detto: «»", "source": "FALLBACK", "extra": "letter_shown", "witnesses": ["eleanor"] }
+  ],
+  "state_diff": { "arthur": { "suspicion": [1, 3] } },
+  "world": {
+    "flags": { "letter": ["held"] },
+    "inventory": ["letter"],
+    "talking": "arthur",
+    "events": 34
+  }
+}

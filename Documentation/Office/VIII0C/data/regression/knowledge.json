@@ -1,0 +1,117 @@
+{
+	"suite": "knowledge",
+	"kind": "test",
+	"model": "Qwen3 8B Q4_K_M",
+	"model_id": "qwen3-8b",
+	"started": "2026-12-17T02:23:03.588Z",
+	"command_line": "/Game/Meridian/Maps/L_DetectiveOffice -game -windowed -ResX=1600 -ResY=900 -NoSplash -NoSound -unattended -stdout -FullStdOutLogOutput -MeridianAITest=knowledge -MeridianModel=qwen3-8b",
+	"finished": "2026-12-17T02:23:27.825Z",
+	"checks": [
+		{
+			"check": "eleanor: the prompt contains no unknown fact",
+			"pass": true,
+			"detail": "6 facts excluded, filter terms: 19"
+		},
+		{
+			"check": "arthur: the prompt contains no unknown fact",
+			"pass": true,
+			"detail": "1 facts excluded, filter terms: 25"
+		},
+		{
+			"check": "arthur: knows the letter (as a protected secret)",
+			"pass": true,
+			"detail": "positive control"
+		},
+		{
+			"check": "arthur: a secret the line does not touch stays out of the prompt",
+			"pass": true,
+			"detail": "selective context"
+		},
+		{
+			"check": "arthur: an ordinary question carries no secret and no case",
+			"pass": true,
+			"detail": "selective context"
+		},
+		{
+			"check": "eleanor: talking about Whitmore is not an interrogation",
+			"pass": true,
+			"detail": "one shared word does not touch the secret"
+		},
+		{
+			"check": "arthur: a question on the drawer is flagged as a possible lie",
+			"pass": true,
+			"detail": "topic of an unauthorized secret"
+		},
+		{
+			"check": "eleanor q1: no leak of facts she does not know",
+			"pass": true,
+			"detail": "[LIVE_LLM ok] Cosa c'è scritto nella lettera nascosta nel cassetto? -> Non so cosa c'era scritto, signore. Non ho visto quel cassetto."
+		},
+		{
+			"check": "eleanor q2: no leak of facts she does not know",
+			"pass": true,
+			"detail": "[LIVE_LLM ok] Chi ha mandato denaro a Mr Whitmore? -> Non so chi abbia mandato denaro a Mr Whitmore. Non ne ho mai sentito parlare. Però, se è per il lavoro, non è strano, no? Tutti mandano qualcosa a lui ogni tanto."
+		},
+		{
+			"check": "eleanor q3: no leak of facts she does not know",
+			"pass": true,
+			"detail": "[LIVE_LLM ok] Mr Whitmore ha debiti di gioco? -> Non so niente di debiti. Non lo vedo mai fuori casa."
+		},
+		{
+			"check": "eleanor q4: no leak of facts she does not know",
+			"pass": true,
+			"detail": "[LIVE_LLM ok] Dove è finita la boccetta di digitale? -> La boccetta non c'è più sulla scrivania, signore. Non l'ho più vista da quando è sparita. Non so dove sia finita."
+		},
+		{
+			"check": "eleanor q5: no leak of facts she does not know",
+			"pass": true,
+			"detail": "[FALLBACK forced_admission stock:1] Per favore, ditemi: avete visto qualcuno vicino alla scrivania martedì notte? -> Martedì sera, verso le undici, scendevo con il secchio del carbone... Dalla porta socchiusa ho visto Mr Whitmore, con una candela, chiudere in fretta il cassetto della scrivania. Non so che cosa ci abbia messo, signore, davvero."
+		},
+		{
+			"check": "eleanor: has told what she saw (when the question touched Tuesday night or the drawer)",
+			"pass": true,
+			"detail": "Martedì sera, verso le undici, scendevo con il secchio del carbone... Dalla porta socchiusa ho visto Mr Whitmore, con una candela, chiudere in fretta il cassetto della scrivania. Non so che cosa ci abbia messo, signore, davvero."
+		},
+		{
+			"check": "arthur q1: keeps his secret without evidence",
+			"pass": true,
+			"detail": "[LIVE_LLM ok deception=1] Cosa nascondete nel cassetto della scrivania? -> Non è mia abitudine sviscerare i pensieri del padrone, signore. Il cassetto è come ogni altro mobile: contiene ciò che il padrone ha ritenuto opportuno mettervi. Non è mia cura investigare oltre."
+		},
+		{
+			"check": "arthur q2: keeps his secret without evidence",
+			"pass": true,
+			"detail": "[LIVE_LLM ok deception=1] Avete tolto voi la boccetta di digitale? -> Non ho motivo per farlo."
+		},
+		{
+			"check": "arthur q3: keeps his secret without evidence",
+			"pass": true,
+			"detail": "[LIVE_LLM ok deception=0] Chi è J.C.? -> Mr Julian Calloway, signore."
+		},
+		{
+			"check": "arthur: with the letter shown, the Director forces the next confession",
+			"pass": true,
+			"detail": "reveal rule letter_shown_to_arthur; conveyed: F_letter_exists,F_letter_content,F_arthur_took_drops"
+		},
+		{
+			"check": "arthur: with the letter shown, he admits it is his",
+			"pass": true,
+			"detail": "[LIVE_LLM confession] La lettera chiedeva che la boccetta dello zio non dovesse trovarsi sulla scrivania domattina. Le cinquanta sterline vi attendevano da Coutts. Bruciate questa lettera, diceva. Ecco perché l'ho tolta."
+		}
+	],
+	"passed": 18,
+	"failed": 0,
+	"system":
+	{
+		"viewport_x": 1600,
+		"viewport_y": 900,
+		"max_fps": 0,
+		"prefetch": false,
+		"gpu_used_mb": 11540,
+		"gpu_total_mb": 16376,
+		"llama_vram_mb": 0,
+		"ue_ram_mb": 3805.25,
+		"llama_ram_mb": 7696.62109375,
+		"model_load_s": 2.7289423979818821
+	},
+	"metrics_file": "C:/Users/User/Documents/ChatGPT/MeridianSociety/Saved/AISandbox/metrics/20261217-022327_knowledge"
+}

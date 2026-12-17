@@ -1,0 +1,6 @@
+{
+  "_note": "NpcAction requires Arthur within 170 cm of the drawer: stage him first (PUT /stage) or the result is Refused with an npc_action_refused event.",
+  "kind": "npc",
+  "actor": "arthur",
+  "action": "check_drawer"
+}

@@ -1,0 +1,7 @@
+{
+  "_note": "Injected without its precondition (Eleanor's testimony was never conveyed). Authorized() only looks for an event whose extra equals the reveal rule's event, so F_arthur_night_study becomes revealable at the next question that touches it. The pressure rule will not fire again (it skips an event already recorded for this actor). Exports count this as a synthetic event.",
+  "recorded": [
+    { "seq": 9, "t": 40.512, "wall": "2026-12-17T10:15:43.203Z", "type": "confrontation", "actor": "arthur", "text": "Il detective mette Whitmore davanti a una prova (confronted_with_testimony)", "source": "STUDIO_INJECT", "extra": "confronted_with_testimony" }
+  ],
+  "state_diff": {}
+}

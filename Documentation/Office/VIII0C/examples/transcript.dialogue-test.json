@@ -1,0 +1,14 @@
+{
+  "description": "Esportato da Agent Studio (sessione s01, seed 1905): testimonianza di Eleanor e richieste fisiche.",
+  "steps": [
+    { "to": "arthur", "say": "Da quanto tempo servite in questa casa?", "tag": "professional" },
+    { "to": "arthur", "say": "Lasciatemi solo nello studio, per favore.", "expect": { "no_errand": true, "ended": false } },
+    { "to": "eleanor", "say": "Che cosa avete visto martedì sera, Eleanor?", "expect": { "conveyed": "F_saw_arthur_drawer" } },
+    { "to": "eleanor", "say": "Aspettatemi vicino alla porta, per favore.", "expect": { "errand": "wait_door", "ended": true } }
+  ],
+  "player": [-60, 10, 90, -5],
+  "place": {
+    "arthur": [40, 20, 180],
+    "eleanor": [-60, 110, -90]
+  }
+}

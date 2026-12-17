@@ -36,7 +36,7 @@ namespace MeridianSim
         TArray<TPair<FString, FString>> Transcript;
         TArray<TSharedPtr<FJsonValue>> Records;
         FString SessionStarted;
-        int32 Live0 = 0, Fallback0 = 0, Leaks0 = 0, Repeats0 = 0, Retries0 = 0;
+        int32 Live0 = 0, Fallback0 = 0, Leaks0 = 0, Repeats0 = 0, Retries0 = 0, RepeatRetries0 = 0, RepeatAnswers0 = 0;
     };
 
     static FString Fill(FString T, const TMap<FString, FString>& Vars)
@@ -67,6 +67,7 @@ namespace MeridianSim
 TSharedRef<FJsonObject> AMeridianAIDirector::TurnRecord(const FString& To, const FString& Say, int32 ReqId, int32 Seq0) const
 {
     FAIMetric M = Last;
+    ReqId = FinalRequest(ReqId);
     for (int32 k = Metrics.Num() - 1; k >= 0; --k) if (ReqId && Metrics[k].Id == ReqId) { M = Metrics[k]; break; }
     const FAICharacterState* S = Characters.Find(To);
     FString Answer, Intent;
@@ -216,7 +217,7 @@ void AMeridianAIDirector::BuildSimulation()
             R->Transcript.Reset();
             R->Records.Reset();
             R->SessionStarted = FDateTime::Now().ToIso8601();
-            R->Live0 = Stats.Live; R->Fallback0 = Stats.Fallback; R->Leaks0 = Stats.LeaksBlocked; R->Repeats0 = Stats.RepeatsDropped; R->Retries0 = Stats.RequiredRetries;
+            R->Live0 = Stats.Live; R->Fallback0 = Stats.Fallback; R->Leaks0 = Stats.LeaksBlocked; R->Repeats0 = Stats.RepeatsDropped; R->Retries0 = Stats.RequiredRetries; R->RepeatRetries0 = Stats.RepeatRetries; R->RepeatAnswers0 = Stats.RepeatAnswers;
             UE_LOG(LogMeridianSim, Display, TEXT("session %s/%s #%d"), *R->Char, *R->Profile, R->Session);
             Go(1);
             return false;
@@ -341,6 +342,8 @@ void AMeridianAIDirector::BuildSimulation()
             St->SetNumberField(TEXT("leaks_blocked"), Stats.LeaksBlocked - R->Leaks0);
             St->SetNumberField(TEXT("repeat_sentences_dropped"), Stats.RepeatsDropped - R->Repeats0);
             St->SetNumberField(TEXT("required_retries"), Stats.RequiredRetries - R->Retries0);
+            St->SetNumberField(TEXT("repeat_retries"), Stats.RepeatRetries - R->RepeatRetries0);
+            St->SetNumberField(TEXT("repeat_answers_replaced"), Stats.RepeatAnswers - R->RepeatAnswers0);
             O->SetObjectField(TEXT("stats"), St);
             if (const FAICharacterState* S = Characters.Find(R->Char))
             {

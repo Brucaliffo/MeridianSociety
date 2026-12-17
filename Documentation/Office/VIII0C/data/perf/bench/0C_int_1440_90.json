@@ -1,0 +1,38 @@
+{
+	"suite": "interrogation",
+	"kind": "bench",
+	"model": "Qwen3 8B Q4_K_M",
+	"model_id": "qwen3-8b",
+	"started": "2026-12-17T03:19:24.292Z",
+	"command_line": "/Game/Meridian/Maps/L_DetectiveOffice -game -RenderOffScreen -ResX=2560 -ResY=1440 -NoSplash -NoSound -unattended -stdout -FullStdOutLogOutput -MeridianAIBench=interrogation -MeridianAITag=0C_int_1440_90 -MeridianModel=qwen3-8b -MeridianGpuLayers=99 -MeridianMaxFPS=90",
+	"finished": "2026-12-17T03:20:17.439Z",
+	"checks": [],
+	"passed": 0,
+	"failed": 0,
+	"frames":
+	{
+		"frames": 2813,
+		"avg_fps": 66.036867978571422,
+		"frame_ms_avg": 15.143056153488295,
+		"frame_ms_median": 15.762500762939453,
+		"frame_ms_p95": 19.720502853393555,
+		"frame_ms_p99": 20.542200088500977,
+		"frame_ms_max": 22.387300491333008,
+		"gpu_ms_median": 14.771400451660156,
+		"gpu_ms_p95": 18.483600616455078
+	},
+	"system":
+	{
+		"viewport_x": 2560,
+		"viewport_y": 1440,
+		"max_fps": 90,
+		"prefetch": false,
+		"gpu_used_mb": 10311,
+		"gpu_total_mb": 16376,
+		"llama_vram_mb": 0,
+		"ue_ram_mb": 3693.6796875,
+		"llama_ram_mb": 7345.23046875,
+		"model_load_s": 2.5237156003713608
+	},
+	"metrics_file": "C:/Users/User/Documents/ChatGPT/MeridianSociety/Saved/AISandbox/metrics/20261217-032017_0C_int_1440_90"
+}

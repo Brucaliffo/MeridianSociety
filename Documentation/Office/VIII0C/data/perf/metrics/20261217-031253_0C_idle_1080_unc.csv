@@ -1,0 +1,1 @@
+id,wall,kind,agent,source,model,queue_ms,ttft_ms,first_sentence_ms,total_ms,prompt_ms,tok_s,prompt_tokens,cached_tokens,tokens,cancelled,validation,fps,sig,note,text

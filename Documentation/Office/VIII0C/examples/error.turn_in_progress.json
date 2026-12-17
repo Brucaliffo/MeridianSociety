@@ -1,0 +1,8 @@
+{
+  "type": "https://meridian.local/problems/turn-in-progress",
+  "title": "A turn is already in progress",
+  "status": 409,
+  "code": "turn_in_progress",
+  "detail": "Session s01 is still answering turn t0003 (request 3). Wait for its done event, as the game waits for the character to finish speaking.",
+  "instance": "/v1/sessions/s01/turns"
+}

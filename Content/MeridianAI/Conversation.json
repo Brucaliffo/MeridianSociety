@@ -45,7 +45,16 @@
       "scem",
       "babbeo",
       "somaro",
-      "incapace"
+      "incapace",
+      "ladro",
+      "ladra",
+      "mascalzon",
+      "farabutt",
+      "canaglia",
+      "traditor",
+      "furfant",
+      "delinquent",
+      "imbroglion"
     ],
     "PROVOCATION": [
       "coscienza sporca",
@@ -315,7 +324,10 @@
       "sulla strada",
       "scotland yard saprà",
       "finirete male",
-      "finirai male"
+      "finirai male",
+      "manette",
+      "in cella",
+      "impiccher"
     ]
   },
   "kind_terms": [
@@ -741,5 +753,24 @@
     "Se ti viene naturale, ribatti con una domanda al detective.",
     "Se ti va, aggiungi un commento tuo, un'osservazione o una battuta, invece di limitarti a rispondere.",
     "Comincia da ciò che ti preme di più, non dalla domanda."
-  ]
+  ],
+  "repetition": {
+    "_comment": "Character-line repetition filter. content_mode 0 = VIII-0B rule (all words, whole history); 1 = VIII-0C rule (content words, recent window, identical sentences anywhere). retry 1 = when everything is a repeat, one hidden retry before the authored evasion.",
+    "content_mode": 1,
+    "retry": 1,
+    "window": 24,
+    "opening_window": 8,
+    "jaccard": 0.6,
+    "min_content_words": 3
+  },
+  "required": {
+    "_comment": "A revelation authorised only by the character's state (no evidence or testimony event) is forced when the line scores at least min_score_without_evidence (its topics + convey words), or 1 in a pressing line. 1 = VIII-0B behaviour.",
+    "min_score_without_evidence": 2,
+    "pressing_intents": [
+      "ACCUSATION",
+      "CONTRADICTION",
+      "EVIDENCE_PRESENTATION",
+      "SECRET_THREAT"
+    ]
+  }
 }

@@ -114,6 +114,17 @@ void AMeridianNPCController::ResetBehaviour()
     Cooldown = 0.f;
     ReportDelay = -1.f;
     ReportWhat.Reset();
+    bDrawerWarned = bAskedAside = false;
+    CloseTries = 0;
+}
+
+bool AMeridianNPCController::PlayerBlocksDrawer(const FVector& DrawerFront) const
+{
+    const APawn* P = PlayerPawn();
+    // Used only once he has stopped short of the drawer: is the detective the reason?
+    if (!P) return false;
+    const APawn* Me = GetPawn();
+    return FVector::Dist2D(P->GetActorLocation(), DrawerFront) < 150.f || (Me && FVector::Dist2D(P->GetActorLocation(), Me->GetActorLocation()) < 130.f);
 }
 
 APawn* AMeridianNPCController::PlayerPawn() const { return UGameplayStatics::GetPlayerPawn(this, 0); }
@@ -287,6 +298,7 @@ void AMeridianNPCController::OnWorldEvent(const FAIEvent& E, bool bSaw, bool bHe
         if (Ev == TEXT("drawer_opened"))
         {
             ++Interventions;
+            bDrawerWarned = true;   // he has spoken about this opening already
             SetMode(ENpcMode::Intervene, TEXT("Vede il detective aprire il cassetto della scrivania"), TEXT("Impedire che il detective trovi la lettera"));
             StopMovement();
             FacePlayer();
@@ -409,6 +421,7 @@ void AMeridianNPCController::EndListen()
     const bool bAlert = BeforeListen == ENpcMode::Search || BeforeListen == ENpcMode::CheckDrawer;
     SetMode(bAlert ? BeforeListen : ENpcMode::Routine, TEXT("Fine del colloquio"), FString());
     Waypoint = FMath::Max(Waypoint - 1, -1);
+    Cooldown = FMath::Max(Cooldown, 4.f);
 }
 
 // ---------------------------------------------------------------- behaviour
@@ -471,6 +484,7 @@ void AMeridianNPCController::TickButler(float Dt)
     AMeridianAIDirector* D = Director.Get();
     const FVector Drawer = D->Anchor(TEXT("drawer"));
     const FVector DrawerFront = Drawer + FVector(55.f, 0.f, 0.f);
+    if (!D->HasFlag(TEXT("drawer"), TEXT("open"))) { bDrawerWarned = bAskedAside = false; CloseTries = 0; }
     switch (Mode)
     {
     case ENpcMode::Routine:
@@ -479,10 +493,23 @@ void AMeridianNPCController::TickButler(float Dt)
         if (P && Cooldown <= 0.f && D->HasFlag(TEXT("drawer"), TEXT("open")) && FVector::Dist2D(P->GetActorLocation(), Drawer) < 230.f && CanSee(P))
         {
             ++Interventions;
-            SetMode(ENpcMode::Intervene, TEXT("Si accorge del cassetto aperto con il detective accanto"), TEXT("Impedire che il detective trovi la lettera"));
             StopMovement();
-            FacePlayer();
-            Speak(TEXT("drawer_open_seen"));
+            if (!bDrawerWarned)
+            {
+                // The first time he speaks; this opening of the drawer has been dealt with in words.
+                bDrawerWarned = true;
+                SetMode(ENpcMode::Intervene, TEXT("Si accorge del cassetto aperto con il detective accanto"), TEXT("Impedire che il detective trovi la lettera"));
+                FacePlayer();
+                D->NpcNotice(CharId, TEXT("Hai visto il cassetto della scrivania del padrone aperto, con il detective accanto, e glielo hai fatto notare."), TEXT("drawer_open_noticed"));
+                Speak(TEXT("drawer_open_seen"));
+            }
+            else
+            {
+                // Already said: he does not repeat himself, he goes back to close it.
+                SetMode(ENpcMode::Intervene, TEXT("Il cassetto è ancora aperto: torna a richiuderlo"), TEXT("Richiudere il cassetto"));
+                Step = 1;
+                bMoving = false;
+            }
             return;
         }
         if (Mode == ENpcMode::Guard)
@@ -494,11 +521,13 @@ void AMeridianNPCController::TickButler(float Dt)
         TickRoutine(Dt);
         return;
     case ENpcMode::Investigate:
-        if (P && D->HasFlag(TEXT("drawer"), TEXT("open")) && FVector::Dist2D(P->GetActorLocation(), Drawer) < 230.f && CanSee(P))
+        if (P && !bDrawerWarned && D->HasFlag(TEXT("drawer"), TEXT("open")) && FVector::Dist2D(P->GetActorLocation(), Drawer) < 230.f && CanSee(P))
         {
             ++Interventions;
+            bDrawerWarned = true;
             SetMode(ENpcMode::Intervene, TEXT("Voltandosi vede il cassetto aperto e il detective accanto"), TEXT("Impedire che il detective trovi la lettera"));
             FacePlayer();
+            D->NpcNotice(CharId, TEXT("Hai visto il cassetto della scrivania del padrone aperto, con il detective accanto, e glielo hai fatto notare."), TEXT("drawer_open_noticed"));
             Speak(TEXT("drawer_open_seen"));
             return;
         }
@@ -514,13 +543,22 @@ void AMeridianNPCController::TickButler(float Dt)
             if (!bMoving || (P && FVector::Dist2D(GetPawn()->GetActorLocation(), P->GetActorLocation()) < 140.f))
             {
                 StopMovement();
-                if (D->HasFlag(TEXT("drawer"), TEXT("open"))) { GoTo(DrawerFront, 20.f); Step = 2; }
-                else { FacePlayer(); Step = 4; Timer = 0.f; }
+                if (!D->HasFlag(TEXT("drawer"), TEXT("open"))) { FacePlayer(); Step = 4; Timer = 0.f; }
+                else { GoTo(DrawerFront, 20.f); Step = 2; CloseTries = 0; }
             }
             return;
         }
         if (Step == 2 && !bMoving)
         {
+            // Did he get there? The detective may be standing where he needs to be (VIII-0C playtest: 213 cm).
+            if (FVector::Dist2D(GetPawn()->GetActorLocation(), Drawer) > 160.f && D->HasFlag(TEXT("drawer"), TEXT("open")))
+            {
+                if (PlayerBlocksDrawer(DrawerFront)) { Step = 5; return; }
+                if (CloseTries >= 2) { Step = 4; Cooldown = 25.f; return; }   // unreachable for another reason: keep watch
+                ++CloseTries;
+                GoTo(DrawerFront, 20.f);
+                return;
+            }
             FaceYaw(180.f);
             Step = 3;
             Timer = 0.6f;
@@ -528,17 +566,35 @@ void AMeridianNPCController::TickButler(float Dt)
         }
         if (Step == 3 && Timer <= 0.f)
         {
+            // He speaks of closing it only when he really does.
             if (D->NpcAction(CharId, TEXT("close_drawer")) == ENpcAction::Done) Speak(TEXT("drawer_close"));
             FacePlayer();
             Step = 4;
             Timer = 0.f;
             return;
         }
+        if (Step == 5)
+        {
+            // Blocked by the detective: ask once to step aside, then wait for room, then close it.
+            FacePlayer();
+            if (!bAskedAside) { bAskedAside = true; Speak(TEXT("drawer_blocked")); }
+            Timer = 15.f;
+            Step = 6;
+            return;
+        }
+        if (Step == 6)
+        {
+            if (!D->HasFlag(TEXT("drawer"), TEXT("open"))) { Step = 4; return; }
+            if (!PlayerBlocksDrawer(DrawerFront)) { GoTo(DrawerFront, 20.f); Step = 2; return; }
+            FacePlayer();
+            if (Timer <= 0.f) { Step = 4; Cooldown = 25.f; }   // he gives up for now and keeps watch
+            return;
+        }
         if (Step == 4)
         {
             SetMode(ENpcMode::Guard, TEXT("Resta accanto alla scrivania a sorvegliare il detective"), TEXT("Sorvegliare la scrivania"));
             Timer = 20.f;
-            Cooldown = 6.f;
+            Cooldown = FMath::Max(Cooldown, 6.f);
         }
         return;
     case ENpcMode::CheckDrawer:

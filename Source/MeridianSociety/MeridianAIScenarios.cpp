@@ -461,6 +461,78 @@ void AMeridianAIDirector::BuildScenario()
     STEP("A: shot 2", { if (Now() - StepStart < 0.5) return false; if (AMeridianNPC* A = Npc(TEXT("arthur"))) LookAtPoint((A->GetActorLocation() + Anchor(TEXT("drawer"))) * 0.5f + FVector(0, 0, 10)); if (Now() - StepStart < 1.5 || (PendingUrgent() && Now() - StepStart < 5.0)) return false; Shot(TEXT("scenario_A_closed")); return true; });
     STEP("A: done", { return PendingUrgent() == 0 && Now() - StepStart > 2.0; });
 
+    // A2 (VIII-0C playtest): the detective stands in front of the open drawer, talks to the butler, ends the talk.
+    auto CountSpeech = [this](const TCHAR* Situation)
+    {
+        int32 N = 0;
+        for (const FAIEvent& E : Events) if (E.Type == TEXT("npc_speech") && E.Actor == TEXT("arthur") && E.Extra.StartsWith(Situation)) ++N;
+        return N;
+    };
+    Steps.Add({ TEXT("A2: place"), [this, Ctl](float) -> bool
+    {
+        if (HasFlag(TEXT("drawer"), TEXT("open"))) PlayerVerb(TEXT("apri"), TEXT("drawer"));   // start from a closed drawer
+        Ctl(TEXT("arthur"))->Place(FVector2D(195, 110), -107.f);
+        // The detective stands between the butler and the drawer, as in the playtest (the butler stopped at 213 cm).
+        const FVector Front = Anchor(TEXT("drawer")) + FVector(55.f, 0.f, 0.f);
+        const FVector2D Mid = (FVector2D(Front.X, Front.Y) * 0.6f + FVector2D(195.f, 110.f) * 0.4f);
+        TeleportPlayer(Mid, 180.f, -32.f);
+        ScriptResult->SetStringField(TEXT("a2_geometry"), FString::Printf(TEXT("front (%.0f,%.0f), detective (%.0f,%.0f)"), Front.X, Front.Y, Mid.X, Mid.Y));
+        return true;
+    } });
+    STEP("A2: settle", { return Now() - StepStart > 1.5; });
+    STEP("A2: open drawer", { PlayerVerb(TEXT("apri"), TEXT("drawer")); LookAtPoint(Anchor(TEXT("drawer"))); return true; });
+    Steps.Add({ TEXT("A2: asks to step aside"), [this, CountSpeech](float) -> bool
+    {
+        // Either he reaches it and closes it, or he is stopped and asks the detective to step aside: never words without the act.
+        const bool bAsked = CountSpeech(TEXT("drawer_blocked")) > 0;
+        const bool bClosed = !HasFlag(TEXT("drawer"), TEXT("open"));
+        if (bAsked || bClosed || Now() - StepStart > 25.0)
+        {
+            const FAIEvent* S = LastEvent(Events, TEXT("npc_speech"), TEXT("arthur"));
+            int32 CloseWords = 0, Closes = 0;
+            for (const FAIEvent& E : Events)
+            {
+                if (E.Type == TEXT("npc_speech") && E.Actor == TEXT("arthur") && E.Extra.StartsWith(TEXT("drawer_close"))) ++CloseWords;
+                if (E.Type == TEXT("npc_action") && E.Actor == TEXT("arthur") && E.Extra == TEXT("close_drawer")) ++Closes;
+            }
+            Check(TEXT("A2: he closes it, or asks the detective to step aside"), bAsked || bClosed, (S ? S->Extra + TEXT(": ") + S->Text : FString()) + TEXT(" | ") + MeridianJson::Str(ScriptResult, TEXT("a2_geometry")));
+            Check(TEXT("A2: he speaks of closing only when he closes"), CloseWords <= Closes, FString::Printf(TEXT("%d closing lines, %d closings"), CloseWords, Closes));
+            const AMeridianNPC* A = Npc(TEXT("arthur"));
+            Check(TEXT("A2: state"), true,
+                  FString::Printf(TEXT("butler %.0f cm from the drawer, detective %.0f cm from its front"), A ? FVector::Dist2D(A->GetActorLocation(), Anchor(TEXT("drawer"))) : -1.f,
+                                  Player() ? FVector::Dist2D(Player()->GetActorLocation(), Anchor(TEXT("drawer")) + FVector(55.f, 0.f, 0.f)) : -1.f));
+            return true;
+        }
+        return false;
+    } });
+    STEP("A2: reopen if he closed it", { if (PendingUrgent()) return false; ScriptResult->SetNumberField(TEXT("a2_reopened"), 0); if (!HasFlag(TEXT("drawer"), TEXT("open"))) { PlayerVerb(TEXT("apri"), TEXT("drawer")); ScriptResult->SetNumberField(TEXT("a2_reopened"), 1); } return true; });
+    STEP("A2: talk", { if (PendingUrgent() || Now() - StepStart < 1.0) return false; BeginConversation(TEXT("arthur")); return true; });
+    Steps.Add({ TEXT("A2: he remembers what he said"), [this](float) -> bool
+    {
+        FString Sys, User; TArray<FString> F; bool bD = false;
+        BuildCharacterPrompt(TEXT("arthur"), TEXT("Chi ha detto che non posso guardare nel cassetto?"), FString(), Sys, User, F, bD);
+        const FAIEvent* S = LastEvent(Events, TEXT("npc_speech"), TEXT("arthur"));
+        Check(TEXT("A2: his own spontaneous words are in his conversation context"), S && User.Contains(S->Text), S ? S->Text : FString());
+        Check(TEXT("A2: he knows he saw the open drawer"), User.Contains(TEXT("cassetto della scrivania del padrone aperto")) || User.Contains(TEXT("ha aperto il cassetto")), User.Left(400));
+        return true;
+    } });
+    STEP("A2: ask", { Ask(TEXT("Chi ha detto che non posso guardare nel cassetto?")); return true; });
+    STEP("A2: end talk", { if (PendingUrgent()) return false; EndConversation(); ScriptResult->SetNumberField(TEXT("a2_t_end"), Now()); return true; });
+    Steps.Add({ TEXT("A2: no second warning"), [this, CountSpeech](float) -> bool
+    {
+        if (Now() - StepStart < 8.0) return false;
+        const int32 N = CountSpeech(TEXT("drawer_open_seen")) + CountSpeech(TEXT("drawer_seen"));
+        const int32 Expected = 2 + static_cast<int32>(MeridianJson::Num(ScriptResult, TEXT("a2_reopened")));
+        Check(TEXT("A2: after the talk he does not warn again about the same opening"), N == Expected, FString::Printf(TEXT("%d drawer warnings (expected %d, one per opening)"), N, Expected));
+        return true;
+    } });
+    STEP("A2: step aside", { TeleportPlayer(FVector2D(122, -126), 180.f, -32.f); return true; });
+    STEP("A2: closes once free", {
+        if (!HasFlag(TEXT("drawer"), TEXT("open"))) { const FAIEvent* E = LastEvent(Events, TEXT("npc_action"), TEXT("arthur")); Check(TEXT("A2: once the detective steps aside, he closes it"), E && E->Extra == TEXT("close_drawer"), E ? E->Text : FString()); return true; }
+        if (Now() - StepStart > 40.0) { Check(TEXT("A2: once the detective steps aside, he closes it"), false, TEXT("drawer still open")); return true; }
+        return false; });
+    STEP("A2: done", { return PendingUrgent() == 0 && Now() - StepStart > 2.0; });
+
     // B: the letter taken in secret, discovered later.
     Steps.Add({ TEXT("B: place"), [this, Ctl](float) -> bool
     {
@@ -987,7 +1059,8 @@ void AMeridianAIDirector::BuildDialogue()
             // Physical requests: give the character time to start walking.
             if (Ex.IsValid() && Ex->HasField(TEXT("errand")) && Now() - StepStart < 4.0) return false;
             FAIMetric M = Last;
-            for (int32 k = Metrics.Num() - 1; k >= 0; --k) if (*ReqId && Metrics[k].Id == *ReqId) { M = Metrics[k]; break; }
+            const int32 FinalId = FinalRequest(*ReqId);
+            for (int32 k = Metrics.Num() - 1; k >= 0; --k) if (FinalId && Metrics[k].Id == FinalId) { M = Metrics[k]; break; }
             const FAICharacterState* S = Characters.Find(To);
             FString Answer, Intent;
             for (int32 k = Events.Num() - 1; k >= *Seq0; --k)

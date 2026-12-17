@@ -1,0 +1,58 @@
+{
+	"model": "Qwen3 8B Q4_K_M",
+	"model_id": "qwen3-8b",
+	"slot": "bench_0C_idle_1080_unc",
+	"llm_state": "READY",
+	"model_load_s": 2.9233129024505615,
+	"system":
+	{
+		"gpu_used_mb": 10069,
+		"gpu_total_mb": 16376,
+		"llama_vram_mb": 0,
+		"ue_ram_mb": 3720.36328125,
+		"llama_ram_mb": 6539.8671875
+	},
+	"stats":
+	{
+		"pregenerated": 0,
+		"cache_hits": 0,
+		"cache_misses": 0,
+		"prefetch_hits": 0,
+		"live": 0,
+		"fallback": 0,
+		"prefetch_submitted": 0,
+		"prefetch_stored": 0,
+		"prefetch_preempted": 0,
+		"leaks_blocked": 0,
+		"repeat_sentences_dropped": 0,
+		"repeat_answers_replaced": 0,
+		"confessions_by_model": 0,
+		"confessions_authored": 0,
+		"invented_blocked": 0,
+		"cache_entries": 0,
+		"events": 1
+	},
+	"summary":
+	{
+	},
+	"requests": [],
+	"agents":
+	{
+		"arthur":
+		{
+			"mode": "Routine",
+			"goal": "Ravviva il fuoco",
+			"emotion": "composto",
+			"suspicion": 0,
+			"trust": 0
+		},
+		"eleanor":
+		{
+			"mode": "Routine",
+			"goal": "Sprimaccia i cuscini del divano",
+			"emotion": "curiosa e un po' intimidita",
+			"suspicion": 0,
+			"trust": 0
+		}
+	}
+}

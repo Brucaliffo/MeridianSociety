@@ -1,0 +1,22 @@
+{
+  "status": "ok",
+  "llm_state": "READY",
+  "llm_message": "READY",
+  "model_id": "qwen3-8b",
+  "model_label": "Qwen3 8B Q4_K_M",
+  "llm_attached": true,
+  "llm_port": 8089,
+  "llm_slot": 1,
+  "server_pid": 23816,
+  "model_load_s": 0.0,
+  "queued_urgent": 0,
+  "queued_prefetch": 0,
+  "pending_urgent": 0,
+  "headless": true,
+  "renderer": "null-rhi",
+  "sessions": 1,
+  "max_sessions": 1,
+  "uptime_s": 412.6,
+  "ue_ram_mb": 0,
+  "_note": "model_load_s is 0 in attach mode (the server was started by someone else). ue_ram_mb is to be measured by the NullRHI proof; 3730 MB was measured with rendering."
+}

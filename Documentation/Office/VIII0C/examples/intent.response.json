@@ -1,0 +1,12 @@
+{
+  "_note": "After Eleanor has conveyed F_saw_arthur_drawer, the pressure rule (terms eleanor/candela/vi ha visto, requires_conveyed F_saw_arthur_drawer) turns this line into a CONTRADICTION. ClassifyIntent is const: this probe changes nothing. The confrontation event and the suspicion rise happen only when the line is actually asked (ApplyQuestionTone).",
+  "primary": "CONTRADICTION",
+  "all": ["CONTRADICTION", "INVESTIGATION"],
+  "describe": "CONTRADICTION+INVESTIGATION",
+  "kind": false,
+  "case": true,
+  "request_kind": null,
+  "other": "eleanor",
+  "repeats": 0,
+  "secret_topics": ["F_arthur_took_drops", "F_arthur_night_study"]
+}

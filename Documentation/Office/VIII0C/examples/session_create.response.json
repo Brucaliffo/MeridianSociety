@@ -1,0 +1,17 @@
+{
+  "id": "s01",
+  "label": "Interrogatorio Whitmore - prova 3",
+  "slot": "studio_s01",
+  "slot_dir": "C:/Users/User/Documents/ChatGPT/MeridianSociety/Saved/AISandbox/studio_s01",
+  "status": "ready",
+  "api_base": "http://127.0.0.1:18101/v1",
+  "pid": 31244,
+  "seed": 1905,
+  "experiment": "",
+  "model_id": "qwen3-8b",
+  "data_version": "c3a91f07e25b4d18",
+  "talking": "",
+  "startup_ms": -1,
+  "created": "2026-12-17T10:14:03.512Z",
+  "_note": "startup_ms is filled by the broker; its real value comes from the NullRHI proof. Command line used by the broker: -game -nullrhi -nosound -unattended -MeridianAISlot=studio_s01 -MeridianAIReset -MeridianSeed=1905 -MeridianModel=qwen3-8b -MeridianLLMAttach=8089 -MeridianLLMSlot=1 -MeridianNoPrefetch -MeridianStudioAPI=18101"
+}

@@ -92,7 +92,10 @@ namespace MC = MeridianConversation;
 void AMeridianAIDirector::LoadConversationData()
 {
     const FString Dir = FPaths::ProjectContentDir() / TEXT("MeridianAI");
-    ConvData = MeridianJson::Load(Dir / TEXT("Conversation.json"));
+    // -MeridianConvFile=<name>.json loads an alternative conversation file (A/B tests of data changes, VIII-0C).
+    FString ConvFile = TEXT("Conversation.json");
+    FParse::Value(FCommandLine::Get(), TEXT("MeridianConvFile="), ConvFile);
+    ConvData = MeridianJson::Load(Dir / ConvFile);
     if (!ConvData.IsValid())
     {
         UE_LOG(LogMeridianConv, Error, TEXT("Conversation.json missing or invalid in %s"), *Dir);
@@ -296,6 +299,16 @@ void AMeridianAIDirector::BuildCharacterPrompt(const FString& CharId, const FStr
             if (!Revealable.Contains(R.Fact) || !Touched.Contains(R.Fact)) continue;
             const FAIFact* F = Facts.Find(R.Fact);
             const int32 Score = F ? MC::CountTerms(Probe, F->Topics) + MC::CountTerms(Probe, F->Convey) : 0;
+            // VIII-0C: a revelation authorised only by the character's state (suspicion, trust, a topic rule), not by
+            // evidence or testimony, is forced only when the line is clearly about it: enough of its words, or one of
+            // them in a pressing line. One ambiguous word («un bel gioco») protects the secret but does not force it.
+            if (R.Event.IsEmpty())
+            {
+                const TSharedPtr<FJsonObject> Rq = MC::Obj(ConvData, TEXT("required"));
+                const int32 MinScore = static_cast<int32>(MC::NumOf(Rq, TEXT("min_score_without_evidence"), 1));
+                const bool bPressing = MC::Arr(Rq, TEXT("pressing_intents")).ContainsByPredicate([&I](const FString& X) { return I.All.Contains(X); });
+                if (Score < MinScore && !(bPressing && Score >= 1)) continue;
+            }
             if (Score > Best) { Best = Score; Forced = R.Fact; }
         }
     }
@@ -670,7 +683,7 @@ int32 AMeridianAIDirector::Ask(const FString& Question)
             R.JsonSchema = Out;
         }
     S->Memory.Add(TEXT("Detective: ") + Question);
-    if (!Forced.IsEmpty()) P.Req = R;   // kept for one retry if the required fact does not come out
+    P.Req = R;   // kept for one hidden retry (required fact missing, or everything already said)
     const int32 Id = Client->Submit(R);
     ShowLine(D->Name, TEXT("…"), EAISource::LiveLLM, false, Id);
     Pending.Add(Id, P);

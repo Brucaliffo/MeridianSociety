@@ -1,0 +1,18 @@
+{
+  "_note": "Arthur after the testimony, the confrontation and the letter shown (values as in the G_required run). mood_text = annoyance_stages[annoyance], rapport_text = rapport_stages[trust + 1].",
+  "id": "arthur",
+  "annoyance": 1,
+  "trust": -1,
+  "suspicion": 3,
+  "emotion": "scosso, messo alle strette",
+  "relationship": "ostile e chiuso",
+  "mood_text": "freddo e formale",
+  "rapport_text": "diffidente",
+  "goal": "Rispondere al detective",
+  "mode": "Ascolta",
+  "talking": true,
+  "refusing_for_s": 0,
+  "seconds_since_hostile": 74.2,
+  "known_count": 11,
+  "conveyed": ["F_arthur_night_study", "F_letter_exists", "F_letter_content"]
+}

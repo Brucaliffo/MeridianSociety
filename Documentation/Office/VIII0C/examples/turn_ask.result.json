@@ -1,0 +1,53 @@
+{
+  "turn_id": "t0001",
+  "request_id": 1,
+  "to": "arthur",
+  "say": "Da quanto tempo servite in questa casa?",
+  "tag": "professional",
+  "status": "done",
+  "answer": "Ventidue anni ad aprile. Abbastanza per sapere dove sta ogni cosa in questa casa, e chi non dovrebbe toccarla.",
+  "source": "LIVE_LLM",
+  "validation": "ok",
+  "raw": "{\"reply\": \"Ventidue anni ad aprile. Abbastanza per sapere dove sta ogni cosa in questa casa, e chi non dovrebbe toccarla.\", \"claims\": [\"Servo in questa casa da quasi ventidue anni\"]}",
+  "intent": {
+    "primary": "PROFESSIONAL_QUESTION",
+    "all": ["PROFESSIONAL_QUESTION"],
+    "describe": "PROFESSIONAL_QUESTION",
+    "kind": false,
+    "case": false,
+    "repeats": 0,
+    "secret_topics": []
+  },
+  "profile": "conversation",
+  "mood": "irritazione 0, rapporto 0, sospetto 0",
+  "required_fact": null,
+  "retried": false,
+  "conveyed_now": [],
+  "claims_added": [
+    { "text": "Servo in questa casa da quasi ventidue anni", "question": "Da quanto tempo servite in questa casa?", "lie": false, "case": false, "seq": 6 }
+  ],
+  "actions": [],
+  "conversation_ended": false,
+  "state_before": { "id": "arthur", "annoyance": 0, "trust": 0, "suspicion": 0, "emotion": "composto", "relationship": "cortese, con riserbo", "mood_text": "cortese e padrone di sé", "rapport_text": "cortese con riserbo", "goal": "Rispondere al detective", "mode": "Ascolta", "talking": true },
+  "state_after": { "id": "arthur", "annoyance": 0, "trust": 0, "suspicion": 0, "emotion": "composto", "relationship": "cortese, con riserbo", "mood_text": "cortese e padrone di sé", "rapport_text": "cortese con riserbo", "goal": "Rispondere al detective", "mode": "Ascolta", "talking": true },
+  "state_diff": { "arthur": { "claims_added": 1, "intent_counts": { "PROFESSIONAL_QUESTION": 1 } } },
+  "events": [
+    { "seq": 4, "t": 18.412, "wall": "2026-12-17T10:15:21.103Z", "type": "dialogue_q", "actor": "player", "object": "arthur", "text": "Da quanto tempo servite in questa casa?", "public": "Il detective ha chiesto a Whitmore: «Da quanto tempo servite in questa casa?»", "extra": "intent:PROFESSIONAL_QUESTION", "witnesses": ["arthur", "eleanor"] },
+    { "seq": 5, "t": 19.901, "wall": "2026-12-17T10:15:22.592Z", "type": "dialogue_a", "actor": "arthur", "text": "Ventidue anni ad aprile. Abbastanza per sapere dove sta ogni cosa in questa casa, e chi non dovrebbe toccarla.", "public": "Whitmore ha risposto al detective: «Ventidue anni ad aprile. Abbastanza per sapere dove sta ogni cosa in questa casa, e chi non dovrebbe toccarla.»", "source": "LIVE_LLM", "extra": " | intent:PROFESSIONAL_QUESTION", "witnesses": ["player", "eleanor"] }
+  ],
+  "metric": {
+    "id": 1, "wall": 16802342.65, "kind": "npc", "agent": "arthur", "source": "LIVE_LLM", "model": "Qwen3 8B Q4_K_M",
+    "queue_ms": 1.9, "ttft_ms": 341.2, "first_sentence_ms": 702.3, "total_ms": 1488.1, "prompt_ms": 318.4, "tok_s": 51.2,
+    "prompt_tokens": 1312, "cached_tokens": 0, "tokens": 58, "cancelled": false, "validation": "ok", "fps": 0, "sig": "",
+    "note": "Da quanto tempo servite in questa casa?",
+    "text": "Ventidue anni ad aprile. Abbastanza per sapere dove sta ogni cosa in questa casa, e chi non dovrebbe toccarla.",
+    "intent": "PROFESSIONAL_QUESTION",
+    "raw": "{\"reply\": \"Ventidue anni ad aprile. Abbastanza per sapere dove sta ogni cosa in questa casa, e chi non dovrebbe toccarla.\", \"claims\": [\"Servo in questa casa da quasi ventidue anni\"]}",
+    "claims": "Servo in questa casa da quasi ventidue anni",
+    "profile": "conversation",
+    "mood": "irritazione 0, rapporto 0, sospetto 0"
+  },
+  "prompt_url": "/v1/sessions/s01/turns/t0001/prompt",
+  "seed": 1906,
+  "data_version": "c3a91f07e25b4d18"
+}

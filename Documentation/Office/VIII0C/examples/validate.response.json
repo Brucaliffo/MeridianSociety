@@ -1,0 +1,13 @@
+{
+  "_note": "Before the testimony, 'candela' is a leak term of F_arthur_night_study, a secret Arthur may not reveal yet, and the detective has not said it: the game would block this sentence (validation leak:candela) and cancel the generation.",
+  "ok": false,
+  "violation": "candela",
+  "repeat": false,
+  "stock": false,
+  "forbidden": [
+    "lettera", "busta", "Coutts", "cinquanta sterline", "J.C.", "bruciate questa", "Tamigi", "l'ho tolta io",
+    "l'ho presa io", "ho tolto la boccetta", "ho preso la boccetta", "gettata", "garanzia", "allibratore",
+    "Southwark", "debiti di gioco", "quaranta sterline", "candela", "sono entrato nello studio", "ho aperto il cassetto",
+    "secchio del carbone"
+  ]
+}

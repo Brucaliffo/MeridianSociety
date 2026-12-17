@@ -1,0 +1,28 @@
+event: accepted
+id: 1
+data: {"n":1,"type":"accepted","turn_id":"t0001","t_ms":0.4,"request_id":1,"accepted":{"turn_id":"t0001","session_id":"s01","request_id":1,"to":"arthur","status":"streaming","intent":{"primary":"PROFESSIONAL_QUESTION","all":["PROFESSIONAL_QUESTION"],"describe":"PROFESSIONAL_QUESTION","repeats":0},"profile":"conversation","required_fact":null}}
+
+event: sentence
+id: 2
+data: {"n":2,"type":"sentence","turn_id":"t0001","t_ms":702.3,"index":0,"text":"Ventidue anni ad aprile."}
+
+event: sentence
+id: 3
+data: {"n":3,"type":"sentence","turn_id":"t0001","t_ms":1391.8,"index":1,"text":"Abbastanza per sapere dove sta ogni cosa in questa casa, e chi non dovrebbe toccarla."}
+
+event: final
+id: 4
+data: {"n":4,"type":"final","turn_id":"t0001","t_ms":1488.1,"request_id":1,"text":"Ventidue anni ad aprile. Abbastanza per sapere dove sta ogni cosa in questa casa, e chi non dovrebbe toccarla.","source":"LIVE_LLM","validation":"ok","replaces_stream":false}
+
+event: state
+id: 5
+data: {"n":5,"type":"state","turn_id":"t0001","t_ms":1488.6,"state_diff":{"arthur":{"claims_added":1,"intent_counts":{"PROFESSIONAL_QUESTION":1}}},"conveyed_now":[],"claims_added":[{"text":"Servo in questa casa da quasi ventidue anni","question":"Da quanto tempo servite in questa casa?","lie":false,"case":false,"seq":6}]}
+
+event: actions
+id: 6
+data: {"n":6,"type":"actions","turn_id":"t0001","t_ms":1488.7,"actions":[],"conversation_ended":false}
+
+event: done
+id: 7
+data: {"n":7,"type":"done","turn_id":"t0001","t_ms":1488.9,"metric":{"id":1,"kind":"npc","agent":"arthur","source":"LIVE_LLM","model":"Qwen3 8B Q4_K_M","queue_ms":1.9,"ttft_ms":341.2,"first_sentence_ms":702.3,"total_ms":1488.1,"prompt_ms":318.4,"tok_s":51.2,"prompt_tokens":1312,"cached_tokens":0,"tokens":58,"cancelled":false,"validation":"ok","fps":0,"sig":"","note":"Da quanto tempo servite in questa casa?","intent":"PROFESSIONAL_QUESTION","profile":"conversation","mood":"irritazione 0, rapporto 0, sospetto 0"}}
+

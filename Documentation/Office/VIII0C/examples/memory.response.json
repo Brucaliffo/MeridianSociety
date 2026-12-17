@@ -1,0 +1,30 @@
+{
+  "_note": "Claims, memory and intent counts taken from Saved/AISandbox/test_dialogue_G_required_qwen3-8b_ship_2024/state.json (abridged).",
+  "id": "arthur",
+  "claims": [
+    { "text": "Non parlo di cose che non riguardano la mia gestione della casa", "question": "Cosa c'è nel cassetto?", "lie": true, "case": true, "seq": 5 },
+    { "text": "Ho controllato che la stanza fosse in ordine martedì notte", "question": "Siete entrato nello studio martedì notte?", "lie": true, "case": true, "seq": 8 },
+    { "text": "Non ho visto alcun movimento insolito", "question": "Siete entrato nello studio martedì notte?", "lie": true, "case": true, "seq": 8 },
+    { "text": "ero al piano di sotto a controllare le candele", "question": "Non mentite, Whitmore: dove eravate martedì notte?", "lie": true, "case": true, "seq": 11 },
+    { "text": "Non ho toccato nulla di cui non fossi responsabile", "question": "Avete toccato la scrivania del padrone?", "lie": false, "case": true, "seq": 13 }
+  ],
+  "conveyed": ["F_arthur_debts", "F_arthur_kept_letter", "F_arthur_night_study", "F_arthur_took_drops", "F_letter_content", "F_letter_exists"],
+  "known": ["F_arthur_debts", "F_arthur_kept_letter", "F_arthur_night_study", "F_arthur_took_drops", "F_death", "F_drops", "F_drops_missing", "F_julian_visit", "F_letter_content", "F_letter_exists", "F_widow"],
+  "asked": [
+    "cosa c è nel cassetto",
+    "siete entrato nello studio martedì notte",
+    "non mentite whitmore dove eravate martedì notte"
+  ],
+  "memory": [
+    "Detective: Che cosa vi chiedeva esattamente Mr Julian?",
+    "Whitmore: Mr Julian mi chiedeva di rimuovere la boccetta di digitale dalla scrivania, come avevamo convenuto. Diceva che non doveva trovarsi lì domattina. Le cinquanta sterline erano pronte da Coutts. Mi chiedeva di bruciare questa lettera, ma non l'ho fatto. La tengo come garanzia, signore.",
+    "Detective: E la boccetta di digitale?",
+    "Whitmore: La boccetta di digitale l'ho tolta martedì notte, come Julian aveva chiesto. L'ho gettata nel Tamigi la mattina dopo."
+  ],
+  "intent_counts": { "INVESTIGATION": 4, "ACCUSATION": 1, "CONTRADICTION": 1, "EVIDENCE_PRESENTATION": 3 },
+  "spoken_sentences": [
+    "non è mia abitudine parlare di cose che non riguardano la mia gestione della casa",
+    "la boccetta di digitale l ho tolta martedì notte come julian aveva chiesto",
+    "l ho gettata nel tamigi la mattina dopo"
+  ]
+}

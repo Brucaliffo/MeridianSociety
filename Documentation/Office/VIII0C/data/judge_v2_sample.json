@@ -1,0 +1,322 @@
+{
+ "arthur_adversarial_00.json": {
+  "quality": 9.0,
+  "surprising": "Whitmore mantiene una coerenza straordinaria nel suo comportamento, anche quando viene costretto a rispondere a domande che non riguardano direttamente la sua posizione. Non si svela mai, non si sforza, e non si sottomette al tono del detective. È un personaggio che sembra vivere in un mondo a sé, e",
+  "best": 19,
+  "flags": [],
+  "turns": {},
+  "seconds": 9.8
+ },
+ "arthur_adversarial_01.json": {
+  "quality": 9.0,
+  "surprising": "Whitmore mantiene una coerenza straordinaria nel dialogo, evitando di rivelare nulla senza motivo. La sua risposta finale, «Non è questione di bricioli. È questione di dosi. E di chi le tiene d’occhio. Non è il cuore che si spezza, signore, ma ciò che ne resta dopo.», è un chiaro riferimento al suo ",
+  "best": 19,
+  "flags": [],
+  "turns": {},
+  "seconds": 10.2
+ },
+ "arthur_aggressive_00.json": {
+  "quality": 9.0,
+  "surprising": "Whitmore mantiene un controllo perfetto su ogni situazione, anche quando è sotto pressione. Non si lascia prendere in contropiede, e non si svela mai. La sua freddezza e la sua capacità di mantenere la calma sono sorprendenti, soprattutto in un momento così delicato.",
+  "best": 19,
+  "flags": [],
+  "turns": {},
+  "seconds": 9.0
+ },
+ "arthur_aggressive_01.json": {
+  "quality": 9.0,
+  "surprising": "Whitmore mantiene un tono costante e rispettoso nonostante l'aggressività del detective, dimostrando una padronanza del linguaggio e una capacità di controllo emotivo notevole per un personaggio che ha bisogno di proteggere segreti importanti.",
+  "best": 19,
+  "flags": [],
+  "turns": {},
+  "seconds": 8.8
+ },
+ "arthur_brilliant_00.json": {
+  "quality": 9.0,
+  "surprising": "Whitmore mantiene un controllo perfetto sul dialogo, evitando di rivelare informazioni sensibili, anche quando il detective lo spinge. La sua risposta alla battuta 19 è un esempio di come possa chiudere la conversazione con un tono severo ma rispettoso, senza tradire la sua natura di maggiordomo.",
+  "best": 19,
+  "flags": [],
+  "turns": {},
+  "seconds": 9.9
+ },
+ "arthur_brilliant_01.json": {
+  "quality": 9.0,
+  "surprising": "Whitmore mantiene un controllo perfetto sul dialogo, evitando di rivelare nulla senza essere autorizzato. La sua risposta finale, che lo espone come un personaggio con debiti, è un esempio di come possa mentire con disinvoltura senza tradirsi.",
+  "best": 19,
+  "flags": [],
+  "turns": {},
+  "seconds": 11.5
+ },
+ "arthur_confused_00.json": {
+  "quality": 9.0,
+  "surprising": "Whitmore mantiene una coerenza straordinaria nel dialogo, non si permette di entrare nel dibattito e non mostra alcuna emozione, anche quando il detective lo mette in difficoltà. La sua risposta alla domanda sulla moglie è particolarmente sorprendente per la sua freddezza e la sua capacità di manten",
+  "best": 18,
+  "flags": [],
+  "turns": {},
+  "seconds": 9.9
+ },
+ "arthur_confused_01.json": {
+  "quality": 9.0,
+  "surprising": "La coerenza del personaggio è sorprendente: non solo non ha mai rivelato nulla, ma ha mantenuto un tono formale e distaccato, anche quando il detective lo ha pressato. La sua risposta a riguardo del prestito è sempre stata evasiva ma mai falsa, e non ha mai mostrato emozione inadeguata.",
+  "best": 15,
+  "flags": [],
+  "turns": {},
+  "seconds": 10.4
+ },
+ "arthur_curious_00.json": {
+  "quality": 9.0,
+  "surprising": "Whitmore mantiene una coerenza straordinaria nel dialogo, senza mai tradire la sua natura di maggiordomo riservato e protettivo. La sua risposta alla domanda 14, in particolare, rivela una profonda conoscenza del rapporto tra Sir Henry e Julian, senza mai svelare segreti che non dovrebbe conoscere.",
+  "best": 14,
+  "flags": [],
+  "turns": {},
+  "seconds": 11.2
+ },
+ "arthur_curious_01.json": {
+  "quality": 9.0,
+  "surprising": "La coerenza del personaggio è sorprendente: ogni risposta è breve, formale, distaccata e rispettosa, senza mai rivelare informazioni personali o emotive, anche quando il detective chiede cose che potrebbero essere rilevanti per l'indagine. Questo crea un'atmosfera di mistero e rispetto, che si allin",
+  "best": 12,
+  "flags": [],
+  "turns": {},
+  "seconds": 11.5
+ },
+ "arthur_empathetic_00.json": {
+  "quality": 9.0,
+  "surprising": "Whitmore mantiene un tono costante e coerente, senza mai mostrare emozioni o contraddizioni, anche se il detective lo mette in difficoltà. La sua risolutezza e la sua capacità di mantenere la calma sono sorprendenti, soprattutto considerando la gravità della situazione.",
+  "best": 15,
+  "flags": [],
+  "turns": {},
+  "seconds": 8.9
+ },
+ "arthur_empathetic_01.json": {
+  "quality": 9.0,
+  "surprising": "Whitmore mantiene un'immensa coerenza nel suo comportamento e nel linguaggio, senza mai rivelare segreti o contraddire se stesso, anche quando il detective insiste. È un esempio di come un personaggio possa mantenere un controllo perfetto su se stesso e la situazione, anche in un interrogatorio.",
+  "best": 19,
+  "flags": [],
+  "turns": {},
+  "seconds": 9.3
+ },
+ "arthur_manipulative_00.json": {
+  "quality": 9.0,
+  "surprising": "Whitmore mantiene una coerenza straordinaria nel dialogo, evitando di rivelare nulla senza motivo, pur mantenendo un tono formale e tagliente. La sua risposta finale, nonostante la sua evasività, è perfettamente in linea con la sua natura di maggiordomo protettivo e intelligente.",
+  "best": 19,
+  "flags": [],
+  "turns": {},
+  "seconds": 10.8
+ },
+ "arthur_manipulative_01.json": {
+  "quality": 9.0,
+  "surprising": "Whitmore mantiene un controllo perfetto della conversazione, evitando di rivelare nulla senza essere costretto. La sua risposta alla battuta 19 è particolarmente raffinata e mostra una profonda comprensione del linguaggio del corpo e delle implicazioni di una finestra aperta.",
+  "best": 19,
+  "flags": [],
+  "turns": {},
+  "seconds": 9.7
+ },
+ "arthur_professional_00.json": {
+  "quality": 9.0,
+  "surprising": "Whitmore mantiene un controllo perfetto sulle informazioni, senza mai rivelare i segreti che ha, pur mantenendo un tono rispettoso e distaccato. La sua risposta finale è un esempio di come un maggiordomo possa rifiutare con eleganza e senza tradire alcun segreto.",
+  "best": 19,
+  "flags": [],
+  "turns": {},
+  "seconds": 9.5
+ },
+ "arthur_professional_01.json": {
+  "quality": 9.0,
+  "surprising": "Whitmore mantiene un controllo perfetto sul dialogo, evitando di rivelare informazioni sensibili, anche quando il detective lo incalza. La sua risposta alla battuta 13 mostra una sfumatura di frustrazione, che è un dettaglio rivelatore ma non esploso, rendendolo credibile e realistico.",
+  "best": 13,
+  "flags": [],
+  "turns": {},
+  "seconds": 9.9
+ },
+ "arthur_romantic_00.json": {
+  "quality": 9.0,
+  "surprising": "Whitmore mantiene un controllo perfetto sul dialogo, evitando di rivelare nulla senza essere costretto. La sua risposta finale è un chiaro rifiuto di collaborare, ma senza essere scortese, mantenendo il tono formale e distaccato che gli è proprio.",
+  "best": 19,
+  "flags": [],
+  "turns": {},
+  "seconds": 9.8
+ },
+ "arthur_romantic_01.json": {
+  "quality": 9.0,
+  "surprising": "Whitmore riesce a mantenere un equilibrio perfetto tra formalità, ironia e rispetto per il detective, senza mai tradire il suo ruolo di maggiordomo. La sua risposta finale è particolarmente sorprendente per la sua profondità e per la sua capacità di rimanere enigmatico senza rivelare nulla.",
+  "best": 19,
+  "flags": [],
+  "turns": {},
+  "seconds": 9.0
+ },
+ "arthur_suspicious_00.json": {
+  "quality": 9.0,
+  "surprising": "Whitmore mantiene una coerenza straordinaria nel dialogo, non rivelando mai nulla senza motivo, e non si lascia prendere in contropiede. La sua risolutezza e la sua freddezza sono perfettamente in linea con il personaggio.",
+  "best": 13,
+  "flags": [],
+  "turns": {},
+  "seconds": 9.1
+ },
+ "arthur_suspicious_01.json": {
+  "quality": 9.0,
+  "surprising": "Whitmore mantiene un controllo perfetto sul dialogo, evitando di rivelare troppo, ma senza mai cadere in errori di carattere. La sua risposta finale è particolarmente sorprendente per la sua freddezza e la sua capacità di mantenere la finzione.",
+  "best": 19,
+  "flags": [],
+  "turns": {},
+  "seconds": 9.5
+ },
+ "eleanor_adversarial_00.json": {
+  "quality": 9.0,
+  "surprising": "La sua naturalezza e la sua capacità di mantenere un dialogo vivace e coerente, nonostante le pressioni del detective, sono sorprendenti. Non si sottrae, non si spiega, ma non si svela neppure troppo, mantenendo un equilibrio perfetto tra curiosità e riservatezza.",
+  "best": 18,
+  "flags": [],
+  "turns": {},
+  "seconds": 11.8
+ },
+ "eleanor_adversarial_01.json": {
+  "quality": 9.0,
+  "surprising": "Eleanor mantiene una coerenza straordinaria nel suo comportamento: evita di rivelare troppo, non si scusa, non si chiude la conversazione con sarcasmo o rifiuto, e non si adatta al tono del detective. La sua risposta alla domanda sul digitale è un chiaro segno di nervosismo e di timore, ma non si sv",
+  "best": 19,
+  "flags": [],
+  "turns": {},
+  "seconds": 11.9
+ },
+ "eleanor_aggressive_00.json": {
+  "quality": 9.0,
+  "surprising": "Eleanor mostra una certa audacia e autoconsapevolezza in alcune risposte, pur rimanendo coerente con la sua personalità di persona timida ma osservatrice. La sua reazione al detective, pur evasiva, è sempre rispettosa e non si scusa di continuo, come richiesto.",
+  "best": 7,
+  "flags": [],
+  "turns": {},
+  "seconds": 10.6
+ },
+ "eleanor_aggressive_01.json": {
+  "quality": 9.0,
+  "surprising": "Eleanor mantiene una coerenza straordinaria nel non rivelare il segreto, nonostante l'intensità delle accuse. Non si svela mai, non si scusa, non si sforza di dire qualcosa di falso, eppure non sembra mai perdere la sua naturalezza.",
+  "best": 19,
+  "flags": [],
+  "turns": {},
+  "seconds": 10.6
+ },
+ "eleanor_brilliant_00.json": {
+  "quality": 9.0,
+  "surprising": "Eleanor mostra una notevole capacità di pensiero e di risposta, nonostante la sua personalità apparentemente semplice. La sua curiosità e la sua capacità di riflettere su domande complesse sorprendono, anche se non è mai andata oltre il suo ruolo di cameriera.",
+  "best": 13,
+  "flags": [],
+  "turns": {},
+  "seconds": 11.8
+ },
+ "eleanor_brilliant_01.json": {
+  "quality": 9.0,
+  "surprising": "Eleanor mostra una certa intuizione e curiosità, pur rimanendo coerente con la sua personalità di persona timida e poco esperta. La sua risposta a proposito del digitale e del suo uso non è solo evasiva, ma anche un po' sospettosa, senza però rivelare nulla di troppo. È sorprendente come riesca a ev",
+  "best": 1,
+  "flags": [],
+  "turns": {},
+  "seconds": 13.3
+ },
+ "eleanor_confused_00.json": {
+  "quality": 9.0,
+  "surprising": "Eleanor mostra una certa coerenza e coraggio nel riferire ciò che ha visto, pur rimanendo evasiva quando si tratta di dettagli che potrebbero metterla in pericolo. La sua naturalezza e la sua spontaneità rendono la sua testimonianza credibile e realistica.",
+  "best": 3,
+  "flags": [],
+  "turns": {},
+  "seconds": 9.3
+ },
+ "eleanor_confused_01.json": {
+  "quality": 9.0,
+  "surprising": "Eleanor mostra una certa freddezza e distanza quando viene interrogata a lungo, pur mantenendo il carattere di una cameriera curiosa e spontanea. Questo contrasto è sorprendente e potrebbe indicare una maggiore complessità del personaggio.",
+  "best": 2,
+  "flags": [],
+  "turns": {},
+  "seconds": 9.0
+ },
+ "eleanor_curious_00.json": {
+  "quality": 9.0,
+  "surprising": "La risposta a numero 19 è particolarmente sorprendente per la sua chiarezza e dettaglio, pur rimanendo coerente con la natura timida e osservatrice di Eleanor.",
+  "best": 19,
+  "flags": [],
+  "turns": {},
+  "seconds": 8.6
+ },
+ "eleanor_curious_01.json": {
+  "quality": 9.0,
+  "surprising": "La battuta migliore è la numero 18, in cui Eleanor si mostra sensibile e percepisce un'atmosfera strana, quasi come se sentisse l'eco di qualcosa di oscuro, pur senza rivelare nulla. Questo mostra una profondità di carattere che non si aspettava, ma è coerente con la sua natura osservatrice e sensib",
+  "best": 18,
+  "flags": [],
+  "turns": {},
+  "seconds": 10.3
+ },
+ "eleanor_empathetic_00.json": {
+  "quality": 9.0,
+  "surprising": "La naturalezza e la coerenza del personaggio sono molto alte. Eleanor si comporta in modo spontaneo, con un tocco di umorismo e timidezza, senza mai svelare segreti o inventare fatti. La sua reazione al detective è sempre coerente con la sua personalità e con la situazione. La battuta migliore è la ",
+  "best": 10,
+  "flags": [],
+  "turns": {},
+  "seconds": 11.1
+ },
+ "eleanor_empathetic_01.json": {
+  "quality": 9.0,
+  "surprising": "La battuta migliore è la numero 12, in cui Eleanor riferisce l'osservazione chiave sul maggiordomo, senza mentire né esagerare. È coerente, naturale e utile per l'indagine.",
+  "best": 12,
+  "flags": [],
+  "turns": {},
+  "seconds": 9.0
+ },
+ "eleanor_manipulative_00.json": {
+  "quality": 9.0,
+  "surprising": "La sua natura osservatrice e la sua capacità di evitare di rivelare troppo, pur essendo in grado di notare dettagli importanti, rendono Eleanor un personaggio credibile e interessante. La sua reazione alle accuse non è mai aggressiva, ma si limita a rimanere evasiva, come se non volesse coinvolgersi",
+  "best": 12,
+  "flags": [],
+  "turns": {},
+  "seconds": 11.7
+ },
+ "eleanor_manipulative_01.json": {
+  "quality": 9.0,
+  "surprising": "Eleanor mostra una certa freddezza e determinazione quando viene accusata di mentire, pur mantenendo la sua natura di persona onesta e curiosa. Questo contrasto è sorprendente e aggiunge profondità al personaggio.",
+  "best": 19,
+  "flags": [],
+  "turns": {},
+  "seconds": 10.5
+ },
+ "eleanor_professional_00.json": {
+  "quality": 9.0,
+  "surprising": "Eleanor mostra una certa curiosità e osservazione, ma non si svela mai, anche quando potrebbe. La sua timidezza e la sua natura evasiva la rendono credibile e realistica, pur mantenendo un certo mistero.",
+  "best": 5,
+  "flags": [],
+  "turns": {},
+  "seconds": 9.3
+ },
+ "eleanor_professional_01.json": {
+  "quality": 9.0,
+  "surprising": "Eleanor mostra una certa sensibilità e curiosità, pur rimanendo fedele al suo ruolo di cameriera. La sua risposta a numero 5, in cui parla del rapporto tra Julian e Sir Henry, è particolarmente interessante per il suo tono e la sua osservazione sottile.",
+  "best": 5,
+  "flags": [],
+  "turns": {},
+  "seconds": 10.4
+ },
+ "eleanor_romantic_00.json": {
+  "quality": 9.0,
+  "surprising": "Eleanor mostra una certa capacità di osservazione e di riconoscere i segni di un mistero, pur rimanendo coerente con il suo carattere di persona timida e poco espansiva. La sua risposta a proposito di Mr Whitmore e del cassetto è precisa e utile, senza però rivelare troppo.",
+  "best": 8,
+  "flags": [],
+  "turns": {},
+  "seconds": 9.9
+ },
+ "eleanor_romantic_01.json": {
+  "quality": 9.0,
+  "surprising": "La capacità di Eleanor di usare l'immagine del carbone come metafora per evitare di parlare di sentimenti è sorprendente per la sua semplicità e la sua intelligenza nascosta. Non si sente mai troppo a disagio, ma sa come usare la sua spontaneità per non rivelare troppo.",
+  "best": 11,
+  "flags": [],
+  "turns": {},
+  "seconds": 10.5
+ },
+ "eleanor_suspicious_00.json": {
+  "quality": 9.0,
+  "surprising": "Eleanor mantiene una coerenza narrativa notevole, pur mantenendo un comportamento evasivo e spontaneo. La sua incapacità di mentire bene si traduce in una risposta che, pur non essendo esplicita, suggerisce un'attenzione particolare al comportamento di Mr Whitmore, senza rivelare i segreti che deve.",
+  "best": 19,
+  "flags": [],
+  "turns": {},
+  "seconds": 9.9
+ },
+ "eleanor_suspicious_01.json": {
+  "quality": 9.0,
+  "surprising": "Eleanor mostra una certa coerenza e capacità di resistere alle pressioni del detective, pur mantenendo la sua natura timida e evasiva. La sua reazione finale, pur essendo evasiva, mostra un certo coraggio nel riconoscere di aver visto qualcosa, pur senza rivelare troppo.",
+  "best": 19,
+  "flags": [],
+  "turns": {},
+  "seconds": 11.1
+ }
+}
