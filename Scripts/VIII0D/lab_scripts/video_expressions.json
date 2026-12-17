@@ -1,0 +1,461 @@
+{
+ "tag": "video_expressions",
+ "warmup": 8,
+ "camera": "close",
+ "steps": [
+  {
+   "do": "hud",
+   "on": false
+  },
+  {
+   "do": "camera",
+   "id": "close",
+   "fov": 46
+  },
+  {
+   "do": "reset"
+  },
+  {
+   "do": "record_start",
+   "id": "expressions",
+   "after": 1.0
+  },
+  {
+   "do": "expr",
+   "id": "HAPPINESS",
+   "intensity": 0.85,
+   "duration": 2.0,
+   "after": 0.9
+  },
+  {
+   "do": "autonomous",
+   "on": true,
+   "after": 2.2
+  },
+  {
+   "do": "expr",
+   "id": "SADNESS",
+   "intensity": 0.85,
+   "duration": 2.0,
+   "after": 0.9
+  },
+  {
+   "do": "autonomous",
+   "on": true,
+   "after": 2.2
+  },
+  {
+   "do": "expr",
+   "id": "ANGER",
+   "intensity": 0.85,
+   "duration": 2.0,
+   "after": 0.9
+  },
+  {
+   "do": "autonomous",
+   "on": true,
+   "after": 2.2
+  },
+  {
+   "do": "expr",
+   "id": "FEAR",
+   "intensity": 0.85,
+   "duration": 2.0,
+   "after": 0.9
+  },
+  {
+   "do": "autonomous",
+   "on": true,
+   "after": 2.2
+  },
+  {
+   "do": "expr",
+   "id": "SURPRISE",
+   "intensity": 0.85,
+   "duration": 2.0,
+   "after": 0.9
+  },
+  {
+   "do": "autonomous",
+   "on": true,
+   "after": 2.2
+  },
+  {
+   "do": "expr",
+   "id": "DISGUST",
+   "intensity": 0.85,
+   "duration": 2.0,
+   "after": 0.9
+  },
+  {
+   "do": "autonomous",
+   "on": true,
+   "after": 2.2
+  },
+  {
+   "do": "expr",
+   "id": "CONTEMPT",
+   "intensity": 0.85,
+   "duration": 2.0,
+   "after": 0.9
+  },
+  {
+   "do": "autonomous",
+   "on": true,
+   "after": 2.2
+  },
+  {
+   "do": "expr",
+   "id": "SUSPICION",
+   "intensity": 0.85,
+   "duration": 2.0,
+   "after": 0.9
+  },
+  {
+   "do": "autonomous",
+   "on": true,
+   "after": 2.2
+  },
+  {
+   "do": "expr",
+   "id": "ANXIETY",
+   "intensity": 0.85,
+   "duration": 2.0,
+   "after": 0.9
+  },
+  {
+   "do": "autonomous",
+   "on": true,
+   "after": 2.2
+  },
+  {
+   "do": "expr",
+   "id": "EMBARRASSMENT",
+   "intensity": 0.85,
+   "duration": 2.0,
+   "after": 0.9
+  },
+  {
+   "do": "autonomous",
+   "on": true,
+   "after": 2.2
+  },
+  {
+   "do": "expr",
+   "id": "INTEREST",
+   "intensity": 0.85,
+   "duration": 2.0,
+   "after": 0.9
+  },
+  {
+   "do": "autonomous",
+   "on": true,
+   "after": 2.2
+  },
+  {
+   "do": "expr",
+   "id": "CONFUSION",
+   "intensity": 0.85,
+   "duration": 2.0,
+   "after": 0.9
+  },
+  {
+   "do": "autonomous",
+   "on": true,
+   "after": 2.2
+  },
+  {
+   "do": "expr",
+   "id": "RELIEF",
+   "intensity": 0.85,
+   "duration": 2.0,
+   "after": 0.9
+  },
+  {
+   "do": "autonomous",
+   "on": true,
+   "after": 2.2
+  },
+  {
+   "do": "expr",
+   "id": "IRRITATION",
+   "intensity": 0.85,
+   "duration": 2.0,
+   "after": 0.9
+  },
+  {
+   "do": "autonomous",
+   "on": true,
+   "after": 2.2
+  },
+  {
+   "do": "expr",
+   "id": "AMUSEMENT",
+   "intensity": 0.85,
+   "duration": 2.0,
+   "after": 0.9
+  },
+  {
+   "do": "autonomous",
+   "on": true,
+   "after": 2.2
+  },
+  {
+   "do": "expr",
+   "id": "CONCERN",
+   "intensity": 0.85,
+   "duration": 2.0,
+   "after": 0.9
+  },
+  {
+   "do": "autonomous",
+   "on": true,
+   "after": 2.2
+  },
+  {
+   "do": "expr",
+   "id": "DETERMINATION",
+   "intensity": 0.85,
+   "duration": 2.0,
+   "after": 0.9
+  },
+  {
+   "do": "autonomous",
+   "on": true,
+   "after": 2.2
+  },
+  {
+   "do": "camera",
+   "id": "front",
+   "after": 0.8
+  },
+  {
+   "do": "micro",
+   "id": "RAISE_LEFT_EYEBROW",
+   "intensity": 0.9,
+   "after": 1.1
+  },
+  {
+   "do": "micro",
+   "id": "RAISE_RIGHT_EYEBROW",
+   "intensity": 0.9,
+   "after": 1.1
+  },
+  {
+   "do": "micro",
+   "id": "BROW_FROWN",
+   "intensity": 0.9,
+   "after": 1.1
+  },
+  {
+   "do": "micro",
+   "id": "TIGHTEN_JAW",
+   "intensity": 0.9,
+   "after": 1.1
+  },
+  {
+   "do": "micro",
+   "id": "PRESS_LIPS",
+   "intensity": 0.9,
+   "after": 1.1
+  },
+  {
+   "do": "micro",
+   "id": "LIP_CORNER_RAISE",
+   "intensity": 0.9,
+   "after": 1.1
+  },
+  {
+   "do": "micro",
+   "id": "BRIEF_SMILE",
+   "intensity": 0.9,
+   "after": 1.1
+  },
+  {
+   "do": "micro",
+   "id": "SUPPRESS_SMILE",
+   "intensity": 0.9,
+   "after": 1.1
+  },
+  {
+   "do": "micro",
+   "id": "EYES_WIDEN",
+   "intensity": 0.9,
+   "after": 1.1
+  },
+  {
+   "do": "micro",
+   "id": "EYES_NARROW",
+   "intensity": 0.9,
+   "after": 1.1
+  },
+  {
+   "do": "micro",
+   "id": "BLINK_RAPID",
+   "intensity": 0.9,
+   "after": 1.1
+  },
+  {
+   "do": "micro",
+   "id": "BLINK_SLOW",
+   "intensity": 0.9,
+   "after": 1.1
+  },
+  {
+   "do": "micro",
+   "id": "NOSTRIL_FLARE",
+   "intensity": 0.9,
+   "after": 1.1
+  },
+  {
+   "do": "micro",
+   "id": "SWALLOW",
+   "intensity": 0.9,
+   "after": 1.1
+  },
+  {
+   "do": "micro",
+   "id": "SILENT_EXHALE",
+   "intensity": 0.9,
+   "after": 1.1
+  },
+  {
+   "do": "micro",
+   "id": "FACE_TENSION",
+   "intensity": 0.9,
+   "after": 1.1
+  },
+  {
+   "do": "micro",
+   "id": "FACE_RELAX",
+   "intensity": 0.9,
+   "after": 1.1
+  },
+  {
+   "do": "camera",
+   "id": "front",
+   "after": 1.2
+  },
+  {
+   "do": "glance",
+   "id": "drawer",
+   "duration": 0.7,
+   "after": 1.6
+  },
+  {
+   "do": "glance",
+   "id": "point",
+   "duration": 0.7,
+   "after": 1.6
+  },
+  {
+   "do": "glance",
+   "id": "floor",
+   "duration": 0.7,
+   "after": 1.6
+  },
+  {
+   "do": "look",
+   "id": "detective",
+   "duration": 0.7,
+   "after": 1.6
+  },
+  {
+   "do": "camera",
+   "id": "half",
+   "after": 1.4
+  },
+  {
+   "do": "gesture",
+   "id": "NOD",
+   "intensity": 1.0,
+   "after": 0.6
+  },
+  {
+   "do": "autonomous",
+   "on": true,
+   "after": 2.6
+  },
+  {
+   "do": "gesture",
+   "id": "HEAD_SHAKE",
+   "intensity": 1.0,
+   "after": 0.6
+  },
+  {
+   "do": "autonomous",
+   "on": true,
+   "after": 2.6
+  },
+  {
+   "do": "gesture",
+   "id": "HEAD_TILT",
+   "intensity": 1.0,
+   "after": 0.6
+  },
+  {
+   "do": "autonomous",
+   "on": true,
+   "after": 2.6
+  },
+  {
+   "do": "gesture",
+   "id": "ADJUST_CUFF",
+   "intensity": 1.0,
+   "after": 0.6
+  },
+  {
+   "do": "autonomous",
+   "on": true,
+   "after": 2.6
+  },
+  {
+   "do": "gesture",
+   "id": "CROSS_ARMS",
+   "intensity": 1.0,
+   "after": 0.6
+  },
+  {
+   "do": "autonomous",
+   "on": true,
+   "after": 2.6
+  },
+  {
+   "do": "gesture",
+   "id": "LEAN_IN",
+   "intensity": 1.0,
+   "after": 0.6
+  },
+  {
+   "do": "autonomous",
+   "on": true,
+   "after": 2.6
+  },
+  {
+   "do": "gesture",
+   "id": "DEFENSIVE_POSTURE",
+   "intensity": 1.0,
+   "after": 0.6
+  },
+  {
+   "do": "autonomous",
+   "on": true,
+   "after": 2.6
+  },
+  {
+   "do": "gesture",
+   "id": "SHOULDERS_TENSE",
+   "intensity": 1.0,
+   "after": 0.6
+  },
+  {
+   "do": "autonomous",
+   "on": true,
+   "after": 2.6
+  },
+  {
+   "do": "record_stop",
+   "after": 1.5
+  }
+ ]
+}

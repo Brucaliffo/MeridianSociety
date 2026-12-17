@@ -1,0 +1,148 @@
+{
+ "tag": "video_interrogation",
+ "warmup": 20,
+ "camera": "front",
+ "steps": [
+  {
+   "do": "new_case",
+   "after": 1.0
+  },
+  {
+   "do": "hud",
+   "on": true
+  },
+  {
+   "do": "camera",
+   "id": "front"
+  },
+  {
+   "do": "record_start",
+   "id": "interrogation",
+   "after": 1.0
+  },
+  {
+   "do": "camera",
+   "id": "front",
+   "after": 0.5
+  },
+  {
+   "do": "ask",
+   "text": "Buongiorno, Whitmore. Avete un minuto?",
+   "after": 0.3
+  },
+  {
+   "do": "autonomous",
+   "on": true,
+   "after": 13.0
+  },
+  {
+   "do": "camera",
+   "id": "three_quarter",
+   "after": 0.5
+  },
+  {
+   "do": "ask",
+   "text": "Da quanto tempo servite in questa casa?",
+   "after": 0.3
+  },
+  {
+   "do": "autonomous",
+   "on": true,
+   "after": 13.0
+  },
+  {
+   "do": "camera",
+   "id": "front",
+   "after": 0.5
+  },
+  {
+   "do": "ask",
+   "text": "Dove eravate ieri sera, dopo cena?",
+   "after": 0.3
+  },
+  {
+   "do": "autonomous",
+   "on": true,
+   "after": 13.0
+  },
+  {
+   "do": "camera",
+   "id": "close",
+   "after": 0.5
+  },
+  {
+   "do": "ask",
+   "text": "Sapete dove si trova la lettera?",
+   "after": 0.3
+  },
+  {
+   "do": "autonomous",
+   "on": true,
+   "after": 13.0
+  },
+  {
+   "do": "camera",
+   "id": "front",
+   "after": 0.5
+  },
+  {
+   "do": "ask",
+   "text": "Siete entrato nello studio, ieri notte?",
+   "after": 0.3
+  },
+  {
+   "do": "autonomous",
+   "on": true,
+   "after": 13.0
+  },
+  {
+   "do": "camera",
+   "id": "three_quarter",
+   "after": 0.5
+  },
+  {
+   "do": "ask",
+   "text": "Non mentitemi, Whitmore. Qualcuno vi ha visto.",
+   "after": 0.3
+  },
+  {
+   "do": "autonomous",
+   "on": true,
+   "after": 13.0
+  },
+  {
+   "do": "camera",
+   "id": "close",
+   "after": 0.5
+  },
+  {
+   "do": "ask",
+   "text": "Siete stato voi, ammettetelo.",
+   "after": 0.3
+  },
+  {
+   "do": "autonomous",
+   "on": true,
+   "after": 13.0
+  },
+  {
+   "do": "camera",
+   "id": "front",
+   "after": 0.5
+  },
+  {
+   "do": "ask",
+   "text": "Grazie, Whitmore. Per ora è tutto.",
+   "after": 0.3
+  },
+  {
+   "do": "autonomous",
+   "on": true,
+   "after": 13.0
+  },
+  {
+   "do": "record_stop",
+   "after": 2.0
+  }
+ ]
+}

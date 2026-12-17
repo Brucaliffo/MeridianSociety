@@ -1,0 +1,12 @@
+{"tag": "probe", "warmup": 8, "camera": "half", "steps": [
+ {"do": "autonomous", "on": false},
+ {"do": "gesture", "id": "CROSS_ARMS", "intensity": 1.0, "duration": 4.0},
+ {"do": "probe", "id": "cross", "after": 1.8},
+ {"do": "shot", "id": "cross"},
+ {"do": "gesture", "id": "ADJUST_CUFF", "intensity": 1.0, "duration": 4.0, "after": 3.0},
+ {"do": "shot", "id": "cuff", "after": 1.5},
+ {"do": "gesture", "id": "CLASP_HANDS", "intensity": 1.0, "duration": 4.0, "after": 3.0},
+ {"do": "shot", "id": "clasp", "after": 1.8},
+ {"do": "gesture", "id": "HAND_TO_CHIN", "intensity": 1.0, "duration": 4.0, "after": 3.0},
+ {"do": "shot", "id": "chin", "after": 1.8}
+]}

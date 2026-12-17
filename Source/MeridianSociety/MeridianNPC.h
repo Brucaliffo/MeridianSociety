@@ -9,6 +9,7 @@ class UAnimSequence;
 class UAIPerceptionComponent;
 class UAISenseConfig_Sight;
 class AMeridianAIDirector;
+class UMeridianPerformer;
 
 /** Provisional mannequin for a character agent (engine tutorial mannequin, idle and walk loops). */
 UCLASS()
@@ -24,7 +25,12 @@ public:
 
     UPROPERTY() TObjectPtr<UAnimSequence> Idle;
     UPROPERTY() TObjectPtr<UAnimSequence> Walk;
+    /** Phase VIII-0D: the assembled MetaHuman carried by this character (Performance.json "metahumans"), if any. */
+    UPROPERTY() TObjectPtr<AActor> MetaHuman;
+    UPROPERTY() TObjectPtr<UMeridianPerformer> Performer;
+    virtual void EndPlay(const EEndPlayReason::Type Reason) override;
 private:
+    void SpawnMetaHuman(const FAICharacterDef& Def);
     bool bWalking = false;
 };
 

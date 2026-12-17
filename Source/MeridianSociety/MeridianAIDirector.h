@@ -77,6 +77,30 @@ public:
         FString Describe() const { return All.Num() ? FString::Join(All, TEXT("+")) : Primary; }
     };
     FAIIntent ClassifyIntent(const FString& CharId, const FString& Question) const;
+    /** Phase VIII-0D: nonverbal performance (MeridianAIPerformance.cpp). */
+    class UMeridianPerformer* PerformerOf(const FString& Id) const;
+    FVector GazePoint(const FString& Id) const;
+    void TickPerformers(float DeltaSeconds);
+    void PerformLine(const FString& CharId, const FAIIntent& I, const FString& Question);
+    void PerformGreeting(const FString& CharId);
+    /** Named points of the room that are not objects (the door, the window), and per-character overrides of where the
+     *  detective is (the Performance Lab points them at its camera). */
+    TMap<FString, FVector> PerfFixedPoints;
+    TMap<FString, FVector> PerfCameraOverride;
+    TMap<FString, double> LastPerformanceStart;
+    float PerfPointClock = 0.f;
+    TMap<FString, bool> PerfPresence;
+    /** Optional detective observations of visible behaviour (off by default, -MeridianObservations). */
+    bool bPerfObservations = false;
+    FString PerfObservation;
+    double PerfObservationUntil = 0.0, PerfObservationNext = 0.0;
+    TMap<FString, int32> PerfEventsSeen;
+    /** Voice cues (catalogue in VoiceCues.json): chosen by category, conditions, probability and cooldown. A cue
+     *  without an audio asset stays silent; lips never move without audio. */
+    FString VoiceCue(const FString& CharId, const FString& Category, const TMap<FString, float>& Have);
+    TMap<FString, double> VoiceCueUsed;
+    TSet<FString> VoiceMet;
+    FString LastVoiceCue;
     /** The whole context a character agent receives. Only facts in its Known set, events it perceived and its own conversations;
      *  in VIII-0B the case (and its secrets) enter only when the conversation touches it. */
     void BuildCharacterPrompt(const FString& CharId, const FString& Question, const FString& Situation,
@@ -131,6 +155,7 @@ public:
     void StartScript(const FString& Suite, bool bBench);
     void TickScript(float DeltaSeconds);
 
+    friend class AMeridianPerfLab;
 private:
     // data
     void LoadData();

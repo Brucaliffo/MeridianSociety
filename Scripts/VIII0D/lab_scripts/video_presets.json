@@ -1,0 +1,227 @@
+{
+ "tag": "video_presets",
+ "warmup": 8,
+ "camera": "front",
+ "steps": [
+  {
+   "do": "hud",
+   "on": false
+  },
+  {
+   "do": "camera",
+   "id": "front"
+  },
+  {
+   "do": "reset"
+  },
+  {
+   "do": "record_start",
+   "id": "presets",
+   "after": 1.0
+  },
+  {
+   "do": "preset",
+   "id": "neutral",
+   "after": 0.5
+  },
+  {
+   "do": "autonomous",
+   "on": true,
+   "after": 3.5
+  },
+  {
+   "do": "preset",
+   "id": "cordial",
+   "after": 0.5
+  },
+  {
+   "do": "autonomous",
+   "on": true,
+   "after": 3.5
+  },
+  {
+   "do": "preset",
+   "id": "amused",
+   "after": 0.5
+  },
+  {
+   "do": "autonomous",
+   "on": true,
+   "after": 3.5
+  },
+  {
+   "do": "preset",
+   "id": "sarcastic",
+   "after": 0.5
+  },
+  {
+   "do": "autonomous",
+   "on": true,
+   "after": 3.5
+  },
+  {
+   "do": "preset",
+   "id": "annoyed",
+   "after": 0.5
+  },
+  {
+   "do": "autonomous",
+   "on": true,
+   "after": 3.5
+  },
+  {
+   "do": "preset",
+   "id": "irritated",
+   "after": 0.5
+  },
+  {
+   "do": "autonomous",
+   "on": true,
+   "after": 3.5
+  },
+  {
+   "do": "preset",
+   "id": "angry",
+   "after": 0.5
+  },
+  {
+   "do": "autonomous",
+   "on": true,
+   "after": 3.5
+  },
+  {
+   "do": "preset",
+   "id": "repressed_anger",
+   "after": 0.5
+  },
+  {
+   "do": "autonomous",
+   "on": true,
+   "after": 3.5
+  },
+  {
+   "do": "preset",
+   "id": "worried",
+   "after": 0.5
+  },
+  {
+   "do": "autonomous",
+   "on": true,
+   "after": 3.5
+  },
+  {
+   "do": "preset",
+   "id": "anxious",
+   "after": 0.5
+  },
+  {
+   "do": "autonomous",
+   "on": true,
+   "after": 3.5
+  },
+  {
+   "do": "preset",
+   "id": "scared",
+   "after": 0.5
+  },
+  {
+   "do": "autonomous",
+   "on": true,
+   "after": 3.5
+  },
+  {
+   "do": "preset",
+   "id": "hidden_fear",
+   "after": 0.5
+  },
+  {
+   "do": "autonomous",
+   "on": true,
+   "after": 3.5
+  },
+  {
+   "do": "preset",
+   "id": "surprised",
+   "after": 0.5
+  },
+  {
+   "do": "autonomous",
+   "on": true,
+   "after": 3.5
+  },
+  {
+   "do": "preset",
+   "id": "confused",
+   "after": 0.5
+  },
+  {
+   "do": "autonomous",
+   "on": true,
+   "after": 3.5
+  },
+  {
+   "do": "preset",
+   "id": "suspicious",
+   "after": 0.5
+  },
+  {
+   "do": "autonomous",
+   "on": true,
+   "after": 3.5
+  },
+  {
+   "do": "preset",
+   "id": "embarrassed",
+   "after": 0.5
+  },
+  {
+   "do": "autonomous",
+   "on": true,
+   "after": 3.5
+  },
+  {
+   "do": "preset",
+   "id": "guilty_pressure",
+   "after": 0.5
+  },
+  {
+   "do": "autonomous",
+   "on": true,
+   "after": 3.5
+  },
+  {
+   "do": "preset",
+   "id": "innocent_pressure",
+   "after": 0.5
+  },
+  {
+   "do": "autonomous",
+   "on": true,
+   "after": 3.5
+  },
+  {
+   "do": "preset",
+   "id": "cold_calculating",
+   "after": 0.5
+  },
+  {
+   "do": "autonomous",
+   "on": true,
+   "after": 3.5
+  },
+  {
+   "do": "preset",
+   "id": "unnatural",
+   "after": 0.5
+  },
+  {
+   "do": "autonomous",
+   "on": true,
+   "after": 3.5
+  },
+  {
+   "do": "record_stop",
+   "after": 1.0
+  }
+ ]
+}

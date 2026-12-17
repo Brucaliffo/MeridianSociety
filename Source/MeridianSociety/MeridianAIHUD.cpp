@@ -1,4 +1,5 @@
 #include "MeridianAIHUD.h"
+#include "MeridianPerformer.h"
 #include "MeridianAIDirector.h"
 #include "MeridianNPC.h"
 #include "Engine/Canvas.h"
@@ -108,6 +109,8 @@ void AMeridianAIHUD::DrawHUD()
         Text(Inv, W - TW - 28.f * S, 24.f * S, FLinearColor(Gold.R, Gold.G, Gold.B, 0.8f), 0.85f * S);
     }
     if (!D->Toast.IsEmpty() && D->Now() < D->ToastUntil) Text(D->Toast, W * 0.5f, 24.f * S, Ivory, 0.85f * S, true);
+    if (D->bPerfObservations && !D->PerfObservation.IsEmpty() && D->Now() < D->PerfObservationUntil)
+        Text(D->PerfObservation, 40.f * S, H - 150.f * S, FLinearColor(Ivory.R, Ivory.G, Ivory.B, 0.75f), 0.8f * S);
     if (D->bDebug) DrawDebug();
 }
 
@@ -461,6 +464,24 @@ void AMeridianAIHUD::DrawDebug()
         Row(FString::Printf(TEXT("%s  ·  %s  ·  emozione: %s  ·  sospetto %d  fiducia %d  irritazione %d/5  dichiarazioni %d%s"), C ? *C->Name : *KV.Key, Ctl ? *Ctl->ModeName() : TEXT("-"),
             *KV.Value.Emotion, KV.Value.Suspicion, KV.Value.Trust, KV.Value.Annoyance, KV.Value.Claims.Num(), (Ctl && Ctl->NavFallbacks) ? *FString::Printf(TEXT("  nav-fallback %d"), Ctl->NavFallbacks) : TEXT("")), Gold);
         Row(FString::Printf(TEXT("  obiettivo: %s"), *KV.Value.Goal));
+        if (const UMeridianPerformer* P = N ? N->Performer.Get() : nullptr)
+        {
+            const FPerfModel& Pm = P->Model;
+            int32 Fe = 0, Vi = 0;
+            for (int32 e = 1; e < MeridianPerf::Num; ++e) { if (Pm.Felt[e] > Pm.Felt[Fe]) Fe = e; if (Pm.Visible[e] > Pm.Visible[Vi]) Vi = e; }
+            const FPerfActive* Ex = Pm.ActiveExpressions.Num() ? &Pm.ActiveExpressions.Last() : nullptr;
+            const FPerfActive* Ge = Pm.ActiveGestures.Num() ? &Pm.ActiveGestures.Last() : nullptr;
+            const FPerfActive* Mi = Pm.ActiveMicros.Num() ? &Pm.ActiveMicros.Last() : nullptr;
+            Row(FString::Printf(TEXT("  volto  provata %s %.2f   visibile %s %.2f   autocontrollo %.2f   espressività risultante %.2f   pressione %.2f"),
+                MeridianPerf::EmoNames[Fe], Pm.Felt[Fe], MeridianPerf::EmoNames[Vi], Pm.Visible[Vi], Pm.Control, Pm.Visible.Max(), Pm.Pressure));
+            Row(FString::Printf(TEXT("  espressione %s   micro %s   gesto %s   sguardo %s (%s)"),
+                Ex ? *FString::Printf(TEXT("%s %.2f/%.1fs"), *Ex->Id, Ex->Intensity, Ex->In + Ex->Hold + Ex->Out) : TEXT("-"),
+                Mi ? *FString::Printf(TEXT("%s %.0fms"), *Mi->Id, (Mi->In + Mi->Hold + Mi->Out) * 1000.f) : TEXT("-"),
+                Ge ? *FString::Printf(TEXT("%s %.1fs"), *Ge->Id, Ge->In + Ge->Hold + Ge->Out) : TEXT("-"), *Pm.GazeTarget, *Pm.GazeReason));
+            Row(FString::Printf(TEXT("  motivo: %s   ·   %.1f s dall'ultima reazione   ·   performer %.3f ms   ·   ultima voce %s"),
+                Pm.LastReason.IsEmpty() ? TEXT("-") : *Pm.LastReason, Pm.LastReactionTime < 0.0 ? -1.0 : Pm.Clock - Pm.LastReactionTime, P->LastTickMs,
+                D->LastVoiceCue.IsEmpty() ? TEXT("-") : *D->LastVoiceCue), Muted);
+        }
     }
     if (!Target.IsEmpty())
         Row(FString::Printf(TEXT("Bersaglio  %s   stato %s   firma esamina %s"), *Target, *D->StateKey(Target), *D->Signature(Target, TEXT("esamina"))));

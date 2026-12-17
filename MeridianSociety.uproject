@@ -28,6 +28,10 @@
     {
       "Name": "ModelContextProtocol",
       "Enabled": true
+    },
+    {
+      "Name": "MetaHumanCharacter",
+      "Enabled": true
     }
   ]
 }

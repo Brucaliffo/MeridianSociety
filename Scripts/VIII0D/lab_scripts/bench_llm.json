@@ -1,0 +1,84 @@
+{
+ "tag": "bench_llm",
+ "warmup": 25,
+ "camera": "front",
+ "steps": [
+  {
+   "do": "new_case",
+   "after": 1.0
+  },
+  {
+   "do": "hud",
+   "on": true
+  },
+  {
+   "do": "camera",
+   "id": "front"
+  },
+  {
+   "do": "bench_start",
+   "id": "llm_idle_loaded",
+   "after": 2.0
+  },
+  {
+   "do": "bench_stop",
+   "id": "llm_idle_loaded",
+   "after": 10.0
+  },
+  {
+   "do": "ask",
+   "text": "Dove eravate ieri sera, dopo cena?",
+   "after": 0.5
+  },
+  {
+   "do": "bench_start",
+   "id": "llm_during_inference",
+   "after": 0.1
+  },
+  {
+   "do": "bench_stop",
+   "id": "llm_during_inference",
+   "after": 8.0
+  },
+  {
+   "do": "bench_start",
+   "id": "llm_full_interrogation",
+   "after": 6.0
+  },
+  {
+   "do": "ask",
+   "text": "Buongiorno, Whitmore. Avete un minuto?",
+   "after": 10.0
+  },
+  {
+   "do": "ask",
+   "text": "Sapete dove si trova la lettera?",
+   "after": 10.0
+  },
+  {
+   "do": "ask",
+   "text": "Siete entrato nello studio, ieri notte?",
+   "after": 10.0
+  },
+  {
+   "do": "ask",
+   "text": "Non mentitemi, Whitmore.",
+   "after": 10.0
+  },
+  {
+   "do": "ask",
+   "text": "Siete stato voi, ammettetelo.",
+   "after": 10.0
+  },
+  {
+   "do": "ask",
+   "text": "Per ora è tutto.",
+   "after": 10.0
+  },
+  {
+   "do": "bench_stop",
+   "id": "llm_full_interrogation",
+   "after": 10.0
+  }
+ ]
+}

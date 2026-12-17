@@ -1,0 +1,121 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "meridian.perf.micro_expressions",
+  "title": "Micro-expressions",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "min_ms",
+      "max_ms"
+    ],
+    "properties": {
+      "id": {
+        "type": "string"
+      },
+      "label": {
+        "type": "string"
+      },
+      "controls": {
+        "type": "object",
+        "description": "RigLogic expression controls without the CTRL_expressions_ prefix (e.g. browDownL), weight at intensity 1",
+        "additionalProperties": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      },
+      "min_ms": {
+        "type": "number",
+        "minimum": 150
+      },
+      "max_ms": {
+        "type": "number",
+        "maximum": 1200
+      },
+      "attack": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "release": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "cooldown": {
+        "type": "number"
+      },
+      "sided": {
+        "type": "boolean"
+      },
+      "regulation": {
+        "type": "boolean"
+      },
+      "special": {
+        "enum": [
+          "",
+          "blink_rapid",
+          "blink_slow",
+          "relax"
+        ]
+      },
+      "breath": {
+        "type": "number"
+      },
+      "leaks": {
+        "type": "object",
+        "description": "felt emotions this micro-expression can leak",
+        "properties": {
+          "anger": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "fear": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "anxiety": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "suspicion": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "sadness": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "happiness": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "contempt": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "embarrassment": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "surprise": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  }
+}

@@ -574,6 +574,7 @@ int32 AMeridianAIDirector::Ask(const FString& Question)
     if (!D || !S || Question.TrimStartAndEnd().IsEmpty()) return 0;
     const FAIIntent I = ClassifyIntent(C, Question);
     ApplyIntent(C, I, Question);
+    PerformLine(C, I, Question);
     TArray<FString> Hear = { C };
     if (const APawn* P = Player())
         for (const auto& KV : NpcActors)

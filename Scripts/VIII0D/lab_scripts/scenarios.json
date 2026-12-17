@@ -1,0 +1,803 @@
+{
+ "tag": "scenarios",
+ "warmup": 8,
+ "camera": "front",
+ "steps": [
+  {
+   "do": "hud",
+   "on": false
+  },
+  {
+   "do": "new_case",
+   "after": 1.5
+  },
+  {
+   "do": "profile",
+   "values": {
+    "self_control": 0.9,
+    "expressiveness": 0.35
+   }
+  },
+  {
+   "do": "camera",
+   "id": "front"
+  },
+  {
+   "do": "shot",
+   "id": "neutral_arthur_0before",
+   "after": 1.0
+  },
+  {
+   "do": "scenario",
+   "id": "neutral"
+  },
+  {
+   "do": "shot",
+   "id": "neutral_arthur_1react",
+   "after": 0.45
+  },
+  {
+   "do": "shot",
+   "id": "neutral_arthur_2later",
+   "after": 1.2
+  },
+  {
+   "do": "shot",
+   "id": "neutral_arthur_3settled",
+   "after": 3.0
+  },
+  {
+   "do": "new_case",
+   "after": 1.5
+  },
+  {
+   "do": "profile",
+   "values": {
+    "self_control": 0.3,
+    "expressiveness": 0.8
+   }
+  },
+  {
+   "do": "camera",
+   "id": "front"
+  },
+  {
+   "do": "shot",
+   "id": "neutral_low_0before",
+   "after": 1.0
+  },
+  {
+   "do": "scenario",
+   "id": "neutral"
+  },
+  {
+   "do": "shot",
+   "id": "neutral_low_1react",
+   "after": 0.45
+  },
+  {
+   "do": "shot",
+   "id": "neutral_low_2later",
+   "after": 1.2
+  },
+  {
+   "do": "shot",
+   "id": "neutral_low_3settled",
+   "after": 3.0
+  },
+  {
+   "do": "new_case",
+   "after": 1.5
+  },
+  {
+   "do": "profile",
+   "values": {
+    "self_control": 0.9,
+    "expressiveness": 0.35
+   }
+  },
+  {
+   "do": "camera",
+   "id": "front"
+  },
+  {
+   "do": "shot",
+   "id": "compliment_arthur_0before",
+   "after": 1.0
+  },
+  {
+   "do": "scenario",
+   "id": "compliment"
+  },
+  {
+   "do": "shot",
+   "id": "compliment_arthur_1react",
+   "after": 0.45
+  },
+  {
+   "do": "shot",
+   "id": "compliment_arthur_2later",
+   "after": 1.2
+  },
+  {
+   "do": "shot",
+   "id": "compliment_arthur_3settled",
+   "after": 3.0
+  },
+  {
+   "do": "new_case",
+   "after": 1.5
+  },
+  {
+   "do": "profile",
+   "values": {
+    "self_control": 0.3,
+    "expressiveness": 0.8
+   }
+  },
+  {
+   "do": "camera",
+   "id": "front"
+  },
+  {
+   "do": "shot",
+   "id": "compliment_low_0before",
+   "after": 1.0
+  },
+  {
+   "do": "scenario",
+   "id": "compliment"
+  },
+  {
+   "do": "shot",
+   "id": "compliment_low_1react",
+   "after": 0.45
+  },
+  {
+   "do": "shot",
+   "id": "compliment_low_2later",
+   "after": 1.2
+  },
+  {
+   "do": "shot",
+   "id": "compliment_low_3settled",
+   "after": 3.0
+  },
+  {
+   "do": "new_case",
+   "after": 1.5
+  },
+  {
+   "do": "profile",
+   "values": {
+    "self_control": 0.9,
+    "expressiveness": 0.35
+   }
+  },
+  {
+   "do": "camera",
+   "id": "front"
+  },
+  {
+   "do": "shot",
+   "id": "insult_arthur_0before",
+   "after": 1.0
+  },
+  {
+   "do": "scenario",
+   "id": "insult"
+  },
+  {
+   "do": "shot",
+   "id": "insult_arthur_1react",
+   "after": 0.45
+  },
+  {
+   "do": "shot",
+   "id": "insult_arthur_2later",
+   "after": 1.2
+  },
+  {
+   "do": "shot",
+   "id": "insult_arthur_3settled",
+   "after": 3.0
+  },
+  {
+   "do": "new_case",
+   "after": 1.5
+  },
+  {
+   "do": "profile",
+   "values": {
+    "self_control": 0.3,
+    "expressiveness": 0.8
+   }
+  },
+  {
+   "do": "camera",
+   "id": "front"
+  },
+  {
+   "do": "shot",
+   "id": "insult_low_0before",
+   "after": 1.0
+  },
+  {
+   "do": "scenario",
+   "id": "insult"
+  },
+  {
+   "do": "shot",
+   "id": "insult_low_1react",
+   "after": 0.45
+  },
+  {
+   "do": "shot",
+   "id": "insult_low_2later",
+   "after": 1.2
+  },
+  {
+   "do": "shot",
+   "id": "insult_low_3settled",
+   "after": 3.0
+  },
+  {
+   "do": "new_case",
+   "after": 1.5
+  },
+  {
+   "do": "profile",
+   "values": {
+    "self_control": 0.9,
+    "expressiveness": 0.35
+   }
+  },
+  {
+   "do": "camera",
+   "id": "front"
+  },
+  {
+   "do": "shot",
+   "id": "accusation_arthur_0before",
+   "after": 1.0
+  },
+  {
+   "do": "scenario",
+   "id": "accusation"
+  },
+  {
+   "do": "shot",
+   "id": "accusation_arthur_1react",
+   "after": 0.45
+  },
+  {
+   "do": "shot",
+   "id": "accusation_arthur_2later",
+   "after": 1.2
+  },
+  {
+   "do": "shot",
+   "id": "accusation_arthur_3settled",
+   "after": 3.0
+  },
+  {
+   "do": "new_case",
+   "after": 1.5
+  },
+  {
+   "do": "profile",
+   "values": {
+    "self_control": 0.3,
+    "expressiveness": 0.8
+   }
+  },
+  {
+   "do": "camera",
+   "id": "front"
+  },
+  {
+   "do": "shot",
+   "id": "accusation_low_0before",
+   "after": 1.0
+  },
+  {
+   "do": "scenario",
+   "id": "accusation"
+  },
+  {
+   "do": "shot",
+   "id": "accusation_low_1react",
+   "after": 0.45
+  },
+  {
+   "do": "shot",
+   "id": "accusation_low_2later",
+   "after": 1.2
+  },
+  {
+   "do": "shot",
+   "id": "accusation_low_3settled",
+   "after": 3.0
+  },
+  {
+   "do": "new_case",
+   "after": 1.5
+  },
+  {
+   "do": "profile",
+   "values": {
+    "self_control": 0.9,
+    "expressiveness": 0.35
+   }
+  },
+  {
+   "do": "camera",
+   "id": "front"
+  },
+  {
+   "do": "shot",
+   "id": "secret_arthur_0before",
+   "after": 1.0
+  },
+  {
+   "do": "scenario",
+   "id": "secret"
+  },
+  {
+   "do": "shot",
+   "id": "secret_arthur_1react",
+   "after": 0.45
+  },
+  {
+   "do": "shot",
+   "id": "secret_arthur_2later",
+   "after": 1.2
+  },
+  {
+   "do": "shot",
+   "id": "secret_arthur_3settled",
+   "after": 3.0
+  },
+  {
+   "do": "new_case",
+   "after": 1.5
+  },
+  {
+   "do": "profile",
+   "values": {
+    "self_control": 0.3,
+    "expressiveness": 0.8
+   }
+  },
+  {
+   "do": "camera",
+   "id": "front"
+  },
+  {
+   "do": "shot",
+   "id": "secret_low_0before",
+   "after": 1.0
+  },
+  {
+   "do": "scenario",
+   "id": "secret"
+  },
+  {
+   "do": "shot",
+   "id": "secret_low_1react",
+   "after": 0.45
+  },
+  {
+   "do": "shot",
+   "id": "secret_low_2later",
+   "after": 1.2
+  },
+  {
+   "do": "shot",
+   "id": "secret_low_3settled",
+   "after": 3.0
+  },
+  {
+   "do": "new_case",
+   "after": 1.5
+  },
+  {
+   "do": "profile",
+   "values": {
+    "self_control": 0.9,
+    "expressiveness": 0.35
+   }
+  },
+  {
+   "do": "camera",
+   "id": "front"
+  },
+  {
+   "do": "shot",
+   "id": "evidence_arthur_0before",
+   "after": 1.0
+  },
+  {
+   "do": "scenario",
+   "id": "evidence"
+  },
+  {
+   "do": "shot",
+   "id": "evidence_arthur_1react",
+   "after": 0.45
+  },
+  {
+   "do": "shot",
+   "id": "evidence_arthur_2later",
+   "after": 1.2
+  },
+  {
+   "do": "shot",
+   "id": "evidence_arthur_3settled",
+   "after": 3.0
+  },
+  {
+   "do": "new_case",
+   "after": 1.5
+  },
+  {
+   "do": "profile",
+   "values": {
+    "self_control": 0.3,
+    "expressiveness": 0.8
+   }
+  },
+  {
+   "do": "camera",
+   "id": "front"
+  },
+  {
+   "do": "shot",
+   "id": "evidence_low_0before",
+   "after": 1.0
+  },
+  {
+   "do": "scenario",
+   "id": "evidence"
+  },
+  {
+   "do": "shot",
+   "id": "evidence_low_1react",
+   "after": 0.45
+  },
+  {
+   "do": "shot",
+   "id": "evidence_low_2later",
+   "after": 1.2
+  },
+  {
+   "do": "shot",
+   "id": "evidence_low_3settled",
+   "after": 3.0
+  },
+  {
+   "do": "new_case",
+   "after": 1.5
+  },
+  {
+   "do": "profile",
+   "values": {
+    "self_control": 0.9,
+    "expressiveness": 0.35
+   }
+  },
+  {
+   "do": "camera",
+   "id": "front"
+  },
+  {
+   "do": "shot",
+   "id": "lie_arthur_0before",
+   "after": 1.0
+  },
+  {
+   "do": "scenario",
+   "id": "lie"
+  },
+  {
+   "do": "shot",
+   "id": "lie_arthur_1react",
+   "after": 0.45
+  },
+  {
+   "do": "shot",
+   "id": "lie_arthur_2later",
+   "after": 1.2
+  },
+  {
+   "do": "shot",
+   "id": "lie_arthur_3settled",
+   "after": 3.0
+  },
+  {
+   "do": "new_case",
+   "after": 1.5
+  },
+  {
+   "do": "profile",
+   "values": {
+    "self_control": 0.3,
+    "expressiveness": 0.8
+   }
+  },
+  {
+   "do": "camera",
+   "id": "front"
+  },
+  {
+   "do": "shot",
+   "id": "lie_low_0before",
+   "after": 1.0
+  },
+  {
+   "do": "scenario",
+   "id": "lie"
+  },
+  {
+   "do": "shot",
+   "id": "lie_low_1react",
+   "after": 0.45
+  },
+  {
+   "do": "shot",
+   "id": "lie_low_2later",
+   "after": 1.2
+  },
+  {
+   "do": "shot",
+   "id": "lie_low_3settled",
+   "after": 3.0
+  },
+  {
+   "do": "new_case",
+   "after": 1.5
+  },
+  {
+   "do": "profile",
+   "values": {
+    "self_control": 0.9,
+    "expressiveness": 0.35
+   }
+  },
+  {
+   "do": "camera",
+   "id": "front"
+  },
+  {
+   "do": "shot",
+   "id": "confession_arthur_0before",
+   "after": 1.0
+  },
+  {
+   "do": "scenario",
+   "id": "confession"
+  },
+  {
+   "do": "shot",
+   "id": "confession_arthur_1react",
+   "after": 0.45
+  },
+  {
+   "do": "shot",
+   "id": "confession_arthur_2later",
+   "after": 1.2
+  },
+  {
+   "do": "shot",
+   "id": "confession_arthur_3settled",
+   "after": 3.0
+  },
+  {
+   "do": "new_case",
+   "after": 1.5
+  },
+  {
+   "do": "profile",
+   "values": {
+    "self_control": 0.3,
+    "expressiveness": 0.8
+   }
+  },
+  {
+   "do": "camera",
+   "id": "front"
+  },
+  {
+   "do": "shot",
+   "id": "confession_low_0before",
+   "after": 1.0
+  },
+  {
+   "do": "scenario",
+   "id": "confession"
+  },
+  {
+   "do": "shot",
+   "id": "confession_low_1react",
+   "after": 0.45
+  },
+  {
+   "do": "shot",
+   "id": "confession_low_2later",
+   "after": 1.2
+  },
+  {
+   "do": "shot",
+   "id": "confession_low_3settled",
+   "after": 3.0
+  },
+  {
+   "do": "new_case",
+   "after": 1.5
+  },
+  {
+   "do": "profile",
+   "values": {
+    "self_control": 0.9,
+    "expressiveness": 0.35
+   }
+  },
+  {
+   "do": "camera",
+   "id": "front"
+  },
+  {
+   "do": "shot",
+   "id": "eleanor_arthur_0before",
+   "after": 1.0
+  },
+  {
+   "do": "scenario",
+   "id": "eleanor"
+  },
+  {
+   "do": "shot",
+   "id": "eleanor_arthur_1react",
+   "after": 0.45
+  },
+  {
+   "do": "shot",
+   "id": "eleanor_arthur_2later",
+   "after": 1.2
+  },
+  {
+   "do": "shot",
+   "id": "eleanor_arthur_3settled",
+   "after": 3.0
+  },
+  {
+   "do": "scenario",
+   "id": "eleanor_away"
+  },
+  {
+   "do": "new_case",
+   "after": 1.5
+  },
+  {
+   "do": "profile",
+   "values": {
+    "self_control": 0.3,
+    "expressiveness": 0.8
+   }
+  },
+  {
+   "do": "camera",
+   "id": "front"
+  },
+  {
+   "do": "shot",
+   "id": "eleanor_low_0before",
+   "after": 1.0
+  },
+  {
+   "do": "scenario",
+   "id": "eleanor"
+  },
+  {
+   "do": "shot",
+   "id": "eleanor_low_1react",
+   "after": 0.45
+  },
+  {
+   "do": "shot",
+   "id": "eleanor_low_2later",
+   "after": 1.2
+  },
+  {
+   "do": "shot",
+   "id": "eleanor_low_3settled",
+   "after": 3.0
+  },
+  {
+   "do": "scenario",
+   "id": "eleanor_away"
+  },
+  {
+   "do": "new_case",
+   "after": 1.5
+  },
+  {
+   "do": "profile",
+   "values": {
+    "self_control": 0.9,
+    "expressiveness": 0.35
+   }
+  },
+  {
+   "do": "camera",
+   "id": "front"
+  },
+  {
+   "do": "shot",
+   "id": "glance_arthur_0before",
+   "after": 1.0
+  },
+  {
+   "do": "scenario",
+   "id": "glance"
+  },
+  {
+   "do": "shot",
+   "id": "glance_arthur_1react",
+   "after": 0.45
+  },
+  {
+   "do": "shot",
+   "id": "glance_arthur_2later",
+   "after": 1.2
+  },
+  {
+   "do": "shot",
+   "id": "glance_arthur_3settled",
+   "after": 3.0
+  },
+  {
+   "do": "new_case",
+   "after": 1.5
+  },
+  {
+   "do": "profile",
+   "values": {
+    "self_control": 0.3,
+    "expressiveness": 0.8
+   }
+  },
+  {
+   "do": "camera",
+   "id": "front"
+  },
+  {
+   "do": "shot",
+   "id": "glance_low_0before",
+   "after": 1.0
+  },
+  {
+   "do": "scenario",
+   "id": "glance"
+  },
+  {
+   "do": "shot",
+   "id": "glance_low_1react",
+   "after": 0.45
+  },
+  {
+   "do": "shot",
+   "id": "glance_low_2later",
+   "after": 1.2
+  },
+  {
+   "do": "shot",
+   "id": "glance_low_3settled",
+   "after": 3.0
+  },
+  {
+   "do": "export",
+   "id": "scenarios_sequence"
+  }
+ ]
+}

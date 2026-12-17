@@ -1,0 +1,36 @@
+{
+	"segments": [
+		{
+			"segment": "front_no_metahuman",
+			"frames": 1723,
+			"fps_avg": 146.08375549316406,
+			"frame_ms_avg": 6.8453884124755859,
+			"frame_ms_p95": 7.3617024421691895,
+			"frame_ms_p99": 7.5563006401062012,
+			"game_thread_ms_avg": 1.4548252820968628,
+			"gpu_ms_avg": 6.3094687461853027,
+			"gpu_ms_p95": 6.6075000762939453,
+			"performer_ms_avg": 0,
+			"performer_ms_p99": 0,
+			"ram_used_mb": 3879.3671875,
+			"nvidia_smi": "4778, 16376, 97",
+			"llm": "off"
+		},
+		{
+			"segment": "full_no_metahuman",
+			"frames": 1750,
+			"fps_avg": 148.26785278320312,
+			"frame_ms_avg": 6.7445502281188965,
+			"frame_ms_p95": 7.2748026847839355,
+			"frame_ms_p99": 7.4744000434875488,
+			"game_thread_ms_avg": 1.5396649837493896,
+			"gpu_ms_avg": 6.197540283203125,
+			"gpu_ms_p95": 6.5557999610900879,
+			"performer_ms_avg": 0,
+			"performer_ms_p99": 0,
+			"ram_used_mb": 3867.4609375,
+			"nvidia_smi": "4843, 16376, 97",
+			"llm": "off"
+		}
+	]
+}

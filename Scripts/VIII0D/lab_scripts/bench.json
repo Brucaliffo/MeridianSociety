@@ -1,0 +1,356 @@
+{
+ "tag": "bench",
+ "warmup": 12,
+ "camera": "front",
+ "steps": [
+  {
+   "do": "hud",
+   "on": false
+  },
+  {
+   "do": "camera",
+   "id": "front",
+   "after": 0.5
+  },
+  {
+   "do": "reset"
+  },
+  {
+   "do": "bench_start",
+   "id": "front_natural",
+   "after": 2.0
+  },
+  {
+   "do": "bench_stop",
+   "id": "front_natural",
+   "after": 12
+  },
+  {
+   "do": "camera",
+   "id": "front",
+   "after": 0.5
+  },
+  {
+   "do": "preset",
+   "id": "anxious"
+  },
+  {
+   "do": "gesture",
+   "id": "CROSS_ARMS",
+   "duration": 20
+  },
+  {
+   "do": "bench_start",
+   "id": "front_face_gestures",
+   "after": 2.0
+  },
+  {
+   "do": "bench_stop",
+   "id": "front_face_gestures",
+   "after": 12
+  },
+  {
+   "do": "camera",
+   "id": "front",
+   "after": 0.5
+  },
+  {
+   "do": "performance",
+   "on": false
+  },
+  {
+   "do": "bench_start",
+   "id": "front_performance_off",
+   "after": 2.0
+  },
+  {
+   "do": "bench_stop",
+   "id": "front_performance_off",
+   "after": 12
+  },
+  {
+   "do": "performance",
+   "on": true
+  },
+  {
+   "do": "camera",
+   "id": "front",
+   "after": 0.5
+  },
+  {
+   "do": "groom",
+   "on": false
+  },
+  {
+   "do": "bench_start",
+   "id": "front_groom_off",
+   "after": 2.0
+  },
+  {
+   "do": "bench_stop",
+   "id": "front_groom_off",
+   "after": 12
+  },
+  {
+   "do": "groom",
+   "on": true
+  },
+  {
+   "do": "camera",
+   "id": "front",
+   "after": 0.5
+  },
+  {
+   "do": "lod",
+   "level": 2
+  },
+  {
+   "do": "bench_start",
+   "id": "front_lod1",
+   "after": 2.0
+  },
+  {
+   "do": "bench_stop",
+   "id": "front_lod1",
+   "after": 12
+  },
+  {
+   "do": "camera",
+   "id": "front",
+   "after": 0.5
+  },
+  {
+   "do": "lod",
+   "level": 4
+  },
+  {
+   "do": "bench_start",
+   "id": "front_lod3",
+   "after": 2.0
+  },
+  {
+   "do": "bench_stop",
+   "id": "front_lod3",
+   "after": 12
+  },
+  {
+   "do": "lod",
+   "level": 0
+  },
+  {
+   "do": "camera",
+   "id": "front",
+   "after": 0.5
+  },
+  {
+   "do": "metahuman_visible",
+   "on": false
+  },
+  {
+   "do": "bench_start",
+   "id": "front_metahuman_hidden",
+   "after": 2.0
+  },
+  {
+   "do": "bench_stop",
+   "id": "front_metahuman_hidden",
+   "after": 12
+  },
+  {
+   "do": "metahuman_visible",
+   "on": true
+  },
+  {
+   "do": "camera",
+   "id": "full",
+   "after": 0.5
+  },
+  {
+   "do": "reset"
+  },
+  {
+   "do": "bench_start",
+   "id": "full_natural",
+   "after": 2.0
+  },
+  {
+   "do": "bench_stop",
+   "id": "full_natural",
+   "after": 12
+  },
+  {
+   "do": "camera",
+   "id": "full",
+   "after": 0.5
+  },
+  {
+   "do": "preset",
+   "id": "anxious"
+  },
+  {
+   "do": "gesture",
+   "id": "CROSS_ARMS",
+   "duration": 20
+  },
+  {
+   "do": "bench_start",
+   "id": "full_face_gestures",
+   "after": 2.0
+  },
+  {
+   "do": "bench_stop",
+   "id": "full_face_gestures",
+   "after": 12
+  },
+  {
+   "do": "camera",
+   "id": "full",
+   "after": 0.5
+  },
+  {
+   "do": "performance",
+   "on": false
+  },
+  {
+   "do": "bench_start",
+   "id": "full_performance_off",
+   "after": 2.0
+  },
+  {
+   "do": "bench_stop",
+   "id": "full_performance_off",
+   "after": 12
+  },
+  {
+   "do": "performance",
+   "on": true
+  },
+  {
+   "do": "camera",
+   "id": "full",
+   "after": 0.5
+  },
+  {
+   "do": "groom",
+   "on": false
+  },
+  {
+   "do": "bench_start",
+   "id": "full_groom_off",
+   "after": 2.0
+  },
+  {
+   "do": "bench_stop",
+   "id": "full_groom_off",
+   "after": 12
+  },
+  {
+   "do": "groom",
+   "on": true
+  },
+  {
+   "do": "camera",
+   "id": "full",
+   "after": 0.5
+  },
+  {
+   "do": "lod",
+   "level": 2
+  },
+  {
+   "do": "bench_start",
+   "id": "full_lod1",
+   "after": 2.0
+  },
+  {
+   "do": "bench_stop",
+   "id": "full_lod1",
+   "after": 12
+  },
+  {
+   "do": "camera",
+   "id": "full",
+   "after": 0.5
+  },
+  {
+   "do": "lod",
+   "level": 4
+  },
+  {
+   "do": "bench_start",
+   "id": "full_lod3",
+   "after": 2.0
+  },
+  {
+   "do": "bench_stop",
+   "id": "full_lod3",
+   "after": 12
+  },
+  {
+   "do": "lod",
+   "level": 0
+  },
+  {
+   "do": "camera",
+   "id": "full",
+   "after": 0.5
+  },
+  {
+   "do": "metahuman_visible",
+   "on": false
+  },
+  {
+   "do": "bench_start",
+   "id": "full_metahuman_hidden",
+   "after": 2.0
+  },
+  {
+   "do": "bench_stop",
+   "id": "full_metahuman_hidden",
+   "after": 12
+  },
+  {
+   "do": "metahuman_visible",
+   "on": true
+  },
+  {
+   "do": "double",
+   "x": 60,
+   "y": 200,
+   "yaw": -120
+  },
+  {
+   "do": "camera",
+   "id": "front",
+   "after": 0.5
+  },
+  {
+   "do": "reset"
+  },
+  {
+   "do": "bench_start",
+   "id": "front_two_metahumans",
+   "after": 2.0
+  },
+  {
+   "do": "bench_stop",
+   "id": "front_two_metahumans",
+   "after": 12
+  },
+  {
+   "do": "camera",
+   "id": "full",
+   "after": 0.5
+  },
+  {
+   "do": "bench_start",
+   "id": "full_two_metahumans",
+   "after": 2.0
+  },
+  {
+   "do": "bench_stop",
+   "id": "full_two_metahumans",
+   "after": 12
+  }
+ ]
+}

@@ -1,0 +1,339 @@
+﻿time,event
+0.100,STIMULUS greeting
+9.103,step new_case 
+9.103,step profile 
+9.103,STIMULUS greeting
+10.610,step ask 
+10.610,STIMULUS question
+11.342,MICRO SILENT_EXHALE 0.44 0.63
+15.618,step autonomous 
+16.618,step new_case 
+16.618,step profile 
+16.618,STIMULUS greeting
+18.120,step ask 
+18.120,STIMULUS question
+18.375,MICRO PRESS_LIPS 0.36 0.86
+18.895,MICRO SWALLOW 0.46 0.81
+18.895,MICRO NOSTRIL_FLARE 0.30 0.34
+19.370,MICRO SILENT_EXHALE 0.51 1.11
+23.127,step autonomous 
+24.129,step new_case 
+24.129,step profile 
+24.129,STIMULUS greeting
+25.632,step ask 
+25.632,STIMULUS question
+26.514,MICRO SWALLOW 0.46 0.69
+27.551,MICRO FACE_TENSION 0.42 0.93
+30.633,step autonomous 
+31.642,step new_case 
+31.642,step profile 
+31.642,STIMULUS greeting
+33.142,step ask 
+33.142,STIMULUS question
+33.811,MICRO SWALLOW 0.49 0.79
+35.815,MICRO RAISE_LEFT_EYEBROW 0.46 0.66
+36.195,MICRO EYES_WIDEN 0.31 0.24
+37.042,MICRO SILENT_EXHALE 0.34 1.09
+38.149,step autonomous 
+39.150,step new_case 
+39.150,step profile 
+39.150,STIMULUS greeting
+40.654,step ask 
+40.654,STIMULUS question
+40.921,MICRO FACE_TENSION 0.36 0.52
+45.660,step autonomous 
+46.664,step new_case 
+46.664,step profile 
+46.664,STIMULUS greeting
+48.172,step ask 
+48.172,STIMULUS question
+48.876,MICRO SWALLOW 0.50 0.92
+53.179,step autonomous 
+54.186,step new_case 
+54.186,step profile 
+54.186,STIMULUS greeting
+55.690,step ask 
+55.690,STIMULUS question
+56.469,MICRO SILENT_EXHALE 0.55 1.07
+59.773,MICRO RAISE_LEFT_EYEBROW 0.30 0.86
+60.693,step autonomous 
+61.697,step new_case 
+61.697,step profile 
+61.697,STIMULUS greeting
+63.203,step ask 
+63.203,STIMULUS question
+68.209,step autonomous 
+69.213,step new_case 
+69.213,step profile 
+69.213,STIMULUS greeting
+70.717,step ask 
+70.717,STIMULUS question
+71.524,MICRO SILENT_EXHALE 0.52 0.79
+75.719,step autonomous 
+76.720,step new_case 
+76.720,step profile 
+76.720,STIMULUS greeting
+78.223,step ask 
+78.223,STIMULUS question
+78.409,MICRO RAISE_LEFT_EYEBROW 0.25 0.47
+83.230,step autonomous 
+84.235,step new_case 
+84.235,step profile 
+84.235,STIMULUS greeting
+85.738,step ask 
+85.738,STIMULUS question
+85.997,MICRO PRESS_LIPS 0.43 0.53
+90.742,step autonomous 
+91.746,step new_case 
+91.746,step profile 
+91.746,STIMULUS greeting
+93.249,step ask 
+93.249,STIMULUS question
+93.578,GLANCE letter 0.41
+98.250,step autonomous 
+98.781,MICRO RAISE_LEFT_EYEBROW 0.28 0.75
+99.251,step new_case 
+99.251,step profile 
+99.251,STIMULUS greeting
+100.757,step ask 
+100.757,STIMULUS question
+100.999,MICRO TIGHTEN_JAW 0.45 0.74
+101.121,GLANCE letter 0.53
+101.428,MICRO FACE_RELAX 0.49 0.57
+105.758,step autonomous 
+106.762,step new_case 
+106.762,step profile 
+106.762,STIMULUS greeting
+108.268,step ask 
+108.268,STIMULUS question
+108.455,MICRO FACE_TENSION 0.45 0.96
+113.274,step autonomous 
+114.280,step new_case 
+114.280,step profile 
+114.280,STIMULUS greeting
+115.788,step ask 
+115.788,STIMULUS question
+119.764,GESTURE NOD 0.59 0.90
+120.790,step autonomous 
+121.791,step new_case 
+121.791,step profile 
+121.791,STIMULUS greeting
+123.294,step ask 
+123.294,STIMULUS question
+123.513,MICRO PRESS_LIPS 0.45 0.61
+123.982,MICRO SILENT_EXHALE 0.53 0.76
+128.296,step autonomous 
+129.304,step new_case 
+129.304,step profile 
+129.304,STIMULUS greeting
+130.806,step ask 
+130.806,STIMULUS question
+131.080,MICRO PRESS_LIPS 0.45 0.38
+131.293,GLANCE letter 0.39
+134.300,MICRO RAISE_LEFT_EYEBROW 0.46 0.30
+135.811,step autonomous 
+136.813,step new_case 
+136.813,step profile 
+136.813,STIMULUS greeting
+138.319,step ask 
+138.319,STIMULUS question
+139.205,MICRO SILENT_EXHALE 0.38 0.66
+143.324,step autonomous 
+144.328,step new_case 
+144.328,step profile 
+144.328,STIMULUS greeting
+145.834,step ask 
+145.834,STIMULUS question
+146.094,MICRO PRESS_LIPS 0.45 0.83
+146.602,MICRO SWALLOW 0.59 0.58
+150.841,step autonomous 
+151.845,step new_case 
+151.845,step profile 
+151.845,STIMULUS greeting
+153.352,step ask 
+153.352,STIMULUS question
+157.861,MICRO EYES_WIDEN 0.29 0.33
+158.352,step autonomous 
+158.520,GESTURE NOD 0.62 0.90
+158.625,MICRO SILENT_EXHALE 0.33 0.65
+159.360,step new_case 
+159.360,step profile 
+159.360,STIMULUS greeting
+160.862,step ask 
+160.862,STIMULUS question
+161.161,MICRO PRESS_LIPS 0.52 0.39
+165.869,step autonomous 
+166.876,step new_case 
+166.876,step profile 
+166.876,STIMULUS greeting
+168.383,step ask 
+168.383,STIMULUS question
+168.587,MICRO FACE_TENSION 0.53 0.49
+168.843,GLANCE letter 0.46
+173.383,step autonomous 
+174.385,step new_case 
+174.385,step profile 
+174.385,STIMULUS greeting
+175.888,step ask 
+175.888,STIMULUS question
+180.893,step autonomous 
+181.086,GESTURE NOD 0.48 0.90
+181.458,MICRO EYES_WIDEN 0.26 0.23
+181.894,step new_case 
+181.894,step profile 
+181.894,STIMULUS greeting
+183.401,step ask 
+183.401,STIMULUS question
+183.690,MICRO BLINK_RAPID 0.53 0.76
+183.738,GLANCE letter 0.74
+188.404,step autonomous 
+189.406,step new_case 
+189.406,step profile 
+189.406,STIMULUS greeting
+190.910,step ask 
+190.910,STIMULUS question
+191.097,MICRO BLINK_RAPID 0.53 0.70
+191.186,GLANCE letter 0.80
+195.917,step autonomous 
+196.919,step new_case 
+196.919,step profile 
+196.919,STIMULUS greeting
+198.427,step ask 
+198.427,STIMULUS question
+198.698,MICRO TIGHTEN_JAW 0.53 0.90
+199.940,MICRO BROW_FROWN 0.30 0.40
+203.429,step autonomous 
+204.432,step new_case 
+204.432,step profile 
+204.432,STIMULUS greeting
+205.933,step ask 
+205.933,STIMULUS question
+206.135,MICRO TIGHTEN_JAW 0.53 0.95
+208.238,GESTURE NOD 0.38 0.90
+210.934,step autonomous 
+211.942,step new_case 
+211.942,step profile 
+211.942,STIMULUS greeting
+213.444,step ask 
+213.444,STIMULUS question
+213.711,MICRO BLINK_RAPID 0.53 0.45
+218.447,step autonomous 
+219.453,step new_case 
+219.453,step profile 
+219.453,STIMULUS greeting
+220.957,step ask 
+220.957,STIMULUS question
+221.271,GLANCE letter 0.34
+223.250,MICRO RAISE_RIGHT_EYEBROW 0.26 0.88
+225.958,step autonomous 
+226.965,step new_case 
+226.965,step profile 
+226.965,STIMULUS greeting
+228.469,step ask 
+228.469,STIMULUS question
+233.473,step autonomous 
+234.477,step new_case 
+234.477,step profile 
+234.477,STIMULUS greeting
+235.985,step ask 
+235.985,STIMULUS question
+236.187,MICRO BLINK_RAPID 0.36 0.67
+240.985,step autonomous 
+241.988,step new_case 
+241.988,step profile 
+241.988,STIMULUS greeting
+243.493,step ask 
+243.493,STIMULUS question
+248.499,step autonomous 
+249.503,step new_case 
+249.503,step profile 
+249.503,STIMULUS greeting
+251.004,step ask 
+251.004,STIMULUS question
+256.008,step autonomous 
+257.012,step new_case 
+257.012,step profile 
+257.012,STIMULUS greeting
+258.513,step ask 
+258.513,STIMULUS question
+263.516,step autonomous 
+264.521,step new_case 
+264.521,step profile 
+264.521,STIMULUS greeting
+266.025,step ask 
+266.025,STIMULUS question
+271.033,step autonomous 
+272.041,step new_case 
+272.041,step profile 
+272.041,STIMULUS greeting
+272.576,GESTURE NOD 0.52 0.90
+273.549,step ask 
+273.549,STIMULUS question
+278.557,step autonomous 
+279.560,step new_case 
+279.560,step profile 
+279.560,STIMULUS greeting
+281.068,step ask 
+281.068,STIMULUS question
+286.073,step autonomous 
+287.076,step new_case 
+287.076,step profile 
+287.076,STIMULUS greeting
+288.579,step ask 
+288.579,STIMULUS question
+293.585,step autonomous 
+294.592,step new_case 
+294.592,step profile 
+294.592,STIMULUS greeting
+296.095,step ask 
+296.095,STIMULUS question
+301.096,step autonomous 
+302.102,step new_case 
+302.102,step profile 
+302.102,STIMULUS greeting
+303.604,step ask 
+303.604,STIMULUS question
+307.323,MICRO BROW_FROWN 0.27 0.26
+308.608,step autonomous 
+308.833,GESTURE NOD 0.49 0.90
+309.611,step new_case 
+309.611,step profile 
+309.611,STIMULUS greeting
+311.116,step ask 
+311.116,STIMULUS question
+316.122,step autonomous 
+317.124,step new_case 
+317.124,step profile 
+317.124,STIMULUS greeting
+318.628,step ask 
+318.628,STIMULUS question
+318.910,MICRO BLINK_RAPID 0.33 0.82
+322.366,MICRO TIGHTEN_JAW 0.47 0.41
+323.635,step autonomous 
+324.640,step new_case 
+324.640,step profile 
+324.640,STIMULUS greeting
+326.141,step ask 
+326.141,STIMULUS question
+331.144,step autonomous 
+332.147,step new_case 
+332.147,step profile 
+332.147,STIMULUS greeting
+333.652,step ask 
+333.652,STIMULUS question
+336.747,MICRO BLINK_RAPID 0.27 0.54
+338.656,step autonomous 
+339.661,step new_case 
+339.661,step profile 
+339.661,STIMULUS greeting
+341.165,step ask 
+341.165,STIMULUS question
+341.805,MICRO FACE_TENSION 0.27 1.02
+345.147,GESTURE NOD 0.65 0.90
+346.173,step autonomous 
+347.179,step new_case 
+347.179,step profile 
+347.179,STIMULUS greeting
+348.684,step ask 
+348.684,STIMULUS question
+353.685,step autonomous 

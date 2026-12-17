@@ -1,0 +1,285 @@
+﻿time,event
+0.100,STIMULUS greeting
+8.001,GESTURE NOD 0.44 0.90
+8.102,step hud 
+9.605,step new_case 
+9.605,step profile 
+9.605,step camera front
+9.605,STIMULUS greeting
+10.605,step shot neutral_arthur_0before
+10.705,step scenario neutral
+10.705,scenario neutral
+10.705,STIMULUS question
+11.159,step shot neutral_arthur_1react
+12.367,step shot neutral_arthur_2later
+15.371,step shot neutral_arthur_3settled
+16.561,MICRO BLINK_RAPID 0.30 0.61
+16.875,step new_case 
+16.875,step profile 
+16.875,step camera front
+16.875,STIMULUS greeting
+17.881,step shot neutral_low_0before
+17.922,step scenario neutral
+17.922,scenario neutral
+17.922,STIMULUS question
+18.379,step shot neutral_low_1react
+19.588,step shot neutral_low_2later
+20.442,MICRO RAISE_LEFT_EYEBROW 0.33 0.88
+22.176,MICRO BROW_FROWN 0.27 0.76
+22.597,step shot neutral_low_3settled
+24.105,step new_case 
+24.105,step profile 
+24.105,step camera front
+24.105,STIMULUS greeting
+25.112,step shot compliment_arthur_0before
+25.155,step scenario compliment
+25.155,scenario compliment
+25.155,STIMULUS compliment
+25.614,step shot compliment_arthur_1react
+25.917,MICRO SWALLOW 0.43 0.69
+26.816,step shot compliment_arthur_2later
+29.825,step shot compliment_arthur_3settled
+31.332,step new_case 
+31.332,step profile 
+31.332,step camera front
+31.332,STIMULUS greeting
+32.338,step shot compliment_low_0before
+32.379,step scenario compliment
+32.379,scenario compliment
+32.379,STIMULUS compliment
+32.590,MICRO BRIEF_SMILE 0.43 0.81
+32.831,step shot compliment_low_1react
+33.991,GESTURE NOD 0.65 0.90
+34.036,step shot compliment_low_2later
+37.041,step shot compliment_low_3settled
+38.547,step new_case 
+38.547,step profile 
+38.547,step camera front
+38.547,STIMULUS greeting
+39.552,step shot insult_arthur_0before
+39.593,step scenario insult
+39.593,scenario insult
+39.593,STIMULUS insult
+39.714,MICRO EYES_WIDEN 0.15 0.35
+39.857,MICRO NOSTRIL_FLARE 0.40 0.27
+40.045,step shot insult_arthur_1react
+40.430,MICRO SILENT_EXHALE 0.52 0.97
+41.254,step shot insult_arthur_2later
+44.261,step shot insult_arthur_3settled
+45.768,step new_case 
+45.768,step profile 
+45.768,step camera front
+45.768,STIMULUS greeting
+46.772,step shot insult_low_0before
+46.813,step scenario insult
+46.813,scenario insult
+46.813,STIMULUS insult
+46.941,MICRO EYES_WIDEN 0.19 0.35
+47.111,MICRO PRESS_LIPS 0.48 0.88
+47.273,step shot insult_low_1react
+47.649,MICRO RAISE_RIGHT_EYEBROW 0.29 0.43
+48.116,MICRO SWALLOW 0.33 0.60
+48.475,step shot insult_low_2later
+51.480,step shot insult_low_3settled
+52.986,step new_case 
+52.986,step profile 
+52.986,step camera front
+52.986,STIMULUS greeting
+53.990,step shot accusation_arthur_0before
+54.032,step scenario accusation
+54.032,scenario accusation
+54.032,STIMULUS accusation
+54.159,MICRO EYES_WIDEN 0.24 0.35
+54.483,step shot accusation_arthur_1react
+55.690,step shot accusation_arthur_2later
+55.805,GESTURE WEIGHT_SHIFT 1.00 3.00
+58.698,step shot accusation_arthur_3settled
+59.261,MICRO EYES_WIDEN 0.28 0.21
+60.139,MICRO SWALLOW 0.55 0.89
+60.201,step new_case 
+60.201,step profile 
+60.201,step camera front
+60.201,STIMULUS greeting
+61.205,step shot accusation_low_0before
+61.246,step scenario accusation
+61.246,scenario accusation
+61.246,STIMULUS accusation
+61.374,MICRO EYES_WIDEN 0.28 0.35
+61.446,MICRO NOSTRIL_FLARE 0.44 0.46
+61.705,step shot accusation_low_1react
+62.913,step shot accusation_low_2later
+65.920,step shot accusation_low_3settled
+67.420,step new_case 
+67.420,step profile 
+67.420,step camera front
+67.420,STIMULUS greeting
+68.426,step shot secret_arthur_0before
+68.468,step scenario secret
+68.468,scenario secret
+68.468,STIMULUS question
+68.758,MICRO FACE_TENSION 0.41 0.42
+68.919,step shot secret_arthur_1react
+69.304,MICRO SILENT_EXHALE 0.44 0.85
+69.340,MICRO EYES_NARROW 0.29 0.65
+69.483,GESTURE NOD 0.42 0.90
+70.120,step shot secret_arthur_2later
+73.120,step shot secret_arthur_3settled
+74.626,step new_case 
+74.626,step profile 
+74.626,step camera front
+74.626,STIMULUS greeting
+75.629,step shot secret_low_0before
+75.670,step scenario secret
+75.670,scenario secret
+75.670,STIMULUS question
+75.888,MICRO FACE_TENSION 0.48 1.12
+76.121,step shot secret_low_1react
+77.322,step shot secret_low_2later
+80.330,step shot secret_low_3settled
+81.833,step new_case 
+81.833,step profile 
+81.833,step camera front
+81.833,STIMULUS greeting
+82.835,step shot evidence_arthur_0before
+82.876,step scenario evidence
+82.876,scenario evidence
+82.876,STIMULUS evidence
+83.004,MICRO EYES_WIDEN 0.28 0.35
+83.103,MICRO PRESS_LIPS 0.52 0.67
+83.328,step shot evidence_arthur_1react
+83.523,MICRO FACE_TENSION 0.41 0.73
+84.284,MICRO RAISE_LEFT_EYEBROW 0.35 0.41
+84.534,step shot evidence_arthur_2later
+84.998,MICRO FACE_RELAX 0.38 0.85
+87.538,step shot evidence_arthur_3settled
+87.600,MICRO TIGHTEN_JAW 0.55 0.81
+88.138,MICRO SILENT_EXHALE 0.49 1.03
+89.044,step new_case 
+89.044,step profile 
+89.044,step camera front
+89.044,STIMULUS greeting
+90.049,step shot evidence_low_0before
+90.090,step scenario evidence
+90.090,scenario evidence
+90.090,STIMULUS evidence
+90.218,MICRO EYES_WIDEN 0.33 0.35
+90.362,GLANCE letter 0.32
+90.380,MICRO TIGHTEN_JAW 0.67 0.90
+90.542,step shot evidence_low_1react
+91.742,step shot evidence_low_2later
+94.748,step shot evidence_low_3settled
+96.253,step new_case 
+96.253,step profile 
+96.253,step camera front
+96.253,STIMULUS greeting
+97.255,step shot lie_arthur_0before
+97.296,step scenario lie
+97.296,scenario lie
+97.296,STIMULUS question
+97.747,step shot lie_arthur_1react
+98.953,step shot lie_arthur_2later
+99.212,GESTURE NOD 0.40 0.90
+101.956,step shot lie_arthur_3settled
+103.457,step new_case 
+103.457,step profile 
+103.457,step camera front
+103.457,STIMULUS greeting
+104.466,step shot lie_low_0before
+104.507,step scenario lie
+104.507,scenario lie
+104.507,STIMULUS question
+104.804,MICRO PRESS_LIPS 0.48 0.81
+104.964,step shot lie_low_1react
+106.172,step shot lie_low_2later
+108.650,MICRO BROW_FROWN 0.29 0.38
+109.177,step shot lie_low_3settled
+110.677,step new_case 
+110.677,step profile 
+110.677,step camera front
+110.677,STIMULUS greeting
+111.683,step shot confession_arthur_0before
+111.724,step scenario confession
+111.724,scenario confession
+111.724,STIMULUS confession
+112.182,step shot confession_arthur_1react
+113.253,MICRO BLINK_RAPID 0.42 0.55
+113.324,MICRO SILENT_EXHALE 0.80 0.72
+113.387,step shot confession_arthur_2later
+114.020,MICRO PRESS_LIPS 0.42 0.41
+114.450,MICRO SWALLOW 0.54 0.68
+116.393,step shot confession_arthur_3settled
+117.724,EXPR RELIEF 0.45 3.50
+117.797,MICRO BLINK_SLOW 0.47 0.55
+117.895,step new_case 
+117.895,step profile 
+117.895,step camera front
+117.895,STIMULUS greeting
+118.896,step shot confession_low_0before
+118.937,step scenario confession
+118.937,scenario confession
+118.937,STIMULUS confession
+119.393,step shot confession_low_1react
+120.543,MICRO SILENT_EXHALE 0.80 0.85
+120.597,step shot confession_low_2later
+123.600,step shot confession_low_3settled
+124.943,EXPR RELIEF 0.45 3.50
+125.105,step new_case 
+125.105,step profile 
+125.105,step camera front
+125.105,STIMULUS greeting
+125.950,MICRO RAISE_LEFT_EYEBROW 0.44 0.50
+126.110,step shot eleanor_arthur_0before
+126.151,step scenario eleanor
+126.151,scenario eleanor
+126.151,STIMULUS presence
+126.345,MICRO TIGHTEN_JAW 0.35 0.61
+126.454,GLANCE eleanor 0.63
+126.608,step shot eleanor_arthur_1react
+127.808,step shot eleanor_arthur_2later
+130.812,step shot eleanor_arthur_3settled
+130.853,step scenario eleanor_away
+130.853,scenario eleanor_away
+132.356,step new_case 
+132.356,step profile 
+132.356,step camera front
+132.356,STIMULUS greeting
+133.363,step shot eleanor_low_0before
+133.404,step scenario eleanor
+133.404,scenario eleanor
+133.404,STIMULUS presence
+133.580,GLANCE eleanor 0.63
+133.860,step shot eleanor_low_1react
+135.069,step shot eleanor_low_2later
+135.111,MICRO RAISE_RIGHT_EYEBROW 0.27 0.34
+135.513,MICRO SWALLOW 0.39 0.78
+138.070,step shot eleanor_low_3settled
+138.111,step scenario eleanor_away
+138.111,scenario eleanor_away
+139.619,step new_case 
+139.619,step profile 
+139.619,step camera front
+139.619,STIMULUS greeting
+140.027,GESTURE WEIGHT_SHIFT 1.00 3.00
+140.626,step shot glance_arthur_0before
+140.667,step scenario glance
+140.667,scenario glance
+140.667,STIMULUS question
+140.866,MICRO PRESS_LIPS 0.41 0.60
+141.125,step shot glance_arthur_1react
+141.462,MICRO FACE_RELAX 0.44 0.85
+142.333,step shot glance_arthur_2later
+145.336,step shot glance_arthur_3settled
+146.840,step new_case 
+146.840,step profile 
+146.840,step camera front
+146.840,STIMULUS greeting
+147.845,step shot glance_low_0before
+147.886,step scenario glance
+147.886,scenario glance
+147.886,STIMULUS question
+148.128,MICRO PRESS_LIPS 0.48 0.58
+148.271,GLANCE letter 0.31
+148.341,step shot glance_low_1react
+149.550,step shot glance_low_2later
+152.554,step shot glance_low_3settled
+152.595,step export scenarios_sequence

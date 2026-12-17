@@ -81,6 +81,8 @@ void AMeridianAIDirector::BeginPlay()
 {
     Super::BeginPlay();
     Slot = TEXT("default");
+    // the Performance Lab never touches the player's slot
+    if (FParse::Param(FCommandLine::Get(), TEXT("MeridianPerfLab")) || FCString::Stristr(FCommandLine::Get(), TEXT("MeridianPerfScript="))) Slot = TEXT("perflab");
     FParse::Value(FCommandLine::Get(), TEXT("MeridianAISlot="), Slot);
     FString Suite;
     bool bBench = false;
@@ -868,12 +870,14 @@ void AMeridianAIDirector::BeginConversation(const FString& CharId)
     Talking = CharId;
     if (AMeridianNPC* N = Npc(CharId)) if (AMeridianNPCController* C = Cast<AMeridianNPCController>(N->GetController())) C->BeginListen();
     Record(TEXT("dialogue_start"), TEXT("player"), FString::Printf(TEXT("Il detective parla con %s"), *CharacterDefs[CharId].Name)).Object = CharId;
+    PerformGreeting(CharId);
 }
 
 void AMeridianAIDirector::EndConversation()
 {
     if (Talking.IsEmpty()) return;
     if (AMeridianNPC* N = Npc(Talking)) if (AMeridianNPCController* C = Cast<AMeridianNPCController>(N->GetController())) C->EndListen();
+    { TMap<FString, float> F; F.Add(TEXT("conversation_end"), 1.f); VoiceCue(Talking, TEXT("FAREWELL"), F); }
     Record(TEXT("dialogue_end"), TEXT("player"), FString::Printf(TEXT("Fine del colloquio con %s"), *CharacterDefs[Talking].Name)).Object = Talking;
     Talking.Reset();
     MarkDirty();
@@ -1775,6 +1779,7 @@ void AMeridianAIDirector::Tick(float DeltaSeconds)
     FlushEventLines(false);
     if (bDirty && T >= NextSave) { WriteState(false); bDirty = false; NextSave = T + 1.0; }
     TickMonitor(DeltaSeconds);
+    TickPerformers(DeltaSeconds);
     if (bScripted) TickScript(DeltaSeconds);
 }
 

@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "meridian.perf.gaze_targets",
+  "title": "Gaze targets and glance rules",
+  "type": "object",
+  "properties": {
+    "targets": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "detective",
+          "detective_mouth",
+          "eleanor",
+          "arthur",
+          "drawer",
+          "letter",
+          "held",
+          "door",
+          "floor",
+          "point",
+          "cuff",
+          "desk",
+          "clock",
+          "painting",
+          "fireplace",
+          "forward"
+        ]
+      },
+      "description": "Named points measured from the character's eyes every frame: the player camera, other characters' eyes, real object positions (Objects.json ids), fixed room points"
+    },
+    "glances": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "character",
+          "target",
+          "facts",
+          "base"
+        ],
+        "properties": {
+          "character": {
+            "type": "string"
+          },
+          "target": {
+            "type": "string"
+          },
+          "facts": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "base": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "notes": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

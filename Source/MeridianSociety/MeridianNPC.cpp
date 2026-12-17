@@ -11,6 +11,8 @@
 #include "Navigation/PathFollowingComponent.h"
 #include "Kismet/GameplayStatics.h"
 #include "Engine/World.h"
+#include "MeridianPerformer.h"
+#include "Misc/CommandLine.h"
 
 DEFINE_LOG_CATEGORY_STATIC(LogMeridianNPC, Log, All);
 
@@ -53,13 +55,68 @@ void AMeridianNPC::Setup(const FAICharacterDef& Def)
     }
     Idle = LoadObject<UAnimSequence>(nullptr, TEXT("/Engine/Tutorial/SubEditors/TutorialAssets/Character/Tutorial_Idle.Tutorial_Idle"));
     Walk = LoadObject<UAnimSequence>(nullptr, TEXT("/Engine/Tutorial/SubEditors/TutorialAssets/Character/Tutorial_Walk_Fwd.Tutorial_Walk_Fwd"));
-    if (Idle) Body->PlayAnimation(Idle, true);
+    SpawnMetaHuman(Def);
+    if (MetaHuman)
+    {
+        // the mannequin stays only as the (invisible) carrier of the capsule
+        Body->SetVisibility(false, true);
+        Body->SetComponentTickEnabled(false);
+        Body->bNoSkeletonUpdate = true;
+    }
+    else if (Idle) Body->PlayAnimation(Idle, true);
+}
+
+void AMeridianNPC::SpawnMetaHuman(const FAICharacterDef& Def)
+{
+    if (FParse::Param(FCommandLine::Get(), TEXT("MeridianNoMetaHuman"))) return;
+    const FString* Path = UMeridianPerformer::Library().MetaHumans.Find(Def.Id);
+    if (!Path) return;
+    UClass* Cls = LoadClass<AActor>(nullptr, **Path);
+    if (!Cls) { UE_LOG(LogMeridianNPC, Warning, TEXT("MetaHuman %s not found for %s"), **Path, *Def.Id); return; }
+    const float Half = GetCapsuleComponent()->GetScaledCapsuleHalfHeight();
+    FActorSpawnParameters P;
+    P.Owner = this;
+    P.SpawnCollisionHandlingOverride = ESpawnActorCollisionHandlingMethod::AlwaysSpawn;
+    AActor* MH = GetWorld()->SpawnActor<AActor>(Cls, GetActorLocation() - FVector(0, 0, Half), GetActorRotation(), P);
+    if (!MH) return;
+    MH->AttachToComponent(GetCapsuleComponent(), FAttachmentTransformRules::KeepWorldTransform);
+    MH->SetActorRelativeLocation(FVector(0, 0, -Half));
+    MH->SetActorRelativeRotation(FRotator::ZeroRotator);
+    USkeletalMeshComponent* MBody = nullptr, *MFace = nullptr;
+    TArray<USkeletalMeshComponent*> Meshes;
+    MH->GetComponents(Meshes);
+    for (USkeletalMeshComponent* M : Meshes)
+    {
+        const FString N = M->GetName();
+        if (N == TEXT("Body")) MBody = M;
+        else if (N == TEXT("Face")) MFace = M;
+    }
+    if (!MBody || !MFace) { UE_LOG(LogMeridianNPC, Warning, TEXT("MetaHuman %s: Body/Face components not found"), **Path); MH->Destroy(); return; }
+    for (USkeletalMeshComponent* M : Meshes)
+    {
+        M->SetCollisionEnabled(ECollisionEnabled::NoCollision);
+        M->VisibilityBasedAnimTickOption = EVisibilityBasedAnimTickOption::AlwaysTickPoseAndRefreshBones;
+    }
+    MBody->SetAnimInstanceClass(UMeridianPerfAnimInstance::StaticClass());
+    Performer = NewObject<UMeridianPerformer>(MH, TEXT("MeridianPerformer"));
+    Performer->RegisterComponent();
+    Performer->Setup(Def.Id, MBody, MFace, GetTypeHash(Def.Id) ^ 1905);
+    Performer->Model.bDecayToMood = true;
+    MetaHuman = MH;
+    UE_LOG(LogMeridianNPC, Log, TEXT("%s: MetaHuman %s with performer"), *Def.Id, **Path);
+}
+
+void AMeridianNPC::EndPlay(const EEndPlayReason::Type Reason)
+{
+    if (MetaHuman) MetaHuman->Destroy();
+    Super::EndPlay(Reason);
 }
 
 void AMeridianNPC::Tick(float DeltaSeconds)
 {
     Super::Tick(DeltaSeconds);
     const float Speed = GetVelocity().Size2D();
+    if (Performer) { Performer->MoveSpeed = Speed; return; }
     const bool bWant = Speed > 15.f;
     if (bWant != bWalking && Idle && Walk)
     {
@@ -71,6 +128,7 @@ void AMeridianNPC::Tick(float DeltaSeconds)
 
 FVector AMeridianNPC::EyeLocation() const
 {
+    if (Performer) return Performer->EyeLocation();
     return GetActorLocation() + FVector(0.f, 0.f, BaseEyeHeight);
 }
 

@@ -1,0 +1,364 @@
+{
+  "_comment": "Catalogue only: no audio has been produced yet (no ElevenLabs credits used). A cue plays only if its file exists; with no file the character stays silent. Lips move only while a cue's audio plays (lipsync source), never on their own.",
+  "schema": "meridian.perf.voice_cues/1",
+  "categories": [
+    "FIRST_GREETING",
+    "RETURN_GREETING",
+    "ACKNOWLEDGEMENT",
+    "HESITATION",
+    "THINKING",
+    "SURPRISE",
+    "IRRITATION",
+    "DISAPPROVAL",
+    "INTERRUPTION",
+    "ATTENTION",
+    "FAREWELL",
+    "NONVERBAL"
+  ],
+  "silence_allowed": true,
+  "cues": [
+    {
+      "id": "arthur_first_greeting_01",
+      "character": "arthur",
+      "category": "FIRST_GREETING",
+      "emotion": "neutral",
+      "conditions": [
+        "first_meeting"
+      ],
+      "probability": 1.0,
+      "cooldown": 0,
+      "file": "",
+      "lipsync": "pending",
+      "subtitle": "Buongiorno, signore.",
+      "subtitle_key": "VOICE.ARTHUR_FIRST_GREETING_01",
+      "status": "to_record"
+    },
+    {
+      "id": "arthur_first_greeting_02",
+      "character": "arthur",
+      "category": "FIRST_GREETING",
+      "emotion": "neutral",
+      "conditions": [
+        "first_meeting"
+      ],
+      "probability": 1.0,
+      "cooldown": 0,
+      "file": "",
+      "lipsync": "pending",
+      "subtitle": "Signore. Sono a vostra disposizione.",
+      "subtitle_key": "VOICE.ARTHUR_FIRST_GREETING_02",
+      "status": "to_record"
+    },
+    {
+      "id": "arthur_return_greeting_01",
+      "character": "arthur",
+      "category": "RETURN_GREETING",
+      "emotion": "neutral",
+      "conditions": [
+        "met_before"
+      ],
+      "probability": 0.8,
+      "cooldown": 20.0,
+      "file": "",
+      "lipsync": "pending",
+      "subtitle": "Di nuovo, signore.",
+      "subtitle_key": "VOICE.ARTHUR_RETURN_GREETING_01",
+      "status": "to_record"
+    },
+    {
+      "id": "arthur_return_greeting_02",
+      "character": "arthur",
+      "category": "RETURN_GREETING",
+      "emotion": "irritation",
+      "conditions": [
+        "met_before",
+        "annoyance>=3"
+      ],
+      "probability": 0.8,
+      "cooldown": 20.0,
+      "file": "",
+      "lipsync": "pending",
+      "subtitle": "Ancora voi.",
+      "subtitle_key": "VOICE.ARTHUR_RETURN_GREETING_02",
+      "status": "to_record"
+    },
+    {
+      "id": "arthur_acknowledgement_01",
+      "character": "arthur",
+      "category": "ACKNOWLEDGEMENT",
+      "emotion": "neutral",
+      "conditions": [],
+      "probability": 0.5,
+      "cooldown": 8,
+      "file": "",
+      "lipsync": "pending",
+      "subtitle": "Certo.",
+      "subtitle_key": "VOICE.ARTHUR_ACKNOWLEDGEMENT_01",
+      "status": "to_record"
+    },
+    {
+      "id": "arthur_acknowledgement_02",
+      "character": "arthur",
+      "category": "ACKNOWLEDGEMENT",
+      "emotion": "neutral",
+      "conditions": [],
+      "probability": 0.5,
+      "cooldown": 8,
+      "file": "",
+      "lipsync": "pending",
+      "subtitle": "Capisco.",
+      "subtitle_key": "VOICE.ARTHUR_ACKNOWLEDGEMENT_02",
+      "status": "to_record"
+    },
+    {
+      "id": "arthur_hesitation_01",
+      "character": "arthur",
+      "category": "HESITATION",
+      "emotion": "anxiety",
+      "conditions": [
+        "secret_touched"
+      ],
+      "probability": 0.35,
+      "cooldown": 30,
+      "file": "",
+      "lipsync": "pending",
+      "subtitle": "Ecco…",
+      "subtitle_key": "VOICE.ARTHUR_HESITATION_01",
+      "status": "to_record"
+    },
+    {
+      "id": "arthur_thinking_01",
+      "character": "arthur",
+      "category": "THINKING",
+      "emotion": "neutral",
+      "conditions": [],
+      "probability": 0.3,
+      "cooldown": 15,
+      "file": "",
+      "lipsync": "pending",
+      "subtitle": "Mh.",
+      "subtitle_key": "VOICE.ARTHUR_THINKING_01",
+      "status": "to_record"
+    },
+    {
+      "id": "arthur_surprise_01",
+      "character": "arthur",
+      "category": "SURPRISE",
+      "emotion": "surprise",
+      "conditions": [
+        "stimulus:accusation"
+      ],
+      "probability": 0.5,
+      "cooldown": 30,
+      "file": "",
+      "lipsync": "pending",
+      "subtitle": "Prego?",
+      "subtitle_key": "VOICE.ARTHUR_SURPRISE_01",
+      "status": "to_record"
+    },
+    {
+      "id": "arthur_irritation_01",
+      "character": "arthur",
+      "category": "IRRITATION",
+      "emotion": "anger",
+      "conditions": [
+        "annoyance>=3"
+      ],
+      "probability": 0.5,
+      "cooldown": 40,
+      "file": "",
+      "lipsync": "pending",
+      "subtitle": "Signore, vi prego.",
+      "subtitle_key": "VOICE.ARTHUR_IRRITATION_01",
+      "status": "to_record"
+    },
+    {
+      "id": "arthur_disapproval_01",
+      "character": "arthur",
+      "category": "DISAPPROVAL",
+      "emotion": "contempt",
+      "conditions": [
+        "stimulus:insult"
+      ],
+      "probability": 0.5,
+      "cooldown": 40,
+      "file": "",
+      "lipsync": "pending",
+      "subtitle": "Non credo sia il caso.",
+      "subtitle_key": "VOICE.ARTHUR_DISAPPROVAL_01",
+      "status": "to_record"
+    },
+    {
+      "id": "arthur_interruption_01",
+      "character": "arthur",
+      "category": "INTERRUPTION",
+      "emotion": "neutral",
+      "conditions": [],
+      "probability": 0.3,
+      "cooldown": 60,
+      "file": "",
+      "lipsync": "pending",
+      "subtitle": "Se mi permettete…",
+      "subtitle_key": "VOICE.ARTHUR_INTERRUPTION_01",
+      "status": "to_record"
+    },
+    {
+      "id": "arthur_attention_01",
+      "character": "arthur",
+      "category": "ATTENTION",
+      "emotion": "neutral",
+      "conditions": [
+        "player_silent>20s"
+      ],
+      "probability": 0.4,
+      "cooldown": 60,
+      "file": "",
+      "lipsync": "pending",
+      "subtitle": "Signore?",
+      "subtitle_key": "VOICE.ARTHUR_ATTENTION_01",
+      "status": "to_record"
+    },
+    {
+      "id": "arthur_farewell_01",
+      "character": "arthur",
+      "category": "FAREWELL",
+      "emotion": "neutral",
+      "conditions": [
+        "conversation_end"
+      ],
+      "probability": 1.0,
+      "cooldown": 0,
+      "file": "",
+      "lipsync": "pending",
+      "subtitle": "Con permesso.",
+      "subtitle_key": "VOICE.ARTHUR_FAREWELL_01",
+      "status": "to_record"
+    },
+    {
+      "id": "arthur_nonverbal_01",
+      "character": "arthur",
+      "category": "NONVERBAL",
+      "emotion": "neutral",
+      "conditions": [
+        "before_answer"
+      ],
+      "probability": 0.15,
+      "cooldown": 45,
+      "file": "",
+      "lipsync": "pending",
+      "subtitle": "(si schiarisce la voce)",
+      "subtitle_key": "VOICE.ARTHUR_NONVERBAL_01",
+      "status": "to_record"
+    },
+    {
+      "id": "arthur_nonverbal_02",
+      "character": "arthur",
+      "category": "NONVERBAL",
+      "emotion": "sadness",
+      "conditions": [
+        "felt:sadness>0.5"
+      ],
+      "probability": 0.3,
+      "cooldown": 60,
+      "file": "",
+      "lipsync": "pending",
+      "subtitle": "(sospira)",
+      "subtitle_key": "VOICE.ARTHUR_NONVERBAL_02",
+      "status": "to_record"
+    },
+    {
+      "id": "arthur_nonverbal_03",
+      "character": "arthur",
+      "category": "NONVERBAL",
+      "emotion": "anxiety",
+      "conditions": [
+        "felt:anxiety>0.5"
+      ],
+      "probability": 0.3,
+      "cooldown": 45,
+      "file": "",
+      "lipsync": "pending",
+      "subtitle": "(un respiro)",
+      "subtitle_key": "VOICE.ARTHUR_NONVERBAL_03",
+      "status": "to_record"
+    },
+    {
+      "id": "eleanor_first_greeting_01",
+      "character": "eleanor",
+      "category": "FIRST_GREETING",
+      "emotion": "anxiety",
+      "conditions": [
+        "first_meeting"
+      ],
+      "probability": 1.0,
+      "cooldown": 0,
+      "file": "",
+      "lipsync": "pending",
+      "subtitle": "Buongiorno, signore.",
+      "subtitle_key": "VOICE.ELEANOR_FIRST_GREETING_01",
+      "status": "to_record"
+    },
+    {
+      "id": "eleanor_acknowledgement_01",
+      "character": "eleanor",
+      "category": "ACKNOWLEDGEMENT",
+      "emotion": "neutral",
+      "conditions": [],
+      "probability": 0.5,
+      "cooldown": 8,
+      "file": "",
+      "lipsync": "pending",
+      "subtitle": "Sì, signore.",
+      "subtitle_key": "VOICE.ELEANOR_ACKNOWLEDGEMENT_01",
+      "status": "to_record"
+    },
+    {
+      "id": "eleanor_hesitation_01",
+      "character": "eleanor",
+      "category": "HESITATION",
+      "emotion": "anxiety",
+      "conditions": [
+        "secret_touched"
+      ],
+      "probability": 0.4,
+      "cooldown": 30,
+      "file": "",
+      "lipsync": "pending",
+      "subtitle": "Io… non saprei.",
+      "subtitle_key": "VOICE.ELEANOR_HESITATION_01",
+      "status": "to_record"
+    },
+    {
+      "id": "eleanor_farewell_01",
+      "character": "eleanor",
+      "category": "FAREWELL",
+      "emotion": "neutral",
+      "conditions": [
+        "conversation_end"
+      ],
+      "probability": 1.0,
+      "cooldown": 0,
+      "file": "",
+      "lipsync": "pending",
+      "subtitle": "Con permesso, devo tornare al lavoro.",
+      "subtitle_key": "VOICE.ELEANOR_FAREWELL_01",
+      "status": "to_record"
+    },
+    {
+      "id": "eleanor_nonverbal_01",
+      "character": "eleanor",
+      "category": "NONVERBAL",
+      "emotion": "anxiety",
+      "conditions": [
+        "felt:anxiety>0.5"
+      ],
+      "probability": 0.3,
+      "cooldown": 45,
+      "file": "",
+      "lipsync": "pending",
+      "subtitle": "(trattiene il respiro)",
+      "subtitle_key": "VOICE.ELEANOR_NONVERBAL_01",
+      "status": "to_record"
+    }
+  ]
+}

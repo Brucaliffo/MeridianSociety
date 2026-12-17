@@ -1,0 +1,41 @@
+{
+ "tag": "bench_nomh",
+ "warmup": 12,
+ "camera": "front",
+ "steps": [
+  {
+   "do": "hud",
+   "on": false
+  },
+  {
+   "do": "camera",
+   "id": "front",
+   "after": 0.5
+  },
+  {
+   "do": "bench_start",
+   "id": "front_no_metahuman",
+   "after": 2.0
+  },
+  {
+   "do": "bench_stop",
+   "id": "front_no_metahuman",
+   "after": 12
+  },
+  {
+   "do": "camera",
+   "id": "full",
+   "after": 0.5
+  },
+  {
+   "do": "bench_start",
+   "id": "full_no_metahuman",
+   "after": 2.0
+  },
+  {
+   "do": "bench_stop",
+   "id": "full_no_metahuman",
+   "after": 12
+  }
+ ]
+}

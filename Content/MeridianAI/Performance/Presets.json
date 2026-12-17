@@ -1,0 +1,310 @@
+{
+  "schema": "meridian.perf.presets/1",
+  "presets": [
+    {
+      "id": "neutral",
+      "label": "Neutrale",
+      "notes": "",
+      "felt": {},
+      "shown": {},
+      "hold": []
+    },
+    {
+      "id": "cordial",
+      "label": "Cordiale",
+      "notes": "",
+      "felt": {
+        "happiness": 0.3
+      },
+      "shown": {
+        "happiness": 0.35
+      },
+      "hold": [
+        {
+          "id": "HAPPINESS",
+          "intensity": 0.22
+        }
+      ]
+    },
+    {
+      "id": "amused",
+      "label": "Divertito",
+      "notes": "",
+      "felt": {
+        "happiness": 0.55
+      },
+      "shown": {
+        "happiness": 0.5
+      },
+      "hold": [
+        {
+          "id": "AMUSEMENT",
+          "intensity": 0.5
+        }
+      ]
+    },
+    {
+      "id": "sarcastic",
+      "label": "Sarcastico",
+      "notes": "",
+      "felt": {
+        "contempt": 0.45,
+        "happiness": 0.2
+      },
+      "shown": {
+        "contempt": 0.35
+      },
+      "hold": [
+        {
+          "id": "CONTEMPT",
+          "intensity": 0.4
+        }
+      ]
+    },
+    {
+      "id": "annoyed",
+      "label": "Infastidito",
+      "notes": "",
+      "felt": {
+        "anger": 0.3
+      },
+      "shown": {},
+      "hold": [
+        {
+          "id": "IRRITATION",
+          "intensity": 0.3
+        }
+      ]
+    },
+    {
+      "id": "irritated",
+      "label": "Irritato",
+      "notes": "",
+      "felt": {
+        "anger": 0.55
+      },
+      "shown": {},
+      "hold": [
+        {
+          "id": "IRRITATION",
+          "intensity": 0.6
+        }
+      ]
+    },
+    {
+      "id": "angry",
+      "label": "Arrabbiato",
+      "notes": "",
+      "felt": {
+        "anger": 0.85
+      },
+      "shown": {},
+      "hold": [
+        {
+          "id": "ANGER",
+          "intensity": 0.7
+        }
+      ],
+      "self_control": 0.3
+    },
+    {
+      "id": "repressed_anger",
+      "label": "Rabbia repressa",
+      "notes": "Rabbia forte, nessuna espressione voluta: solo fughe brevi.",
+      "felt": {
+        "anger": 0.8
+      },
+      "shown": {},
+      "hold": [],
+      "self_control": 0.9,
+      "expressiveness": 0.3
+    },
+    {
+      "id": "worried",
+      "label": "Preoccupato",
+      "notes": "",
+      "felt": {
+        "anxiety": 0.4,
+        "sadness": 0.2
+      },
+      "shown": {},
+      "hold": [
+        {
+          "id": "CONCERN",
+          "intensity": 0.5
+        }
+      ]
+    },
+    {
+      "id": "anxious",
+      "label": "Ansioso",
+      "notes": "",
+      "felt": {
+        "anxiety": 0.75,
+        "fear": 0.2
+      },
+      "shown": {},
+      "hold": [
+        {
+          "id": "ANXIETY",
+          "intensity": 0.5
+        }
+      ],
+      "blink_frequency": 0.8
+    },
+    {
+      "id": "scared",
+      "label": "Spaventato",
+      "notes": "",
+      "felt": {
+        "fear": 0.8,
+        "anxiety": 0.5
+      },
+      "shown": {},
+      "hold": [
+        {
+          "id": "FEAR",
+          "intensity": 0.7
+        }
+      ],
+      "self_control": 0.3
+    },
+    {
+      "id": "hidden_fear",
+      "label": "Paura dissimulata",
+      "notes": "Paura alta, volto composto: tensione, deglutizioni, ammiccamenti.",
+      "felt": {
+        "fear": 0.7,
+        "anxiety": 0.5
+      },
+      "shown": {},
+      "hold": [],
+      "self_control": 0.85
+    },
+    {
+      "id": "surprised",
+      "label": "Sorpreso",
+      "notes": "",
+      "felt": {
+        "surprise": 0.9
+      },
+      "shown": {},
+      "hold": [
+        {
+          "id": "SURPRISE",
+          "intensity": 0.8
+        }
+      ]
+    },
+    {
+      "id": "confused",
+      "label": "Confuso",
+      "notes": "",
+      "felt": {
+        "surprise": 0.15
+      },
+      "shown": {},
+      "hold": [
+        {
+          "id": "CONFUSION",
+          "intensity": 0.6
+        }
+      ]
+    },
+    {
+      "id": "suspicious",
+      "label": "Sospettoso",
+      "notes": "",
+      "felt": {
+        "suspicion": 0.7
+      },
+      "shown": {},
+      "hold": [
+        {
+          "id": "SUSPICION",
+          "intensity": 0.55
+        }
+      ],
+      "eye_contact": 0.9
+    },
+    {
+      "id": "embarrassed",
+      "label": "Imbarazzato",
+      "notes": "",
+      "felt": {
+        "embarrassment": 0.7
+      },
+      "shown": {},
+      "hold": [
+        {
+          "id": "EMBARRASSMENT",
+          "intensity": 0.55
+        }
+      ],
+      "eye_contact": 0.25
+    },
+    {
+      "id": "guilty_pressure",
+      "label": "Colpevole sotto pressione",
+      "notes": "Sente colpa e paura e prova a non mostrarle.",
+      "felt": {
+        "anxiety": 0.7,
+        "fear": 0.5,
+        "embarrassment": 0.3
+      },
+      "shown": {},
+      "hold": [],
+      "self_control": 0.65,
+      "eye_contact": 0.45
+    },
+    {
+      "id": "innocent_pressure",
+      "label": "Innocente sotto pressione",
+      "notes": "Indignato e teso, ma regge lo sguardo.",
+      "felt": {
+        "anger": 0.4,
+        "surprise": 0.3,
+        "anxiety": 0.3
+      },
+      "shown": {
+        "anger": 0.3
+      },
+      "hold": [
+        {
+          "id": "CONCERN",
+          "intensity": 0.3
+        }
+      ],
+      "self_control": 0.5,
+      "eye_contact": 0.9
+    },
+    {
+      "id": "cold_calculating",
+      "label": "Freddo e calcolatore",
+      "notes": "Quasi nessun segnale; sguardo fisso, pochi ammiccamenti.",
+      "felt": {
+        "suspicion": 0.4
+      },
+      "shown": {},
+      "hold": [],
+      "self_control": 1.0,
+      "expressiveness": 0.12,
+      "eye_contact": 1.0,
+      "blink_frequency": 0.1,
+      "gesture_frequency": 0.05
+    },
+    {
+      "id": "unnatural",
+      "label": "Presenza innaturale",
+      "notes": "Senza micro-movimenti, senza ammiccamenti: per l'horror.",
+      "felt": {},
+      "shown": {},
+      "hold": [],
+      "humanity": 0.12,
+      "eye_contact": 1.0,
+      "blink_frequency": 0.02,
+      "expressiveness": 0.05,
+      "gesture_frequency": 0.0
+    }
+  ]
+}

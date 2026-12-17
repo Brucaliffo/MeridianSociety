@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "meridian.perf.performance_sequence",
+  "title": "Performance sequence (exported by the lab with Esporta JSON, or authored)",
+  "type": "object",
+  "required": [
+    "character",
+    "performance"
+  ],
+  "properties": {
+    "character": {
+      "type": "string"
+    },
+    "emotion": {
+      "type": "string",
+      "description": "dominant felt emotion"
+    },
+    "internal_intensity": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "visible_intensity": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "performance": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "action",
+          "delay"
+        ],
+        "properties": {
+          "action": {
+            "type": "string",
+            "description": "GLANCE_AT, LOOK_AT, AVERT_GAZE, an expression, micro-expression or gesture id, or an emotion channel"
+          },
+          "target": {
+            "type": "string"
+          },
+          "delay": {
+            "type": "number",
+            "description": "seconds from the start of the sequence"
+          },
+          "duration": {
+            "type": "number"
+          },
+          "intensity": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          }
+        }
+      }
+    }
+  }
+}

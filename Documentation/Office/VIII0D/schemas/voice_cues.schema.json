@@ -1,0 +1,90 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "meridian.perf.voice_cues",
+  "title": "Voice cue catalogue",
+  "type": "object",
+  "properties": {
+    "categories": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "silence_allowed": {
+      "type": "boolean"
+    },
+    "cues": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "character",
+          "category"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "character": {
+            "type": "string"
+          },
+          "category": {
+            "enum": [
+              "FIRST_GREETING",
+              "RETURN_GREETING",
+              "ACKNOWLEDGEMENT",
+              "HESITATION",
+              "THINKING",
+              "SURPRISE",
+              "IRRITATION",
+              "DISAPPROVAL",
+              "INTERRUPTION",
+              "ATTENTION",
+              "FAREWELL",
+              "NONVERBAL"
+            ]
+          },
+          "emotion": {
+            "type": "string"
+          },
+          "conditions": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "probability": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "cooldown": {
+            "type": "number"
+          },
+          "file": {
+            "type": "string",
+            "description": "audio file; empty = not recorded, the cue is silent"
+          },
+          "lipsync": {
+            "type": "string"
+          },
+          "subtitle": {
+            "type": "string"
+          },
+          "subtitle_key": {
+            "type": "string",
+            "description": "localization key"
+          },
+          "status": {
+            "enum": [
+              "to_record",
+              "recorded",
+              "approved"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

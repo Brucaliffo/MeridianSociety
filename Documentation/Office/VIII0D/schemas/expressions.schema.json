@@ -1,0 +1,89 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "meridian.perf.expressions",
+  "title": "Facial expressions",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "controls"
+    ],
+    "properties": {
+      "id": {
+        "type": "string"
+      },
+      "label": {
+        "type": "string"
+      },
+      "emotion": {
+        "enum": [
+          "anger",
+          "fear",
+          "anxiety",
+          "suspicion",
+          "sadness",
+          "happiness",
+          "contempt",
+          "embarrassment",
+          "surprise",
+          ""
+        ]
+      },
+      "controls": {
+        "type": "object",
+        "description": "RigLogic expression controls without the CTRL_expressions_ prefix (e.g. browDownL), weight at intensity 1",
+        "additionalProperties": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      },
+      "in": {
+        "type": "number",
+        "description": "seconds"
+      },
+      "hold": {
+        "type": "number"
+      },
+      "out": {
+        "type": "number"
+      },
+      "curve": {
+        "enum": [
+          "linear",
+          "smooth",
+          "ease_out",
+          "ease_in"
+        ]
+      },
+      "asymmetry": {
+        "type": "number",
+        "minimum": -1,
+        "maximum": 1,
+        "description": ">0 stronger on the character's left"
+      },
+      "priority": {
+        "type": "integer"
+      },
+      "cooldown": {
+        "type": "number"
+      },
+      "incompatible": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "head": {
+        "type": "array",
+        "items": {
+          "type": "number"
+        },
+        "minItems": 3,
+        "maxItems": 3,
+        "description": "head carriage [pitch, yaw, roll] degrees at intensity 1"
+      }
+    }
+  }
+}

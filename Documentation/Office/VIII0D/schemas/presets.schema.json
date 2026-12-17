@@ -1,0 +1,176 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "meridian.perf.presets",
+  "title": "Emotional presets",
+  "type": "object",
+  "properties": {
+    "presets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "label": {
+            "type": "string"
+          },
+          "notes": {
+            "type": "string"
+          },
+          "felt": {
+            "type": "object",
+            "properties": {
+              "anger": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "fear": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "anxiety": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "suspicion": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "sadness": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "happiness": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "contempt": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "embarrassment": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "surprise": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              }
+            },
+            "additionalProperties": false
+          },
+          "shown": {
+            "type": "object",
+            "properties": {
+              "anger": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "fear": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "anxiety": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "suspicion": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "sadness": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "happiness": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "contempt": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "embarrassment": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "surprise": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              }
+            },
+            "additionalProperties": false
+          },
+          "hold": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "intensity": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                }
+              }
+            }
+          },
+          "self_control": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "expressiveness": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "eye_contact": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "gesture_frequency": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "blink_frequency": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "humanity": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          }
+        }
+      }
+    }
+  }
+}
