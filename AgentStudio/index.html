@@ -1,0 +1,108 @@
+<!doctype html><html lang="it"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Meridian Agent Studio</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f3eb;color:#203730;font:15px/1.55 Segoe UI,sans-serif;display:grid;grid-template-columns:235px 1fr;min-height:100vh}
+aside{background:#122f2b;color:#f6eedb;padding:36px 18px;display:flex;flex-direction:column;gap:6px}
+b,h1,h2{font:normal 30px Georgia;margin:0 0 16px}b{padding:0 10px}small,label{display:block;color:#69766f;font:600 11px/2 monospace;letter-spacing:1.4px;text-transform:uppercase}aside small{color:#d9bd86;margin:0 11px}
+nav{margin:32px 0 auto}button,select,input,textarea{font:inherit;border:1px solid #d5d7ce;border-radius:6px;background:#fffef9;color:inherit;padding:10px 14px}
+button,select{cursor:pointer}button:hover,button.active{background:#e2cc9c;color:#17362f}nav button{display:block;text-align:left;width:100%;background:none;border:none;margin-bottom:6px}
+main{width:100%;max-width:1250px;margin:auto;margin-top:0;padding:32px 5%;min-width:0}header,.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header{justify-content:space-between;border-bottom:1px solid #d1d5ca;padding-bottom:22px;margin-bottom:32px}h1{font-size:38px}h2{font-size:24px}
+.grid{display:grid;grid-template-columns:3fr 2fr;gap:20px;align-items:start}article{background:#fffef9;border:1px solid #dddcd2;border-radius:10px;padding:24px;margin:12px 0;min-width:0}
+textarea,input{width:100%;margin-bottom:14px;background:#faf9f4}textarea{resize:vertical;min-height:90px}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.6 Consolas,monospace}p{white-space:pre-wrap;overflow-wrap:anywhere}.primary{background:#19564a;color:white}button:disabled{opacity:.5}#status{padding:10px;font-size:13px}summary{cursor:pointer}#error{color:#99381e}
+@media(max-width:850px){body,.grid{display:block}aside{padding:12px}nav{margin:0}nav button{width:auto;display:inline-block}aside b{margin:0}}
+</style>
+<aside><small>◇ The Society</small><b>Meridian<br>Agent Studio</b><nav></nav><div id="status"></div></aside>
+<main><header><small>Belgrave Square　 /　 16 XI 1905</small><select aria-label="Personaggio" id="actor"></select></header><h1></h1><p id="error"></p><section>Caricamento…</section></main>
+<script>
+const $=s=>document.querySelector(s),esc=s=>String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;'),json=x=>JSON.stringify(x,null,2)
+const pages=['Character Editor','Playground','Inspector','Scene Simulator','Test Lab']
+let d,c,g,view=0,mode='conversation',logs=[],events=[],flags,busy=false,seed=0
+const fields={name:'Nome',role:'Ruolo',bio:'Biografia',personality:'Personalità',style:'Voce',temperament:'Temperamento',education:'Istruzione',social_background:'Origini',humour:'Umorismo',emotion:'Emozione'}
+const draft=()=> 'meridian:'+c.id
+function select(i){
+ c={...d.Characters.characters[i]}
+ Object.assign(c,JSON.parse(localStorage.getItem(draft())||'{}'))
+ render(view)
+}
+function resetScene(){flags=new Set(['letter.in_drawer']);events=[]}
+function allowed(a){return (a.if||[]).every(k=>k.startsWith('!')?!flags.has(k.slice(1)):flags.has(k))}
+function act(i){
+ let a=d.Objects.actions[i]
+ if(!allowed(a))return
+ for(let k of a.set||[])flags.add(k)
+ for(let k of a.clear||[])flags.delete(k)
+ events.push(a);render(3)
+}
+function changeProfile(value){
+ const question=$('#q').value
+ mode=value
+ render(1)
+ $('#q').value=question
+}
+function request(q){
+ let facts=d.Characters.facts.filter(f=>c.knows.includes(f.id)&&!c.secrets.includes(f.id))
+ let system='Sei '+c.name+', '+c.role+'. '+d.Characters.setting+'\n'+Object.keys(fields).slice(2).map(k=>fields[k]+': '+c[k]).join('\n')
+ if(mode==='testimony')system+='\nFatti disponibili: '+json(facts)
+ system+='\nEventi pubblici: '+events.map(a=>a.public).filter(Boolean).join(' ')+'\nRispondi in italiano in prima persona. Non inventare fatti. In claims indica solo ID dei fatti dichiarati.'
+ let r={messages:[{role:'system',content:system},{role:'user',content:q}],stream:true,max_tokens:g.npc_max_tokens,temperature:g.temperature,top_p:g.top_p,top_k:g.top_k,presence_penalty:g.presence_penalty,...g.profiles[mode],seed:g.seed+(++seed),cache_prompt:true,chat_template_kwargs:{enable_thinking:false}}
+ if(d.AIConfig.server.parallel>1)r.id_slot=mode==='reaction'?1:0
+ if(g.structured_output&&mode!=='reaction')r.json_schema=d.Conversation.json_schema
+ return r
+}
+async function run(body,expected){
+ let rec={actor:c.id,expected,source:expected===undefined?mode:'Replay',body}
+ logs.unshift(rec);busy=true;render(view)
+ try{
+ let res=await fetch('/infer',{method:'POST',body:JSON.stringify(body)})
+ Object.assign(rec,await res.json())
+ if(rec.error)return
+ rec.reply=rec.raw
+ if(body.json_schema){
+ let out=JSON.parse(rec.raw)
+ if(typeof out.reply!=='string'||!out.reply.trim()||!Array.isArray(out.claims)||out.claims.some(x=>typeof x!=='string')||out.claims.length>body.json_schema.properties.claims.maxItems)throw Error('Schema reply/claims non valido')
+ rec.reply=out.reply
+ }
+ if(expected!==undefined)rec.match=rec.reply===expected
+ }catch(e){rec.error=e.message}finally{busy=false;render(view)}
+}
+function edit(){
+ const patch={}
+ for(let k in fields)patch[k]=$('#f_'+k).value
+ localStorage.setItem(draft(),JSON.stringify(patch));Object.assign(c,patch)
+ $('#saved').textContent='Bozza salvata'
+}
+function render(i){
+ view=i
+ $('h1').textContent=pages[i]
+ $('nav').innerHTML=pages.map((n,j)=>'<button class="'+(j===i?'active':'')+'" onclick="render('+j+')">0'+(j+1)+'　'+n+'</button>').join('')
+ const history=logs.filter(l=>l.actor===c.id)
+ let html=''
+ if(i===0)html=`<div class="grid"><article><h2>Identità e voce</h2>${Object.keys(fields).map(k=>'<label for="f_'+k+'">'+fields[k]+'</label><textarea oninput="edit()" id="f_'+k+'" rows="'+(k==='name'||k==='role'?1:3)+'">'+esc(c[k])+'</textarea>').join('')}</article>
+ <div><article><small>Archivio personale</small><h2>${esc(c.short)}</h2><p>${c.knows.length} fatti conosciuti · ${c.secrets.length} segreti</p><p id="saved">${localStorage.getItem(draft())?'Bozza salvata':'Originale · salvataggio automatico locale'}</p><button onclick="localStorage.removeItem(draft());select($('#actor').selectedIndex)">Ripristina originale</button></article>
+ <article><h2>Conoscenze</h2>${d.Characters.facts.filter(f=>c.knows.includes(f.id)).map(f=>'<small>'+(c.secrets.includes(f.id)?'◆ Segreto':'◇ Fatto')+'</small>'+esc(f.text)+'<p></p>').join('')}</article></div></div>`
+ if(i===1)html=`<article><small>Anteprima Studio · turni indipendenti · ${events.length} eventi in scena</small><h2>${esc(c.name)}</h2>
+ <textarea id="q" placeholder="Che cosa ricorda di martedì sera?"></textarea><div class="row"><select onchange="changeProfile(this.value)" id="mode">${['conversation','testimony','reaction'].map(m=>'<option '+(mode===m?'selected':'')+'>'+m+'</option>').join('')}</select><button class="primary" ${busy?'disabled':''} onclick="if($('#q').value.trim())run(request($('#q').value))">Interroga</button>Temperatura ${g.profiles[mode].temperature} · ${g.profiles[mode].max_tokens} token</div></article>`+history.map(l=>'<article><small>'+esc(l.source)+'</small><p>'+esc(l.body.messages.at(-1)?.content)+'</p>'+esc(l.error||l.reply||'Generazione…')+'</article>').join('')
+ if(i===2)html='<article><h2>Richieste e risposte</h2>'+history.map(l=>'<details open><summary>'+esc(l.source)+' · '+(l.ms||0)+' ms</summary><pre>'+esc(json(l))+'</pre></details>').join('')+(history.length?'':'Interroga il personaggio per vedere la richiesta.')+'</article><article><details><summary>Scheda completa</summary><pre>'+esc(json(c))+'</pre></details></article>'
+ if(i===3)html=`<p>Le azioni aggiornano i flag. Gli eventi pubblici entrano nel prossimo prompt.</p><div class="grid"><article><h2>Studio di Sir Henry</h2><div class="row">${d.Objects.actions.map((a,j)=>allowed(a)?'<button onclick="act('+j+')">'+esc((a.label||a.verb)+' · '+(d.Objects.objects.find(o=>o.id===a.object)?.name||a.object))+'</button>':'').join('')}</div></article><article><small>Stato</small><pre>${esc([...flags].join('\n'))}</pre>${events.map(a=>'<p>'+esc(a.text||a.event)+'</p>').join('')}<button onclick="resetScene();render(3)">Ricomincia</button></article></div>`
+ if(i===4)html=`<article><h2>Integrità dei dati</h2>${d.Characters.characters.map(x=>esc(x.name)+' · '+(x.knows.every(id=>d.Characters.facts.some(f=>f.id===id))&&x.secrets.every(id=>x.knows.includes(id))?'Fatti e segreti coerenti':'Riferimenti non validi')).join('<br>')}</article>
+ <article><h2>Replay Unreal</h2><p>Incolla il body JSON inviato a llama.cpp e la battuta attesa. Il confronto è letterale.</p><textarea id="body" placeholder="JSON"></textarea><textarea id="expected" placeholder="Battuta attesa"></textarea><button class="primary" ${busy?'disabled':''} onclick="replay()">Esegui confronto</button>${history.filter(l=>l.source==='Replay').map(l=>'<p>'+esc(l.error||(l.match===undefined?'In corso…':l.match?'Uguale':'Diversa'))+'</p>').join('')}</article>`
+ $('section').innerHTML=html
+}
+function replay(){
+ try{
+ const b=JSON.parse($('#body').value)
+ if(!Array.isArray(b.messages)||!b.messages.length||!$('#expected').value)throw Error('Inserisci messages e battuta attesa')
+ $('#error').textContent='';run(b,$('#expected').value)
+ }catch(e){$('#error').textContent=e.message}
+}
+async function init(){
+ d=await (await fetch('/data')).json();g=d.AIConfig.generation
+ $('#status').textContent=d.model.label+' · '+(d.online?'connesso':d.files?'offline':'file mancanti')
+ $('#actor').innerHTML=d.Characters.characters.map(x=>'<option>'+esc(x.name)+'</option>').join('')
+ $('#actor').onchange=e=>select(e.target.selectedIndex)
+ resetScene();select(0)
+}
+init().catch(e=>$('#error').textContent=e.message)
+</script></html>
+
+
