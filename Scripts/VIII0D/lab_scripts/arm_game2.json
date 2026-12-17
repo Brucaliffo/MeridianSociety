@@ -1,0 +1,117 @@
+{
+ "tag": "arm_game2",
+ "warmup": 10,
+ "camera": "half",
+ "steps": [
+  {
+   "do": "hud",
+   "on": false
+  },
+  {
+   "do": "camera",
+   "id": "half"
+  },
+  {
+   "do": "rest",
+   "mode": 2,
+   "after": 0.3
+  },
+  {
+   "do": "preset",
+   "id": "annoyed",
+   "after": 2.5
+  },
+  {
+   "do": "gesture",
+   "id": "CROSS_ARMS",
+   "intensity": 1,
+   "duration": 14,
+   "after": 0.3
+  },
+  {
+   "do": "turn_body",
+   "yaw": 0,
+   "after": 1.5
+  },
+  {
+   "do": "shot",
+   "id": "cross_0",
+   "after": 0.0
+  },
+  {
+   "do": "turn_body",
+   "yaw": 40,
+   "after": 1.5
+  },
+  {
+   "do": "shot",
+   "id": "cross_40",
+   "after": 0.0
+  },
+  {
+   "do": "turn_body",
+   "yaw": -35,
+   "after": 1.5
+  },
+  {
+   "do": "shot",
+   "id": "cross_-35",
+   "after": 0.0
+  },
+  {
+   "do": "turn_body",
+   "yaw": 90,
+   "after": 1.5
+  },
+  {
+   "do": "shot",
+   "id": "cross_90",
+   "after": 0.0
+  },
+  {
+   "do": "turn_body",
+   "yaw": 0
+  },
+  {
+   "do": "reset",
+   "after": 9
+  },
+  {
+   "do": "rest",
+   "mode": 0,
+   "after": 3
+  },
+  {
+   "do": "turn_body",
+   "yaw": 90,
+   "after": 1.0
+  },
+  {
+   "do": "gesture",
+   "id": "CLASP_HANDS",
+   "intensity": 1,
+   "duration": 8,
+   "after": 0.0
+  },
+  {
+   "do": "shot",
+   "id": "clasp_side_0",
+   "after": 0.25
+  },
+  {
+   "do": "shot",
+   "id": "clasp_side_1",
+   "after": 0.25
+  },
+  {
+   "do": "shot",
+   "id": "clasp_side_2",
+   "after": 0.25
+  },
+  {
+   "do": "shot",
+   "id": "clasp_side_3",
+   "after": 1.5
+  }
+ ]
+}

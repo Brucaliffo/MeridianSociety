@@ -1,0 +1,51 @@
+{
+ "tag": "cross_sub",
+ "warmup": 10,
+ "camera": "half",
+ "steps": [
+  {
+   "do": "hud",
+   "on": false
+  },
+  {
+   "do": "camera",
+   "id": "half"
+  },
+  {
+   "do": "rest",
+   "mode": 2,
+   "after": 4
+  },
+  {
+   "do": "preset",
+   "id": "annoyed",
+   "after": 1
+  },
+  {
+   "do": "gesture",
+   "id": "CROSS_ARMS",
+   "intensity": 1,
+   "duration": 8,
+   "after": 0.0
+  },
+  {
+   "do": "shot",
+   "id": "sub_mid",
+   "after": 0.9
+  },
+  {
+   "do": "shot",
+   "id": "sub_front",
+   "after": 2.0
+  },
+  {
+   "do": "turn_body",
+   "yaw": 40
+  },
+  {
+   "do": "shot",
+   "id": "sub_q",
+   "after": 1.0
+  }
+ ]
+}

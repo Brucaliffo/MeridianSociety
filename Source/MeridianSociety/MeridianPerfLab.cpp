@@ -197,6 +197,8 @@ void AMeridianPerfLab::SetCamera(const FString& Name)
     else if (Name == TEXT("three_quarter")) { Pos = Eye + (F * 0.82f - R * 0.57f) * 105.f; Look = Eye - FVector(0, 0, 8.f); }
     else if (Name == TEXT("side")) { Pos = Eye - R * 110.f + F * 8.f; Look = Eye - FVector(0, 0, 8.f); }
     else if (Name == TEXT("half")) { Look = FVector(Spot, FeetZ + 124.f); Pos = Look + F * 300.f + FVector(0, 0, 18.f); }
+    else if (Name == TEXT("hands")) { Look = FVector(Spot, FeetZ + 100.f); Pos = Look + F * 125.f + FVector(0, 0, 12.f); FovBase = 44.f; }
+    else if (Name == TEXT("body_side")) { Look = FVector(Spot, FeetZ + 100.f); Pos = Look + FRotator(0.f, 90.f, 0.f).RotateVector(F) * 260.f + FVector(0, 0, 10.f); FovBase = 50.f; }
     else if (Name == TEXT("full")) { Look = FVector(Spot, FeetZ + 92.f); Pos = Look + F * 400.f + FVector(0, 0, 40.f); FovBase = 48.f; }
     else { Pos = Eye + F * 100.f + FVector(0, 0, 2.f); Look = Eye - FVector(0, 0, 9.f); CurrentCamera = TEXT("front"); }
     if (Orbit != 0.f) Pos = Look + FRotator(0.f, Orbit, 0.f).RotateVector(Pos - Look);
@@ -710,6 +712,14 @@ void AMeridianPerfLab::RunStep(const TSharedPtr<FJsonObject>& S)
         {
             const FTransform A = P->GetOwner()->GetActorTransform();
             UE_LOG(LogMeridianLab, Display, TEXT("probe %s: body rel %s  c2a %s"), *Id, *B->GetRelativeRotation().ToString(), *P->ComponentToActor.Rotator().ToString());
+            {
+                // where the head actually points, relative to the pelvis (the anatomical check)
+                const FVector HeadFwd = B->GetSocketQuaternion(TEXT("head")).RotateVector(FVector(0, 1, 0));   // MH head bone: +Y is the face direction
+                const FVector PelvisFwd = B->GetSocketQuaternion(TEXT("pelvis")).RotateVector(FVector(0, 1, 0));
+                const float HeadW = FMath::RadiansToDegrees(FMath::Atan2(HeadFwd.Y, HeadFwd.X)), PelvW = FMath::RadiansToDegrees(FMath::Atan2(PelvisFwd.Y, PelvisFwd.X));
+                UE_LOG(LogMeridianLab, Display, TEXT("probe %s: frame head yaw %.1f torso yaw %.1f eye yaw %.1f gaze %s (%s) | head-vs-pelvis %.1f"), *Id,
+                    P->Frame.HeadYaw, P->Frame.TorsoYaw, P->Model.EyeYaw, *P->Model.GazeTarget, *P->Model.GazeReason, FRotator::NormalizeAxis(HeadW - PelvW));
+            }
             for (const TCHAR* Bn : { TEXT("pelvis"), TEXT("head"), TEXT("clavicle_r"), TEXT("upperarm_r"), TEXT("lowerarm_r"), TEXT("hand_r"), TEXT("upperarm_l"), TEXT("lowerarm_l"), TEXT("hand_l") })
                 UE_LOG(LogMeridianLab, Display, TEXT("probe %s: %-12s actor %s"), *Id, Bn, *A.InverseTransformPosition(B->GetBoneLocation(Bn)).ToString());
         }
@@ -809,6 +819,17 @@ void AMeridianPerfLab::RunStep(const TSharedPtr<FJsonObject>& S)
     }
     else if (Do == TEXT("bench_stop")) FinishBench();
     else if (Do == TEXT("export")) { const FString F = OutDir / Id + TEXT(".json"); TSharedPtr<FJsonObject> O = StateJson(); O->SetObjectField(TEXT("sequence"), M->ExportSequence(CharId, 0.0)); MeridianJson::Save(O.ToSharedRef(), F); }
+    else if (Do == TEXT("rest"))
+    {
+        // force a resting arm pose for a while: 0 arms at the sides, 1 hands clasped in front, 2 hands behind the back
+        M->RestMode = FMath::RoundToInt((float)MeridianJson::Num(S, TEXT("mode"), 0.0));
+        M->RestTimer = (float)MeridianJson::Num(S, TEXT("hold"), 60.0);
+    }
+    else if (Do == TEXT("turn_body"))
+    {
+        // test: Arthur turns away by n degrees while the detective stays where he is
+        if (AMeridianNPC* N = Npc.Get()) N->SetActorRotation(FRotator(0.f, SpotYaw + (float)MeridianJson::Num(S, TEXT("yaw"), 0.0), 0.f));
+    }
     else if (Do == TEXT("quit")) StepIndex = Steps.Num();
     else UE_LOG(LogMeridianLab, Warning, TEXT("Unknown lab step %s"), *Do);
 }

@@ -138,6 +138,24 @@
                   }
                 },
                 "additionalProperties": false
+              },
+              "rest_poses": {
+                "type": "object",
+                "description": "relative weights of the resting arm poses",
+                "properties": {
+                  "sides": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "front": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "behind": {
+                    "type": "number",
+                    "minimum": 0
+                  }
+                }
               }
             }
           }

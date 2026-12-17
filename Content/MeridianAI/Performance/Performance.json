@@ -1031,9 +1031,9 @@
     {
       "id": "CROSS_ARMS",
       "label": "Incrociare le braccia",
-      "status": "provisional",
-      "method": "two-bone IK on both arms",
-      "notes": "Posa approssimata, possibili compenetrazioni con il gilet. Da sostituire con un'animazione.",
+      "status": "missing",
+      "method": "none (needs animation); played as DEFENSIVE_POSTURE + CLASP_HANDS",
+      "notes": "Provato con IK in piu' versioni: avambracci, polsi e mani non risultano mai naturali. Finche' non c'e' un'animazione il gesto e' sostituito da una chiusura equivalente (busto indietro, spalle chiuse, mani giunte davanti). -MeridianCrossArms riattiva la posa IK nel Lab.",
       "duration": 3.0,
       "amplitude": 1.0
     },
@@ -1263,10 +1263,6 @@
     {
       "event": "MICRO BLINK_RAPID",
       "text": "{name} sbatte le palpebre più volte."
-    },
-    {
-      "event": "GESTURE CROSS_ARMS",
-      "text": "{name} incrocia le braccia."
     }
   ]
 }

@@ -1,0 +1,92 @@
+{
+ "tag": "arm_game",
+ "warmup": 10,
+ "camera": "detective",
+ "steps": [
+  {
+   "do": "hud",
+   "on": false
+  },
+  {
+   "do": "camera",
+   "id": "detective"
+  },
+  {
+   "do": "rest",
+   "mode": 2,
+   "after": 0.3
+  },
+  {
+   "do": "preset",
+   "id": "annoyed",
+   "after": 2.5
+  },
+  {
+   "do": "turn_body",
+   "yaw": 40,
+   "after": 1.5
+  },
+  {
+   "do": "gesture",
+   "id": "CROSS_ARMS",
+   "intensity": 1,
+   "duration": 10,
+   "after": 0.25
+  },
+  {
+   "do": "shot",
+   "id": "cross_mid",
+   "after": 0.0
+  },
+  {
+   "do": "shot",
+   "id": "cross_det",
+   "after": 2.5
+  },
+  {
+   "do": "turn_body",
+   "yaw": -35,
+   "after": 1.2
+  },
+  {
+   "do": "shot",
+   "id": "cross_det_other",
+   "after": 0.0
+  },
+  {
+   "do": "turn_body",
+   "yaw": 0
+  },
+  {
+   "do": "reset",
+   "after": 9
+  },
+  {
+   "do": "rest",
+   "mode": 0,
+   "after": 3
+  },
+  {
+   "do": "turn_body",
+   "yaw": 80,
+   "after": 1.2
+  },
+  {
+   "do": "gesture",
+   "id": "CLASP_HANDS",
+   "intensity": 1,
+   "duration": 8,
+   "after": 0.35
+  },
+  {
+   "do": "shot",
+   "id": "clasp_mid_side",
+   "after": 0.0
+  },
+  {
+   "do": "shot",
+   "id": "clasp_side",
+   "after": 2.0
+  }
+ ]
+}

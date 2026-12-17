@@ -1,0 +1,144 @@
+{
+ "tag": "arm_gestures",
+ "warmup": 10,
+ "camera": "half",
+ "steps": [
+  {
+   "do": "hud",
+   "on": false
+  },
+  {
+   "do": "rest",
+   "mode": 0
+  },
+  {
+   "do": "turn_body",
+   "yaw": 0
+  },
+  {
+   "do": "camera",
+   "id": "half"
+  },
+  {
+   "do": "gesture",
+   "id": "CROSS_ARMS",
+   "intensity": 1,
+   "duration": 12,
+   "after": 0.3
+  },
+  {
+   "do": "shot",
+   "id": "cross_arms_front",
+   "after": 2.5
+  },
+  {
+   "do": "turn_body",
+   "yaw": 45
+  },
+  {
+   "do": "shot",
+   "id": "cross_arms_q",
+   "after": 0.8
+  },
+  {
+   "do": "turn_body",
+   "yaw": 90
+  },
+  {
+   "do": "shot",
+   "id": "cross_arms_side",
+   "after": 0.8
+  },
+  {
+   "do": "turn_body",
+   "yaw": 0,
+   "after": 9
+  },
+  {
+   "do": "turn_body",
+   "yaw": 0
+  },
+  {
+   "do": "camera",
+   "id": "half"
+  },
+  {
+   "do": "gesture",
+   "id": "CLASP_HANDS",
+   "intensity": 1,
+   "duration": 12,
+   "after": 0.3
+  },
+  {
+   "do": "shot",
+   "id": "clasp_hands_front",
+   "after": 2.5
+  },
+  {
+   "do": "turn_body",
+   "yaw": 45
+  },
+  {
+   "do": "shot",
+   "id": "clasp_hands_q",
+   "after": 0.8
+  },
+  {
+   "do": "turn_body",
+   "yaw": 90
+  },
+  {
+   "do": "shot",
+   "id": "clasp_hands_side",
+   "after": 0.8
+  },
+  {
+   "do": "turn_body",
+   "yaw": 0,
+   "after": 9
+  },
+  {
+   "do": "turn_body",
+   "yaw": 0
+  },
+  {
+   "do": "camera",
+   "id": "half"
+  },
+  {
+   "do": "gesture",
+   "id": "ADJUST_CUFF",
+   "intensity": 1,
+   "duration": 12,
+   "after": 0.3
+  },
+  {
+   "do": "shot",
+   "id": "adjust_cuff_front",
+   "after": 2.5
+  },
+  {
+   "do": "turn_body",
+   "yaw": 45
+  },
+  {
+   "do": "shot",
+   "id": "adjust_cuff_q",
+   "after": 0.8
+  },
+  {
+   "do": "turn_body",
+   "yaw": 90
+  },
+  {
+   "do": "shot",
+   "id": "adjust_cuff_side",
+   "after": 0.8
+  },
+  {
+   "do": "turn_body",
+   "yaw": 0,
+   "after": 9
+  }
+ ]
+}

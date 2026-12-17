@@ -1,0 +1,46 @@
+{
+ "tag": "posture_check2",
+ "warmup": 10,
+ "camera": "full",
+ "steps": [
+  {
+   "do": "hud",
+   "on": false
+  },
+  {
+   "do": "camera",
+   "id": "full",
+   "orbit": 35
+  },
+  {
+   "do": "rest",
+   "mode": 0,
+   "after": 0.3
+  },
+  {
+   "do": "shot",
+   "id": "full_r0",
+   "after": 3.0
+  },
+  {
+   "do": "rest",
+   "mode": 2,
+   "after": 0.3
+  },
+  {
+   "do": "shot",
+   "id": "full_r2",
+   "after": 3.0
+  },
+  {
+   "do": "turn_body",
+   "yaw": 180,
+   "after": 0.2
+  },
+  {
+   "do": "shot",
+   "id": "full_r2_back",
+   "after": 1.5
+  }
+ ]
+}

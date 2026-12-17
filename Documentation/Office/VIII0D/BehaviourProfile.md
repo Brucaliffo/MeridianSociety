@@ -39,6 +39,7 @@ nothing at all.
 | `personal_gestures` | Gestures and micro-expressions this character prefers; they are chosen twice as often when a leak or a habit gesture fires | ADJUST_CUFF, TIGHTEN_JAW, RAISE_LEFT_EYEBROW | PRESS_LIPS, BLINK_RAPID, SWALLOW |
 | `humanity` | 1 = human. Below 1 the idle loses breathing variation, weight shifts and micro-movements ("Presenza innaturale" preset, horror) | 1.0 | 1.0 |
 | `baseline_emotion` | Emotions felt at rest | suspicion 0.1 | anxiety 0.15 |
+| `rest_poses` | Relative weights of the resting arm poses: arms relaxed at the sides, hands clasped in front (the butler's rest), hands behind the back. The character settles into one for 14–34 s, then may change; fear favours the arms at the sides; any arm gesture takes the arms over | sides 0.25, front 0.4, behind 0.35 | sides 0.7, front 0.3 |
 
 Dynamics: the felt emotion rises with τ ≈ 0.7 s and fades with τ ≈ 6 s (surprise 0.15 s / 1.2 s). Pressure fades with
 τ ≈ 30 s. In the game the felt emotion drifts back to the mood of the character state; in the lab the sliders hold it.

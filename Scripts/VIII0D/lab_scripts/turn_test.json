@@ -1,0 +1,105 @@
+{
+ "tag": "turn_test",
+ "warmup": 10,
+ "camera": "full",
+ "steps": [
+  {
+   "do": "hud",
+   "on": false
+  },
+  {
+   "do": "camera",
+   "id": "full",
+   "orbit": 0
+  },
+  {
+   "do": "look",
+   "id": "detective",
+   "duration": 60
+  },
+  {
+   "do": "turn_body",
+   "yaw": 0,
+   "after": 0.5
+  },
+  {
+   "do": "shot",
+   "id": "turn_0",
+   "after": 2.5
+  },
+  {
+   "do": "probe",
+   "after": 0.1
+  },
+  {
+   "do": "turn_body",
+   "yaw": 60,
+   "after": 0.5
+  },
+  {
+   "do": "shot",
+   "id": "turn_60",
+   "after": 2.5
+  },
+  {
+   "do": "probe",
+   "after": 0.1
+  },
+  {
+   "do": "turn_body",
+   "yaw": 100,
+   "after": 0.5
+  },
+  {
+   "do": "shot",
+   "id": "turn_100",
+   "after": 2.5
+  },
+  {
+   "do": "probe",
+   "after": 0.1
+  },
+  {
+   "do": "turn_body",
+   "yaw": 135,
+   "after": 0.5
+  },
+  {
+   "do": "shot",
+   "id": "turn_135",
+   "after": 2.5
+  },
+  {
+   "do": "probe",
+   "after": 0.1
+  },
+  {
+   "do": "turn_body",
+   "yaw": 170,
+   "after": 0.5
+  },
+  {
+   "do": "shot",
+   "id": "turn_170",
+   "after": 2.5
+  },
+  {
+   "do": "probe",
+   "after": 0.1
+  },
+  {
+   "do": "turn_body",
+   "yaw": -120,
+   "after": 0.5
+  },
+  {
+   "do": "shot",
+   "id": "turn_-120",
+   "after": 2.5
+  },
+  {
+   "do": "probe",
+   "after": 0.1
+  }
+ ]
+}

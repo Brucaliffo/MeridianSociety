@@ -1,0 +1,182 @@
+{
+ "tag": "rest_test",
+ "warmup": 10,
+ "camera": "hands",
+ "steps": [
+  {
+   "do": "hud",
+   "on": false
+  },
+  {
+   "do": "camera",
+   "id": "hands"
+  },
+  {
+   "do": "rest",
+   "mode": 0,
+   "after": 0.3
+  },
+  {
+   "do": "turn_body",
+   "yaw": 0,
+   "after": 0.1
+  },
+  {
+   "do": "shot",
+   "id": "r0_front",
+   "after": 3.0
+  },
+  {
+   "do": "turn_body",
+   "yaw": 90,
+   "after": 0.2
+  },
+  {
+   "do": "shot",
+   "id": "r0_yaw90",
+   "after": 1.2
+  },
+  {
+   "do": "turn_body",
+   "yaw": 180,
+   "after": 0.2
+  },
+  {
+   "do": "shot",
+   "id": "r0_yaw180",
+   "after": 1.2
+  },
+  {
+   "do": "turn_body",
+   "yaw": -90,
+   "after": 0.2
+  },
+  {
+   "do": "shot",
+   "id": "r0_yaw-90",
+   "after": 1.2
+  },
+  {
+   "do": "turn_body",
+   "yaw": 0,
+   "after": 0.2
+  },
+  {
+   "do": "rest",
+   "mode": 1,
+   "after": 0.3
+  },
+  {
+   "do": "turn_body",
+   "yaw": 0,
+   "after": 0.1
+  },
+  {
+   "do": "shot",
+   "id": "r1_front",
+   "after": 3.0
+  },
+  {
+   "do": "turn_body",
+   "yaw": 90,
+   "after": 0.2
+  },
+  {
+   "do": "shot",
+   "id": "r1_yaw90",
+   "after": 1.2
+  },
+  {
+   "do": "turn_body",
+   "yaw": 180,
+   "after": 0.2
+  },
+  {
+   "do": "shot",
+   "id": "r1_yaw180",
+   "after": 1.2
+  },
+  {
+   "do": "turn_body",
+   "yaw": -90,
+   "after": 0.2
+  },
+  {
+   "do": "shot",
+   "id": "r1_yaw-90",
+   "after": 1.2
+  },
+  {
+   "do": "turn_body",
+   "yaw": 0,
+   "after": 0.2
+  },
+  {
+   "do": "rest",
+   "mode": 2,
+   "after": 0.3
+  },
+  {
+   "do": "turn_body",
+   "yaw": 0,
+   "after": 0.1
+  },
+  {
+   "do": "shot",
+   "id": "r2_front",
+   "after": 3.0
+  },
+  {
+   "do": "turn_body",
+   "yaw": 90,
+   "after": 0.2
+  },
+  {
+   "do": "shot",
+   "id": "r2_yaw90",
+   "after": 1.2
+  },
+  {
+   "do": "turn_body",
+   "yaw": 180,
+   "after": 0.2
+  },
+  {
+   "do": "shot",
+   "id": "r2_yaw180",
+   "after": 1.2
+  },
+  {
+   "do": "turn_body",
+   "yaw": -90,
+   "after": 0.2
+  },
+  {
+   "do": "shot",
+   "id": "r2_yaw-90",
+   "after": 1.2
+  },
+  {
+   "do": "turn_body",
+   "yaw": 0,
+   "after": 0.2
+  },
+  {
+   "do": "rest",
+   "mode": 0,
+   "after": 0.2
+  },
+  {
+   "do": "gesture",
+   "id": "CLENCH_FISTS",
+   "intensity": 1,
+   "duration": 8,
+   "after": 3.0
+  },
+  {
+   "do": "shot",
+   "id": "fists",
+   "after": 1.5
+  }
+ ]
+}

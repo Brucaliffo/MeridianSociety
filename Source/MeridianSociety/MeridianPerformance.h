@@ -46,6 +46,9 @@ struct FPerfProfile
     FPerfEmotions Baseline;
     /** 1 = human. Below 1 the idle loses its small involuntary movements (used by "unnatural presence"). */
     float Humanity = 1.f;
+    /** How this character rests when nothing else uses the arms: relative weights of arms at the sides, hands clasped in
+     *  front (the butler's rest) and hands behind the back. */
+    float RestSides = 0.6f, RestFront = 0.4f, RestBehind = 0.f;
     void Read(const TSharedPtr<FJsonObject>& O);
     TSharedPtr<FJsonObject> Write() const;
 };
@@ -205,6 +208,12 @@ struct FPerfFrame
     float ArmTension = 0.f;      // 0..1 (hands closing, arms drawn in)
     /** Procedural arm gestures (FK layer, 0..1 weights): adjusting the right cuff, arms crossed, hands clasped in front. */
     float Cuff = 0.f, CrossArms = 0.f, Clasp = 0.f, HandChin = 0.f;
+    /** Resting arm poses (0..1): hands clasped in front, hands behind the back. 0 for both = arms relaxed at the sides. */
+    float RestFront = 0.f, RestBehind = 0.f;
+    /** Finger flexion 0..1: relaxed hands are half closed, tension closes them. */
+    float FingerCurl = 0.3f;
+    /** Carriage -1..1: tall chest and shoulders back (composure) .. sunken chest (sadness, shame). */
+    float Upright = 0.5f;
 };
 
 struct FPerfLogEntry { double Time = 0.0; FString Text; };
@@ -266,6 +275,9 @@ public:
     TArray<FPerfLogEntry> Log;
     FString GazeTarget, GazeReason;
     float GazeYaw = 0.f, GazePitch = 0.f, EyeYaw = 0.f, EyePitch = 0.f;
+    /** Resting arm pose now (0 sides, 1 clasped in front, 2 behind the back) and the time until it may change. */
+    int32 RestMode = 0;
+    float RestTimer = 2.f;
     float BlinkRate = 0.f;   // per minute, current
     int32 Blinks = 0, Leaks = 0, Glances = 0;
     TArray<TPair<double, FString>> Events;   // everything visible that happened (for sequences export and tests)
@@ -307,6 +319,7 @@ private:
     float BreathPhase = 0.f, BreathRate = 14.f, BreathDepthS = 0.5f, SighT = -1.f;
     float WeightGoal = 0.f, WeightS = 0.f, WeightTimer = 6.f;
     float ShoulderS = 0.f, LeanS = 0.f, ArmS = 0.f;
+    float RestFrontS = 0.f, RestBehindS = 0.f, CurlS = 0.3f;
     float NodT = -1.f, NodAmp = 0.f; int32 NodCount = 0; bool bShake = false;
     float TiltS = 0.f;
     float NoiseT = 0.f;

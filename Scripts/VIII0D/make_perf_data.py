@@ -123,8 +123,9 @@ gesture("CLENCH_FISTS", "Pugni chiusi", "provisional", "procedural arms (tension
         "Braccia tese verso il corpo; la chiusura delle dita richiede una posa della mano (Control Rig o animazione).", 1.8)
 gesture("ADJUST_CUFF", "Sistemarsi il polsino", "provisional", "two-bone IK on both arms + glance at the wrist",
         "IK delle braccia; le dita non afferrano davvero il polsino. Da sostituire con un'animazione.", 1.6)
-gesture("CROSS_ARMS", "Incrociare le braccia", "provisional", "two-bone IK on both arms",
-        "Posa approssimata, possibili compenetrazioni con il gilet. Da sostituire con un'animazione.", 3.0)
+gesture("CROSS_ARMS", "Incrociare le braccia", "missing", "none (needs animation); played as DEFENSIVE_POSTURE + CLASP_HANDS",
+        "Provato con IK in piu' versioni: avambracci, polsi e mani non risultano mai naturali. Finche' non c'e' un'animazione il gesto "
+        "e' sostituito da una chiusura equivalente (busto indietro, spalle chiuse, mani giunte davanti). -MeridianCrossArms riattiva la posa IK nel Lab.", 3.0)
 gesture("CLASP_HANDS", "Mani giunte davanti", "provisional", "two-bone IK on both arms", "Posa approssimata; le dita non si intrecciano.", 3.0)
 gesture("HAND_TO_CHIN", "Mano al mento", "missing", "none (needs animation)",
         "Provato con IK: senza una posa della mano il polso pende e il gesto non è credibile. Serve un'animazione o una posa Control Rig.", 2.0)
@@ -169,7 +170,6 @@ OBSERVATIONS = [
     {"event": "MICRO SWALLOW", "text": "{name} deglutisce."},
     {"event": "MICRO TIGHTEN_JAW", "text": "La mascella di {name} si irrigidisce per un attimo."},
     {"event": "MICRO BLINK_RAPID", "text": "{name} sbatte le palpebre più volte."},
-    {"event": "GESTURE CROSS_ARMS", "text": "{name} incrocia le braccia."},
 ]
 FORBIDDEN = ["mentendo", "nasconde", "cassetto", "fidarmi", "colpevole", "sincer"]
 for o in OBSERVATIONS:
@@ -226,12 +226,12 @@ PROFILES = {"profiles": [
         "self_control": 0.9, "expressiveness": 0.35, "baseline_anxiety": 0.25, "impulsiveness": 0.15, "deception_skill": 0.85,
         "emotional_suppression": 0.9, "eye_contact": 0.85, "pressure_sensitivity": 0.4, "acting_skill": 0.75, "gesture_frequency": 0.3,
         "blink_frequency": 0.35, "humanity": 1.0, "personal_gestures": ["ADJUST_CUFF", "TIGHTEN_JAW", "RAISE_LEFT_EYEBROW"],
-        "baseline_emotion": {"suspicion": 0.1}}},
+        "baseline_emotion": {"suspicion": 0.1}, "rest_poses": {"sides": 0.25, "front": 0.4, "behind": 0.35}}},
     {"character_id": "eleanor", "behaviour_profile": {
         "self_control": 0.45, "expressiveness": 0.7, "baseline_anxiety": 0.45, "impulsiveness": 0.45, "deception_skill": 0.3,
         "emotional_suppression": 0.4, "eye_contact": 0.45, "pressure_sensitivity": 0.75, "acting_skill": 0.3, "gesture_frequency": 0.6,
         "blink_frequency": 0.6, "humanity": 1.0, "personal_gestures": ["PRESS_LIPS", "BLINK_RAPID", "SWALLOW"],
-        "baseline_emotion": {"anxiety": 0.15}}},
+        "baseline_emotion": {"anxiety": 0.15}, "rest_poses": {"sides": 0.7, "front": 0.3, "behind": 0.0}}},
 ]}
 
 # ---------------------------------------------------------------- voice cue catalogue (no audio yet)

@@ -1,0 +1,97 @@
+{
+ "tag": "behind_front",
+ "warmup": 10,
+ "camera": "half",
+ "steps": [
+  {
+   "do": "hud",
+   "on": false
+  },
+  {
+   "do": "camera",
+   "id": "half"
+  },
+  {
+   "do": "rest",
+   "mode": 2,
+   "after": 5
+  },
+  {
+   "do": "gesture",
+   "id": "CROSS_ARMS",
+   "intensity": 1,
+   "duration": 9,
+   "after": 0.0
+  },
+  {
+   "do": "shot",
+   "id": "g0",
+   "after": 0.5
+  },
+  {
+   "do": "shot",
+   "id": "g1",
+   "after": 0.5
+  },
+  {
+   "do": "shot",
+   "id": "g2",
+   "after": 0.5
+  },
+  {
+   "do": "shot",
+   "id": "g3",
+   "after": 0.5
+  },
+  {
+   "do": "shot",
+   "id": "g4",
+   "after": 0.5
+  },
+  {
+   "do": "shot",
+   "id": "g5",
+   "after": 0.5
+  },
+  {
+   "do": "rest",
+   "mode": 2,
+   "after": 10
+  },
+  {
+   "do": "rest",
+   "mode": 1,
+   "after": 0.0
+  },
+  {
+   "do": "shot",
+   "id": "r0",
+   "after": 0.6
+  },
+  {
+   "do": "shot",
+   "id": "r1",
+   "after": 0.6
+  },
+  {
+   "do": "shot",
+   "id": "r2",
+   "after": 0.6
+  },
+  {
+   "do": "shot",
+   "id": "r3",
+   "after": 0.6
+  },
+  {
+   "do": "shot",
+   "id": "r4",
+   "after": 0.6
+  },
+  {
+   "do": "shot",
+   "id": "r5",
+   "after": 0.6
+  }
+ ]
+}

@@ -11,6 +11,10 @@ bought or downloaded.
 | Gesture | Status | How | Limits |
 |---|---|---|---|
 | Breathing (chest, shoulders, throat, nostrils) | real | procedural, rate and depth from arousal | — |
+| Carriage (tall chest and shoulders back when composed, sunken with sadness or shame), narrower stance | real | procedural on spine, neck, clavicles, thighs | — |
+| Relaxed arms (elbows soft, close to the body, following breath and weight shift) | real | procedural | — |
+| Fingers (relaxed half-closed hands, closing with tension) | real | procedural flexion of index, middle, ring and little finger, axis measured on the hand | the thumb does not move |
+| Resting poses: hands clasped in front, hands behind the back (hands behind are brought out to the sides before any arm gesture; hand paths arc round the hips; the forearm takes the roll of the hand) | real | two-bone IK plus hand orientation, chosen by the profile's `rest_poses` | the fingers of the two hands touch without true contact (slight interpenetration in front) |
 | Weight shift | real | pelvis slide and roll, spine compensation | the feet do not move |
 | Posture micro-variations, head noise | real | procedural | — |
 | NOD, HEAD_SHAKE, HEAD_TILT | real | head chain (spine_05, neck_01, neck_02, head) | — |
@@ -19,10 +23,10 @@ bought or downloaded.
 | LEAN_IN, DEFENSIVE_POSTURE | real | spine | — |
 | STOP_ACTIVITY | real | breath held, idle movement reduced | — |
 | HALF_STEP_BACK | provisional | the torso leans back | **missing**: a real half step (feet), which needs an animation or foot IK |
-| CLENCH_FISTS | provisional | the arms tense toward the body | **missing**: the fingers closing (hand pose) |
-| ADJUST_CUFF | provisional | IK on both arms (right forearm forward, left hand to the right wrist) and a glance at the wrist | **missing**: the fingers pulling the cuff; to be replaced by an animation |
-| CROSS_ARMS | provisional | IK on both arms | forearms cross, hands do not tuck in; the T-shirt sleeve shows the arm through the cloth |
-| CLASP_HANDS | provisional | IK on both arms | the fingers do not interlace |
+| CLENCH_FISTS | real | the arms come down (a resting pose is released first) and the fingers close | the thumb does not fold over the fingers |
+| ADJUST_CUFF | real | right forearm forward, palm in; the left fingers come over the right cuff from above | no contact: the left fingers hover on the wrist |
+| CROSS_ARMS | **missing** | played as DEFENSIVE_POSTURE + CLASP_HANDS (same meaning: closing up) | tried with two-bone IK in several versions: the forearms, wrists and hands never read as natural, so the pose is off. Needs an authored animation (mocap or hand-keyed). `-MeridianCrossArms` brings the IK pose back in the Lab |
+| CLASP_HANDS | real | the same pose as the resting "clasped in front": two-bone IK plus hand orientation | the fingers do not interlace |
 | HAND_TO_CHIN | **missing** | tried with IK, removed: without a hand pose the wrist hangs and the gesture looks wrong | animation or Control Rig pose |
 | Hands during speech (beats) | **missing** | — | animation set |
 | Sitting, standing up, walking to an object, picking up and handing over objects | **missing** | — | animations |

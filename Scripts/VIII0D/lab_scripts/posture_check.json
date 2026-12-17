@@ -1,0 +1,80 @@
+{
+ "tag": "posture_check",
+ "warmup": 10,
+ "camera": "full",
+ "steps": [
+  {
+   "do": "hud",
+   "on": false
+  },
+  {
+   "do": "camera",
+   "id": "full",
+   "orbit": 35
+  },
+  {
+   "do": "rest",
+   "mode": 0,
+   "after": 0.3
+  },
+  {
+   "do": "shot",
+   "id": "full_r0",
+   "after": 3.0
+  },
+  {
+   "do": "rest",
+   "mode": 1,
+   "after": 0.3
+  },
+  {
+   "do": "shot",
+   "id": "full_r1",
+   "after": 3.0
+  },
+  {
+   "do": "rest",
+   "mode": 2,
+   "after": 0.3
+  },
+  {
+   "do": "shot",
+   "id": "full_r2",
+   "after": 3.0
+  },
+  {
+   "do": "rest",
+   "mode": 0
+  },
+  {
+   "do": "preset",
+   "id": "embarrassed",
+   "after": 0.3
+  },
+  {
+   "do": "shot",
+   "id": "full_sad",
+   "after": 3.5
+  },
+  {
+   "do": "reset",
+   "after": 0.3
+  },
+  {
+   "do": "gesture",
+   "id": "CLENCH_FISTS",
+   "intensity": 1,
+   "duration": 8,
+   "after": 0.3
+  },
+  {
+   "do": "camera",
+   "id": "hands"
+  },
+  {
+   "do": "shot",
+   "id": "fists",
+   "after": 2.5
+  }
+ ]
+}

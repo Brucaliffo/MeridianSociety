@@ -30,7 +30,7 @@ from the front camera. Eleanor waits out of the scene; scenario 9 brings her in.
 ## Cameras
 
 Front, three-quarter, side, close-up, half body, full body, detective (the player's eyes, locked) and free (the
-player walks). "Ruota ◄ ►" orbits the current camera by 15°.
+player walks). Scripts can also use `hands` (the hands, close). "Ruota ◄ ►" orbits the current camera by 15°.
 
 ## Panel (F6)
 
@@ -89,7 +89,8 @@ Steps:
 | Kind | Steps |
 |---|---|
 | Camera and capture | `camera` (id, fov, orbit), `shot`, `record_start` / `record_stop`, `hud` |
-| Performance | `preset`, `reset`, `expr`, `stop_expr`, `micro`, `gesture`, `look`, `glance`, `felt` / `shown` (emotions), `profile` (values), `autonomous` |
+| Performance | `preset`, `reset`, `expr`, `stop_expr`, `micro`, `gesture`, `look`, `glance`, `felt` / `shown` (emotions), `profile` (values), `autonomous`, `rest` (mode 0 sides, 1 clasped in front, 2 behind the back) |
+| Tests | `turn_body` (Arthur turns away by n degrees while the detective stays put: gaze limits, side and back views) |
 | Director | `scenario`, `ask` (text), `new_case` (the case back to its initial state, lab slot only) |
 | Benchmark | `bench_start` / `bench_stop`, `performance`, `metahuman_visible`, `groom`, `lod`, `double` (a second MetaHuman) |
 | Other | `export`, `probe`, `quit` |

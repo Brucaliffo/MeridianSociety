@@ -23,6 +23,11 @@
         ],
         "baseline_emotion": {
           "suspicion": 0.1
+        },
+        "rest_poses": {
+          "sides": 0.25,
+          "front": 0.4,
+          "behind": 0.35
         }
       }
     },
@@ -48,6 +53,11 @@
         ],
         "baseline_emotion": {
           "anxiety": 0.15
+        },
+        "rest_poses": {
+          "sides": 0.7,
+          "front": 0.3,
+          "behind": 0.0
         }
       }
     }

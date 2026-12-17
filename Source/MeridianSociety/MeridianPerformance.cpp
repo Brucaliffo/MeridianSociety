@@ -74,6 +74,13 @@ void FPerfProfile::Read(const TSharedPtr<FJsonObject>& O)
     if (O->HasField(TEXT("personal_gestures"))) PersonalGestures = MeridianJson::Strings(O, TEXT("personal_gestures"));
     const TSharedPtr<FJsonObject>* B;
     if (O->TryGetObjectField(TEXT("baseline_emotion"), B)) Baseline.Read(*B);
+    const TSharedPtr<FJsonObject>* R;
+    if (O->TryGetObjectField(TEXT("rest_poses"), R))
+    {
+        RestSides = float(MeridianJson::Num(*R, TEXT("sides"), RestSides));
+        RestFront = float(MeridianJson::Num(*R, TEXT("front"), RestFront));
+        RestBehind = float(MeridianJson::Num(*R, TEXT("behind"), RestBehind));
+    }
 }
 
 TSharedPtr<FJsonObject> FPerfProfile::Write() const
@@ -86,6 +93,9 @@ TSharedPtr<FJsonObject> FPerfProfile::Write() const
     F(TEXT("gesture_frequency"), GestureFrequency); F(TEXT("blink_frequency"), BlinkFrequency); F(TEXT("humanity"), Humanity);
     O->SetArrayField(TEXT("personal_gestures"), MeridianJson::StringValues(PersonalGestures));
     O->SetObjectField(TEXT("baseline_emotion"), Baseline.Write());
+    TSharedPtr<FJsonObject> R = MakeShared<FJsonObject>();
+    R->SetNumberField(TEXT("sides"), RestSides); R->SetNumberField(TEXT("front"), RestFront); R->SetNumberField(TEXT("behind"), RestBehind);
+    O->SetObjectField(TEXT("rest_poses"), R);
     return O;
 }
 
@@ -394,6 +404,17 @@ void FPerfModel::PlayMicro(const FString& Id, float Intensity, float DurationMs,
 
 void FPerfModel::PlayGesture(const FString& Id, float Intensity, float Duration, const FString& Reason)
 {
+    // CROSS_ARMS has no credible procedural pose (tried with IK: forearms, wrists and hands never read as natural). Until
+    // an authored animation exists it is played as a closing-up of equal meaning: trunk back, shoulders closed, hands
+    // brought together in front. -MeridianCrossArms keeps the IK pose, for work on it in the lab.
+    if (Id == TEXT("CROSS_ARMS") && !FParse::Param(FCommandLine::Get(), TEXT("MeridianCrossArms")))
+    {
+        Note(FString::Printf(TEXT("gesture CROSS_ARMS (%s) [asset missing: substitute DEFENSIVE_POSTURE + CLASP_HANDS]"), *Reason));
+        const FString Why = FString::Printf(TEXT("CROSS_ARMS substitute: %s"), *Reason);
+        PlayGesture(TEXT("DEFENSIVE_POSTURE"), Intensity * 0.7f, Duration, Why);
+        PlayGesture(TEXT("CLASP_HANDS"), Intensity, Duration, Why);
+        return;
+    }
     const FPerfGestureDef* D = Lib ? Lib->Gestures.Find(Id) : nullptr;
     if (!D) return;
     const float Dur = Duration > 0.f ? Duration : D->Duration;
@@ -738,6 +759,15 @@ void FPerfModel::TickGaze(float Dt, const FPerfWorld& W)
             }
         }
     }
+    // field of view: a target behind him cannot be seen, so he does not track it (in a conversation the controller
+    // turns his whole body to the detective); up to the side, the look over the shoulder is capped
+    if (FMath::Abs(GY) > 115.f)
+    {
+        GY = 0.f; GP = -4.f;
+        GazeTarget = TEXT("forward");
+        GazeReason = TEXT("target out of sight");
+    }
+    else GY = FMath::Clamp(GY, -100.f, 100.f);
     // microsaccades while fixating
     MicroT -= Dt;
     if (MicroT <= 0.f)
@@ -755,16 +785,17 @@ void FPerfModel::TickGaze(float Dt, const FPerfWorld& W)
     // ---- eyes lead, head follows
     const float HeadGoalYawRaw = FMath::Sign(GY) * FMath::Max(0.f, FMath::Abs(GY) - 6.f) * HeadShare;
     const float HeadGoalPitchRaw = FMath::Sign(GP) * FMath::Max(0.f, FMath::Abs(GP) - 5.f) * HeadShare * 0.8f;
-    float HY = FMath::Clamp(HeadGoalYawRaw, -70.f, 70.f), HP = FMath::Clamp(HeadGoalPitchRaw, -35.f, 30.f);
-    // the eyes can only rotate so far in the head: the head must cover the rest
+    // the eyes can only rotate so far in the head, so the head covers the rest; but the neck has its own limits,
+    // and they win (the anatomical clamp comes last)
     const float EyeYawMax = 30.f, EyeUp = 22.f, EyeDown = 28.f;
-    HY = FMath::Clamp(HY, GY - EyeYawMax, GY + EyeYawMax);
-    HP = FMath::Clamp(HP, GP - EyeUp, GP + EyeDown);
+    float HY = FMath::Clamp(HeadGoalYawRaw, GY - EyeYawMax, GY + EyeYawMax), HP = FMath::Clamp(HeadGoalPitchRaw, GP - EyeUp, GP + EyeDown);
+    HY = FMath::Clamp(HY, -70.f, 70.f);
+    HP = FMath::Clamp(HP, -35.f, 30.f);
     const float S = FMath::Max(0.2f, TransitionSpeed);
     const float HeadTau = (0.24f + 0.15f * (1.f - Felt[Anxiety]) - 0.08f * Felt[Surprise]) / S;
     HeadYawS = Approach(HeadYawS, HY, Dt, HeadTau);
     HeadPitchS = Approach(HeadPitchS, HP, Dt, HeadTau);
-    TorsoYawS = Approach(TorsoYawS, FMath::Sign(HeadYawS) * FMath::Max(0.f, FMath::Abs(HeadYawS) - 40.f) * 0.6f, Dt, 0.6f / S);
+    TorsoYawS = Approach(TorsoYawS, FMath::Sign(HeadYawS) * FMath::Max(0.f, FMath::Abs(HeadYawS) - 35.f) * 0.6f, Dt, 0.6f / S);
     const float EY = FMath::Clamp(GY - HeadYawS, -EyeYawMax, EyeYawMax), EP = FMath::Clamp(GP - HeadPitchS, -EyeDown, EyeUp);
     EyeYaw = Approach(EyeYaw, EY, Dt, 0.022f);
     EyePitch = Approach(EyePitch, EP, Dt, 0.022f);
@@ -803,7 +834,7 @@ void FPerfModel::TickBody(float Dt, const FPerfWorld& W)
     const float Tension = FMath::Clamp(0.55f * Felt[Anxiety] + 0.5f * Felt[Fear] + 0.55f * Felt[Anger] * Control + 0.3f * Pressure, 0.f, 1.f);
     float Lean = 0.25f * Felt[Anger] * (1.f - Control) + 0.15f * Felt[Suspicion] - 0.3f * Felt[Fear] - 0.2f * Felt[Embarrassment];
     float Arm = FMath::Clamp(0.6f * Felt[Anger] * Control + 0.4f * Felt[Anxiety], 0.f, 1.f);
-    float ShoulderExtra = 0.f, TiltGoal = 0.f;
+    float ShoulderExtra = 0.f, TiltGoal = 0.f, Fists = 0.f;
     for (const FPerfActive& G : ActiveGestures)
     {
         const float Wt = G.Weight();
@@ -812,7 +843,7 @@ void FPerfModel::TickBody(float Dt, const FPerfWorld& W)
         if (G.Id == TEXT("HALF_STEP_BACK") || G.Id == TEXT("DEFENSIVE_POSTURE")) Lean -= 0.9f * Wt;
         if (G.Id == TEXT("LEAN_IN")) Lean += 0.9f * Wt;
         if (G.Id == TEXT("HEAD_TILT")) TiltGoal += 7.f * Wt;
-        if (G.Id == TEXT("CLENCH_FISTS")) Arm = FMath::Max(Arm, Wt);
+        if (G.Id == TEXT("CLENCH_FISTS")) { Arm = FMath::Max(Arm, Wt); Fists = FMath::Max(Fists, Wt); }
         if (G.Id == TEXT("STOP_ACTIVITY")) Out.BreathDepth *= 1.f - 0.6f * Wt;
         if (G.Id == TEXT("ADJUST_CUFF")) Out.Cuff = FMath::Max(Out.Cuff, Wt);
         if (G.Id == TEXT("CROSS_ARMS")) Out.CrossArms = FMath::Max(Out.CrossArms, Wt);
@@ -825,6 +856,39 @@ void FPerfModel::TickBody(float Dt, const FPerfWorld& W)
     Out.ShoulderTension = ShoulderS;
     Out.Lean = LeanS;
     Out.ArmTension = ArmS;
+    // resting arm pose: a character settles into one for a while (the butler's hands clasped in front, or behind the back),
+    // then changes. Any arm gesture takes the arms; fear and strong anger drop the composed poses.
+    // clenched fists are made with the arms down: they release a resting pose too (a fist inside a clasp would go
+    // through the other hand)
+    const float ArmGesture = FMath::Max3(Out.Cuff, Out.CrossArms, FMath::Max3(Out.Clasp, Out.HandChin, Fists));
+    RestTimer -= Dt;
+    if (bAutonomous && RestTimer <= 0.f)
+    {
+        const float Ws = Profile.RestSides + 0.6f * Felt[Fear], Wf = Profile.RestFront, Wb = Profile.RestBehind * (1.f - Felt[Fear]);
+        const float Roll_ = float(Rng.FRand()) * FMath::Max(0.01f, Ws + Wf + Wb);
+        const int32 Next = Roll_ < Ws ? 0 : Roll_ < Ws + Wf ? 1 : 2;
+        if (Next != RestMode) Note(FString::Printf(TEXT("rest pose %s"), Next == 0 ? TEXT("arms at the sides") : Next == 1 ? TEXT("hands clasped in front") : TEXT("hands behind the back")));
+        RestMode = Next;
+        RestTimer = float(Rng.FRandRange(14.f, 34.f)) * (1.f - 0.4f * Felt[Anxiety]);
+    }
+    const float Free = 1.f - FMath::Clamp(ArmGesture * 1.5f, 0.f, 1.f);
+    // one resting pose leaves before the other comes: the hands go round by the sides, never straight through the hips
+    RestFrontS = Approach(RestFrontS, RestMode == 1 && RestBehindS < 0.2f ? Free : 0.f, Dt, 0.55f / S);
+    RestBehindS = Approach(RestBehindS, RestMode == 2 && RestFrontS < 0.2f ? Free : 0.f, Dt, (Free < 1.f ? 0.3f : 0.65f) / S);
+    Out.RestFront = RestFrontS;
+    Out.RestBehind = RestBehindS;
+    // hands behind the back come out to the sides first: an arm gesture waits until they are mostly free, otherwise
+    // the hands would travel through the hips
+    const float Behind = FMath::Clamp(1.f - 2.f * RestBehindS, 0.f, 1.f);
+    Out.Cuff *= Behind; Out.CrossArms *= Behind; Out.Clasp *= Behind; Out.HandChin *= Behind;
+    // fingers: relaxed hands are half closed; tension and clenching close them; clasped hands hold each other loosely
+    // (never a fist inside the other hand)
+    const float CurlFree = FMath::Clamp(0.24f + 0.8f * ArmS + 0.25f * (RestFrontS + RestBehindS), 0.f, 1.f);
+    const float Holding = FMath::Max(RestFrontS, Out.Clasp);
+    CurlS = Approach(CurlS, FMath::Lerp(CurlFree, FMath::Min(CurlFree, 0.5f), Holding), Dt, 0.25f / S);
+    Out.FingerCurl = CurlS;
+    // carriage: a composed servant stands tall; sadness and shame let the chest sink
+    Out.Upright = FMath::Clamp(0.4f + 0.6f * Control - 1.2f * Felt[Sadness] - 0.8f * Felt[Embarrassment], -1.f, 1.f) * Profile.Humanity;
     // weight shifts: more frequent under anxiety
     WeightTimer -= Dt;
     if (bAutonomous && WeightTimer <= 0.f)
@@ -878,7 +942,7 @@ void FPerfModel::TickBody(float Dt, const FPerfWorld& W)
         }
         else if (Rng.FRand() < 0.3f) PlayGesture(TEXT("WEIGHT_SHIFT"), 1.f, -1.f, TEXT("idle"));
     }
-    Out.HeadYaw = HeadYawS + NoiseYaw + EmoYaw + GestYaw;
+    Out.HeadYaw = HeadYawS - TorsoYawS + NoiseYaw + EmoYaw + GestYaw;   // the torso already turned part of the way
     Out.HeadPitch = HeadPitchS + NoisePitch + EmoPitch + GestPitch - 2.f * Felt[Sadness];
     Out.HeadRoll = NoiseRoll + EmoRoll + TiltS;
     Out.TorsoYaw = TorsoYawS;

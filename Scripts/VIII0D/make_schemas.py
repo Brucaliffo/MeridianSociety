@@ -15,6 +15,7 @@ profile = {"type": "object", "properties": {k: U for k in ["self_control", "expr
            "emotional_suppression", "eye_contact", "pressure_sensitivity", "acting_skill", "gesture_frequency", "blink_frequency", "humanity"]}}
 profile["properties"]["personal_gestures"] = {"type": "array", "items": {"type": "string"}}
 profile["properties"]["baseline_emotion"] = emotions
+profile["properties"]["rest_poses"] = {"type": "object", "description": "relative weights of the resting arm poses", "properties": {"sides": {"type": "number", "minimum": 0}, "front": {"type": "number", "minimum": 0}, "behind": {"type": "number", "minimum": 0}}}
 schema("profile", "Behaviour profile", {"type": "object", "required": ["profiles"], "properties": {"profiles": {"type": "array", "items": {
     "type": "object", "required": ["character_id", "behaviour_profile"], "properties": {"character_id": {"type": "string"}, "behaviour_profile": profile}}}}})
 expr = {"type": "object", "required": ["id", "controls"], "properties": {
