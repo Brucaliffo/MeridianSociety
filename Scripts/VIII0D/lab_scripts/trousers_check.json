@@ -1,0 +1,179 @@
+{
+ "tag": "trousers_check",
+ "warmup": 16,
+ "camera": "full",
+ "steps": [
+  {
+   "do": "hud",
+   "on": false
+  },
+  {
+   "do": "rest",
+   "mode": 0
+  },
+  {
+   "do": "preset",
+   "id": "neutral"
+  },
+  {
+   "do": "camera",
+   "id": "full",
+   "orbit": 35,
+   "after": 3
+  },
+  {
+   "do": "turn_body",
+   "yaw": 35,
+   "after": 1.5
+  },
+  {
+   "do": "shot",
+   "id": "full_front",
+   "after": 2.5
+  },
+  {
+   "do": "camera",
+   "id": "full",
+   "orbit": 35,
+   "after": 3
+  },
+  {
+   "do": "turn_body",
+   "yaw": 125,
+   "after": 1.5
+  },
+  {
+   "do": "shot",
+   "id": "full_side",
+   "after": 2.5
+  },
+  {
+   "do": "camera",
+   "id": "full",
+   "orbit": 35,
+   "after": 3
+  },
+  {
+   "do": "turn_body",
+   "yaw": 215,
+   "after": 1.5
+  },
+  {
+   "do": "shot",
+   "id": "full_back",
+   "after": 2.5
+  },
+  {
+   "do": "camera",
+   "id": "full",
+   "orbit": 35,
+   "after": 3
+  },
+  {
+   "do": "turn_body",
+   "yaw": -20,
+   "after": 1.5
+  },
+  {
+   "do": "shot",
+   "id": "full_3q",
+   "after": 2.5
+  },
+  {
+   "do": "camera",
+   "id": "footwear",
+   "orbit": 35,
+   "after": 3
+  },
+  {
+   "do": "turn_body",
+   "yaw": 35,
+   "after": 1.5
+  },
+  {
+   "do": "shot",
+   "id": "hem_front",
+   "after": 2.5
+  },
+  {
+   "do": "camera",
+   "id": "footwear",
+   "orbit": 35,
+   "after": 3
+  },
+  {
+   "do": "turn_body",
+   "yaw": 125,
+   "after": 1.5
+  },
+  {
+   "do": "shot",
+   "id": "hem_side",
+   "after": 2.5
+  },
+  {
+   "do": "camera",
+   "id": "footwear",
+   "orbit": 35,
+   "after": 3
+  },
+  {
+   "do": "turn_body",
+   "yaw": 215,
+   "after": 1.5
+  },
+  {
+   "do": "shot",
+   "id": "hem_back",
+   "after": 2.5
+  },
+  {
+   "do": "camera",
+   "id": "half",
+   "orbit": 35,
+   "after": 3
+  },
+  {
+   "do": "turn_body",
+   "yaw": 35,
+   "after": 1.5
+  },
+  {
+   "do": "shot",
+   "id": "waist_front",
+   "after": 2.5
+  },
+  {
+   "do": "camera",
+   "id": "half",
+   "orbit": 35,
+   "after": 3
+  },
+  {
+   "do": "turn_body",
+   "yaw": 125,
+   "after": 1.5
+  },
+  {
+   "do": "shot",
+   "id": "waist_side",
+   "after": 2.5
+  },
+  {
+   "do": "camera",
+   "id": "half",
+   "orbit": 35,
+   "after": 3
+  },
+  {
+   "do": "turn_body",
+   "yaw": 215,
+   "after": 1.5
+  },
+  {
+   "do": "shot",
+   "id": "waist_back",
+   "after": 2.5
+  }
+ ]
+}

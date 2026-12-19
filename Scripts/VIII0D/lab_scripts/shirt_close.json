@@ -1,0 +1,172 @@
+{
+ "tag": "shirt_close",
+ "warmup": 16,
+ "camera": "full",
+ "steps": [
+  {
+   "do": "hud",
+   "on": false
+  },
+  {
+   "do": "rest",
+   "mode": 0
+  },
+  {
+   "do": "preset",
+   "id": "neutral"
+  },
+  {
+   "do": "turn_body",
+   "yaw": 35,
+   "after": 1.5
+  },
+  {
+   "do": "camera",
+   "id": "front",
+   "orbit": 35,
+   "fov": 18,
+   "after": 2
+  },
+  {
+   "do": "shot",
+   "id": "collar_front",
+   "after": 3
+  },
+  {
+   "do": "turn_body",
+   "yaw": -20,
+   "after": 1.5
+  },
+  {
+   "do": "camera",
+   "id": "front",
+   "orbit": 35,
+   "fov": 18,
+   "after": 2
+  },
+  {
+   "do": "shot",
+   "id": "collar_3q",
+   "after": 3
+  },
+  {
+   "do": "turn_body",
+   "yaw": 215,
+   "after": 1.5
+  },
+  {
+   "do": "camera",
+   "id": "front",
+   "orbit": 35,
+   "fov": 20,
+   "after": 2
+  },
+  {
+   "do": "shot",
+   "id": "collar_back",
+   "after": 3
+  },
+  {
+   "do": "turn_body",
+   "yaw": 35,
+   "after": 1.5
+  },
+  {
+   "do": "camera",
+   "id": "half",
+   "orbit": 35,
+   "fov": 16,
+   "after": 2
+  },
+  {
+   "do": "shot",
+   "id": "chest_front",
+   "after": 3
+  },
+  {
+   "do": "turn_body",
+   "yaw": 215,
+   "after": 1.5
+  },
+  {
+   "do": "camera",
+   "id": "half",
+   "orbit": 35,
+   "fov": 16,
+   "after": 2
+  },
+  {
+   "do": "shot",
+   "id": "back_yoke",
+   "after": 3
+  },
+  {
+   "do": "turn_body",
+   "yaw": 125,
+   "after": 1.5
+  },
+  {
+   "do": "camera",
+   "id": "half",
+   "orbit": 35,
+   "fov": 16,
+   "after": 2
+  },
+  {
+   "do": "shot",
+   "id": "shoulder_side",
+   "after": 3
+  },
+  {
+   "do": "turn_body",
+   "yaw": 35,
+   "after": 1.5
+  },
+  {
+   "do": "camera",
+   "id": "hands",
+   "orbit": 35,
+   "fov": 14,
+   "after": 2
+  },
+  {
+   "do": "shot",
+   "id": "cuffs_front",
+   "after": 3
+  },
+  {
+   "do": "turn_body",
+   "yaw": 215,
+   "after": 1.5
+  },
+  {
+   "do": "camera",
+   "id": "hands",
+   "orbit": 35,
+   "fov": 14,
+   "after": 2
+  },
+  {
+   "do": "shot",
+   "id": "cuffs_back",
+   "after": 3
+  },
+  {
+   "do": "turn_body",
+   "yaw": 125,
+   "after": 1.5
+  },
+  {
+   "do": "camera",
+   "id": "hands",
+   "orbit": 35,
+   "fov": 14,
+   "after": 2
+  },
+  {
+   "do": "shot",
+   "id": "cuff_side",
+   "after": 3
+  }
+ ]
+}

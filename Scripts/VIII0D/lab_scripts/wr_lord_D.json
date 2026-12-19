@@ -1,0 +1,92 @@
+{
+  "tag": "wr_lord_D",
+  "warmup": 16,
+  "camera": "full",
+  "steps": [
+    {
+      "do": "hud",
+      "on": false
+    },
+    {
+      "do": "rest",
+      "mode": 0
+    },
+    {
+      "do": "preset",
+      "id": "neutral"
+    },
+    {
+      "do": "camera",
+      "id": "full",
+      "orbit": 35,
+      "after": 4
+    },
+    {
+      "do": "turn_body",
+      "yaw": 35,
+      "after": 1.5
+    },
+    {
+      "do": "shot",
+      "id": "dress_front",
+      "after": 3
+    },
+    {
+      "do": "turn_body",
+      "yaw": 125,
+      "after": 1.5
+    },
+    {
+      "do": "shot",
+      "id": "dress_side",
+      "after": 3
+    },
+    {
+      "do": "turn_body",
+      "yaw": 215,
+      "after": 1.5
+    },
+    {
+      "do": "shot",
+      "id": "dress_back",
+      "after": 3
+    },
+    {
+      "do": "turn_body",
+      "yaw": -20,
+      "after": 1.5
+    },
+    {
+      "do": "shot",
+      "id": "dress_three_q",
+      "after": 3
+    },
+    {
+      "do": "turn_body",
+      "yaw": 35,
+      "after": 1.0
+    },
+    {
+      "do": "camera",
+      "id": "half",
+      "orbit": 35,
+      "after": 2
+    },
+    {
+      "do": "shot",
+      "id": "tailoring",
+      "after": 3
+    },
+    {
+      "do": "camera",
+      "id": "footwear",
+      "orbit": 68,
+      "after": 1
+    },
+    {
+      "do": "shot",
+      "id": "oxfords",
+      "after": 3
+    }
+  ]
+}
